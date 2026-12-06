@@ -5,3 +5,8 @@ __pycache__/
 tmp/
 *.tmp
 preview_page_*.png
+# Search and share pages are produced in the Pages build.
+/docs/works/
+/docs/browse/
+/docs/sitemap.xml
+/docs/discovery-data.js

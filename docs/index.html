@@ -6,10 +6,17 @@
 <meta name="theme-color" content="#fbfaf7">
 <title>awesome-A4</title>
 <meta name="description" content="Free, low-ink A4 printables to download, play, and share.">
+<link rel="canonical" href="https://linghui.github.io/awesome-A4/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="awesome-A4 · Free A4 printables">
+<meta property="og:description" content="Free, low-ink A4 printables to download, play, and share.">
+<meta property="og:url" content="https://linghui.github.io/awesome-A4/">
 <link rel="stylesheet" href="gallery.css">
+<link rel="stylesheet" href="discovery.css">
 <script defer src="data.js"></script>
 <script defer src="gallery-locales.js"></script>
 <script defer src="likes-config.js"></script>
+<script defer src="discovery-data.js"></script>
 <script defer src="gallery.js"></script>
 </head>
 <body>
@@ -33,10 +40,10 @@
     <p id="likes-status" role="status" class="status" hidden></p>
     <div id="gallery" class="gallery" aria-busy="true"></div>
     <div id="empty" class="empty" hidden><h3 id="empty-title" data-msg="emptyTitle">Nothing matches</h3><p id="empty-copy" data-msg="emptyCopy">Try another search or category.</p><button id="clear" type="button" data-msg="clear">Clear filters</button></div>
-    <noscript><p>Enable JavaScript to browse the collection, or <a href="https://github.com/Linghui/awesome-A4/tree/main/printables">view printables on GitHub</a>.</p></noscript>
+    <noscript><p>Enable JavaScript to browse the collection, or <a href="browse/en/">use the plain catalogue</a>.</p></noscript>
   </section>
 </main>
-<footer class="shell footer"><a class="brand footer-brand" href="./"><span class="brandmark" aria-hidden="true">A4</span><span>awesome-A4</span></a><p data-msg="footer">Free to print and share. Content CC0 · Code MIT.</p><a href="https://github.com/Linghui/awesome-A4/blob/main/CONTRIBUTING.md" data-msg="contribute">Contribute</a></footer>
+<footer class="shell footer"><a class="brand footer-brand" href="./"><span class="brandmark" aria-hidden="true">A4</span><span>awesome-A4</span></a><p data-msg="footer">Free to print and share. Content CC0 · Code MIT.</p><a id="plain-catalogue" href="browse/en/">Plain catalogue</a><a href="https://github.com/Linghui/awesome-A4/blob/main/CONTRIBUTING.md" data-msg="contribute">Contribute</a></footer>
 <template id="card-template">
   <article class="card">
     <div class="preview"><img loading="lazy" decoding="async" alt="" width="480" height="390"><span class="page-tag"></span></div>

@@ -27,6 +27,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 from PIL import Image, ImageDraw
+from build_discovery import build_discovery
 
 ROOT = Path(__file__).resolve().parent.parent
 PRINTABLES_DIR = ROOT / "printables"
@@ -529,6 +530,8 @@ def main() -> None:
         (DOCS_DIR / "data.js").write_text(
             f"window.AWESOME_A4_DATA = {catalog_json_str};\n", encoding="utf-8"
         )
+
+        build_discovery(ROOT, catalog_payload)
 
         readme_md = generate_readme(categories, catalog_items)
         (ROOT / "README.md").write_text(readme_md, encoding="utf-8")

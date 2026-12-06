@@ -2,6 +2,7 @@
 'use strict';
 const catalog = window.AWESOME_A4_DATA;
 const locales = window.A4_LOCALES;
+const discovery = window.A4_DISCOVERY;
 const $ = id => document.getElementById(id);
 const gallery = $('gallery'), search = $('search'), selector = $('locale'), sort = $('sort');
 const cfg = typeof window.A4_LIKES_API === 'string' ? window.A4_LIKES_API.trim().replace(/\/$/, '') : '';
@@ -75,6 +76,8 @@ function msgChrome() {
   search.placeholder = t('searchLabel');
   selector.setAttribute('aria-label',t('language'));
   sort.setAttribute('aria-label', t('sortLabel'));
+  const plain = $('plain-catalogue'), directory = discovery?.directories?.[local()];
+  if (plain) { plain.hidden = !directory; if(directory) { plain.href = directory; plain.textContent = discovery.strings[local()][1]; } }
   $('categories').setAttribute('aria-label',t('categories'));
   selector.replaceChildren(...choices.map(code=> {
     const o=new Option(native(code,catalog?.languages?.[code]?.native),code,code===lang,code===lang);
@@ -123,7 +126,10 @@ function paint() {
     const dl=card.querySelector('.download'), href=printablePath(ed.pdf);
     if(!href) return;
     card.querySelector('.card-category').textContent=categoryText(item.category);
-    card.querySelector('.card-title').textContent=title;
+    const heading=card.querySelector('.card-title'), work=discovery?.works?.[item.id]?.[local()];
+    if (work) {
+      const a=document.createElement('a'); a.href=work; a.textContent=title; heading.append(a);
+    } else heading.textContent=title;
     const detail=card.querySelector('.card-summary');
     detail.textContent=summary; detail.hidden=!summary;
     const help=card.querySelector('.print-help');
