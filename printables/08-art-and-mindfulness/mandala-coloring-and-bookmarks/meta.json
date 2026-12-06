@@ -1,19 +1,89 @@
 {
   "id": "mandala-coloring-and-bookmarks",
   "category": "08-art-and-mindfulness",
-  "title_zh": "几何莲花曼陀罗减压涂色页 + 4 张世界名言书签",
-  "title_en": "Geometric Lotus Mandala Coloring Page & 4 World Proverb Bookmarks",
-  "summary_zh": "第 1 页为 12 重对称数学几何莲花曼陀罗线稿（适合孩子与成人彩铅涂色减压）；第 2 页为 4 张可剪裁极简书签，印有非洲斯瓦希里谚语、中国古语、伊索与居里夫人名言。",
-  "summary_en": "Page 1: Precision 12-fold geometric lotus mandala line art for relaxing coloring. Page 2: 4 cutout minimalist bookmarks with timeless proverbs from Africa, China, Greece & Science.",
-  "languages": ["universal"],
+  "title_zh": "莲花曼陀罗涂色页和四张书签",
+  "title_en": "Lotus mandala coloring page & four bookmarks",
+  "summary_zh": "第 1 页是具有十二重对称的莲花图案。第 2 页是四张可以裁剪的书签，分别写着耐心、开始、善意与好奇。",
+  "summary_en": "Page 1: a 12-fold symmetric lotus pattern to color. Page 2: four cutout bookmarks with short reflections about patience, beginnings, kindness and curiosity.",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
   "pages": 2,
   "orientation": "portrait",
   "print_mode": "single-sided",
-  "tools_needed": ["colored-pencils", "scissors"],
+  "tools_needed": [
+    "colored-pencils",
+    "scissors"
+  ],
   "ink_friendly": true,
   "license": "CC0-1.0",
-  "tags": ["mandala", "coloring", "bookmarks", "mindfulness", "art", "kids"],
+  "tags": [
+    "mandala",
+    "coloring",
+    "bookmarks",
+    "mindfulness",
+    "art",
+    "kids"
+  ],
   "created_at": "2026-12-07",
-  "instructions_zh": "第 1 页直接用彩铅或水彩笔涂色减压；第 2 页沿虚线剪下并在顶部打孔穿绳，即可制成 4 张精美书签。",
-  "instructions_en": "Color Page 1 with pencils or pens; cut Page 2 along dashed lines and punch the top circle for 4 durable bookmarks."
+  "instructions_zh": "给第一页涂色；沿虚线剪下四张书签，在顶部圆圈处打孔，喜欢的话可以穿上丝带。",
+  "instructions_en": "Color the first page. Cut out the four bookmarks and punch the top circle; add a ribbon if you like.",
+  "i18n": {
+    "en": {
+      "title": "Lotus mandala coloring page & four bookmarks",
+      "summary": "Page 1: a 12-fold symmetric lotus pattern to color. Page 2: four cutout bookmarks with short reflections about patience, beginnings, kindness and curiosity.",
+      "instructions": "Color the first page. Cut out the four bookmarks and punch the top circle; add a ribbon if you like."
+    },
+    "zh": {
+      "title": "莲花曼陀罗涂色页和四张书签",
+      "summary": "第 1 页是具有十二重对称的莲花图案。第 2 页是四张可以裁剪的书签，分别写着耐心、开始、善意与好奇。",
+      "instructions": "给第一页涂色；沿虚线剪下四张书签，在顶部圆圈处打孔，喜欢的话可以穿上丝带。"
+    },
+    "fr": {
+      "title": "Mandala à colorier et quatre marque-pages",
+      "summary": "Page 1 : une fleur de lotus à symétrie d’ordre 12. Page 2 : quatre marque-pages à découper, sur la patience, les débuts, la bienveillance et la curiosité.",
+      "instructions": "Coloriez la première page. Découpez les quatre marque-pages et percez le cercle du haut ; ajoutez un ruban si vous le souhaitez."
+    },
+    "es": {
+      "title": "Mándala para colorear y cuatro marcapáginas",
+      "summary": "Página 1: una flor de loto con simetría de orden 12. Página 2: cuatro marcapáginas recortables sobre la paciencia, los comienzos, la bondad y la curiosidad.",
+      "instructions": "Colorea la primera página. Recorta los cuatro marcapáginas y perfora el círculo superior. Si quieres, añade una cinta."
+    },
+    "sw": {
+      "title": "Mandala ya kupaka rangi na alama nne za kurasa",
+      "summary": "Ukurasa wa 1: ua la lotasi lenye ulinganifu wa sehemu 12. Ukurasa wa 2: alama nne za kurasa zenye ujumbe kuhusu subira, mwanzo, wema na udadisi.",
+      "instructions": "Paka rangi ukurasa wa kwanza. Kata alama nne za kurasa, toboa duara la juu, kisha funga utepe ukipenda."
+    },
+    "pt": {
+      "title": "Mandala para colorir e quatro marcadores de página",
+      "summary": "Página 1: uma flor de lótus com simetria de ordem 12. Página 2: quatro marcadores recortáveis sobre paciência, começos, gentileza e curiosidade.",
+      "instructions": "Pinte a primeira página. Recorte os quatro marcadores, fure o círculo de cima e passe uma fita se quiser."
+    },
+    "ar": {
+      "title": "ماندالا للتلوين وأربع علامات للكتب",
+      "summary": "الصفحة الأولى: زهرة لوتس بتناظر من ١٢ جزءًا. الثانية: أربع علامات للكتب للقصّ، عن الصبر والبدايات واللطف والفضول.",
+      "instructions": "لوّن الصفحة الأولى. قصّ العلامات الأربع واثقب الدائرة العلوية. يمكنك إضافة شريط إذا أردت."
+    }
+  },
+  "title_fr": "Mandala à colorier et quatre marque-pages",
+  "title_es": "Mándala para colorear y cuatro marcapáginas",
+  "title_sw": "Mandala ya kupaka rangi na alama nne za kurasa",
+  "title_pt": "Mandala para colorir e quatro marcadores de página",
+  "title_ar": "ماندالا للتلوين وأربع علامات للكتب",
+  "summary_fr": "Page 1 : une fleur de lotus à symétrie d’ordre 12. Page 2 : quatre marque-pages à découper, sur la patience, les débuts, la bienveillance et la curiosité.",
+  "summary_es": "Página 1: una flor de loto con simetría de orden 12. Página 2: cuatro marcapáginas recortables sobre la paciencia, los comienzos, la bondad y la curiosidad.",
+  "summary_sw": "Ukurasa wa 1: ua la lotasi lenye ulinganifu wa sehemu 12. Ukurasa wa 2: alama nne za kurasa zenye ujumbe kuhusu subira, mwanzo, wema na udadisi.",
+  "summary_pt": "Página 1: uma flor de lótus com simetria de ordem 12. Página 2: quatro marcadores recortáveis sobre paciência, começos, gentileza e curiosidade.",
+  "summary_ar": "الصفحة الأولى: زهرة لوتس بتناظر من ١٢ جزءًا. الثانية: أربع علامات للكتب للقصّ، عن الصبر والبدايات واللطف والفضول.",
+  "instructions_fr": "Coloriez la première page. Découpez les quatre marque-pages et percez le cercle du haut ; ajoutez un ruban si vous le souhaitez.",
+  "instructions_es": "Colorea la primera página. Recorta los cuatro marcapáginas y perfora el círculo superior. Si quieres, añade una cinta.",
+  "instructions_sw": "Paka rangi ukurasa wa kwanza. Kata alama nne za kurasa, toboa duara la juu, kisha funga utepe ukipenda.",
+  "instructions_pt": "Pinte a primeira página. Recorte os quatro marcadores, fure o círculo de cima e passe uma fita se quiser.",
+  "instructions_ar": "لوّن الصفحة الأولى. قصّ العلامات الأربع واثقب الدائرة العلوية. يمكنك إضافة شريط إذا أردت."
 }

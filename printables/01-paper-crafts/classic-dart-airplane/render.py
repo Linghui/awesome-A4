@@ -298,11 +298,18 @@ def render_lang(lang: str, t: dict) -> str:
 def main() -> None:
     trans_dir = HERE / "translations"
     trans_dir.mkdir(exist_ok=True)
-    for lang, data in TRANSLATIONS.items():
+    # Additional editions are sourced from independently maintained locale files.
+    additional = {file.stem: json.loads(file.read_text(encoding="utf-8"))
+                  for file in trans_dir.glob("*.json") if file.stem not in TRANSLATIONS}
+    for lang, data in {**TRANSLATIONS, **additional}.items():
         (trans_dir / f"{lang}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         out_dir = EDITIONS / lang
         out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "source.html").write_text(render_lang(lang, data), encoding="utf-8")
+        doc = render_lang(lang, data)
+        if lang == "ar":
+            doc = doc.replace("<html lang=\"ar\">", "<html lang=\"ar\" dir=\"rtl\">", 1)
+            doc = doc.replace("</head>", "<style>"+'body{direction:ltr;}body{font-family:"Noto Sans Arabic","Noto Naskh Arabic","DejaVu Sans",sans-serif;}[dir=rtl]{letter-spacing:normal}.info-box,.fo-list{text-align:right;direction:rtl}.fo-list{padding-inline-start:0}.fo-list li{line-height:1.23;}svg text{letter-spacing:0}'+"</style></head>", 1)
+        (out_dir / "source.html").write_text(doc, encoding="utf-8")
 
 
 if __name__ == "__main__":

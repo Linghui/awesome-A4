@@ -1,0 +1,12 @@
+{
+  "title": "Ilhas escondidas",
+  "series": "JOGO DE COORDENADAS PARA DUAS PESSOAS",
+  "subtitle": "Esconda três ilhas e depois encontre as da outra pessoa.",
+  "islands": "Minhas ilhas",
+  "guesses": "Meus palpites",
+  "setup": "Em segredo, circule três grupos de 3, 2 e 2 casas seguidas, na horizontal ou na vertical. Os grupos podem se tocar, mas não se sobrepor.",
+  "turn": "Por turno, diga uma coordenada que ainda não tentou, como C4. A outra pessoa responde terra ou água. Marque a resposta à direita.",
+  "win": "Ganha quem encontrar as 7 casas de terra primeiro. Mantenha seus dois mapas escondidos.",
+  "legend": "× Terra   ·   ○ Água",
+  "cut": "DOBRE E RASGUE OU RECORTE AQUI"
+}

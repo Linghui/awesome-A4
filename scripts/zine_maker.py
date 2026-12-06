@@ -31,7 +31,7 @@ FOLD_LABELS = {
 
 def render_zine_html(spec: Dict, lang: str = "en") -> str:
     pages_by_num = {int(p["num"]): p for p in spec["pages"]}
-    f1, f2, f3, f4, fold_title, cut_label = FOLD_LABELS.get(lang, FOLD_LABELS["en"])
+    f1, f2, f3, f4, fold_title, cut_label = spec.get("fold_labels") or FOLD_LABELS.get(lang, FOLD_LABELS["en"])
     html_lang = LANG_HTML_CODES.get(lang, lang)
     is_cjk = lang in ("zh", "ja", "ko")
 
@@ -87,7 +87,7 @@ def render_zine_html(spec: Dict, lang: str = "en") -> str:
         return f"""
         <div class="panel-inner back-panel">
           <div class="back-top">
-            <div class="back-brand">AWESOME-A4 · POCKET ZINE ({lang.upper()})</div>
+            <div class="back-brand">AWESOME-A4 · {html.escape(spec.get("back_label", "POCKET ZINE"))} ({lang.upper()})</div>
             <p class="back-note">{html.escape(spec["back_note"])}</p>
           </div>
           <div class="fold-guide-box">

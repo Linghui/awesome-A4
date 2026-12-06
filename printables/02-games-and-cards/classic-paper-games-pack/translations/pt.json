@@ -1,0 +1,20 @@
+{
+  "title": "4 jogos de papel para duas pessoas",
+  "subtitle": "Uma folha A4 e duas canetas. Não é preciso recortar!",
+  "g1_title": "1. Jogo dos pontinhos",
+  "g1_rule": "Por turno, ligue dois pontos vizinhos. Fechou um quadrado? Marque sua inicial e jogue de novo. Ganha quem fechar mais quadrados.",
+  "g2_title": "2. Jogo da velha gigante",
+  "g2_rule": "Marque X ou O num tabuleiro pequeno. A casa escolhida indica em qual dos nove tabuleiros a outra pessoa joga. Faça uma linha com três tabuleiros conquistados.",
+  "g3_title": "3. Quatro em linha",
+  "g3_rule": "Marque X ou O no círculo vazio mais baixo de uma coluna, como se a peça caísse. Ganha quem alinhar quatro marcas primeiro.",
+  "g4_title": "4. Hex (7×7)",
+  "g4_rule": "Jogador 1 (●): ligue a borda de CIMA à de BAIXO. Jogador 2 (✕): ligue a ESQUERDA à DIREITA. Não há empate!",
+  "top": "CIMA ●",
+  "bottom": "BAIXO ●",
+  "left": "ESQUERDA ✕",
+  "right": "DIREITA ✕",
+  "score": "Placar:  J1 ____  ×  J2 ____",
+  "players_label": "2 JOGADORES",
+  "footer": "Material gratuito · CC0",
+  "share": "Imprima, jogue e compartilhe!"
+}

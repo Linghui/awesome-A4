@@ -10,7 +10,9 @@
     "fr",
     "sw",
     "es",
-    "zh"
+    "zh",
+    "pt",
+    "ar"
   ],
   "pages": 2,
   "orientation": "portrait",
@@ -29,5 +31,17 @@
   ],
   "created_at": "2026-12-07",
   "instructions_zh": "黑白打印 2 页 A4（第 2 页为答案，可只打印第 1 页给孩子或朋友挑战）。",
-  "instructions_en": "Print 2 A4 pages B&W (Page 2 is the answer key; print Page 1 only for classrooms)."
+  "instructions_en": "Print 2 A4 pages B&W (Page 2 is the answer key; print Page 1 only for classrooms).",
+  "i18n": {
+    "pt": {
+      "title": "Desafios semanais de lógica · 2026-W50",
+      "summary": "Dois sudokus e um labirinto, com uma página separada de respostas.",
+      "instructions": "Imprima duas páginas A4, só frente. Guarde a página de respostas para a conferência."
+    },
+    "ar": {
+      "title": "تحدّي المنطق والمتاهة الأسبوعي (الأسبوع 50 من 2026)",
+      "summary": "لغزا سودوكو بمستويين، ومتاهة، وصفحة حلول كاملة في ورقتين.",
+      "instructions": "اطبع الصفحتين بالأبيض والأسود. للتحدي في الصف أو المنزل، أعطِ المشاركين الصفحة الأولى فقط."
+    }
+  }
 }

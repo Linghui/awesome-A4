@@ -282,8 +282,8 @@ def render_lang(lang: str, d: dict) -> str:
     </header>
     <div class="deck">{p1_cards}</div>
     <footer>
-      <span>awesome-A4 · Free CC0 Printable ({lang.upper()})</span>
-      <span>github.com/Linghui/awesome-A4 · Page 1/2 (Cards 01–09)</span>
+      <span>awesome-A4 · {d.get("footer", "Free CC0 Printable")} ({lang.upper()})</span>
+      <span>github.com/Linghui/awesome-A4 · {d.get("page", "Page")} 1/2 ({d.get("cards_label", "Cards")} 01–09)</span>
     </footer>
   </section>
   <section class="page">
@@ -293,8 +293,8 @@ def render_lang(lang: str, d: dict) -> str:
     </header>
     <div class="deck">{p2_cards}</div>
     <footer>
-      <span>awesome-A4 · Free CC0 Printable ({lang.upper()})</span>
-      <span>github.com/Linghui/awesome-A4 · Page 2/2 (Cards 10–18)</span>
+      <span>awesome-A4 · {d.get("footer", "Free CC0 Printable")} ({lang.upper()})</span>
+      <span>github.com/Linghui/awesome-A4 · {d.get("page", "Page")} 2/2 ({d.get("cards_label", "Cards")} 10–18)</span>
     </footer>
   </section>
 </body>
@@ -305,11 +305,21 @@ def render_lang(lang: str, d: dict) -> str:
 def main() -> None:
     trans_dir = HERE / "translations"
     trans_dir.mkdir(exist_ok=True)
-    for lang, d in DATA.items():
+    # Additional editions are sourced from independently maintained locale files.
+    additional = {file.stem: json.loads(file.read_text(encoding="utf-8"))
+                  for file in trans_dir.glob("*.json") if file.stem not in DATA}
+    for lang, d in {**DATA, **additional}.items():
         (trans_dir / f"{lang}.json").write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         out_dir = EDITIONS / lang
         out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "source.html").write_text(render_lang(lang, d), encoding="utf-8")
+        doc = render_lang(lang, d)
+        if lang == "ar":
+            doc = doc.replace("<html lang=\"ar\">", "<html lang=\"ar\" dir=\"rtl\">", 1)
+            doc = doc.replace("</head>", "<style>"+'body{direction:ltr;}body{font-family:"Noto Sans Arabic","Noto Naskh Arabic","DejaVu Sans",sans-serif;}[dir=rtl]{letter-spacing:normal}h1,.sub,.card-q,.card-a{text-align:right;direction:rtl}.card-q,.card-a{line-height:1.42;}.cat-badge{letter-spacing:0}'+"</style></head>", 1)
+            doc = doc.replace('Free CC0 Printable', 'مادة للطباعة مجاناً وفق CC0')
+            doc = doc.replace('Page 1/2 (Cards 01–09)', 'الصفحة 1 من 2 (البطاقات 1–9)')
+            doc = doc.replace('Page 2/2 (Cards 10–18)', 'الصفحة 2 من 2 (البطاقات 10–18)')
+        (out_dir / "source.html").write_text(doc, encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -1,66 +1,19 @@
 {
-  "title": "Mikono Safi · Maji Salama · Kurejesha Maji Mwilini",
-  "subtitle": "Mwongozo Muhimu wa Afya kwa Familia na Shule (Kwa kuzingatia misingi ya WHO / UNICEF)",
-  "s1_title": "1. NAWA MIKONO KWA SABUNI (ANGALAU SEKUNDE 20)",
-  "s1_when": "NYAKATI MUHIMU: Kabla ya kula au kupika · Baada ya kutoka chooni · Baada ya kumsafisha mtoto · Baada ya kugusa wanyama.",
-  "s1_steps": [
-    [
-      "1. Maji & Sabuni",
-      "Lowesha mikono kwa maji safi na paka sabuni (au majivu safi ikikosekana)."
-    ],
-    [
-      "2. Viganja",
-      "Sugua viganja vyote viwili pamoja."
-    ],
-    [
-      "3. Nyuma ya mikono",
-      "Sugua sehemu ya nyuma ya kila mkono."
-    ],
-    [
-      "4. Kati ya vidole",
-      "Pishanisha vidole na sugua katikati."
-    ],
-    [
-      "5. Vidole gumba",
-      "Safisha vidole gumba na kucha vizuri."
-    ],
-    [
-      "6. Suuza & Kausha",
-      "Suuza kwa maji yanayotiririka; acha vikauke hewani."
-    ]
-  ],
-  "s2_title": "2. FANYA MAJI YA KUNYWA KUWA SALAMA",
-  "s2_methods": [
-    [
-      "Njia A · Kuchemsha (Bora Zaidi)",
-      "Chuja maji yenye matope kwa kitambaa safi kwanza. Chemsha hadi yachemke kabisa kwa angalau dakika 1 (dakika 3 milimani). Poza kwenye chombo kilichofunikwa."
-    ],
-    [
-      "Njia B · Kutakasa kwa Jua (SODIS)",
-      "Jaza chupa safi ya plastiki angavu (hadi lita 2) maji maangavu, tikisa, kisha weka kwenye jua kali kwa saa 6 (siku 2 kama kuna mawingu). Miale ya jua huua vijidudu!"
-    ],
-    [
-      "Hifadhi Salama",
-      "Hifadhi maji salama katika chombo safi kilichofunikwa. Mimina maji — usiwahi kutumbukiza kikombe kichafu au mkono ndani!"
-    ]
-  ],
-  "s3_title": "3. MCHANGANYIKO WA CHUMVI NA SUKARI (ORS) KUZUIA UPUNGUFU WA MAJI",
-  "s3_intro": "Kuhara hupoteza maji na madini muhimu haraka, hasa kwa watoto wadogo. Kama pakiti za ORS za hospitali hazipo, tengeneza kwa uangalifu:",
-  "s3_recipe": [
-    [
-      "LITA 1",
-      "Maji safi na salama ya kunywa (vikombe 5 vya 200 mL)"
-    ],
-    [
-      "Vijiko 6 SAWA",
-      "Vya chai vya sukari (gramu 30 — vijiko vilivyosawazishwa!)"
-    ],
-    [
-      "Nusu (½) kijiko",
-      "Cha chai cha chumvi (gramu 2.5 — ISIWE na chumvi nyingi kuliko machozi!)"
-    ]
-  ],
-  "s3_use": "Koroga mpaka vyote viyeyuke. Mpe mgonjwa kidogo kidogo mara kwa mara. Tengeneza mchanganyiko mpya kila baada ya saa 24. Endelea kunyonyesha watoto wachanga!",
-  "s3_warn_title": "NENDA KITUO CHA AFYA HARAKA SANA IKIWA:",
-  "s3_warn": "Anashindwa kunywa au anatapika sana · Kuna damu kwenye choo · Homa kali · Macho yamezama, mdomo mkavu sana au uchovu uliokithiri · Hali inaendelea zaidi ya siku 2."
+  "title": "Mikono safi, maji salama ya kunywa",
+  "subtitle": "Bango rahisi la afya kwa familia na shule.",
+  "s1_title": "Nawa mikono kwa sabuni",
+  "s1_body": "Lowanisha mikono kwa maji safi yanayotiririka. Paka sabuni. Sugua viganja, sehemu za nyuma za mikono, katikati ya vidole na chini ya kucha kwa angalau sekunde 20. Suuza na ukaushe kwa taulo safi au acha mikono ikauke yenyewe.",
+  "s1_when": "Nawa kabla ya kuandaa chakula au kula, baada ya kutoka chooni, na baada ya kumbadilisha mtoto nepi au kumsaidia kutumia choo.",
+  "s2_title": "Hifadhi maji ya kunywa kwa usalama",
+  "s2_body": "Tumia maji yaliyothibitishwa kuwa salama kwa kunywa. Usipokuwa na uhakika kuhusu chanzo cha maji, fuata mwongozo wa mamlaka ya afya katika eneo lako.",
+  "s2_storage": "Hifadhi maji ya kunywa kwenye chombo safi chenye kifuniko kinachofunga vizuri, mdomo mwembamba au bomba. Mimina maji; usitumbukize mikono au kikombe ndani. Usitumie chombo kilichowahi kuwa na kemikali hatari.",
+  "s3_title": "Kuhara: zuia upungufu wa maji mwilini",
+  "s3_body": "Tumia pakiti ya chumvi za kurejesha maji mwilini (ORS). Changanya na kiasi kamili cha maji salama kilichoandikwa kwenye pakiti. Usipojua jinsi ya kuitayarisha au kumpa mgonjwa, muulize mhudumu wa afya.",
+  "s3_warn": "Tafuta huduma ya afya mara moja ikiwa mgonjwa hawezi kunywa, anasinzia isivyo kawaida au ni vigumu kumwamsha, au kuna damu kwenye kinyesi.",
+  "note": "Maelezo ya elimu ya afya. Fuata mwongozo wa afya wa eneo lako.",
+  "references": "Marejeo",
+  "label_water": "Kunawa mikono na maji salama ya kunywa",
+  "label_ors": "Kuhara na kurejesha maji mwilini kwa njia ya mdomo",
+  "summary": "Mwongozo wa A4 wa kunawa kwa sabuni, kuhifadhi maji ya kunywa kwa usalama na kutambua wakati wa kutafuta huduma kwa sababu ya kuhara.",
+  "instructions": "Chapisha kwa wino mweusi kwenye upande mmoja wa karatasi ya A4. Bandika karibu na sehemu ya kunawia mikono."
 }

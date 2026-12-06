@@ -1,0 +1,64 @@
+{
+  "doc_title": "Fábulas de Esopo: livro de bolso de 8 páginas",
+  "cover_eyebrow": "BIBLIOTECA DE BOLSO · DOMÍNIO PÚBLICO",
+  "cover_title": "Fábulas de Esopo",
+  "cover_title_sub": "Seis histórias que atravessam o tempo",
+  "cover_subtitle": "Fábulas clássicas recontadas em português para crianças, famílias e turmas escolares.",
+  "cover_author": "Esopo (c. 620–564 a.C.)",
+  "cover_badge": "LIVRO DE 1 FOLHA",
+  "back_note": "Uma folha de papel pode guardar muitas histórias. Dobre este livrinho, leia em voz alta e empreste a alguém!",
+  "license_line": "Texto em domínio público · Projeto CC0 · Imprima e compartilhe",
+  "pages": [
+    {
+      "num": 2,
+      "kicker": "FÁBULA I",
+      "title": "A tartaruga e a lebre",
+      "body_html": "<p>Uma lebre zombou da lentidão de uma tartaruga e a desafiou para uma corrida. Na largada, a lebre disparou na frente.</p><p>Certa da vitória, deitou à sombra e adormeceu. A tartaruga seguiu firme, um passo de cada vez.</p><p>Quando a lebre acordou e correu até a chegada, a tartaruga já tinha cruzado a linha.</p>",
+      "moral": "Moral: Com constância, até devagar se chega longe."
+    },
+    {
+      "num": 3,
+      "kicker": "FÁBULA II",
+      "title": "O corvo e o jarro",
+      "body_html": "<p>Num dia quente, um corvo com sede encontrou um jarro com um pouco de água no fundo. Seu bico não alcançava.</p><p>O corvo viu algumas pedrinhas no chão. Em vez de desistir, jogou-as no jarro, uma por uma.</p><p>A água foi subindo até que o corvo pôde matar a sede.</p>",
+      "moral": "Moral: Pensar com calma resolve problemas que a força não resolve."
+    },
+    {
+      "num": 4,
+      "kicker": "FÁBULA III",
+      "title": "O leão e o rato",
+      "body_html": "<p>Um ratinho acordou um leão sem querer. O leão o agarrou, mas o ratinho pediu: «Me solte! Um dia posso ajudá-lo».</p><p>O leão riu e o soltou. Dias depois, ficou preso numa rede e rugiu pedindo socorro.</p><p>O ratinho correu até lá. Roeu as cordas com seus dentes e libertou o leão.</p>",
+      "moral": "Moral: Nenhum gesto de bondade é pequeno demais."
+    },
+    {
+      "num": 5,
+      "kicker": "FÁBULA IV",
+      "title": "A formiga e o gafanhoto",
+      "body_html": "<p>Durante o verão, uma formiga juntou grãos. Um gafanhoto cantava na relva e zombava de tanto trabalho.</p><p>«Para que se preocupar? Temos sol de sobra!», dizia o gafanhoto. A formiga continuou guardando comida.</p><p>Quando chegou o frio, os campos ficaram vazios. A formiga tinha o que comer e mostrou ao vizinho por que era bom se preparar.</p>",
+      "moral": "Moral: Prepare-se hoje para os dias de necessidade."
+    },
+    {
+      "num": 6,
+      "kicker": "FÁBULA V",
+      "title": "A raposa e as uvas",
+      "body_html": "<p>Uma raposa faminta viu uvas suculentas penduradas no alto. Tomou impulso e saltou, mas passou longe.</p><p>Saltou de novo, esticando as patas o máximo que pôde. As uvas continuaram fora do seu alcance.</p><p>Por fim, foi embora, resmungando: «Aposto que essas uvas estão azedas».</p>",
+      "moral": "Moral: É fácil desprezar o que não conseguimos alcançar."
+    },
+    {
+      "num": 7,
+      "kicker": "FÁBULA VI",
+      "title": "O feixe de gravetos",
+      "body_html": "<p>Uma mãe viu que seus filhos viviam brigando. Entregou a eles um feixe de gravetos bem amarrado e pediu que o quebrassem.</p><p>Eles tentaram dobrar o feixe, mas não quebraram nenhum graveto. A mãe desatou o nó e deu um graveto a cada filho.</p><p>Todos os gravetos se partiram facilmente. «Viram? Juntos vocês são mais fortes», disse a mãe.</p>",
+      "moral": "Moral: A união faz a força."
+    }
+  ],
+  "fold_labels": [
+    "1. Dobre em 8",
+    "2. Corte o centro",
+    "3. Abra em cruz",
+    "4. Feche o livro",
+    "COMO DOBRAR: 1 FOLHA A4 EM 8 PÁGINAS",
+    "CORTE APENAS AQUI"
+  ],
+  "back_label": "LIVRO DE BOLSO"
+}

@@ -220,7 +220,7 @@ def render_lang(lang: str, ui: dict) -> str:
 
     for el in ELEMENTS:
         z, sym, r, c, cat, mass = el[0], el[1], el[2], el[3], el[4], el[5]
-        name = el[n_idx]
+        name = ui.get("element_names", ())[z-1] if ui.get("element_names") else el[n_idx]
         grid_r = r + 1
         grid_c = c + 1
         cells.append(
@@ -243,13 +243,13 @@ def render_lang(lang: str, ui: dict) -> str:
         <div class="sample-el">
           <div class="el-top"><span class="z">6</span><span class="cmark">NM</span></div>
           <div class="sym">C</div>
-          <div class="nm">{'碳' if lang=='zh' else ('Carbone' if lang=='fr' else ('Carbono' if lang=='es' else 'Carbon'))}</div>
+          <div class="nm">{html.escape(ui.get("sample_name", ELEMENTS[5][n_idx]))}</div>
           <div class="ms">12.01</div>
         </div>
         <div class="sample-notes">
           <div><b>6</b> — {html.escape(ui['key_z'])}</div>
           <div><b>C</b> — {html.escape(ui['key_sym'])}</div>
-          <div><b>Name</b> — {html.escape(ui['key_name'])}</div>
+          <div><b>{html.escape(ui.get("sample_name", "Name"))}</b> — {html.escape(ui['key_name'])}</div>
           <div><b>12.01</b> — {html.escape(ui['key_mass'])}</div>
         </div>
       </div>
@@ -414,7 +414,7 @@ def render_lang(lang: str, ui: dict) -> str:
     {legend_block}
   </div>
   <footer>
-    <span>awesome-A4 · Free CC0 Chemistry Reference ({lang.upper()}) · Standard IUPAC Atomic Weights</span>
+    <span>awesome-A4 · {html.escape(ui.get("footer", "Free CC0 Chemistry Reference"))} ({lang.upper()}){"" if ui.get("footer") else " · Standard IUPAC Atomic Weights"}</span>
     <span>github.com/Linghui/awesome-A4</span>
   </footer>
 </div>
@@ -426,11 +426,22 @@ def render_lang(lang: str, ui: dict) -> str:
 def main() -> None:
     trans_dir = HERE / "translations"
     trans_dir.mkdir(exist_ok=True)
-    for lang, ui in LANG_UI.items():
+    # Additional editions are sourced from independently maintained locale files.
+    additional = {file.stem: json.loads(file.read_text(encoding="utf-8"))
+                  for file in trans_dir.glob("*.json") if file.stem not in LANG_UI}
+    for lang, ui in {**LANG_UI, **additional}.items():
         (trans_dir / f"{lang}.json").write_text(json.dumps(ui, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         out_dir = EDITIONS / lang
         out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "source.html").write_text(render_lang(lang, ui), encoding="utf-8")
+        doc = render_lang(lang, ui)
+        if lang == "ar":
+            doc = doc.replace("<html lang=\"ar\">", "<html lang=\"ar\" dir=\"rtl\">", 1)
+            doc = doc.replace("</head>", "<style>"+'body{direction:ltr;}body{font-family:"Noto Sans Arabic","Noto Naskh Arabic","DejaVu Sans",sans-serif;}[dir=rtl]{letter-spacing:normal}h1,.sub,.sample-notes,.leg-grid,.f-label{text-align:right;direction:rtl}.el .nm,.sample-el .nm{font-family:"DejaVu Sans",sans-serif;font-size:4.4pt;letter-spacing:0;line-height:1.45}.sample-notes b{unicode-bidi:isolate;direction:ltr}'+"</style></head>", 1)
+            doc = doc.replace('Free CC0 Chemistry Reference', 'مرجع كيمياء مجّاني وفق CC0')
+            doc = doc.replace('Standard IUPAC Atomic Weights', 'الأوزان الذرية المعيارية وفق IUPAC')
+            doc = doc.replace('<b>Name</b>', '<b>الكربون</b>')
+            doc = doc.replace('>Carbon</div>', '>الكربون</div>')
+        (out_dir / "source.html").write_text(doc, encoding="utf-8")
 
 
 if __name__ == "__main__":

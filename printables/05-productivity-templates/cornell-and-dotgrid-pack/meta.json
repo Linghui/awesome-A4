@@ -1,19 +1,88 @@
 {
   "id": "cornell-and-dotgrid-pack",
   "category": "05-productivity-templates",
-  "title_zh": "康奈尔笔记 + 5mm 精确点阵纸（二合一双页通用版）",
-  "title_en": "Cornell Notes & 5mm Precision Dot Grid Paper Pack",
-  "summary_zh": "第 1 页为经典康奈尔笔记模板（线索栏 + 7mm 横线笔记区 + 底部总结栏）；第 2 页为精确 5mm 点阵纸（边缘附二分/四分刻度），极浅灰线超省墨。",
-  "summary_en": "Page 1: Classic Cornell Notes layout with 7mm rules, cue column & summary box. Page 2: Exact 5mm dot grid paper with subtle division ticks—ultra ink-saving.",
-  "languages": ["universal"],
+  "title_zh": "康奈尔笔记和 5 毫米点阵纸",
+  "title_en": "Cornell notes & 5 mm dot-grid paper",
+  "summary_zh": "两页 A4：含 7 毫米横线的康奈尔笔记，以及精确的 5 毫米点阵。",
+  "summary_en": "Two A4 pages: Cornell layout with 7 mm rules and a precise 5 mm dot grid.",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
   "pages": 2,
   "orientation": "portrait",
   "print_mode": "single-sided",
-  "tools_needed": ["pen"],
+  "tools_needed": [
+    "pen"
+  ],
   "ink_friendly": true,
   "license": "CC0-1.0",
-  "tags": ["notes", "cornell", "dot-grid", "bullet-journal", "study", "templates"],
+  "tags": [
+    "notes",
+    "cornell",
+    "dot-grid",
+    "bullet-journal",
+    "study",
+    "templates"
+  ],
   "created_at": "2026-12-07",
-  "instructions_zh": "可按需只打印第 1 页（康奈尔笔记）或第 2 页（5mm 点阵纸），也可双面打印装订成专属笔记本。",
-  "instructions_en": "Print Page 1 (Cornell Notes), Page 2 (5mm Dot Grid), or duplex both pages to make your own custom study notebook."
+  "instructions_zh": "可以单独打印任一页，也可以双面打印装订成笔记本。",
+  "instructions_en": "Print either page, or print both sides to make a notebook.",
+  "i18n": {
+    "en": {
+      "title": "Cornell notes & 5 mm dot-grid paper",
+      "summary": "Two A4 pages: Cornell layout with 7 mm rules and a precise 5 mm dot grid.",
+      "instructions": "Print either page, or print both sides to make a notebook."
+    },
+    "zh": {
+      "title": "康奈尔笔记和 5 毫米点阵纸",
+      "summary": "两页 A4：含 7 毫米横线的康奈尔笔记，以及精确的 5 毫米点阵。",
+      "instructions": "可以单独打印任一页，也可以双面打印装订成笔记本。"
+    },
+    "fr": {
+      "title": "Notes Cornell et papier pointillé de 5 mm",
+      "summary": "Deux pages A4 : notes Cornell lignées tous les 7 mm et grille précise de points tous les 5 mm.",
+      "instructions": "Imprimez une page seule ou les deux en recto verso pour créer un carnet."
+    },
+    "es": {
+      "title": "Notas Cornell y papel punteado de 5 mm",
+      "summary": "Dos hojas A4: plantilla Cornell con renglones de 7 mm y cuadrícula de puntos de 5 mm.",
+      "instructions": "Imprime una página o las dos a doble cara para hacer un cuaderno."
+    },
+    "sw": {
+      "title": "Noti za Cornell na karatasi yenye nukta za kila mm 5",
+      "summary": "Kurasa mbili za A4: kiolezo cha Cornell chenye mistari ya kila mm 7 na gridi ya nukta za kila mm 5.",
+      "instructions": "Chapisha ukurasa mmoja au chapisha zote pande mbili ili kutengeneza daftari."
+    },
+    "pt": {
+      "title": "Anotações Cornell e papel pontilhado de 5 mm",
+      "summary": "Duas páginas A4: modelo Cornell com linhas a cada 7 mm e grade de pontos a cada 5 mm.",
+      "instructions": "Imprima uma das páginas ou as duas frente e verso para montar um caderno."
+    },
+    "ar": {
+      "title": "ملاحظات كورنيل وورق منقّط كل ٥ مم",
+      "summary": "صفحتان بحجم A4: قالب كورنيل بخطوط كل ٧ مم وشبكة نقاط دقيقة كل ٥ مم.",
+      "instructions": "اطبع أي صفحة على حدة، أو اطبع الصفحتين على الوجهين لصنع دفتر."
+    }
+  },
+  "title_fr": "Notes Cornell et papier pointillé de 5 mm",
+  "title_es": "Notas Cornell y papel punteado de 5 mm",
+  "title_sw": "Noti za Cornell na karatasi yenye nukta za kila mm 5",
+  "title_pt": "Anotações Cornell e papel pontilhado de 5 mm",
+  "title_ar": "ملاحظات كورنيل وورق منقّط كل ٥ مم",
+  "summary_fr": "Deux pages A4 : notes Cornell lignées tous les 7 mm et grille précise de points tous les 5 mm.",
+  "summary_es": "Dos hojas A4: plantilla Cornell con renglones de 7 mm y cuadrícula de puntos de 5 mm.",
+  "summary_sw": "Kurasa mbili za A4: kiolezo cha Cornell chenye mistari ya kila mm 7 na gridi ya nukta za kila mm 5.",
+  "summary_pt": "Duas páginas A4: modelo Cornell com linhas a cada 7 mm e grade de pontos a cada 5 mm.",
+  "summary_ar": "صفحتان بحجم A4: قالب كورنيل بخطوط كل ٧ مم وشبكة نقاط دقيقة كل ٥ مم.",
+  "instructions_fr": "Imprimez une page seule ou les deux en recto verso pour créer un carnet.",
+  "instructions_es": "Imprime una página o las dos a doble cara para hacer un cuaderno.",
+  "instructions_sw": "Chapisha ukurasa mmoja au chapisha zote pande mbili ili kutengeneza daftari.",
+  "instructions_pt": "Imprima uma das páginas ou as duas frente e verso para montar um caderno.",
+  "instructions_ar": "اطبع أي صفحة على حدة، أو اطبع الصفحتين على الوجهين لصنع دفتر."
 }

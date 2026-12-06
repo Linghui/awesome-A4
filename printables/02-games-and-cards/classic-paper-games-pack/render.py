@@ -295,7 +295,7 @@ def render_lang(lang: str, t: dict) -> str:
       <h1>{html.escape(t['title'])}</h1>
       <div class="sub">{html.escape(t['subtitle'])}</div>
     </div>
-    <div class="badge">2 PLAYERS · {lang.upper()}</div>
+    <div class="badge">{t.get("players_label", "2 PLAYERS")} · {lang.upper()}</div>
   </header>
   <div class="grid">
     <div class="game-box">
@@ -320,8 +320,8 @@ def render_lang(lang: str, t: dict) -> str:
     </div>
   </div>
   <footer>
-    <span>awesome-A4 · Free CC0 Printable ({lang.upper()})</span>
-    <span>github.com/Linghui/awesome-A4 · Print, play & share freely!</span>
+    <span>awesome-A4 · {t.get("footer", "Free CC0 Printable")} ({lang.upper()})</span>
+    <span>github.com/Linghui/awesome-A4 · {t.get("share", "Print, play & share freely!")}</span>
   </footer>
 </div>
 </body>
@@ -332,11 +332,21 @@ def render_lang(lang: str, t: dict) -> str:
 def main() -> None:
     trans_dir = HERE / "translations"
     trans_dir.mkdir(exist_ok=True)
-    for lang, t in TRANSLATIONS.items():
+    # Additional editions are sourced from independently maintained locale files.
+    additional = {file.stem: json.loads(file.read_text(encoding="utf-8"))
+                  for file in trans_dir.glob("*.json") if file.stem not in TRANSLATIONS}
+    for lang, t in {**TRANSLATIONS, **additional}.items():
         (trans_dir / f"{lang}.json").write_text(json.dumps(t, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         out_dir = EDITIONS / lang
         out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "source.html").write_text(render_lang(lang, t), encoding="utf-8")
+        doc = render_lang(lang, t)
+        if lang == "ar":
+            doc = doc.replace("<html lang=\"ar\">", "<html lang=\"ar\" dir=\"rtl\">", 1)
+            doc = doc.replace("</head>", "<style>"+'body{direction:ltr;}body{font-family:"Noto Sans Arabic","Noto Naskh Arabic","DejaVu Sans",sans-serif;}[dir=rtl]{letter-spacing:normal}h1,h2,.rule,.sub,.score{text-align:right;direction:rtl}'+"</style></head>", 1)
+            doc = doc.replace('Free CC0 Printable', 'مادة للطباعة مجاناً وفق CC0')
+            doc = doc.replace('Print, play &amp; share freely!', 'اطبع والعب وشارك!')
+            doc = doc.replace('Print, play & share freely!', 'اطبع والعب وشارك!')
+        (out_dir / "source.html").write_text(doc, encoding="utf-8")
 
 
 if __name__ == "__main__":

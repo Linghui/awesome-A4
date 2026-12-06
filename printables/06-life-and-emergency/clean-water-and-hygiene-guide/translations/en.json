@@ -1,66 +1,19 @@
 {
-  "title": "Healthy Hands · Safe Water · Rehydration",
-  "subtitle": "Essential Low-Cost Family & School Health Guide (Aligned with WHO / UNICEF Public Health Basics)",
-  "s1_title": "1. WASH HANDS WITH SOAP (AT LEAST 20 SECONDS)",
-  "s1_when": "CRITICAL TIMES: Before eating or cooking · After using the toilet · After cleaning a child · After touching animals.",
-  "s1_steps": [
-    [
-      "1. Wet & Soap",
-      "Wet hands with clean water and apply soap (or clean wood ash if no soap)."
-    ],
-    [
-      "2. Palms",
-      "Rub palms firmly together."
-    ],
-    [
-      "3. Backs",
-      "Wash the back of both hands."
-    ],
-    [
-      "4. Between Fingers",
-      "Interlace fingers and scrub well."
-    ],
-    [
-      "5. Thumbs & Nails",
-      "Clean around both thumbs and fingertips."
-    ],
-    [
-      "6. Rinse & Air Dry",
-      "Rinse with clean poured water; air dry."
-    ]
-  ],
-  "s2_title": "2. MAKE DRINKING WATER SAFE",
-  "s2_methods": [
-    [
-      "Method A · Boiling (Most Reliable)",
-      "Filter cloudy water through a clean folded cloth first. Bring water to a full rolling boil for at least 1 full minute (3 min at high altitude). Let cool in a covered clean container."
-    ],
-    [
-      "Method B · Solar Disinfection (SODIS)",
-      "Fill a clean, clear PET plastic bottle (up to 2L) with clear water, shake to add oxygen, and place flat in direct sunlight for 6 hours (2 full days if cloudy). UV rays kill germs!"
-    ],
-    [
-      "Safe Storage Rule",
-      "Always store safe water in a clean, covered narrow-neck container. Pour water out—never dip dirty cups or hands inside!"
-    ]
-  ],
-  "s3_title": "3. HOMEMADE ORAL REHYDRATION (ORS) — FIGHTING DEHYDRATION",
-  "s3_intro": "Diarrhea causes dangerous water & salt loss, especially in young children. If medical ORS packets are not available, prepare clean homemade ORS carefully:",
-  "s3_recipe": [
-    [
-      "1 LITER",
-      "Clean, safe drinking water (5 cups of 200 mL)"
-    ],
-    [
-      "6 LEVEL tsp",
-      "Sugar (approx. 30 grams — level, never heaped!)"
-    ],
-    [
-      "½ LEVEL tsp",
-      "Salt (approx. 2.5 grams — taste should be NO saltier than tears!)"
-    ]
-  ],
-  "s3_use": "Stir until completely dissolved. Give small, frequent sips (especially after each loose stool). Make a fresh batch every 24 hours. Keep breastfeeding infants!",
-  "s3_warn_title": "SEEK A HEALTH CLINIC IMMEDIATELY IF:",
-  "s3_warn": "Unable to drink or repeated vomiting · Blood in stool · High fever · Sunken eyes, very dry mouth, or extreme drowsiness · Symptoms last more than 2 days."
+  "title": "Clean hands. Safe drinking water.",
+  "subtitle": "A practical health poster for families and schools.",
+  "s1_title": "Wash hands with soap",
+  "s1_body": "Wet hands with clean running water. Apply soap. Scrub both sides of your hands, between your fingers and under your nails for at least 20 seconds. Rinse and dry with a clean towel or air-dry.",
+  "s1_when": "Wash before preparing food or eating, after using the toilet, and after changing a diaper or helping a child use the toilet.",
+  "s2_title": "Store drinking water safely",
+  "s2_body": "Use water confirmed safe to drink. If you are unsure about your water supply, follow guidance from your local health authority.",
+  "s2_storage": "Keep drinking water in a clean container with a tight lid and a narrow opening or tap. Pour it out rather than dipping hands or cups into it. Never use a container that held harmful chemicals.",
+  "s3_title": "Diarrhea: prevent dehydration",
+  "s3_body": "Use a sachet of oral rehydration salts (ORS). Mix it with safe water in the exact amount printed on the packet. If unsure how to prepare or give it, ask a health worker.",
+  "s3_warn": "Get medical help right away if the person cannot drink, is unusually drowsy or hard to wake, or has blood in their stool.",
+  "note": "Educational information. Follow local health advice.",
+  "references": "References",
+  "label_water": "Handwashing and safe water",
+  "label_ors": "Diarrhea and oral rehydration",
+  "summary": "An A4 quick guide to washing with soap, safely storing drinking water and knowing when diarrhea requires medical help.",
+  "instructions": "Print in black and white on one side of A4 paper. Use it as an educational reminder near a handwashing area."
 }

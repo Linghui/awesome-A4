@@ -4,7 +4,7 @@ Cloud Autonomous Weekly Printable Generator for awesome-A4.
 
 Runs on GitHub Actions (zero API keys, zero local computer needed!).
 Each invocation creates a brand-new, deterministic, mathematically verified
-multilingual A4 printable pack in 5 languages (EN, FR, SW, ES, ZH):
+multilingual A4 printable pack in 7 languages (EN, FR, SW, ES, ZH, PT, AR):
   - Rotates between:
       0: Kids' Math & Counting Practice Pack (2p A4 with Answer Key)
       1: Sudoku + Maze + Dots & Boxes Logic Pack (2p A4 with Answer Key)
@@ -198,6 +198,43 @@ LOGIC_TRANSLATIONS = {
 }
 
 
+LOGIC_TRANSLATIONS.update({
+    "pt": {
+        "title": "Desafios de lógica da semana",
+        "subtitle": "Dois sudokus, um labirinto de solução única e gabarito · A4",
+        "easy": "A. Sudoku fácil", "medium": "B. Sudoku intermediário",
+        "maze": "C. Labirinto: do ▶ até a ★",
+        "rules": "Preencha as casas com os números de 1 a 9, sem repetir em nenhuma linha, coluna ou bloco de 3 × 3.",
+        "answers": "Respostas", "edition_tag": "Edição semanal",
+    },
+    "ar": {
+        "title": "تحديات المنطق الأسبوعية",
+        "subtitle": "لغزا سودوكو، ومتاهة ذات حل واحد، وصفحة إجابات",
+        "easy": "أ. سودوكو سهل", "medium": "ب. سودوكو متوسط",
+        "maze": "ج. المتاهة: من مثلث البداية إلى النجمة",
+        "rules": "املأ الخانات بالأرقام من 1 إلى 9، من دون تكرار أي رقم في الصف أو العمود أو المربع 3 × 3.",
+        "answers": "الإجابات", "edition_tag": "العدد الأسبوعي",
+    },
+})
+
+WEEKLY_META = {
+    "en": ("Two sudoku puzzles and a single-solution maze, with a separate answer sheet.", "Print both pages, or only the first to play."),
+    "zh": ("两道数独、一道唯一解迷宫，附独立答案页。", "打印两页，或只打印第一页做题。"),
+    "fr": ("Deux sudokus et un labyrinthe à solution unique, avec un corrigé séparé.", "Imprimez les deux pages ou la première seulement pour jouer."),
+    "es": ("Dos sudokus y un laberinto de solución única con las respuestas en una página aparte.", "Imprime ambas páginas o solo la primera para jugar."),
+    "sw": ("Mafumbo mawili ya sudoku na njia moja ya kutoka kwenye labirinti, pamoja na ukurasa wa majibu.", "Chapisha kurasa zote mbili au ukurasa wa kwanza pekee ili kucheza."),
+    "pt": ("Dois sudokus e um labirinto de solução única, com gabarito separado.", "Imprima as duas páginas ou apenas a primeira para jogar."),
+    "ar": ("لغزا سودوكو ومتاهة ذات حل واحد، مع صفحة مستقلة للإجابات.", "اطبع الصفحتين، أو اطبع الصفحة الأولى فقط للحل."),
+}
+WEEKLY_LABELS = {
+    "en": ("Page", "Seed"), "zh": ("页", "种子"), "fr": ("Page", "Graine"),
+    "es": ("Página", "Semilla"), "sw": ("Ukurasa", "Mbegu"),
+    "pt": ("Página", "Semente"), "ar": ("صفحة", "البذرة"),
+}
+for lang, (page_label, seed_label) in WEEKLY_LABELS.items():
+    LOGIC_TRANSLATIONS[lang].update(page_label=page_label, seed_label=seed_label)
+
+
 def create_weekly_logic_pack(issue_code: str, seed: int) -> Path:
     slug = f"weekly-logic-pack-{issue_code}"
     item_dir = PRINTABLES_DIR / "02-games-and-cards" / slug
@@ -221,7 +258,13 @@ def create_weekly_logic_pack(issue_code: str, seed: int) -> Path:
         "title_en": f"Weekly Brain & Logic Pack ({issue_code})",
         "summary_zh": "云端自动生成的 2 页纸笔逻辑合集：入门与进阶数独各 1 道 + 唯一解迷宫 + 完整答案页。",
         "summary_en": "Cloud-generated 2-page logic pack with Easy & Medium Sudoku, solvable maze, and full answer key.",
-        "languages": ["en", "fr", "sw", "es", "zh"],
+        "languages": list(LOGIC_TRANSLATIONS),
+        "i18n": {
+            lang: {"title": f"{words['title']} · {issue_code}",
+                   "summary": WEEKLY_META[lang][0],
+                   "instructions": WEEKLY_META[lang][1]}
+            for lang, words in LOGIC_TRANSLATIONS.items()
+        },
         "pages": 2,
         "orientation": "portrait",
         "print_mode": "single-sided",
@@ -277,14 +320,14 @@ for tf in sorted((HERE / "translations").glob("*.json")):
     p2_maze = maze_to_svg(data["maze_grid"], data["maze_path"], show_solution=True)
 
     doc = f"""<!DOCTYPE html>
-<html lang="{lang}">
+<html lang="{lang}" dir="{'rtl' if lang=='ar' else 'ltr'}">
 <head>
 <meta charset="UTF-8">
 <title>{html.escape(t['title'])} - {data['issue_code']}</title>
 <style>
   @page {{ size: 210mm 297mm; margin: 0; }}
   * {{ box-sizing: border-box; margin: 0; padding: 0; }}
-  body {{ font-family: "Noto Sans CJK SC","PingFang SC","Noto Sans",Arial,sans-serif; color: #111; background: #fff; }}
+  body {{ font-family: "Noto Sans Arabic","Noto Sans CJK SC","PingFang SC","Noto Sans",Arial,sans-serif; color: #111; background: #fff; }}
   .page {{ width: 210mm; height: 297mm; padding: 12mm 13mm 11mm 13mm; display: flex; flex-direction: column; justify-content: space-between; page-break-after: always; overflow: hidden; }}
   .page:last-child {{ page-break-after: auto; }}
   header {{ border-bottom: 1.5pt solid #111; padding-bottom: 3mm; display: flex; justify-content: space-between; align-items: flex-end; }}
@@ -293,7 +336,7 @@ for tf in sorted((HERE / "translations").glob("*.json")):
   .tag {{ border: 1pt solid #111; padding: 1mm 2.5mm; font-size: 8pt; font-weight: 700; }}
   .grid-2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; margin-top: 4mm; }}
   h2 {{ font-size: 10.5pt; font-weight: 700; margin-bottom: 2.5mm; }}
-  table.sudoku {{ border-collapse: collapse; width: 100%; table-layout: fixed; border: 1.8pt solid #111; }}
+  table.sudoku {{ direction:ltr; border-collapse: collapse; width: 100%; table-layout: fixed; border: 1.8pt solid #111; }}
   table.sudoku td {{ border: 0.5pt solid #777; text-align: center; vertical-align: middle; height: 9.2mm; font-size: 11.5pt; font-weight: 700; }}
   table.sudoku.small td {{ height: 8.2mm; font-size: 10pt; }}
   table.sudoku td.br {{ border-right: 1.6pt solid #111; }}
@@ -320,13 +363,13 @@ for tf in sorted((HERE / "translations").glob("*.json")):
         {p1_maze}
       </div>
     </div>
-    <footer><span>awesome-A4 · Free CC0 Printable ({lang.upper()})</span><span>github.com/Linghui/awesome-A4 · Page 1/2</span></footer>
+    <footer><span>awesome-A4 · CC0 1.0 · {lang.upper()}</span><span>github.com/Linghui/awesome-A4 · {html.escape(t["page_label"])} 1/2</span></footer>
   </section>
   <section class="page">
     <div>
       <header>
-        <div><h1>{html.escape(t['title'])} — {html.escape(t['answers'])}</h1><div class="sub">{data['issue_code']} · Seed #{data['seed']}</div></div>
-        <div class="tag">{lang.upper()} · KEY</div>
+        <div><h1>{html.escape(t['title'])} — {html.escape(t['answers'])}</h1><div class="sub">{data['issue_code']} · {html.escape(t["seed_label"])} #{data['seed']}</div></div>
+        <div class="tag">{lang.upper()} · {html.escape(t["answers"])}</div>
       </header>
       <div class="grid-2">
         <div><h2>{html.escape(t['easy'])}</h2>{p2_s1}</div>
@@ -337,7 +380,7 @@ for tf in sorted((HERE / "translations").glob("*.json")):
         {p2_maze}
       </div>
     </div>
-    <footer><span>awesome-A4 · Free CC0 Printable ({lang.upper()})</span><span>github.com/Linghui/awesome-A4 · Page 2/2</span></footer>
+    <footer><span>awesome-A4 · CC0 1.0 · {lang.upper()}</span><span>github.com/Linghui/awesome-A4 · {html.escape(t["page_label"])} 2/2</span></footer>
   </section>
 </body>
 </html>

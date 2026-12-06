@@ -1,6 +1,6 @@
 const origin = "https://linghui.github.io";
 const catalogUrl = origin + "/awesome-A4/catalog.json";
-const idPattern = /^[a-z0-9][a-z0-9-]{0,95}$/;
+const idPattern = /^[a-z0-9][a-z0-9-]{0,95}$/i;
 const voterPattern = /^[A-Za-z0-9_-]{20,80}$/;
 const initialIds = new Set(["classic-dart-airplane","classic-paper-games-pack","curiosity-trivia-cards","island-grid-duel","weekly-logic-pack-2026-W50","aesops-fables-mini-zine","kids-counting-and-math-kit","periodic-table-reference","cornell-and-dotgrid-pack","clean-water-and-hygiene-guide","printable-ruler-and-protractor","mandala-coloring-and-bookmarks"]);
 let ids = initialIds;

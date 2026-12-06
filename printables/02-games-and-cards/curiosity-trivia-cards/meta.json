@@ -5,15 +5,44 @@
   "title_en": "World Curiosity Trivia & Kids Quiz Cards (18 Cards)",
   "summary_zh": "18 张自然、科学、地球与创意互动问答卡，答案倒置印在卡底，单面打印剪开即可玩，适合课堂、家庭与小朋友互动。",
   "summary_en": "18 kid-friendly science, nature, Earth & imagination quiz cards with upside-down answers for cheap single-sided printing.",
-  "languages": ["en", "fr", "sw", "es", "zh"],
+  "languages": [
+    "en",
+    "fr",
+    "sw",
+    "es",
+    "zh",
+    "pt",
+    "ar"
+  ],
   "pages": 2,
   "orientation": "portrait",
   "print_mode": "single-sided",
-  "tools_needed": ["scissors"],
+  "tools_needed": [
+    "scissors"
+  ],
   "ink_friendly": true,
   "license": "CC0-1.0",
-  "tags": ["trivia", "cards", "kids", "classroom", "family-game", "multilingual"],
+  "tags": [
+    "trivia",
+    "cards",
+    "kids",
+    "classroom",
+    "family-game",
+    "multilingual"
+  ],
   "created_at": "2026-12-07",
   "instructions_zh": "单面黑白打印 2 页 A4，沿虚线剪成 18 张卡片；答题卡底部倒印答案，一人读题多人抢答！",
-  "instructions_en": "Print 2 pages single-sided, cut along dashed lines into 18 cards. Answers sit upside-down at the bottom of each card."
+  "instructions_en": "Print 2 pages single-sided, cut along dashed lines into 18 cards. Answers sit upside-down at the bottom of each card.",
+  "i18n": {
+    "pt": {
+      "title": "18 cartas de curiosidades",
+      "summary": "Perguntas de ciência, natureza e criatividade, com respostas de cabeça para baixo.",
+      "instructions": "Imprima 2 folhas A4 em preto e branco. Recorte nas linhas tracejadas."
+    },
+    "ar": {
+      "title": "بطاقات أسئلة للفضوليين الصغار (18 بطاقة)",
+      "summary": "أسئلة عن العلوم والطبيعة والأرض، وتمارين للخيال. تظهر الإجابات مقلوبة أسفل البطاقات لتسهيل الطباعة على وجه واحد.",
+      "instructions": "اطبع صفحتين على وجه واحد واقصص على الخطوط المتقطعة. يقرأ أحد اللاعبين السؤال والبقية يتسابقون إلى الإجابة."
+    }
+  }
 }

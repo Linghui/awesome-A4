@@ -5,15 +5,43 @@
   "title_en": "Classic Dart Paper Airplane (Print & Fold)",
   "summary_zh": "把精确到毫米的折痕线与 1–6 编号直接印在 A4 纸上，无需剪刀胶水，打印后沿着线条对折即可飞出流畅直线。",
   "summary_en": "Mathematically aligned crease lines and numbered steps printed directly on A4—no scissors or glue needed, just print and fold.",
-  "languages": ["en", "fr", "sw", "es", "zh"],
+  "languages": [
+    "en",
+    "fr",
+    "sw",
+    "es",
+    "zh",
+    "pt",
+    "ar"
+  ],
   "pages": 1,
   "orientation": "portrait",
   "print_mode": "single-sided",
-  "tools_needed": ["none"],
+  "tools_needed": [
+    "none"
+  ],
   "ink_friendly": true,
   "license": "CC0-1.0",
-  "tags": ["paper-airplane", "origami", "kids", "print-and-fold", "no-scissors"],
+  "tags": [
+    "paper-airplane",
+    "origami",
+    "kids",
+    "print-and-fold",
+    "no-scissors"
+  ],
   "created_at": "2026-12-07",
   "instructions_zh": "选择「100% 实际大小」单面黑白打印，沿 1→6 号折痕线依次折叠即可起飞。",
-  "instructions_en": "Print single-sided at 100% actual size and fold along lines 1 through 6."
+  "instructions_en": "Print single-sided at 100% actual size and fold along lines 1 through 6.",
+  "i18n": {
+    "pt": {
+      "title": "Avião de papel: planador clássico",
+      "summary": "Linhas e passos numerados para dobrar um avião de papel sem tesoura.",
+      "instructions": "Imprima em A4, só frente, em escala de 100%. Dobre na ordem de 1 a 6."
+    },
+    "ar": {
+      "title": "طائرة ورقية سريعة: اطبع واطوِ",
+      "summary": "خطوط طي مرقّمة ومرسومة بدقة على ورقة واحدة لصنع طائرة ورقية تطير في خط مستقيم. لا مقص ولا غراء.",
+      "instructions": "اطبع على وجه واحد بالحجم الفعلي (100%)، واطوِ على الخطوط بالترتيب من 1 إلى 6."
+    }
+  }
 }

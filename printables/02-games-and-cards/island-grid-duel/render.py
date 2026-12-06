@@ -45,4 +45,7 @@ for file in sorted((ROOT / "translations").glob("*.json")):
     out.mkdir(parents=True,exist_ok=True)
     html = (f'<!doctype html><html lang="{file.stem}"><meta charset="utf-8"><title>{t["title"]}</title>'
             f'<style>{STYLE}</style><main>{card(t)}{label}{card(t,True)}</main></html>')
+    if file.stem == "ar":
+        html = html.replace('<html lang="ar">', '<html lang="ar" dir="rtl">', 1)
+        html = html.replace("</style>", 'body{direction:ltr;}body{font-family:"Noto Sans Arabic","Noto Naskh Arabic","DejaVu Sans",sans-serif;}[dir=rtl]{letter-spacing:normal}.series,h1,.lead,.legend,figcaption,.rules,.cut{direction:rtl;text-align:right;}.cut{text-align:center}.legend{right:auto;left:1mm}.rules{padding-left:0;padding-right:5mm}.rules li{padding-left:0;padding-right:1mm}.series{letter-spacing:0}.legend{unicode-bidi:plaintext}</style>', 1)
     (out/"source.html").write_text(html,encoding="utf-8")

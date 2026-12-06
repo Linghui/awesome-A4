@@ -5,15 +5,43 @@
   "title_en": "Hidden Islands: A Two-Player Grid Game",
   "summary_zh": "一张 A4 分成两张地图。秘密布置三座岛，用 A–H 和 1–8 报坐标，先找到对方全部七格陆地者获胜。无需手机或棋子。",
   "summary_en": "Split one A4 sheet into two private maps. Hide three islands and call out grid coordinates. First to find all seven land squares wins. No app or tokens.",
-  "languages": ["en", "fr", "sw", "es", "zh"],
+  "languages": [
+    "en",
+    "fr",
+    "sw",
+    "es",
+    "zh",
+    "pt",
+    "ar"
+  ],
   "pages": 1,
   "orientation": "portrait",
   "print_mode": "single-sided",
-  "tools_needed": ["pen"],
+  "tools_needed": [
+    "pen"
+  ],
   "ink_friendly": true,
   "license": "CC0-1.0",
-  "tags": ["coordinates", "grid", "two-player", "classroom", "offline"],
+  "tags": [
+    "coordinates",
+    "grid",
+    "two-player",
+    "classroom",
+    "offline"
+  ],
   "created_at": "2026-12-07",
   "instructions_zh": "单面黑白打印，沿中线折后撕开（也可剪开）。两人各拿一半和一支笔，别让对方看见自己的地图。",
-  "instructions_en": "Print single-sided in black and white. Fold and tear, or cut along the middle line. Give each player one half and a pen."
+  "instructions_en": "Print single-sided in black and white. Fold and tear, or cut along the middle line. Give each player one half and a pen.",
+  "i18n": {
+    "pt": {
+      "title": "Ilhas escondidas",
+      "summary": "Esconda três ilhas e use coordenadas para achar as sete casas de terra da outra pessoa.",
+      "instructions": "Imprima uma folha A4, só frente. Dobre e rasgue ou recorte pelo meio."
+    },
+    "ar": {
+      "title": "الجزر الخفية: لعبة إحداثيات لشخصين",
+      "summary": "ضع ثلاث جزر سرًا، ثم نادِ بإحداثيات من A إلى H ومن 1 إلى 8. يفوز أول من يعثر على مربعات اليابسة السبعة لدى خصمه.",
+      "instructions": "اطبع بالأبيض والأسود على وجه واحد. اطوِ الورقة واقطعها في المنتصف. أعطِ كل لاعب نصفًا وقلمًا، وأخفِ الخريطتين عن بعضهما."
+    }
+  }
 }

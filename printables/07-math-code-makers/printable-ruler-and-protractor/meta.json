@@ -1,19 +1,89 @@
 {
   "id": "printable-ruler-and-protractor",
   "category": "07-math-code-makers",
-  "title_zh": "1:1 精确打印直尺、量角器与圆孔直径卡（全球通用）",
-  "title_en": "True-Scale 1:1 Metric/Imperial Ruler, Protractor & Gauge Sheet",
-  "summary_zh": "按 100% 原比例打印即可当真实工具使用：含 260mm 毫米尺、10 英寸尺、180° 可剪裁量角器、银行卡标准尺寸校准框、3–20mm 圆孔直径对比卡与 A 系列纸张比例图。",
-  "summary_en": "Print at 100% scale for real working tools: 260mm ruler, 10-inch ruler, 180° cutout protractor, credit-card calibration check, metric circle gauges & A-paper ratios.",
-  "languages": ["universal"],
+  "title_zh": "原比例直尺、量角器和圆孔直径对照卡",
+  "title_en": "True-scale ruler, protractor & circle gauges",
+  "summary_zh": "一张 A4 纸包含 260 毫米和 10 英寸直尺、180° 量角器、圆孔直径对照和校准标线。",
+  "summary_en": "One A4 sheet with a 260 mm ruler, 10-inch ruler, 180° protractor, circle gauges, and calibration marks.",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
   "pages": 1,
   "orientation": "portrait",
   "print_mode": "single-sided",
-  "tools_needed": ["scissors"],
+  "tools_needed": [
+    "scissors"
+  ],
   "ink_friendly": true,
   "license": "CC0-1.0",
-  "tags": ["ruler", "protractor", "math", "makers", "geometry", "true-scale", "classroom"],
+  "tags": [
+    "ruler",
+    "protractor",
+    "math",
+    "makers",
+    "geometry",
+    "true-scale",
+    "classroom"
+  ],
   "created_at": "2026-12-07",
-  "instructions_zh": "务必选择「100% 实际大小（Actual Size）」打印！打印后可用标准银行卡核对校准框，确认零缩放误差后再沿虚线剪下使用。",
-  "instructions_en": "MUST print at 100% Actual Size (no scaling). Verify accuracy with any standard credit/ID card on the calibration box before cutting."
+  "instructions_zh": "按实际大小（100%）打印；使用前用 50 毫米标线或 85.6 毫米银行卡宽度校准框核对比例。",
+  "instructions_en": "Print at Actual Size (100%). Check the 50 mm bar or the 85.6 mm card-width outline before using.",
+  "i18n": {
+    "en": {
+      "title": "True-scale ruler, protractor & circle gauges",
+      "summary": "One A4 sheet with a 260 mm ruler, 10-inch ruler, 180° protractor, circle gauges, and calibration marks.",
+      "instructions": "Print at Actual Size (100%). Check the 50 mm bar or the 85.6 mm card-width outline before using."
+    },
+    "zh": {
+      "title": "原比例直尺、量角器和圆孔直径对照卡",
+      "summary": "一张 A4 纸包含 260 毫米和 10 英寸直尺、180° 量角器、圆孔直径对照和校准标线。",
+      "instructions": "按实际大小（100%）打印；使用前用 50 毫米标线或 85.6 毫米银行卡宽度校准框核对比例。"
+    },
+    "fr": {
+      "title": "Règle, rapporteur et calibres grandeur nature",
+      "summary": "Une feuille A4 : règles de 260 mm et 10 pouces, rapporteur à 180°, calibres circulaires et repères de contrôle.",
+      "instructions": "Imprimez à 100 %, en taille réelle. Vérifiez le repère de 50 mm ou le cadre de 85,6 mm avec une carte bancaire."
+    },
+    "es": {
+      "title": "Regla, transportador y calibres a escala real",
+      "summary": "Una hoja A4 con reglas de 260 mm y 10 pulgadas, transportador de 180°, calibres circulares y marcas de verificación.",
+      "instructions": "Imprime al 100 % en tamaño real. Comprueba la marca de 50 mm o el ancho de 85,6 mm con una tarjeta bancaria."
+    },
+    "sw": {
+      "title": "Rula, kipima pembe na vipimo vya duara kwa ukubwa halisi",
+      "summary": "Karatasi moja ya A4: rula za mm 260 na inchi 10, kipima pembe cha 180°, vipimo vya duara na alama za uhakiki.",
+      "instructions": "Chapisha kwa ukubwa halisi wa 100%. Hakiki alama ya mm 50 au kisanduku cha upana wa kadi ya benki cha mm 85.6."
+    },
+    "pt": {
+      "title": "Régua, transferidor e calibres em tamanho real",
+      "summary": "Uma folha A4 com réguas de 260 mm e 10 polegadas, transferidor de 180°, calibres circulares e marcas de conferência.",
+      "instructions": "Imprima em tamanho real (100%). Confira a marca de 50 mm ou a largura de 85,6 mm com um cartão bancário."
+    },
+    "ar": {
+      "title": "مسطرة ومنقلة ومقاييس دوائر بالحجم الحقيقي",
+      "summary": "ورقة A4 تضم مسطرتين بطول ٢٦٠ مم و١٠ بوصات، ومنقلة ١٨٠°، ومقاييس دوائر وعلامات معايرة.",
+      "instructions": "اطبع بالحجم الفعلي (١٠٠٪). تحقّق من علامة ٥٠ مم أو استخدم بطاقة مصرفية لمطابقة عرض ٨٥٫٦ مم قبل الاستعمال."
+    }
+  },
+  "title_fr": "Règle, rapporteur et calibres grandeur nature",
+  "title_es": "Regla, transportador y calibres a escala real",
+  "title_sw": "Rula, kipima pembe na vipimo vya duara kwa ukubwa halisi",
+  "title_pt": "Régua, transferidor e calibres em tamanho real",
+  "title_ar": "مسطرة ومنقلة ومقاييس دوائر بالحجم الحقيقي",
+  "summary_fr": "Une feuille A4 : règles de 260 mm et 10 pouces, rapporteur à 180°, calibres circulaires et repères de contrôle.",
+  "summary_es": "Una hoja A4 con reglas de 260 mm y 10 pulgadas, transportador de 180°, calibres circulares y marcas de verificación.",
+  "summary_sw": "Karatasi moja ya A4: rula za mm 260 na inchi 10, kipima pembe cha 180°, vipimo vya duara na alama za uhakiki.",
+  "summary_pt": "Uma folha A4 com réguas de 260 mm e 10 polegadas, transferidor de 180°, calibres circulares e marcas de conferência.",
+  "summary_ar": "ورقة A4 تضم مسطرتين بطول ٢٦٠ مم و١٠ بوصات، ومنقلة ١٨٠°، ومقاييس دوائر وعلامات معايرة.",
+  "instructions_fr": "Imprimez à 100 %, en taille réelle. Vérifiez le repère de 50 mm ou le cadre de 85,6 mm avec une carte bancaire.",
+  "instructions_es": "Imprime al 100 % en tamaño real. Comprueba la marca de 50 mm o el ancho de 85,6 mm con una tarjeta bancaria.",
+  "instructions_sw": "Chapisha kwa ukubwa halisi wa 100%. Hakiki alama ya mm 50 au kisanduku cha upana wa kadi ya benki cha mm 85.6.",
+  "instructions_pt": "Imprima em tamanho real (100%). Confira a marca de 50 mm ou a largura de 85,6 mm com um cartão bancário.",
+  "instructions_ar": "اطبع بالحجم الفعلي (١٠٠٪). تحقّق من علامة ٥٠ مم أو استخدم بطاقة مصرفية لمطابقة عرض ٨٥٫٦ مم قبل الاستعمال."
 }

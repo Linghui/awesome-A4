@@ -84,10 +84,10 @@ Return a single JSON object with keys:
 - "slug": lowercase-kebab-case directory slug (no spaces)
 - "meta": valid meta.json object with fields:
     id (same as slug), category ("{category}"), title_zh, title_en, summary_zh, summary_en,
-    languages (["en","fr","sw","es","zh"]), pages (1), orientation ("portrait" or "landscape"),
+    languages (["en","fr","sw","es","zh","pt","ar"]), i18n (title, summary, instructions per requested language), pages (1), orientation ("portrait" or "landscape"),
     print_mode ("single-sided"), tools_needed (list), ink_friendly (true), license ("CC0-1.0"),
     tags (list), created_at ("YYYY-MM-DD"), instructions_zh, instructions_en
-- "editions": object mapping each of "en", "fr", "sw", "es", "zh" to a COMPLETE, standalone,
+- "editions": object mapping each of "en", "fr", "sw", "es", "zh", "pt" (Brazilian Portuguese), "ar" (Arabic with RTL and preserved numeric geometry) to a COMPLETE, standalone,
   self-contained HTML document string (with @page {{ size: 210mm 297mm; margin: 0; }} for portrait
   or 297mm 210mm for landscape, exact 1-page height, zero external links, crisp inline SVG graphics,
   high-contrast black-and-white ink-saving layout, rich genuinely useful educational/interactive content).
@@ -95,6 +95,11 @@ Return a single JSON object with keys:
 
     raw = call_gemini(api_key, prompt)
     payload = json.loads(raw)
+    required = {"en", "fr", "sw", "es", "zh", "pt", "ar"}
+    assert set(payload["editions"]) == required, "Expected a complete seven-language draft."
+    i18n = payload["meta"].get("i18n", {})
+    assert all(all(isinstance(i18n.get(lang, {}).get(field), str) and i18n[lang][field].strip()
+               for field in ("title", "summary", "instructions")) for lang in required), "Missing localized descriptions."
     slug = re.sub(r"[^a-z0-9-]", "-", payload["slug"].lower()).strip("-")
     item_dir = PRINTABLES / category / slug
     if item_dir.exists():

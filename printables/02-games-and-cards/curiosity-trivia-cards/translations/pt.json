@@ -1,0 +1,100 @@
+{
+  "title": "Cartas de curiosidades",
+  "subtitle": "18 cartas · Recorte nas linhas tracejadas · Imprima em preto e branco, só frente · Respostas de cabeça para baixo",
+  "ans_prefix": "Resposta: ",
+  "cards": [
+    [
+      "NATUREZA",
+      "Qual é o animal terrestre mais alto do mundo?",
+      "A girafa. Pode chegar a 5,5 metros de altura!"
+    ],
+    [
+      "CIÊNCIA",
+      "Qual gás as plantas verdes liberam ao produzir alimento com a luz do Sol?",
+      "Oxigênio. É um dos gases que respiramos!"
+    ],
+    [
+      "TERRA",
+      "Qual rio africano está entre os dois mais longos do mundo?",
+      "O rio Nilo (cerca de 6.650 km)."
+    ],
+    [
+      "CORPO",
+      "Quantas vezes o coração humano bate, em média, ao longo de um dia?",
+      "Cerca de 100 mil vezes. Esse número varia."
+    ],
+    [
+      "ESPAÇO",
+      "Por que a Lua brilha no céu?",
+      "Porque reflete a luz do Sol."
+    ],
+    [
+      "ÁGUA",
+      "A quantos graus Celsius a água pura ferve ao nível do mar?",
+      "A cerca de 100 °C."
+    ],
+    [
+      "MATEMÁTICA",
+      "Há 4 cestas com 6 mangas em cada uma. Se uma agricultora der 5 mangas, quantas sobram?",
+      "19 mangas (4 × 6 − 5 = 19)."
+    ],
+    [
+      "ANIMAIS",
+      "Quantos corações tem um polvo?",
+      "Três corações. E o sangue dele é azul!"
+    ],
+    [
+      "IMAGINE",
+      "Em grupo: deem três ideias para economizar água na escola ou no bairro.",
+      "Não há resposta única. Ouçam as ideias de todo mundo!"
+    ],
+    [
+      "CIÊNCIA",
+      "Numa tempestade, por que vemos o relâmpago antes de ouvir o trovão?",
+      "Porque a luz se propaga muito mais rápido do que o som."
+    ],
+    [
+      "TERRA",
+      "No modelo que separa América do Norte e América do Sul, quantos continentes existem?",
+      "Sete: África, Ásia, Europa, América do Norte, América do Sul, Oceania e Antártida."
+    ],
+    [
+      "NATUREZA",
+      "Por que as abelhas são importantes para a produção de alimentos?",
+      "Elas polinizam flores, o que ajuda muitas plantas a produzir frutos e sementes."
+    ],
+    [
+      "CORPO",
+      "Qual órgão usa cerca de um quinto da energia do corpo de um adulto em repouso?",
+      "O cérebro!"
+    ],
+    [
+      "ESPAÇO",
+      "Quanto tempo a Terra leva para dar uma volta completa ao redor do Sol?",
+      "Um ano: cerca de 365 dias e 6 horas."
+    ],
+    [
+      "MATEMÁTICA",
+      "Sou ímpar. Entre 1 e 10, se você tirar 1 de mim, obterá o dobro de 3. Quem sou eu?",
+      "O 7: 7 − 1 = 6 e 2 × 3 = 6."
+    ],
+    [
+      "HIGIENE",
+      "Por pelo menos quantos segundos devemos esfregar as mãos com água e sabão?",
+      "20 segundos."
+    ],
+    [
+      "ANIMAIS",
+      "Qual mamífero consegue voar de verdade, e não apenas planar?",
+      "O morcego!"
+    ],
+    [
+      "IMAGINE",
+      "Invente uma máquina que ajude a sua comunidade. O que ela faria?",
+      "Cada pessoa tem 30 segundos para apresentar sua invenção!"
+    ]
+  ],
+  "footer": "Material gratuito · CC0",
+  "page": "Página",
+  "cards_label": "Cartas"
+}

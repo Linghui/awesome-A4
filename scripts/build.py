@@ -28,6 +28,7 @@ from typing import Dict, List, Optional, Tuple
 
 from PIL import Image, ImageDraw
 from build_discovery import build_discovery
+from check_language_parity import check_language_parity
 
 ROOT = Path(__file__).resolve().parent.parent
 PRINTABLES_DIR = ROOT / "printables"
@@ -267,7 +268,7 @@ def generate_readme(categories: List[Dict], items: List[Dict]) -> str:
         "",
         "在世界许多地区（包括非洲、拉美和偏远乡村），一台普通黑白打印机和几分钱一张的 A4 纸，就能低成本解决大问题——**普及基础卫生与生活知识、为小朋友提供互动识数与桌游、让每个人折出属于自己的经典口袋书**。",
         "",
-        "- **🗣️ Native Multilingual Editions / 原生多语言版本**：凡涉及文字的内容，均通过结构化翻译模板独立生成清晰的单语 A4 PDF——首批即支持 **English (`EN`)、Français (`FR` 法语非洲)、Kiswahili (`SW` 东非斯瓦希里语)、Español (`ES`)、中文 (`ZH`)**，并开放社区一键新增更多语种！",
+        "- **🗣️ Native Multilingual Editions / 原生多语言版本**：凡涉及文字的内容，均通过结构化翻译模板独立生成清晰的单语 A4 PDF——首批即支持 **English (`EN`)、Français (`FR`)、Kiswahili (`SW`)、Español (`ES`)、中文 (`ZH`)、Português (`PT`)、العربية (`AR`)**，并开放社区一键新增更多语种！",
         "- **🖤 Ink-Saving & B&W First / 黑白省墨优先**：专为最便宜的普通黑白打印机优化，线条清晰、高对比度、无大面积色块。",
         "- **☁️ Cloud-Native Continuous Updates / 云端持续自动运行**：通过 GitHub Actions 云端流水线持续生成新内容、构建多语言 PDF 并自动部署网页画廊，不依赖个人电脑。",
         "- **🕊️ 100% Free Forever / 永久免费可商用**：全部原创内容采用 `CC0 1.0` 公有领域奉献协议，学校、公益组织、家庭与图书馆可无限量免费印刷与分发。",
@@ -342,11 +343,11 @@ def generate_readme(categories: List[Dict], items: List[Dict]) -> str:
             for lang in sort_langs(list(editions.keys())):
                 ed = editions[lang]
                 short = LANG_META.get(lang, {}).get("native", lang.upper())
-                dl_links.append(f"[**📄 {short}**]({ed['pdf']})")
+                dl_links.append(f"[**📄 {short}**](https://linghui.github.io/awesome-A4/{ed['pdf']})")
             files_cell = "<br>".join(dl_links)
 
             lines.append(
-                f'| <a href="{primary_pdf}"><img src="{img_rel}" width="175" alt="{it["title_en"]}" /></a> '
+                f'| <a href="https://linghui.github.io/awesome-A4/{primary_pdf}"><img src="https://linghui.github.io/awesome-A4/{img_rel}" width="175" alt="{it["title_en"]}" /></a> '
                 f"| {detail_cell} | {spec_cell} | {files_cell} |"
             )
 
@@ -367,7 +368,7 @@ def generate_readme(categories: List[Dict], items: List[Dict]) -> str:
             "## ☁️ Cloud Automation & Adding Languages / 云端自动运行与新增语种",
             "",
             "- **GitHub Actions Cloud CI** (`.github/workflows/build-and-deploy.yml`)：任何新提交或翻译 PR 都会在云端自动渲染高清 A4 PDF、校验版面并更新 GitHub Pages。",
-            "- **Scheduled Cloud Content Generator** (`.github/workflows/cloud-weekly-pack.yml`)：每周在 GitHub 云端自动生成全新的可解数学练习、数独/迷宫互动纸笔游戏包（5 种语言），无需依赖个人电脑开机！",
+            "- **Scheduled Cloud Content Generator** (`.github/workflows/cloud-weekly-pack.yml`)：每周在 GitHub 云端自动生成全新的可解数学练习、数独/迷宫互动纸笔游戏包（7 种语言），无需依赖个人电脑开机！",
             "- **Add a New Language in 2 Minutes**：在任意多语言作品的 `translations/` 目录下新增一个 JSON 文件（如 `ha.json` 豪萨语、`am.json` 阿姆哈拉语、`pt.json` 葡萄牙语、`hi.json` 印地语），提交 PR 后云端会自动编译出对应的 A4 PDF！",
             "",
             "---",
@@ -513,6 +514,8 @@ def main() -> None:
             should_render = (only_slugs is None) or (meta["id"] in only_slugs)
             entry = build_item(item_dir, chrome, swift_bin, tmp_dir, should_render)
             catalog_items.append(entry)
+
+        check_language_parity(ROOT, catalog_items)
 
         catalog_items.sort(key=lambda x: (cat_order.get(x["category"], 999), x["id"]))
 

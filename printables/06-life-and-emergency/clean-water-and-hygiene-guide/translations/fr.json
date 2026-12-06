@@ -1,66 +1,19 @@
 {
-  "title": "Mains Propres · Eau Potable · Réhydratation",
-  "subtitle": "Guide Essentiel de Santé Familiale et Scolaire (Basé sur les recommandations OMS / UNICEF)",
-  "s1_title": "1. SE LAVER LES MAINS AU SAVON (AU MOINS 20 SECONDES)",
-  "s1_when": "MOMENTS CLÉS : Avant de manger ou cuisiner · Après les toilettes · Après avoir changé un enfant · Après contact avec des animaux.",
-  "s1_steps": [
-    [
-      "1. Eau & Savon",
-      "Mouille les mains à l'eau propre et savonne (ou cendre propre sans savon)."
-    ],
-    [
-      "2. Paumes",
-      "Frotte paume contre paume."
-    ],
-    [
-      "3. Dos des mains",
-      "Lave le dos de chaque main."
-    ],
-    [
-      "4. Entre les doigts",
-      "Entrelace les doigts et frotte bien."
-    ],
-    [
-      "5. Pouces & Ongles",
-      "Nettoie les pouces et le bout des doigts."
-    ],
-    [
-      "6. Rincer & Sécher",
-      "Rince à l'eau propre versée ; laisse sécher à l'air."
-    ]
-  ],
-  "s2_title": "2. RENDRE L'EAU POTABLE SANS DANGER",
-  "s2_methods": [
-    [
-      "Méthode A · Faire bouillir (La plus sûre)",
-      "Filtre d'abord l'eau trouble avec un tissu propre. Porte à grosse ébullition pendant au moins 1 minute (3 min en altitude). Laisse refroidir à couvert."
-    ],
-    [
-      "Méthode B · Désinfection Solaire (SODIS)",
-      "Remplis une bouteille plastique transparente propre (max 2L) d'eau claire, secoue-la et expose-la au soleil direct pendant 6 heures (2 jours si nuageux). Les UV tuent les microbes !"
-    ],
-    [
-      "Stockage Hygiénique",
-      "Conserve l'eau potable dans un récipient propre et fermé. Verse l'eau sans jamais plonger les mains ou une tasse sale dedans."
-    ]
-  ],
-  "s3_title": "3. SOLUTION DE RÉHYDRATATION ORALE (SRO) MAISON",
-  "s3_intro": "La diarrhée fait perdre eau et sels vitaux, surtout chez les jeunes enfants. Sans sachet SRO médical, prépare soigneusement cette solution :",
-  "s3_recipe": [
-    [
-      "1 LITRE",
-      "D'eau potable propre (5 verres de 200 mL)"
-    ],
-    [
-      "6 c. à café RASES",
-      "De sucre (env. 30 g — cuillères rases !)"
-    ],
-    [
-      "½ c. à café RASE",
-      "De sel (env. 2,5 g — PAS plus salé que des larmes !)"
-    ]
-  ],
-  "s3_use": "Mélange jusqu'à dissolution complète. Donne de petites gorgées fréquentes. Prépare une nouvelle solution après 24 heures. Continue l'allaitement des bébés !",
-  "s3_warn_title": "CONSULTE UN CENTRE DE SANTÉ D'URGENCE SI :",
-  "s3_warn": "Impossible de boire ou vomissements répétés · Sang dans les selles · Forte fièvre · Yeux creusés, bouche très sèche ou somnolence extrême · Plus de 2 jours."
+  "title": "Les mains propres, l’eau potable",
+  "subtitle": "Une affiche pratique pour les familles et les écoles.",
+  "s1_title": "Se laver les mains avec du savon",
+  "s1_body": "Mouillez les mains à l’eau courante propre. Savonnez-les. Frottez les paumes, le dos des mains, entre les doigts et sous les ongles pendant au moins 20 secondes. Rincez, puis séchez avec une serviette propre ou à l’air.",
+  "s1_when": "Lavez-vous les mains avant de préparer les repas ou de manger, après les toilettes et après avoir changé une couche ou aidé un enfant à aller aux toilettes.",
+  "s2_title": "Conserver l’eau potable sans risque",
+  "s2_body": "Utilisez de l’eau dont la potabilité est confirmée. En cas de doute sur votre source d’eau, suivez les consignes des autorités sanitaires locales.",
+  "s2_storage": "Gardez l’eau potable dans un récipient propre et bien fermé, à goulot étroit ou muni d’un robinet. Versez l’eau sans y plonger les mains ni une tasse. N’utilisez jamais un récipient ayant contenu des produits chimiques dangereux.",
+  "s3_title": "Diarrhée : prévenir la déshydratation",
+  "s3_body": "Utilisez des sels de réhydratation orale (SRO) en sachet. Mélangez-les avec la quantité exacte d’eau potable indiquée sur le sachet. Au besoin, demandez à un soignant comment les préparer ou les donner.",
+  "s3_warn": "Consultez sans attendre si la personne ne peut pas boire, est anormalement somnolente ou difficile à réveiller, ou s’il y a du sang dans ses selles.",
+  "note": "Information éducative. Suivez les consignes sanitaires locales.",
+  "references": "Références",
+  "label_water": "Lavage des mains et eau potable",
+  "label_ors": "Diarrhée et réhydratation orale",
+  "summary": "Une fiche A4 pour se laver les mains au savon, conserver l’eau potable et savoir quand consulter en cas de diarrhée.",
+  "instructions": "Imprimez en noir et blanc, au recto d’une feuille A4. Affichez-la près d’un point de lavage des mains."
 }

@@ -68,13 +68,13 @@ for tf in sorted((HERE / "translations").glob("*.json")):
         {p1_maze}
       </div>
     </div>
-    <footer><span>awesome-A4 · Free CC0 Printable ({lang.upper()})</span><span>github.com/Linghui/awesome-A4 · Page 1/2</span></footer>
+    <footer><span>awesome-A4 · {t.get("footer", "Free CC0 Printable")} ({lang.upper()})</span><span>github.com/Linghui/awesome-A4 · {t.get("page", "Page")} 1/2</span></footer>
   </section>
   <section class="page">
     <div>
       <header>
         <div><h1>{html.escape(t['title'])} — {html.escape(t['answers'])}</h1><div class="sub">{data['issue_code']} · Seed #{data['seed']}</div></div>
-        <div class="tag">{lang.upper()} · KEY</div>
+        <div class="tag">{lang.upper()} · {t.get("key", "KEY")}</div>
       </header>
       <div class="grid-2">
         <div><h2>{html.escape(t['easy'])}</h2>{p2_s1}</div>
@@ -85,9 +85,17 @@ for tf in sorted((HERE / "translations").glob("*.json")):
         {p2_maze}
       </div>
     </div>
-    <footer><span>awesome-A4 · Free CC0 Printable ({lang.upper()})</span><span>github.com/Linghui/awesome-A4 · Page 2/2</span></footer>
+    <footer><span>awesome-A4 · {t.get("footer", "Free CC0 Printable")} ({lang.upper()})</span><span>github.com/Linghui/awesome-A4 · {t.get("page", "Page")} 2/2</span></footer>
   </section>
 </body>
 </html>
 """
+    if lang == "ar":
+        doc = doc.replace("<html lang=\"ar\">", "<html lang=\"ar\" dir=\"rtl\">", 1)
+        doc = doc.replace("</head>", "<style>"+'body{direction:ltr;}body{font-family:"Noto Sans Arabic","Noto Naskh Arabic","DejaVu Sans",sans-serif;}[dir=rtl]{letter-spacing:normal}h1,h2,.sub,.rules,.tag{text-align:right;direction:rtl}.tag{letter-spacing:0}'+"</style></head>", 1)
+        doc = doc.replace('Free CC0 Printable', 'مادة للطباعة مجاناً وفق CC0')
+        doc = doc.replace('Page 1/2', 'الصفحة 1 من 2')
+        doc = doc.replace('Page 2/2', 'الصفحة 2 من 2')
+        doc = doc.replace('Seed #', 'رمز التوليد ')
+        doc = doc.replace('AR · KEY', 'الإجابات')
     (out_dir / "source.html").write_text(doc, encoding="utf-8")

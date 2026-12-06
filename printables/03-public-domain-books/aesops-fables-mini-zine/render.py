@@ -252,12 +252,28 @@ def main() -> None:
     trans_dir = HERE / "translations"
     trans_dir.mkdir(exist_ok=True)
     editions = HERE / "editions"
-    for lang, spec in SPECS.items():
+    # Additional editions are sourced from independently maintained locale files.
+    additional = {file.stem: json.loads(file.read_text(encoding="utf-8"))
+                  for file in trans_dir.glob("*.json") if file.stem not in SPECS}
+    for values in additional.values():
+        values.setdefault("cover_svg", COVER_SVG)
+    for lang, spec in {**SPECS, **additional}.items():
         saved = {k: v for k, v in spec.items() if k != "cover_svg"}
         (trans_dir / f"{lang}.json").write_text(json.dumps(saved, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         out_dir = editions / lang
         out_dir.mkdir(parents=True, exist_ok=True)
-        (out_dir / "source.html").write_text(render_zine_html(spec, lang=lang), encoding="utf-8")
+        doc = render_zine_html(spec, lang=lang)
+        if lang == "ar":
+            doc = doc.replace("<html lang=\"ar\">", "<html lang=\"ar\" dir=\"rtl\">", 1)
+            doc = doc.replace("</head>", "<style>"+'body{direction:ltr;}body{font-family:"Noto Sans Arabic","Noto Naskh Arabic","DejaVu Sans",sans-serif;}[dir=rtl]{letter-spacing:normal}.sheet{direction:rtl}.panel-inner,.fold-guide-box{text-align:right;direction:rtl}.cover-title,.cover-eyebrow,.back-brand,.page-kicker{letter-spacing:normal}.story-body{line-height:1.38;}.fold-svg text{letter-spacing:0}'+"</style></head>", 1)
+            doc = doc.replace('1. Fold in 8ths', '1. اطوِ إلى 8 أقسام')
+            doc = doc.replace('2. Cut center slit', '2. شقّ الوسط')
+            doc = doc.replace('3. Push into +', '3. ادفع لتشكّل +')
+            doc = doc.replace('4. Fold flat!', '4. اطوِه كتاباً')
+            doc = doc.replace('HOW TO FOLD (1 SHEET -&gt; 8 PAGES)', 'طيّ ورقة إلى ثماني صفحات')
+            doc = doc.replace('CUT HERE ONLY', 'القصّ هنا فقط')
+            doc = doc.replace('POCKET ZINE (AR)', 'كتاب جيب')
+        (out_dir / "source.html").write_text(doc, encoding="utf-8")
 
 
 if __name__ == "__main__":

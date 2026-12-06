@@ -1,19 +1,74 @@
 {
   "id": "clean-water-and-hygiene-guide",
   "category": "06-life-and-emergency",
-  "title_zh": "基础生命健康海报：清洁饮水、科学洗手与口服补液 ORS（5 语言）",
-  "title_en": "Essential Health Poster: Clean Water, Handwashing & Homemade ORS",
-  "summary_zh": "基于 WHO/UNICEF 公共卫生常识：6 步肥皂洗手法、低成本安全饮水（煮沸与太阳光消毒 SODIS）、家庭自制防脱水口服补液（ORS）配方与就医警示。",
-  "summary_en": "WHO/UNICEF-aligned public health sheet: 6-step handwashing, safe drinking water (boiling & SODIS solar disinfection), and homemade ORS rehydration formula.",
-  "languages": ["en", "fr", "sw", "es", "zh"],
+  "title_zh": "科学洗手，安全饮水",
+  "title_en": "Clean hands. Safe drinking water.",
+  "summary_zh": "一页 A4 健康提示，介绍用肥皂洗手、安全储存饮用水，以及腹泻时何时应就医。",
+  "summary_en": "An A4 quick guide to washing with soap, safely storing drinking water and knowing when diarrhea requires medical help.",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
   "pages": 1,
   "orientation": "portrait",
   "print_mode": "single-sided",
-  "tools_needed": ["none"],
+  "tools_needed": [
+    "none"
+  ],
   "ink_friendly": true,
   "license": "CC0-1.0",
-  "tags": ["health", "clean-water", "handwashing", "ORS", "WHO", "community", "schools", "multilingual"],
+  "tags": [
+    "health",
+    "safe-drinking-water",
+    "handwashing",
+    "oral-rehydration",
+    "community",
+    "schools",
+    "multilingual"
+  ],
   "created_at": "2026-12-07",
-  "instructions_zh": "普通黑白 A4 单面打印，适合张贴在学校教室、社区取水点、家庭厨房或卫生间墙面。",
-  "instructions_en": "Print 1 B&W A4 sheet single-sided and post in classrooms, community water points, kitchens, or handwashing stations."
+  "instructions_zh": "使用 A4 纸黑白单面打印，可张贴在洗手处作日常提醒。",
+  "instructions_en": "Print in black and white on one side of A4 paper. Use it as an educational reminder near a handwashing area.",
+  "i18n": {
+    "en": {
+      "title": "Clean hands. Safe drinking water.",
+      "summary": "An A4 quick guide to washing with soap, safely storing drinking water and knowing when diarrhea requires medical help.",
+      "instructions": "Print in black and white on one side of A4 paper. Use it as an educational reminder near a handwashing area."
+    },
+    "zh": {
+      "title": "科学洗手，安全饮水",
+      "summary": "一页 A4 健康提示，介绍用肥皂洗手、安全储存饮用水，以及腹泻时何时应就医。",
+      "instructions": "使用 A4 纸黑白单面打印，可张贴在洗手处作日常提醒。"
+    },
+    "fr": {
+      "title": "Les mains propres, l’eau potable",
+      "summary": "Une fiche A4 pour se laver les mains au savon, conserver l’eau potable et savoir quand consulter en cas de diarrhée.",
+      "instructions": "Imprimez en noir et blanc, au recto d’une feuille A4. Affichez-la près d’un point de lavage des mains."
+    },
+    "es": {
+      "title": "Manos limpias, agua segura",
+      "summary": "Una guía A4 para lavarse con jabón, guardar agua potable de forma segura y saber cuándo buscar atención por diarrea.",
+      "instructions": "Imprima en blanco y negro por un lado de la hoja A4. Coloque el cartel cerca de un lavamanos."
+    },
+    "sw": {
+      "title": "Mikono safi, maji salama ya kunywa",
+      "summary": "Mwongozo wa A4 wa kunawa kwa sabuni, kuhifadhi maji ya kunywa kwa usalama na kutambua wakati wa kutafuta huduma kwa sababu ya kuhara.",
+      "instructions": "Chapisha kwa wino mweusi kwenye upande mmoja wa karatasi ya A4. Bandika karibu na sehemu ya kunawia mikono."
+    },
+    "pt": {
+      "title": "Mãos limpas, água segura",
+      "summary": "Guia A4 para lavar as mãos com sabão, guardar água potável com segurança e saber quando buscar atendimento em caso de diarreia.",
+      "instructions": "Imprima em preto e branco, em um lado de uma folha A4. Fixe o cartaz perto de um local para lavar as mãos."
+    },
+    "ar": {
+      "title": "يدان نظيفتان ومياه شرب آمنة",
+      "summary": "دليل موجز لغسل اليدين بالصابون، وحفظ مياه الشرب بأمان، ومعرفة متى يستدعي الإسهال طلب الرعاية الطبية.",
+      "instructions": "اطبع بالأبيض والأسود على وجه واحد من ورقة بحجم A4، وعلّق الملصق قرب مكان غسل اليدين."
+    }
+  }
 }

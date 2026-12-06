@@ -1,0 +1,24 @@
+{
+  "model": "DART-01 · PLANADOR CLÁSSICO",
+  "subtitle": "Imprima em A4 na escala de 100% · Sem tesoura",
+  "legend_title": "PASSOS DA DOBRAGEM (1 → 6)",
+  "steps": [
+    "1. Dobre ao meio no sentido do comprimento pela linha 1 e desdobre.",
+    "2. Dobre os cantos superiores até o centro pelas linhas 2.",
+    "3. Dobre as bordas inclinadas até o centro pelas linhas 3.",
+    "4. Dobre o avião ao meio para trás, com as abas por dentro.",
+    "5. Dobre as duas asas para baixo pelas linhas 5.",
+    "6. Opcional: dobre as aletas traseiras para cima pelas linhas 6."
+  ],
+  "trim_title": "AJUSTE DE VOO",
+  "trim_tips": [
+    "• Mergulha rápido? Suba um pouco a borda traseira das asas.",
+    "• Sobe e despenca? Abaixe um pouco essa mesma borda.",
+    "• Aponte um pouco para cima e lance com suavidade!"
+  ],
+  "valley": "Dobra para dentro",
+  "mountain": "Dobra central",
+  "wing_l": "ASA ESQUERDA",
+  "wing_r": "ASA DIREITA",
+  "nose": "NARIZ ▲"
+}

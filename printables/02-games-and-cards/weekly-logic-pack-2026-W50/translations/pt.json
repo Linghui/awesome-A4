@@ -1,0 +1,13 @@
+{
+  "title": "Desafios semanais de lógica",
+  "subtitle": "2 sudokus, 1 labirinto e respostas · A4 em preto e branco, só frente",
+  "easy": "A. Sudoku (fácil)",
+  "medium": "B. Sudoku (médio)",
+  "maze": "C. Labirinto (do início ▶ à estrela ★)",
+  "rules": "Sudoku: preencha com 1 a 9, sem repetir na mesma linha, coluna ou bloco de 3 × 3.",
+  "answers": "Respostas",
+  "edition_tag": "Edição semanal",
+  "footer": "Material gratuito · CC0",
+  "page": "Página",
+  "key": "RESPOSTAS"
+}
