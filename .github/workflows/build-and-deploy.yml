@@ -35,10 +35,10 @@ jobs:
 
       - name: Locate Chromium / Chrome
         run: |
-          CHROME=$(which google-chrome google-chrome-stable chromium chromium-browser || true)
+          CHROME=$(which google-chrome google-chrome-stable chromium chromium-browser 2>/dev/null | head -n 1 || true)
           if [ -z "$CHROME" ]; then
             sudo apt-get install -y chromium-browser || sudo apt-get install -y chromium
-            CHROME=$(which chromium chromium-browser google-chrome)
+            CHROME=$(which chromium chromium-browser google-chrome 2>/dev/null | head -n 1)
           fi
           echo "CHROME_BIN=$CHROME" >> "$GITHUB_ENV"
 
