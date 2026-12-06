@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<title>Kadi za Maswali ya Udadisi Duniani - awesome-A4</title>
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #fff;
+    color: #111;
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 9mm 10mm 8mm 10mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-after: always;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8mm;
+    border-bottom: 1.2pt solid #111;
+    padding-bottom: 2mm;
+    margin-bottom: 3mm;
+  }
+  header h1 { font-size: 13pt; font-weight: 800; }
+  header .sub { font-size: 7.4pt; color: #444; }
+  .deck {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    border-top: 0.6pt dashed #555;
+    border-left: 0.6pt dashed #555;
+  }
+  .card {
+    border-right: 0.6pt dashed #555;
+    border-bottom: 0.6pt dashed #555;
+    padding: 4.5mm 4.2mm 4mm 4.2mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 2.2mm;
+    border: 0.8pt solid #111;
+    border-radius: 2mm;
+    pointer-events: none;
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1mm 1.5mm 0 1.5mm;
+  }
+  .cat-badge {
+    font-size: 6.5pt;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    border: 0.7pt solid #111;
+    padding: 0.5mm 1.8mm;
+    border-radius: 1mm;
+  }
+  .card-num {
+    font-family: Menlo, Consolas, monospace;
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #555;
+  }
+  .card-q {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2mm 2mm;
+    font-size: 9.8pt;
+    line-height: 1.42;
+    font-weight: 700;
+    color: #000;
+  }
+  .card-a-wrap {
+    border-top: 0.5pt dotted #888;
+    margin: 0 1.5mm 0.8mm 1.5mm;
+    padding-top: 1.8mm;
+  }
+  .card-a {
+    transform: rotate(180deg);
+    text-align: center;
+    font-size: 7pt;
+    line-height: 1.35;
+    color: #333;
+  }
+  footer {
+    margin-top: 2.5mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7pt;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+  <section class="page">
+    <header>
+      <h1>✂ Kadi za Maswali ya Udadisi Duniani</h1>
+      <span class="sub">Kata kwenye mistari yenye nukta (Kadi 18) · Nyeusi na Nyeupe · Majibu yamegeuzwa chini</span>
+    </header>
+    <div class="deck">
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">ASILI</span>
+        <span class="card-num">#01</span>
+      </div>
+      <div class="card-q">Ni mnyama gani wa nchi kavu mrefu zaidi duniani?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Twiga (hadi urefu wa mita 5.5)!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">SAYANSI</span>
+        <span class="card-num">#02</span>
+      </div>
+      <div class="card-q">Mimea ya kijani hutoa gesi gani hewani inapotengeneza chakula juani?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Oksijeni — hewa tunayovuta!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">DUNIA</span>
+        <span class="card-num">#03</span>
+      </div>
+      <div class="card-q">Ni mto gani barani Afrika ni mmoja wa mito miwili mirefu zaidi duniani?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Mto Naili (takriban kilomita 6,650).</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">MWILI</span>
+        <span class="card-num">#04</span>
+      </div>
+      <div class="card-q">Moyo wa binadamu hupiga mara ngapi kwa siku moja?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Takriban mara 100,000 kila siku!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">ANGA</span>
+        <span class="card-num">#05</span>
+      </div>
+      <div class="card-q">Kwa nini Mwezi hung&#x27;aa angani wakati wa usiku?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Unaakisi mwanga wa Jua kama kioo kikubwa.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">MAJI</span>
+        <span class="card-num">#06</span>
+      </div>
+      <div class="card-q">Maji safi huchemka katika joto gani (nyuzi C) usawa wa bahari?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: 100°C — kuchemsha maji huua vijidudu!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">HESABU</span>
+        <span class="card-num">#07</span>
+      </div>
+      <div class="card-q">Mkulima ana vikapu 4 vyenye maembe 6 kila kimoja. Akigawa maembe 5, yanabaki mangapi?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Maembe 19 (4 × 6 − 5 = 19).</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">WANYAMA</span>
+        <span class="card-num">#08</span>
+      </div>
+      <div class="card-q">Pweza ana mioyo mingapi?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Mioyo mitatu — na damu ya buluu!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">WAZO</span>
+        <span class="card-num">#09</span>
+      </div>
+      <div class="card-q">CHANGAMOTO YA KUNDI: Taja njia 3 za kutunza maji safi shuleni au nyumbani kila siku.</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Majadiliano wazi — pongeza kila wazo zuri!</div>
+      </div>
+    </div>
+    </div>
+    <footer>
+      <span>awesome-A4 · Free CC0 Printable (SW)</span>
+      <span>github.com/Linghui/awesome-A4 · Page 1/2 (Cards 01–09)</span>
+    </footer>
+  </section>
+  <section class="page">
+    <header>
+      <h1>✂ Kadi za Maswali ya Udadisi Duniani</h1>
+      <span class="sub">Kata kwenye mistari yenye nukta (Kadi 18) · Nyeusi na Nyeupe · Majibu yamegeuzwa chini</span>
+    </header>
+    <div class="deck">
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">SAYANSI</span>
+        <span class="card-num">#10</span>
+      </div>
+      <div class="card-q">Kwa nini tunaona umeme wa radi KABLA ya kusikia ngurumo?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Mwanga husafiri kwa kasi kubwa sana kuliko sauti.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">DUNIA</span>
+        <span class="card-num">#11</span>
+      </div>
+      <div class="card-q">Kuna mabara mangapi duniani?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: 7: Afrika, Asia, Ulaya, Amerika Kaskazini, Kusini, Oceania, Antaktika.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">ASILI</span>
+        <span class="card-num">#12</span>
+      </div>
+      <div class="card-q">Kwa nini nyuki ni muhimu sana kwa chakula cha binadamu?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Wanachavusha maua ili matunda na mazao yakue.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">MWILI</span>
+        <span class="card-num">#13</span>
+      </div>
+      <div class="card-q">Ni kiungo gani cha mwili kinachotumia takriban 20% ya nguvu zako zote?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Ubongo wako!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">ANGA</span>
+        <span class="card-num">#14</span>
+      </div>
+      <div class="card-q">Dunia huchukua muda gani kuzunguka Jua mara moja kamili?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Mwaka mmoja (takriban siku 365 na robo).</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">HESABU</span>
+        <span class="card-num">#15</span>
+      </div>
+      <div class="card-q">Fumbo: Mimi ni namba kati ya 10 na 20. Ukijumlisha tarakimu zangu unapata 7. Mimi ni namba gani?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: 16 (1 + 6 = 7)!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">AFYA</span>
+        <span class="card-num">#16</span>
+      </div>
+      <div class="card-q">Unapaswa kusugua mikono kwa sabuni kwa sekunde ngapi kuondoa vijidudu?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Angalau sekunde 20 (imba wimbo mfupi mara mbili)!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">WANYAMA</span>
+        <span class="card-num">#17</span>
+      </div>
+      <div class="card-q">Ni mnyama gani pekee anayenyonyesha awezaye kuruka kweli angani?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Popo!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">WAZO</span>
+        <span class="card-num">#18</span>
+      </div>
+      <div class="card-q">MCHEZO WA HADITHI: Ungeweza kuvumbua kifaa kimoja cha kusaidia jamii yako, kingefanya nini?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Jibu: Kila mtu achukue sekunde 30 kuelezea uvumbuzi wake!</div>
+      </div>
+    </div>
+    </div>
+    <footer>
+      <span>awesome-A4 · Free CC0 Printable (SW)</span>
+      <span>github.com/Linghui/awesome-A4 · Page 2/2 (Cards 10–18)</span>
+    </footer>
+  </section>
+</body>
+</html>

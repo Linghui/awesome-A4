@@ -1,0 +1,24 @@
+{
+  "model": "DART-01 · CLASSIC GLIDER",
+  "subtitle": "Print at 100% on A4 · No scissors needed",
+  "legend_title": "FOLD STEPS (1 → 6)",
+  "steps": [
+    "1. Fold in half lengthwise along Line 1, then unfold.",
+    "2. Fold both top corners inward to center along Lines 2.",
+    "3. Fold both new slanted edges to center along Lines 3.",
+    "4. Fold plane in half backward (tuck flaps inside).",
+    "5. Fold both wings down along Lines 5.",
+    "6. Optional: bend tail winglets up along Lines 6."
+  ],
+  "trim_title": "FLIGHT TRIM TIPS",
+  "trim_tips": [
+    "• Dives too fast? Bend back edge of wings slightly UP.",
+    "• Stalls & loops? Bend back edge of wings slightly DOWN.",
+    "• Aim slightly upward and throw smoothly!"
+  ],
+  "valley": "Valley fold (inward)",
+  "mountain": "Center spine fold",
+  "wing_l": "LEFT WING",
+  "wing_r": "RIGHT WING",
+  "nose": "NOSE ▲"
+}

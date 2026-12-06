@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>awesome-A4 — Free Multilingual Ink-Saving A4 Printables for Everyone</title>
+<meta name="description" content="Free, open-source, multilingual, monochrome ink-saving A4 printables: paper crafts, kids games, public-domain pocket books, math kits, clean water & hygiene guides, rulers, and more.">
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --paper: #ffffff;
+    --ink: #151618;
+    --muted: #5a5e66;
+    --border: #dcdad3;
+    --accent: #111111;
+    --pill-bg: #eceae3;
+    --shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans CJK SC", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  a { color: inherit; text-decoration: none; }
+  header {
+    background: var(--paper);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 20px 22px;
+  }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  .hero-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .a4-icon {
+    width: 38px; height: 48px;
+    border: 2px solid var(--ink);
+    border-radius: 3px;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 900; font-size: 13px; letter-spacing: -0.02em;
+    background: #fff;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+  h1 { font-size: 26px; font-weight: 900; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); font-size: 14.5px; margin-top: 4px; max-width: 720px; }
+  .hero-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .btn-outline {
+    border: 1.5px solid var(--ink);
+    padding: 8px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    background: #fff;
+    transition: background .15s, color .15s;
+  }
+  .btn-outline:hover { background: var(--ink); color: #fff; }
+  .stats-bar {
+    display: flex; flex-wrap: wrap; gap: 18px;
+    margin-top: 16px; padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 13px; color: var(--muted);
+  }
+  .stats-bar strong { color: var(--ink); }
+
+  /* Controls */
+  .controls {
+    background: var(--paper);
+    border-bottom: 1px solid var(--border);
+    padding: 14px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 30;
+  }
+  .control-row {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between;
+  }
+  .lang-bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .lang-label { font-size: 12.5px; font-weight: 700; color: var(--muted); margin-right: 4px; }
+  .pill {
+    border: 1px solid var(--border);
+    background: var(--pill-bg);
+    color: var(--ink);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .15s;
+  }
+  .pill:hover { border-color: var(--ink); }
+  .pill.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .search-input {
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    padding: 7px 12px;
+    font-size: 13.5px;
+    width: 260px;
+    max-width: 100%;
+    outline: none;
+  }
+  .search-input:focus { border-color: var(--ink); }
+  .cat-bar {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    margin-top: 10px;
+  }
+
+  /* Grid */
+  main { padding: 24px 20px 56px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    gap: 20px;
+  }
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow);
+    transition: transform .15s, box-shadow .15s;
+  }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.09); }
+  .thumb-wrap {
+    background: #eff0f3;
+    aspect-ratio: 4 / 3;
+    display: flex; align-items: center; justify-content: center;
+    padding: 12px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+  }
+  .thumb-wrap img {
+    max-width: 100%; max-height: 100%;
+    object-fit: contain;
+    border-radius: 3px;
+  }
+  .pages-badge {
+    position: absolute; top: 10px; right: 10px;
+    background: rgba(17,17,17,0.85); color: #fff;
+    font-size: 11px; font-weight: 700;
+    padding: 3px 8px; border-radius: 999px;
+  }
+  .card-body {
+    padding: 15px 16px 16px;
+    display: flex; flex-direction: column; flex: 1;
+  }
+  .cat-kicker {
+    font-size: 11.5px; font-weight: 700; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 0.04em;
+    margin-bottom: 4px;
+  }
+  .card-title { font-size: 16px; font-weight: 800; line-height: 1.3; }
+  .card-title-sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+  .card-desc { font-size: 13px; color: #333; margin: 10px 0 12px; flex: 1; }
+  .editions-wrap {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--border);
+  }
+  .dl-pill {
+    display: inline-flex; align-items: center; gap: 4px;
+    border: 1.2px solid var(--ink);
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-size: 12px; font-weight: 700;
+    background: #fff;
+    transition: all .15s;
+  }
+  .dl-pill:hover, .dl-pill.highlight {
+    background: var(--ink); color: #fff;
+  }
+  .print-btn {
+    margin-left: auto;
+    border: 1px solid var(--border);
+    background: var(--pill-bg);
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-size: 12px; font-weight: 700;
+    cursor: pointer;
+  }
+  .print-btn:hover { border-color: var(--ink); }
+
+  /* Modal */
+  .modal-bg {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.68);
+    display: none; align-items: center; justify-content: center;
+    padding: 20px; z-index: 100;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    background: #fff;
+    border-radius: 12px;
+    max-width: 920px; width: 100%;
+    max-height: 92vh;
+    overflow: auto;
+    padding: 20px;
+  }
+  .modal-head {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;
+    border-bottom: 1px solid var(--border); padding-bottom: 12px; margin-bottom: 14px;
+  }
+  .close-btn {
+    border: 1px solid var(--border); background: #fff;
+    width: 32px; height: 32px; border-radius: 8px;
+    font-size: 18px; cursor: pointer;
+  }
+  .modal-img {
+    width: 100%; max-height: 58vh; object-fit: contain;
+    background: #f0f1f4; border-radius: 8px; padding: 10px;
+  }
+  .modal-meta { margin-top: 14px; font-size: 13.5px; color: #333; }
+  .empty { text-align: center; padding: 48px 20px; color: var(--muted); }
+  footer {
+    text-align: center; padding: 26px 20px;
+    border-top: 1px solid var(--border);
+    font-size: 13px; color: var(--muted);
+    background: var(--paper);
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="brand">
+        <div class="a4-icon">A4</div>
+        <div>
+          <h1>awesome-A4</h1>
+          <p class="tagline">
+            Free, open-source, monochrome ink-saving A4 printables for everyone on Earth — crafts, kids games, public-domain pocket books, basic health &amp; numeracy kits.<br>
+            免费、开源、多语言、黑白省墨的 A4 可打印内容合集——用几分钱的一张纸，把知识与快乐共享给全世界。
+          </p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-outline" href="https://github.com/Linghui/awesome-A4" target="_blank" rel="noopener">★ GitHub Repo</a>
+        <a class="btn-outline" href="https://github.com/Linghui/awesome-A4/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">🌍 Add a Translation</a>
+      </div>
+    </div>
+    <div class="stats-bar" id="statsBar"></div>
+  </div>
+</header>
+
+<div class="controls">
+  <div class="wrap">
+    <div class="control-row">
+      <div class="lang-bar" id="langBar">
+        <span class="lang-label">Language / 语言:</span>
+      </div>
+      <input class="search-input" id="searchInput" type="search" placeholder="Search / 搜索 (e.g. water, airplane, math)...">
+    </div>
+    <div class="cat-bar" id="catBar"></div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="emptyState" style="display:none;">No matching printables found. Try switching language or clearing search.</div>
+  </div>
+</main>
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<footer>
+  <strong>awesome-A4</strong> · Content dedicated to the Public Domain (CC0 1.0) · Code MIT · Print, translate, and share freely with classrooms, families &amp; communities worldwide.
+</footer>
+
+<script src="./data.js"></script>
+<script>
+(function() {
+  let DATA = window.AWESOME_A4_DATA;
+  let activeLang = "all";
+  let activeCat = "all";
+  let query = "";
+
+  const LANG_BTNS = [
+    { id: "all", label: "All / 全部" },
+    { id: "en", label: "English (EN)" },
+    { id: "fr", label: "Français (FR)" },
+    { id: "sw", label: "Kiswahili (SW)" },
+    { id: "es", label: "Español (ES)" },
+    { id: "zh", label: "中文 (ZH)" },
+    { id: "universal", label: "Universal / 通用" }
+  ];
+
+  function resolvePath(rel) {
+    // Works both when hosted from _site/ (GitHub Pages) and locally from docs/
+    if (location.protocol === "file:") {
+      return "../" + rel;
+    }
+    return "./" + rel;
+  }
+
+  function init(data) {
+    DATA = data;
+    renderStats();
+    renderLangBar();
+    renderCatBar();
+    renderGrid();
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      query = e.target.value.trim().toLowerCase();
+      renderGrid();
+    });
+    document.getElementById("modalBg").addEventListener("click", (e) => {
+      if (e.target.id === "modalBg") closeModal();
+    });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+  }
+
+  function renderStats() {
+    const totalTitles = DATA.items.length;
+    const totalPdfs = DATA.items.reduce((s, i) => s + Object.keys(i.editions).length, 0);
+    document.getElementById("statsBar").innerHTML = `
+      <span>📄 <strong>${totalTitles}</strong> Titles</span>
+      <span>🖨️ <strong>${totalPdfs}</strong> Ready-to-Print A4 PDFs</span>
+      <span>🌍 <strong>5 Languages + Universal</strong> (EN · FR · SW · ES · ZH)</span>
+      <span>🖤 <strong>100% Monochrome Ink-Saving</strong></span>
+      <span>🕊️ <strong>CC0 Public Domain</strong></span>
+    `;
+  }
+
+  function renderLangBar() {
+    const bar = document.getElementById("langBar");
+    bar.innerHTML = '<span class="lang-label">Language / 语言:</span>';
+    LANG_BTNS.forEach(l => {
+      const b = document.createElement("button");
+      b.className = "pill" + (activeLang === l.id ? " active" : "");
+      b.textContent = l.label;
+      b.onclick = () => { activeLang = l.id; renderLangBar(); renderGrid(); };
+      bar.appendChild(b);
+    });
+  }
+
+  function renderCatBar() {
+    const bar = document.getElementById("catBar");
+    bar.innerHTML = "";
+    const allBtn = document.createElement("button");
+    allBtn.className = "pill" + (activeCat === "all" ? " active" : "");
+    allBtn.textContent = "All Categories / 全部分类";
+    allBtn.onclick = () => { activeCat = "all"; renderCatBar(); renderGrid(); };
+    bar.appendChild(allBtn);
+
+    DATA.categories.forEach(c => {
+      const b = document.createElement("button");
+      b.className = "pill" + (activeCat === c.id ? " active" : "");
+      b.textContent = `${c.emoji} ${c.name_en} · ${c.name_zh}`;
+      b.onclick = () => { activeCat = c.id; renderCatBar(); renderGrid(); };
+      bar.appendChild(b);
+    });
+  }
+
+  function pickEdition(item) {
+    if (activeLang !== "all" && item.editions[activeLang]) return item.editions[activeLang];
+    if (item.editions["universal"]) return item.editions["universal"];
+    return item.editions[item.default_edition] || Object.values(item.editions)[0];
+  }
+
+  function renderGrid() {
+    const grid = document.getElementById("grid");
+    const catMap = Object.fromEntries(DATA.categories.map(c => [c.id, c]));
+
+    const filtered = DATA.items.filter(item => {
+      if (activeCat !== "all" && item.category !== activeCat) return false;
+      if (activeLang !== "all") {
+        const hasLang = Boolean(item.editions[activeLang]) || Boolean(item.editions["universal"]);
+        if (!hasLang) return false;
+      }
+      if (query) {
+        const hay = [
+          item.title_en, item.title_zh, item.summary_en, item.summary_zh,
+          (item.tags || []).join(" "), item.category
+        ].join(" ").toLowerCase();
+        if (!hay.includes(query)) return false;
+      }
+      return true;
+    });
+
+    grid.innerHTML = "";
+    document.getElementById("emptyState").style.display = filtered.length ? "none" : "block";
+
+    filtered.forEach(item => {
+      const cat = catMap[item.category] || { emoji: "📄", name_en: item.category, name_zh: "" };
+      const chosen = pickEdition(item);
+      const card = document.createElement("article");
+      card.className = "card";
+
+      const pillsHtml = Object.values(item.editions).map(ed => {
+        const hi = (activeLang !== "all" && ed.lang === activeLang) ? " highlight" : "";
+        return `<a class="dl-pill${hi}" href="${resolvePath(ed.pdf)}" target="_blank" rel="noopener">📄 ${ed.label}</a>`;
+      }).join("");
+
+      card.innerHTML = `
+        <div class="thumb-wrap">
+          <img src="${resolvePath(chosen.preview)}" alt="${item.title_en}" loading="lazy">
+          <span class="pages-badge">${item.pages}p A4 · ${item.orientation}</span>
+        </div>
+        <div class="card-body">
+          <div class="cat-kicker">${cat.emoji} ${cat.name_en} · ${cat.name_zh}</div>
+          <h2 class="card-title">${activeLang === "zh" ? item.title_zh : item.title_en}</h2>
+          <div class="card-title-sub">${activeLang === "zh" ? item.title_en : item.title_zh}</div>
+          <p class="card-desc">${activeLang === "zh" ? item.summary_zh : item.summary_en}</p>
+          <div class="editions-wrap">
+            ${pillsHtml}
+            <button class="print-btn" type="button" title="Preview & Print">👁 Preview</button>
+          </div>
+        </div>
+      `;
+
+      card.querySelector(".thumb-wrap").onclick = () => openModal(item);
+      card.querySelector(".print-btn").onclick = () => openModal(item);
+      grid.appendChild(card);
+    });
+  }
+
+  function openModal(item) {
+    const chosen = pickEdition(item);
+    const pillsHtml = Object.values(item.editions).map(ed =>
+      `<a class="dl-pill${ed.lang === chosen.lang ? ' highlight' : ''}" href="${resolvePath(ed.pdf)}" target="_blank" rel="noopener">📄 ${ed.label} (${ed.pdf_kb} KB)</a>`
+    ).join("");
+
+    document.getElementById("modalBox").innerHTML = `
+      <div class="modal-head">
+        <div>
+          <h2 style="font-size:18px;font-weight:800;">${item.title_en}</h2>
+          <div style="font-size:14px;color:#555;margin-top:2px;">${item.title_zh}</div>
+        </div>
+        <button class="close-btn" id="closeModalBtn" aria-label="Close">×</button>
+      </div>
+      <img class="modal-img" src="${resolvePath(chosen.preview)}" alt="${item.title_en}">
+      <div class="modal-meta">
+        <p><strong>EN:</strong> ${item.instructions_en}</p>
+        <p style="margin-top:4px;"><strong>中文:</strong> ${item.instructions_zh}</p>
+        <div class="editions-wrap" style="margin-top:14px;">
+          ${pillsHtml}
+          <a class="print-btn" href="${resolvePath(chosen.html)}" target="_blank" rel="noopener">🖨️ Open Printable HTML</a>
+        </div>
+      </div>
+    `;
+    document.getElementById("closeModalBtn").onclick = closeModal;
+    document.getElementById("modalBg").classList.add("open");
+  }
+
+  function closeModal() {
+    document.getElementById("modalBg").classList.remove("open");
+  }
+
+  if (DATA) {
+    init(DATA);
+  } else {
+    fetch("./catalog.json").then(r => r.json()).then(init);
+  }
+})();
+</script>
+</body>
+</html>

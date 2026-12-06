@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<title>Hadithi za Esopo — Kitabu Kidogo cha Mfukoni (SW)</title>
+<style>
+  @page {
+    size: 297mm 210mm;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 297mm;
+    height: 210mm;
+    background: #fff;
+    color: #111;
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Noto Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    overflow: hidden;
+  }
+  .sheet {
+    position: relative;
+    width: 297mm;
+    height: 210mm;
+    display: grid;
+    grid-template-columns: repeat(4, 74.25mm);
+    grid-template-rows: repeat(2, 105mm);
+  }
+  .panel {
+    width: 74.25mm;
+    height: 105mm;
+    position: relative;
+    overflow: hidden;
+  }
+  .panel.rotated {
+    transform: rotate(180deg);
+  }
+  .panel-inner {
+    width: 100%;
+    height: 100%;
+    padding: 6.8mm 6mm 6.2mm 6mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .guides-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 20;
+  }
+  .cover-panel {
+    padding: 5.5mm;
+  }
+  .cover-frame {
+    width: 100%;
+    height: 100%;
+    border: 1.4pt solid #111;
+    outline: 0.5pt solid #111;
+    outline-offset: -2.2mm;
+    padding: 5.5mm 4.5mm 4.5mm 4.5mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+  }
+  .cover-eyebrow {
+    font-size: 6pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #444;
+    font-weight: 700;
+  }
+  .cover-ornament {
+    width: 26mm;
+    height: 24mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .cover-title {
+    font-family: Georgia, "Times New Roman", "Noto Serif CJK SC", "Songti SC", serif;
+    font-size: 14.5pt;
+    line-height: 1.22;
+    font-weight: 700;
+    color: #000;
+  }
+  .cover-title.cjk {
+    font-size: 16pt;
+    letter-spacing: 0.06em;
+  }
+  .cover-title-sub {
+    font-family: Georgia, serif;
+    font-size: 8.2pt;
+    font-style: italic;
+    color: #444;
+    margin-top: 1mm;
+  }
+  .cover-rule {
+    width: 22mm;
+    height: 0.7pt;
+    background: #111;
+  }
+  .cover-subtitle {
+    font-size: 6.9pt;
+    line-height: 1.45;
+    color: #333;
+    max-width: 53mm;
+  }
+  .cover-footer {
+    width: 100%;
+    border-top: 0.5pt solid #bbb;
+    padding-top: 2mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 5.8pt;
+    color: #444;
+  }
+  .badge {
+    border: 0.6pt solid #111;
+    padding: 0.4mm 1.5mm;
+    font-weight: 700;
+    font-size: 5.5pt;
+    letter-spacing: 0.06em;
+  }
+  .story-panel {
+    justify-content: flex-start;
+  }
+  .page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 0.7pt solid #222;
+    padding-bottom: 1.2mm;
+    margin-bottom: 2.2mm;
+  }
+  .page-kicker {
+    font-size: 5.6pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #555;
+    font-weight: 700;
+  }
+  .page-num {
+    font-family: Georgia, serif;
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #111;
+  }
+  .story-title {
+    font-family: Georgia, "Times New Roman", "Noto Serif CJK SC", "Songti SC", serif;
+    font-size: 10pt;
+    line-height: 1.25;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 1.6mm;
+  }
+  .story-title.cjk {
+    font-size: 11pt;
+  }
+  .story-subtitle {
+    font-family: Georgia, serif;
+    font-size: 7pt;
+    font-style: italic;
+    color: #555;
+    margin-top: -1mm;
+    margin-bottom: 2mm;
+  }
+  .story-body {
+    flex: 1;
+    font-size: 7.3pt;
+    line-height: 1.52;
+    color: #1a1a1a;
+  }
+  .story-body p {
+    margin-bottom: 2.1mm;
+  }
+  .story-body .poem-zh {
+    font-family: "Noto Serif CJK SC", "Songti SC", "STSong", Georgia, serif;
+    font-size: 9.6pt;
+    line-height: 1.85;
+    letter-spacing: 0.1em;
+    text-align: center;
+    margin: 2.2mm 0 2.8mm 0;
+    color: #000;
+  }
+  .story-body .poem-verse {
+    font-family: Georgia, serif;
+    font-size: 7.5pt;
+    line-height: 1.65;
+    font-style: italic;
+    color: #222;
+    border-left: 1.2pt solid #444;
+    padding-left: 2.8mm;
+    margin: 2.2mm 0;
+  }
+  .story-body .poem-note {
+    font-size: 6.5pt;
+    line-height: 1.48;
+    color: #444;
+    margin-top: 2.2mm;
+  }
+  .page-moral {
+    margin-top: auto;
+    padding-top: 1.8mm;
+    border-top: 0.6pt dashed #888;
+    font-size: 6.8pt;
+    line-height: 1.4;
+    color: #111;
+    font-weight: 700;
+  }
+  .back-panel {
+    padding: 6.2mm 5.5mm;
+  }
+  .back-brand {
+    font-size: 6.2pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    border-bottom: 0.8pt solid #111;
+    padding-bottom: 1.2mm;
+    margin-bottom: 2.2mm;
+  }
+  .back-note {
+    font-size: 6.9pt;
+    line-height: 1.5;
+    color: #222;
+  }
+  .fold-guide-box {
+    border: 0.7pt solid #444;
+    padding: 2.2mm 2mm 1.5mm 2mm;
+    background: #fafafa;
+  }
+  .fold-guide-title {
+    font-size: 5.5pt;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-align: center;
+    margin-bottom: 1mm;
+    color: #111;
+  }
+  .fold-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .back-license {
+    border-top: 0.5pt solid #bbb;
+    padding-top: 1.8mm;
+    font-size: 5.5pt;
+    line-height: 1.4;
+    color: #555;
+    text-align: center;
+  }
+  .back-url {
+    font-family: Menlo, Consolas, monospace;
+    font-size: 5.8pt;
+    color: #111;
+    margin-top: 0.5mm;
+  }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="panel rotated">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">HADITHI VI</span>
+            <span class="page-num">7</span>
+          </div>
+          <h2 class="story-title ">Fungu la Vijiti</h2>
+          
+          <div class="story-body"><p>Mzazi mwenye hekima aliwapa watoto wake waliokuwa wakigombana fungu la vijiti vilivyofungwa pamoja. 'Jaribuni kuvunja fungu hili,' alisema.</p><p>Kila mtoto alijaribu kwa nguvu zake zote, lakini hakuna kijiti kilichovunjika. Kisha akafungua kamba akampa kila mmoja kijiti kimoja.</p><p>Kila kijiti kilivunjika kirahisi sana. 'Mnaona?' alitabasamu. 'Umoja ni nguvu; utengano ni udhaifu.'</p></div>
+          <div class="page-moral">Funzo: Umoja na ushirikiano hutupa nguvu zisizoshindika.</div>
+        </div>
+        </div>
+    <div class="panel rotated">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">HADITHI V</span>
+            <span class="page-num">6</span>
+          </div>
+          <h2 class="story-title ">Mbweha na Zabibu</h2>
+          
+          <div class="story-body"><p>Mbweha mwenye njaa aliona zabibu tamu zikining'inia juu ya mzabibu. Alirudi nyuma, akakimbia na kuruka juu sana — lakini hakuzifikia.</p><p>Aliruka mara ya pili, kisha ya tatu, akinua miguu yake juu kabisa. Bado zabibu zilikuwa juu mno.</p><p>Alipochoka, Mbweha aliondoka akinong'ona: 'Hata hivyo, zabibu zile lazima ni chachu!'</p></div>
+          <div class="page-moral">Funzo: Ni rahisi kudharau kitu kizuri tunaposhindwa kukipata.</div>
+        </div>
+        </div>
+    <div class="panel rotated">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">HADITHI IV</span>
+            <span class="page-num">5</span>
+          </div>
+          <h2 class="story-title ">Siafu na Panzi</h2>
+          
+          <div class="story-body"><p>Msimu wote wa mavuno, Siafu mwenye bidii alibeba nafaka kwenda kwenye ghala lake. Panzi alikuwa akiimba juani akimcheka Siafu kwa kufanya kazi sana.</p><p>'Kwa nini uhangaike leo wakati chakula kipo?' Panzi alicheka. Siafu alitabasamu na kuendelea kuhifadhi chakula.</p><p>Msimu wa ukame ulipofika na mashamba kuwa matupu, Siafu alikuwa na chakula cha kutosha na akashiriki funzo la kujiandaa mapema.</p></div>
+          <div class="page-moral">Funzo: Jiandae leo kwa ajili ya siku ngumu za kesho.</div>
+        </div>
+        </div>
+    <div class="panel rotated">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">HADITHI III</span>
+            <span class="page-num">4</span>
+          </div>
+          <h2 class="story-title ">Simba na Panya</h2>
+          
+          <div class="story-body"><p>Panya mdogo alimwamsha Simba aliyekuwa amelala bila kukusudia. Simba alimkamata, lakini Panya aliomba: 'Nihurumie! Siku moja naweza kukusaidia.'</p><p>Simba alicheka akamwachilia. Siku chache baadaye, Simba alinaswa kwenye wavu wa mwindaji akanguruma akiomba msaada.</p><p>Panya yule mdogo alikimbia, akatafuna kamba nene za wavu kwa meno yake makali, akamwokoa Simba mkuu.</p></div>
+          <div class="page-moral">Funzo: Hakuna tendo la wema, hata dogo kiasi gani, linalopotea bure.</div>
+        </div>
+        </div>
+
+    <div class="panel">
+        <div class="panel-inner back-panel">
+          <div class="back-top">
+            <div class="back-brand">AWESOME-A4 · POCKET ZINE (SW)</div>
+            <p class="back-note">Karatasi moja ya A4 inaweza kubeba hazina ya hekima. Kunja kitabu hiki cha bure, soma kwa sauti, na mpe rafiki yako!</p>
+          </div>
+          <div class="fold-guide-box">
+            <div class="fold-guide-title">✂ JINSI YA KUKUNJA KITABU (KURASA 8)</div>
+            <svg viewBox="0 0 210 64" class="fold-svg" xmlns="http://www.w3.org/2000/svg">
+              <g transform="translate(2,3)">
+                <rect x="0" y="5" width="42" height="30" fill="none" stroke="#111" stroke-width="1.2"/>
+                <line x1="0" y1="20" x2="42" y2="20" stroke="#666" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+                <line x1="10.5" y1="5" x2="10.5" y2="35" stroke="#666" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+                <line x1="21" y1="5" x2="21" y2="35" stroke="#666" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+                <line x1="31.5" y1="5" x2="31.5" y2="35" stroke="#666" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+                <text x="21" y="48" text-anchor="middle" font-size="5.8" fill="#111" font-weight="700">1. Kunja mara 8</text>
+              </g>
+              <text x="48" y="23" font-size="8.5" fill="#444">→</text>
+              <g transform="translate(56,3)">
+                <rect x="6" y="5" width="28" height="30" fill="none" stroke="#111" stroke-width="1.2"/>
+                <line x1="6" y1="20" x2="20" y2="20" stroke="#111" stroke-width="1.8"/>
+                <circle cx="20" cy="20" r="1.5" fill="#111"/>
+                <text x="0" y="22.5" font-size="6.8" fill="#111">✂</text>
+                <text x="20" y="48" text-anchor="middle" font-size="5.8" fill="#111" font-weight="700">2. Kata katikati</text>
+              </g>
+              <text x="98" y="23" font-size="8.5" fill="#444">→</text>
+              <g transform="translate(107,3)">
+                <polygon points="4,20 21,11 38,20 21,29" fill="none" stroke="#111" stroke-width="1.2"/>
+                <line x1="4" y1="20" x2="11" y2="20" stroke="#111" stroke-width="1.2"/>
+                <line x1="31" y1="20" x2="38" y2="20" stroke="#111" stroke-width="1.2"/>
+                <text x="21" y="48" text-anchor="middle" font-size="5.8" fill="#111" font-weight="700">3. Sukuma kuwa +</text>
+              </g>
+              <text x="154" y="23" font-size="8.5" fill="#444">→</text>
+              <g transform="translate(163,3)">
+                <rect x="8" y="5" width="22" height="30" fill="#fff" stroke="#111" stroke-width="1.3"/>
+                <line x1="12" y1="5" x2="12" y2="35" stroke="#555" stroke-width="0.8"/>
+                <rect x="15" y="12" width="11" height="2" fill="#111"/>
+                <rect x="15" y="17" width="9" height="1.2" fill="#777"/>
+                <text x="19" y="48" text-anchor="middle" font-size="5.8" fill="#111" font-weight="700">4. Kunja kitabu</text>
+              </g>
+            </svg>
+          </div>
+          <div class="back-license">
+            <div>Mali ya Umma (Public Domain) · CC0 · Chapisha na shiriki bure</div>
+            <div class="back-url">github.com/Linghui/awesome-A4</div>
+          </div>
+        </div>
+        </div>
+    <div class="panel">
+        <div class="panel-inner cover-panel">
+          <div class="cover-frame">
+            <div class="cover-eyebrow">MAKTABA HURU YA MFUKONI</div>
+            <div class="cover-ornament">
+<svg viewBox="0 0 80 74" width="74" height="68" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="40" cy="37" r="32" fill="none" stroke="#111" stroke-width="1.3"/>
+  <circle cx="40" cy="37" r="28" fill="none" stroke="#111" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <!-- Minimalist open book + rising sun -->
+  <path d="M 18 46 Q 29 41 40 46 Q 51 41 62 46 L 62 28 Q 51 23 40 28 Q 29 23 18 28 Z" fill="#fff" stroke="#111" stroke-width="1.3"/>
+  <line x1="40" y1="28" x2="40" y2="46" stroke="#111" stroke-width="1"/>
+  <circle cx="40" cy="18" r="4.2" fill="none" stroke="#111" stroke-width="1.1"/>
+  <line x1="40" y1="10" x2="40" y2="12.5" stroke="#111" stroke-width="1"/>
+  <line x1="31" y1="14" x2="33.5" y2="15.5" stroke="#111" stroke-width="1"/>
+  <line x1="49" y1="14" x2="46.5" y2="15.5" stroke="#111" stroke-width="1"/>
+  <line x1="25" y1="53" x2="55" y2="53" stroke="#111" stroke-width="0.9"/>
+</svg>
+</div>
+            <div>
+              <h1 class="cover-title ">Hadithi za Esopo</h1>
+              <div class="cover-title-sub">Hadithi Sita za Hekima</div>
+            </div>
+            <div class="cover-rule"></div>
+            <p class="cover-subtitle">Hadithi fupi za kale zenye mafunzo mema kwa watoto, familia, na shule kote duniani.</p>
+            <div class="cover-footer">
+              <span>Esopo (karibu 620–564 KK)</span>
+              <span class="badge">KARATASI 1</span>
+            </div>
+          </div>
+        </div>
+        </div>
+    <div class="panel">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">HADITHI I</span>
+            <span class="page-num">2</span>
+          </div>
+          <h2 class="story-title ">Kobe na Sungura</h2>
+          
+          <div class="story-body"><p>Sungura mwenye kasi alimcheka Kobe mwendo wa taratibu na kumwalika mashindano ya mbio. Walipoanza tu, Sungura alitimua mbio mbali sana.</p><p>Akiwa na uhakika wa kushinda, Sungura alilala chini ya mti wenye kivuli. Kobe aliendelea kutembea hatua kwa hatua bila kuchoka.</p><p>Sungura alipoamka na kukimbia kwa nguvu, alikuta Kobe tayari amevuka mstari wa ushindi akitabasamu.</p></div>
+          <div class="page-moral">Funzo: Bidii na uvumilivu wa daima huleta ushindi.</div>
+        </div>
+        </div>
+    <div class="panel">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">HADITHI II</span>
+            <span class="page-num">3</span>
+          </div>
+          <h2 class="story-title ">Kunguru na Mtungi wa Maji</h2>
+          
+          <div class="story-body"><p>Siku moja yenye jua kali, Kunguru mwenye kiu aliona mtungi mrefu wenye maji kidogo sana chini. Mdomo wake haukuyafikia.</p><p>Badala ya kukata tamaa, alitazama chini akaona mawe madogo. Akachukua jiwe moja baada ya jingine na kuyaangusha ndani ya mtungi.</p><p>Kila jiwe lilipandisha maji juu zaidi — hadi mwishowe akanywa maji na kukata kiu chake!</p></div>
+          <div class="page-moral">Funzo: Fikra nzuri na ubunifu hutatua matatizo magumu.</div>
+        </div>
+        </div>
+
+    <svg class="guides-overlay" viewBox="0 0 297 210" xmlns="http://www.w3.org/2000/svg">
+      <line x1="74.25" y1="0" x2="74.25" y2="210" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="148.5" y1="0" x2="148.5" y2="210" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="222.75" y1="0" x2="222.75" y2="210" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="0" y1="105" x2="74.25" y2="105" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="222.75" y1="105" x2="297" y2="105" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="74.25" y1="105" x2="222.75" y2="105" stroke="#111" stroke-width="0.65" stroke-dasharray="4,2"/>
+      <circle cx="74.25" cy="105" r="1.2" fill="#111"/>
+      <circle cx="222.75" cy="105" r="1.2" fill="#111"/>
+      <rect x="118" y="102.2" width="61" height="5.6" rx="1.2" fill="#fff" stroke="#111" stroke-width="0.35"/>
+      <text x="148.5" y="106.1" text-anchor="middle" font-size="3.1" font-weight="700" fill="#111" font-family="sans-serif">✂ KATA HAPA PEKEE ✂</text>
+    </svg>
+  </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "name_idx": 8,
+  "title": "TABLEAU PÉRIODIQUE DES ÉLÉMENTS",
+  "subtitle": "118 Éléments · Édition A4 Noir & Blanc Économique",
+  "key_z": "N° atomique",
+  "key_sym": "Symbole",
+  "key_name": "Nom",
+  "key_mass": "Masse atomique",
+  "lanth": "57–71 Lanthanides",
+  "actin": "89–103 Actinides",
+  "cats": [
+    [
+      "am",
+      "Alcalins"
+    ],
+    [
+      "ae",
+      "Alcalino-terreux"
+    ],
+    [
+      "tm",
+      "Métaux de transition"
+    ],
+    [
+      "pm",
+      "Métaux pauvres"
+    ],
+    [
+      "md",
+      "Métalloïdes"
+    ],
+    [
+      "nm",
+      "Non-métaux"
+    ],
+    [
+      "hg",
+      "Halogènes"
+    ],
+    [
+      "ng",
+      "Gaz nobles"
+    ],
+    [
+      "la",
+      "Lanthanides"
+    ],
+    [
+      "ac",
+      "Actinides"
+    ]
+  ]
+}

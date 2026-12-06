@@ -1,0 +1,55 @@
+{
+  "doc_title": "Aesop's Fables — 8-Page Pocket Book (EN)",
+  "cover_eyebrow": "PUBLIC DOMAIN POCKET LIBRARY",
+  "cover_title": "Aesop's Fables",
+  "cover_title_sub": "Six Timeless Stories",
+  "cover_subtitle": "Classic wisdom tales retold in clear English for young readers, families, and classrooms everywhere.",
+  "cover_author": "Aesop (c. 620–564 BCE)",
+  "cover_badge": "1-SHEET BOOK",
+  "back_note": "One sheet of paper can hold a whole world of wisdom. Fold this free pocket book, read it aloud, and pass it on to a friend!",
+  "license_line": "Public Domain Text · CC0 Design · Print & Share Freely",
+  "pages": [
+    {
+      "num": 2,
+      "kicker": "FABLE I",
+      "title": "The Tortoise & the Hare",
+      "body_html": "<p>A speedy Hare laughed at a slow Tortoise and challenged him to a race. As soon as they started, the Hare zoomed far ahead.</p><p>Sure of winning, the Hare lay down under a shady tree and fell fast asleep. Step by steady step, the Tortoise kept walking without stopping.</p><p>When the Hare woke up and sprinted to the finish, the Tortoise was already smiling past the line.</p>",
+      "moral": "Moral: Slow and steady effort wins the race."
+    },
+    {
+      "num": 3,
+      "kicker": "FABLE II",
+      "title": "The Crow & the Pitcher",
+      "body_html": "<p>On a hot dry day, a thirsty Crow found a tall pitcher with a little water at the very bottom. Her beak could not reach it.</p><p>Instead of giving up, she looked around and noticed small pebbles on the ground. One by one, she dropped pebbles into the pitcher.</p><p>With every stone, the water rose higher and higher—until at last she drank her fill!</p>",
+      "moral": "Moral: Careful thinking solves problems that force cannot."
+    },
+    {
+      "num": 4,
+      "kicker": "FABLE III",
+      "title": "The Lion & the Mouse",
+      "body_html": "<p>A tiny Mouse accidentally woke a sleeping Lion. The Lion caught her, but the Mouse begged: 'Spare me! One day I may help you.'</p><p>The Lion laughed and let her go. Days later, the Lion was trapped in a hunter's rope net and roared for help.</p><p>The little Mouse hurried over, gnawed through the thick ropes with her sharp teeth, and set the great Lion free.</p>",
+      "moral": "Moral: No act of kindness, however small, is ever wasted."
+    },
+    {
+      "num": 5,
+      "kicker": "FABLE IV",
+      "title": "The Ant & the Grasshopper",
+      "body_html": "<p>All summer long, a busy Ant carried grain back to her nest. A Grasshopper sat singing in the warm grass and teased her for working so hard.</p><p>'Why worry today? We have plenty of sun!' he laughed. The Ant smiled and kept storing food for the cold months ahead.</p><p>When winter winds arrived and the fields stood empty, the Ant had enough to eat—and shared a lesson about preparing early.</p>",
+      "moral": "Moral: Prepare today for the days of need tomorrow."
+    },
+    {
+      "num": 6,
+      "kicker": "FABLE V",
+      "title": "The Fox & the Grapes",
+      "body_html": "<p>A hungry Fox spotted juicy grapes hanging high on a vine. He backed up, ran, and leaped with all his might—but missed.</p><p>He jumped a second time, then a third, stretching his paws as high as he could. Still, the grapes stayed just out of reach.</p><p>Tired out, the Fox walked away muttering: 'Those grapes are probably sour anyway!'</p>",
+      "moral": "Moral: It is easy to belittle what we cannot easily achieve."
+    },
+    {
+      "num": 7,
+      "kicker": "FABLE VI",
+      "title": "The Bundle of Sticks",
+      "body_html": "<p>A wise parent whose children often argued handed them a tightly tied bundle of sticks. 'Try to break this bundle,' she said.</p><p>Each child pulled and bent with all their strength, yet not a single stick snapped. Then she untied the cord and gave each child one stick.</p><p>Every single stick snapped easily in half. 'See?' she smiled. 'Together you are strong; divided you break easily.'</p>",
+      "moral": "Moral: Unity and teamwork give us unbreakable strength."
+    }
+  ]
+}

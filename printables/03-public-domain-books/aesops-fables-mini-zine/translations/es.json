@@ -1,0 +1,55 @@
+{
+  "doc_title": "Fábulas de Esopo — Libro de Bolsillo (ES)",
+  "cover_eyebrow": "BIBLIOTECA LIBRE DE BOLSILLO",
+  "cover_title": "Fábulas de Esopo",
+  "cover_title_sub": "Seis Historias Clásicas",
+  "cover_subtitle": "Seis relatos llenos de sabiduría en español claro para niñas, niños, familias y escuelas del mundo.",
+  "cover_author": "Esopo (c. 620–564 a. C.)",
+  "cover_badge": "1 HOJA = 8 PÁG",
+  "back_note": "Una sola hoja A4 puede guardar un mundo de sabiduría. ¡Dobla este librito gratuito, léelo en voz alta y compártelo!",
+  "license_line": "Dominio Público · Diseño CC0 · Imprime y comparte libremente",
+  "pages": [
+    {
+      "num": 2,
+      "kicker": "FÁBULA I",
+      "title": "La Liebre y la Tortuga",
+      "body_html": "<p>Una Liebre veloz se burlaba de una Tortuga y la retó a una carrera. Al comenzar, la Liebre corrió muy lejos por delante.</p><p>Segura de ganar, se recostó bajo la sombra de un árbol y se quedó dormida. Paso a paso, la Tortuga siguió avanzando sin detenerse.</p><p>Cuando la Liebre despertó y corrió hacia la meta, la Tortuga ya había cruzado la línea con una gran sonrisa.</p>",
+      "moral": "Moraleja: La constancia y el esfuerzo paso a paso vencen la prisa."
+    },
+    {
+      "num": 3,
+      "kicker": "FÁBULA II",
+      "title": "El Cuervo y la Jarra",
+      "body_html": "<p>En un día caluroso, un Cuervo sediento halló una jarra alta con un poco de agua en el fondo. Su pico no lograba alcanzarla.</p><p>En vez de rendirse, buscó piedritas en el suelo y las dejó caer una por una dentro de la jarra.</p><p>Con cada piedra, el agua subió más y más — ¡hasta que por fin pudo beber y calmar su sed!</p>",
+      "moral": "Moraleja: El ingenio resuelve problemas que la fuerza no puede."
+    },
+    {
+      "num": 4,
+      "kicker": "FÁBULA III",
+      "title": "El León y el Ratón",
+      "body_html": "<p>Un pequeño Ratón despertó sin querer a un León dormido. El León lo atrapó, pero el Ratón rogó: '¡Déjame ir! Algún día te ayudaré.'</p><p>El León rió y lo soltó. Días después, el León cayó en una red de cazadores y rugió pidiendo auxilio.</p><p>El pequeño Ratón llegó corriendo, royó las cuerdas gruesas con sus dientes y liberó al gran León.</p>",
+      "moral": "Moraleja: Ningún acto de bondad, por pequeño que sea, es en vano."
+    },
+    {
+      "num": 5,
+      "kicker": "FÁBULA IV",
+      "title": "La Hormiga y la Cigarra",
+      "body_html": "<p>Durante todo el verano, una Hormiga llevó granos a su nido. Una Cigarra cantaba feliz y se burlaba de tanto trabajo.</p><p>'¿Por qué preocuparte con este sol?' reía. La Hormiga sonrió y siguió guardando provisiones.</p><p>Al llegar los vientos fríos y quedar vacíos los campos, la Hormiga tenía alimento y enseñó el valor de prepararse a tiempo.</p>",
+      "moral": "Moraleja: Prepárate hoy para los días difíciles de mañana."
+    },
+    {
+      "num": 6,
+      "kicker": "FÁBULA V",
+      "title": "El Zorro y las Uvas",
+      "body_html": "<p>Un Zorro hambriento vio unas uvas jugosas muy altas en una parra. Tomó impulso y saltó con fuerza, pero no las alcanzó.</p><p>Saltó una segunda y una tercera vez estirando las patas todo lo posible. Las uvas seguían fuera de su alcance.</p><p>Cansado, el Zorro se marchó murmurando: '¡De todos modos seguro que estaban verdes!'</p>",
+      "moral": "Moraleja: Es fácil menospreciar aquello que nos cuesta conseguir."
+    },
+    {
+      "num": 7,
+      "kicker": "FÁBULA VI",
+      "title": "El Haz de Varas",
+      "body_html": "<p>Un padre sabio vio discutir a sus hijos y les entregó un manojo de varas bien atadas. 'Intenten romperlo', les dijo.</p><p>Cada hijo tiró con todas sus fuerzas sin lograrlo. Entonces desató la cuerda y dio una sola vara a cada uno.</p><p>Cada vara se quebró al instante. '¿Ven?', sonrió: 'Unidos son fuertes; divididos se rompen fácilmente.'</p>",
+      "moral": "Moraleja: La unión y el trabajo en equipo nos hacen invencibles."
+    }
+  ]
+}

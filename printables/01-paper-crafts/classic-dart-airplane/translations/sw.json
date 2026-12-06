@@ -1,0 +1,24 @@
+{
+  "model": "DART-01 · NDEGE YA KARATASI",
+  "subtitle": "Chapisha 100% kwa A4 · Hakuna mkasi",
+  "legend_title": "HATUA ZA KUKUNJA (1 → 6)",
+  "steps": [
+    "1. Kunja katikati kwa urefu (Mstari 1), kisha fungua.",
+    "2. Kunja pembe mbili za juu kuelekea katikati (Mistari 2).",
+    "3. Kunja tena kingo mpya kuelekea katikati (Mistari 3).",
+    "4. Kunja ndege katikati kuelekea nyuma.",
+    "5. Kunja mabawa yote mawili chini (Mistari 5).",
+    "6. Hiari: inua ncha za mabawa kidogo (Mistari 6)."
+  ],
+  "trim_title": "VIDOKEZO VYA KURUSHA",
+  "trim_tips": [
+    "• Ikishuka haraka: inua kidogo nyuma ya mabawa.",
+    "• Ikipanda sana: shusha kidogo nyuma ya mabawa.",
+    "• Rusha kwa upole kuelekea mbele!"
+  ],
+  "valley": "Mkunjo wa ndani",
+  "mountain": "Mstari wa katikati",
+  "wing_l": "BAWA LA KUSHOTO",
+  "wing_r": "BAWA LA KULIA",
+  "nose": "MBELE ▲"
+}

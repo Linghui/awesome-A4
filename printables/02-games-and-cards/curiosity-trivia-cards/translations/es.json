@@ -1,0 +1,97 @@
+{
+  "title": "Tarjetas de Preguntas y Curiosidad",
+  "subtitle": "Recorta por las líneas punteadas (18 tarjetas) · Blanco y Negro · Respuestas invertidas abajo",
+  "ans_prefix": "Respuesta: ",
+  "cards": [
+    [
+      "NATURA",
+      "¿Cuál es el animal terrestre más alto del planeta?",
+      "La jirafa (hasta 5,5 metros de altura)."
+    ],
+    [
+      "CIENCIA",
+      "¿Qué gas liberan las plantas verdes al aire cuando reciben luz solar?",
+      "Oxígeno — el aire que respiramos."
+    ],
+    [
+      "TIERRA",
+      "¿Qué gran río de África es uno de los dos ríos más largos del mundo?",
+      "El río Nilo (unos 6.650 km)."
+    ],
+    [
+      "CUERPO",
+      "¿Cuántas veces late aproximadamente el corazón humano en un solo día?",
+      "¡Unas 100.000 veces cada día!"
+    ],
+    [
+      "ESPACIO",
+      "¿Por qué brilla la Luna en el cielo nocturno?",
+      "Refleja la luz del Sol como un espejo gigante."
+    ],
+    [
+      "AGUA",
+      "¿A qué temperatura (en °C) hierve el agua a nivel del mar?",
+      "A 100 °C — ¡hervir el agua elimina gérmenes!"
+    ],
+    [
+      "MATES",
+      "Una agricultora tiene 4 cestas con 6 mangos cada una. Si regala 5, ¿cuántos quedan?",
+      "19 mangos (4 × 6 − 5 = 19)."
+    ],
+    [
+      "ANIMALES",
+      "¿Cuántos corazones tiene un pulpo?",
+      "¡Tres corazones y sangre azul!"
+    ],
+    [
+      "IMAGINA",
+      "RETO EN GRUPO: Nombra 3 formas de cuidar y ahorrar agua limpia cada día.",
+      "¡Debate abierto — celebren cada idea creativa!"
+    ],
+    [
+      "CIENCIA",
+      "¿Por qué vemos el relámpago ANTES de escuchar el trueno?",
+      "La luz viaja casi un millón de veces más rápido que el sonido."
+    ],
+    [
+      "TIERRA",
+      "¿Cuántos continentes existen en el planeta Tierra?",
+      "7: África, Asia, Europa, América N., América S., Oceanía y Antártida."
+    ],
+    [
+      "NATURA",
+      "¿Por qué son tan importantes las abejas para nuestra alimentación?",
+      "Polinizan las flores para que crezcan frutas, semillas y cultivos."
+    ],
+    [
+      "CUERPO",
+      "¿Qué órgano de tu cuerpo usa cerca del 20 % de toda tu energía?",
+      "¡Tu cerebro!"
+    ],
+    [
+      "ESPACIO",
+      "¿Cuánto tarda la Tierra en dar una vuelta completa alrededor del Sol?",
+      "Un año (unos 365,25 días)."
+    ],
+    [
+      "MATES",
+      "Acertijo: Soy un número entre 10 y 20. Si sumas mis dos cifras obtienes 7. ¿Quién soy?",
+      "¡El 16 (1 + 6 = 7)!"
+    ],
+    [
+      "SALUD",
+      "¿Durante cuántos segundos debes frotarte las manos con jabón?",
+      "Al menos 20 segundos (canta una canción corta dos veces)."
+    ],
+    [
+      "ANIMALES",
+      "¿Qué mamífero es capaz de volar de verdad?",
+      "¡El murciélago!"
+    ],
+    [
+      "IMAGINA",
+      "JUEGO DE HISTORIAS: Si inventaras una máquina útil para tu comunidad, ¿qué haría?",
+      "¡Cada jugador tiene 30 segundos para contar su invento!"
+    ]
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "weekly-logic-pack-2026-W50",
+  "category": "02-games-and-cards",
+  "title_zh": "每周逻辑与迷宫合集（2026-W50）",
+  "title_en": "Weekly Brain & Logic Pack (2026-W50)",
+  "summary_zh": "云端自动生成的 2 页纸笔逻辑合集：入门与进阶数独各 1 道 + 唯一解迷宫 + 完整答案页。",
+  "summary_en": "Cloud-generated 2-page logic pack with Easy & Medium Sudoku, solvable maze, and full answer key.",
+  "languages": [
+    "en",
+    "fr",
+    "sw",
+    "es",
+    "zh"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "sudoku",
+    "maze",
+    "puzzles",
+    "kids",
+    "cloud-weekly"
+  ],
+  "created_at": "2026-12-07",
+  "instructions_zh": "黑白打印 2 页 A4（第 2 页为答案，可只打印第 1 页给孩子或朋友挑战）。",
+  "instructions_en": "Print 2 A4 pages B&W (Page 2 is the answer key; print Page 1 only for classrooms)."
+}

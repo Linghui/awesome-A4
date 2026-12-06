@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tarjetas de Preguntas y Curiosidad - awesome-A4</title>
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #fff;
+    color: #111;
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 9mm 10mm 8mm 10mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-after: always;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8mm;
+    border-bottom: 1.2pt solid #111;
+    padding-bottom: 2mm;
+    margin-bottom: 3mm;
+  }
+  header h1 { font-size: 13pt; font-weight: 800; }
+  header .sub { font-size: 7.4pt; color: #444; }
+  .deck {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    border-top: 0.6pt dashed #555;
+    border-left: 0.6pt dashed #555;
+  }
+  .card {
+    border-right: 0.6pt dashed #555;
+    border-bottom: 0.6pt dashed #555;
+    padding: 4.5mm 4.2mm 4mm 4.2mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 2.2mm;
+    border: 0.8pt solid #111;
+    border-radius: 2mm;
+    pointer-events: none;
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1mm 1.5mm 0 1.5mm;
+  }
+  .cat-badge {
+    font-size: 6.5pt;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    border: 0.7pt solid #111;
+    padding: 0.5mm 1.8mm;
+    border-radius: 1mm;
+  }
+  .card-num {
+    font-family: Menlo, Consolas, monospace;
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #555;
+  }
+  .card-q {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2mm 2mm;
+    font-size: 9.8pt;
+    line-height: 1.42;
+    font-weight: 700;
+    color: #000;
+  }
+  .card-a-wrap {
+    border-top: 0.5pt dotted #888;
+    margin: 0 1.5mm 0.8mm 1.5mm;
+    padding-top: 1.8mm;
+  }
+  .card-a {
+    transform: rotate(180deg);
+    text-align: center;
+    font-size: 7pt;
+    line-height: 1.35;
+    color: #333;
+  }
+  footer {
+    margin-top: 2.5mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7pt;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+  <section class="page">
+    <header>
+      <h1>✂ Tarjetas de Preguntas y Curiosidad</h1>
+      <span class="sub">Recorta por las líneas punteadas (18 tarjetas) · Blanco y Negro · Respuestas invertidas abajo</span>
+    </header>
+    <div class="deck">
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">NATURA</span>
+        <span class="card-num">#01</span>
+      </div>
+      <div class="card-q">¿Cuál es el animal terrestre más alto del planeta?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: La jirafa (hasta 5,5 metros de altura).</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">CIENCIA</span>
+        <span class="card-num">#02</span>
+      </div>
+      <div class="card-q">¿Qué gas liberan las plantas verdes al aire cuando reciben luz solar?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: Oxígeno — el aire que respiramos.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">TIERRA</span>
+        <span class="card-num">#03</span>
+      </div>
+      <div class="card-q">¿Qué gran río de África es uno de los dos ríos más largos del mundo?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: El río Nilo (unos 6.650 km).</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">CUERPO</span>
+        <span class="card-num">#04</span>
+      </div>
+      <div class="card-q">¿Cuántas veces late aproximadamente el corazón humano en un solo día?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: ¡Unas 100.000 veces cada día!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">ESPACIO</span>
+        <span class="card-num">#05</span>
+      </div>
+      <div class="card-q">¿Por qué brilla la Luna en el cielo nocturno?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: Refleja la luz del Sol como un espejo gigante.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">AGUA</span>
+        <span class="card-num">#06</span>
+      </div>
+      <div class="card-q">¿A qué temperatura (en °C) hierve el agua a nivel del mar?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: A 100 °C — ¡hervir el agua elimina gérmenes!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">MATES</span>
+        <span class="card-num">#07</span>
+      </div>
+      <div class="card-q">Una agricultora tiene 4 cestas con 6 mangos cada una. Si regala 5, ¿cuántos quedan?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: 19 mangos (4 × 6 − 5 = 19).</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">ANIMALES</span>
+        <span class="card-num">#08</span>
+      </div>
+      <div class="card-q">¿Cuántos corazones tiene un pulpo?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: ¡Tres corazones y sangre azul!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">IMAGINA</span>
+        <span class="card-num">#09</span>
+      </div>
+      <div class="card-q">RETO EN GRUPO: Nombra 3 formas de cuidar y ahorrar agua limpia cada día.</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: ¡Debate abierto — celebren cada idea creativa!</div>
+      </div>
+    </div>
+    </div>
+    <footer>
+      <span>awesome-A4 · Free CC0 Printable (ES)</span>
+      <span>github.com/Linghui/awesome-A4 · Page 1/2 (Cards 01–09)</span>
+    </footer>
+  </section>
+  <section class="page">
+    <header>
+      <h1>✂ Tarjetas de Preguntas y Curiosidad</h1>
+      <span class="sub">Recorta por las líneas punteadas (18 tarjetas) · Blanco y Negro · Respuestas invertidas abajo</span>
+    </header>
+    <div class="deck">
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">CIENCIA</span>
+        <span class="card-num">#10</span>
+      </div>
+      <div class="card-q">¿Por qué vemos el relámpago ANTES de escuchar el trueno?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: La luz viaja casi un millón de veces más rápido que el sonido.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">TIERRA</span>
+        <span class="card-num">#11</span>
+      </div>
+      <div class="card-q">¿Cuántos continentes existen en el planeta Tierra?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: 7: África, Asia, Europa, América N., América S., Oceanía y Antártida.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">NATURA</span>
+        <span class="card-num">#12</span>
+      </div>
+      <div class="card-q">¿Por qué son tan importantes las abejas para nuestra alimentación?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: Polinizan las flores para que crezcan frutas, semillas y cultivos.</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">CUERPO</span>
+        <span class="card-num">#13</span>
+      </div>
+      <div class="card-q">¿Qué órgano de tu cuerpo usa cerca del 20 % de toda tu energía?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: ¡Tu cerebro!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">ESPACIO</span>
+        <span class="card-num">#14</span>
+      </div>
+      <div class="card-q">¿Cuánto tarda la Tierra en dar una vuelta completa alrededor del Sol?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: Un año (unos 365,25 días).</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">MATES</span>
+        <span class="card-num">#15</span>
+      </div>
+      <div class="card-q">Acertijo: Soy un número entre 10 y 20. Si sumas mis dos cifras obtienes 7. ¿Quién soy?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: ¡El 16 (1 + 6 = 7)!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">SALUD</span>
+        <span class="card-num">#16</span>
+      </div>
+      <div class="card-q">¿Durante cuántos segundos debes frotarte las manos con jabón?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: Al menos 20 segundos (canta una canción corta dos veces).</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">ANIMALES</span>
+        <span class="card-num">#17</span>
+      </div>
+      <div class="card-q">¿Qué mamífero es capaz de volar de verdad?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: ¡El murciélago!</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">IMAGINA</span>
+        <span class="card-num">#18</span>
+      </div>
+      <div class="card-q">JUEGO DE HISTORIAS: Si inventaras una máquina útil para tu comunidad, ¿qué haría?</div>
+      <div class="card-a-wrap">
+        <div class="card-a">Respuesta: ¡Cada jugador tiene 30 segundos para contar su invento!</div>
+      </div>
+    </div>
+    </div>
+    <footer>
+      <span>awesome-A4 · Free CC0 Printable (ES)</span>
+      <span>github.com/Linghui/awesome-A4 · Page 2/2 (Cards 10–18)</span>
+    </footer>
+  </section>
+</body>
+</html>

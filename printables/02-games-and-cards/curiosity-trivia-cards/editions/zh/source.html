@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>世界好奇心问答游戏卡 - awesome-A4</title>
+<style>
+  @page { size: 210mm 297mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #fff;
+    color: #111;
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 9mm 10mm 8mm 10mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-after: always;
+    overflow: hidden;
+  }
+  .page:last-child { page-break-after: auto; }
+  header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8mm;
+    border-bottom: 1.2pt solid #111;
+    padding-bottom: 2mm;
+    margin-bottom: 3mm;
+  }
+  header h1 { font-size: 13pt; font-weight: 800; }
+  header .sub { font-size: 7.4pt; color: #444; }
+  .deck {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    border-top: 0.6pt dashed #555;
+    border-left: 0.6pt dashed #555;
+  }
+  .card {
+    border-right: 0.6pt dashed #555;
+    border-bottom: 0.6pt dashed #555;
+    padding: 4.5mm 4.2mm 4mm 4.2mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+  .card::before {
+    content: "";
+    position: absolute;
+    inset: 2.2mm;
+    border: 0.8pt solid #111;
+    border-radius: 2mm;
+    pointer-events: none;
+  }
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1mm 1.5mm 0 1.5mm;
+  }
+  .cat-badge {
+    font-size: 6.5pt;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    border: 0.7pt solid #111;
+    padding: 0.5mm 1.8mm;
+    border-radius: 1mm;
+  }
+  .card-num {
+    font-family: Menlo, Consolas, monospace;
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #555;
+  }
+  .card-q {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2mm 2mm;
+    font-size: 9.8pt;
+    line-height: 1.42;
+    font-weight: 700;
+    color: #000;
+  }
+  .card-a-wrap {
+    border-top: 0.5pt dotted #888;
+    margin: 0 1.5mm 0.8mm 1.5mm;
+    padding-top: 1.8mm;
+  }
+  .card-a {
+    transform: rotate(180deg);
+    text-align: center;
+    font-size: 7pt;
+    line-height: 1.35;
+    color: #333;
+  }
+  footer {
+    margin-top: 2.5mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 7pt;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+  <section class="page">
+    <header>
+      <h1>✂ 世界好奇心问答游戏卡</h1>
+      <span class="sub">沿虚线剪成 18 张卡片 · 单面黑白省墨 · 答案倒印在每张卡片底部</span>
+    </header>
+    <div class="deck">
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">自然</span>
+        <span class="card-num">#01</span>
+      </div>
+      <div class="card-q">地球上陆地身高最高的动物是什么？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：长颈鹿（身高可达 5.5 米）！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">科学</span>
+        <span class="card-num">#02</span>
+      </div>
+      <div class="card-q">绿色植物在阳光下制造养分时，会向空气中释放什么气体？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：氧气——正是我们呼吸的空气！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">地理</span>
+        <span class="card-num">#03</span>
+      </div>
+      <div class="card-q">非洲哪条大河是世界上最长的两条河流之一？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：尼罗河（全长约 6,650 公里）。</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">人体</span>
+        <span class="card-num">#04</span>
+      </div>
+      <div class="card-q">一颗健康的人类心脏，一天大约会跳动多少次？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：大约 10 万次！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">宇宙</span>
+        <span class="card-num">#05</span>
+      </div>
+      <div class="card-q">为什么月亮在夜晚的空中看起来这么明亮？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：它像一面大镜子一样反射太阳光。</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">水源</span>
+        <span class="card-num">#06</span>
+      </div>
+      <div class="card-q">在海平面标准气压下，水在多少摄氏度会沸腾？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：100°C——把水烧开可以有效杀灭病菌！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">数学</span>
+        <span class="card-num">#07</span>
+      </div>
+      <div class="card-q">农夫有 4 个篮子，每个篮子有 6 个芒果，分给朋友 5 个后还剩几个？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：19 个芒果（4 × 6 − 5 = 19）。</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">动物</span>
+        <span class="card-num">#08</span>
+      </div>
+      <div class="card-q">章鱼一共有几颗心脏？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：3 颗心脏——而且它的血液是蓝色的！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">共创</span>
+        <span class="card-num">#09</span>
+      </div>
+      <div class="card-q">小组挑战：说出 3 个每天在学校或家里节约干净饮用水的好办法。</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：开放讨论——为每一个有创意的想法鼓掌！</div>
+      </div>
+    </div>
+    </div>
+    <footer>
+      <span>awesome-A4 · Free CC0 Printable (ZH)</span>
+      <span>github.com/Linghui/awesome-A4 · Page 1/2 (Cards 01–09)</span>
+    </footer>
+  </section>
+  <section class="page">
+    <header>
+      <h1>✂ 世界好奇心问答游戏卡</h1>
+      <span class="sub">沿虚线剪成 18 张卡片 · 单面黑白省墨 · 答案倒印在每张卡片底部</span>
+    </header>
+    <div class="deck">
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">科学</span>
+        <span class="card-num">#10</span>
+      </div>
+      <div class="card-q">打雷下雨时，为什么我们总是先看到闪电，后听到雷声？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：光的传播速度比声音快近一百万倍。</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">地理</span>
+        <span class="card-num">#11</span>
+      </div>
+      <div class="card-q">地球上一共有哪七大洲？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：非洲、亚洲、欧洲、北美洲、南美洲、大洋洲、南极洲。</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">自然</span>
+        <span class="card-num">#12</span>
+      </div>
+      <div class="card-q">为什么蜜蜂对人类每天吃的食物至关重要？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：它们帮花朵传粉，水果、坚果和农作物才能结果。</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">人体</span>
+        <span class="card-num">#13</span>
+      </div>
+      <div class="card-q">即使在安静休息时，身体哪个器官就消耗了约 20% 的能量？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：你的大脑！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">宇宙</span>
+        <span class="card-num">#14</span>
+      </div>
+      <div class="card-q">地球绕太阳公转完整一圈需要多长时间？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：一年（约 365.25 天）。</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">数学</span>
+        <span class="card-num">#15</span>
+      </div>
+      <div class="card-q">数字谜题：我是一个 10 到 20 之间的数，两位数字相加等于 7，我是谁？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：16（1 + 6 = 7）！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">健康</span>
+        <span class="card-num">#16</span>
+      </div>
+      <div class="card-q">用肥皂洗手时，至少要认真搓洗多少秒才能有效洗净病菌？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：至少 20 秒（差不多唱两遍生日快乐歌）！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">动物</span>
+        <span class="card-num">#17</span>
+      </div>
+      <div class="card-q">唯一真正具备持续飞行能力的哺乳动物是什么？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：蝙蝠！</div>
+      </div>
+    </div>
+    
+    <div class="card">
+      <div class="card-top">
+        <span class="cat-badge">想象</span>
+        <span class="card-num">#18</span>
+      </div>
+      <div class="card-q">故事接龙：如果你能为家乡或学校发明一台有用的机器，它会做什么？</div>
+      <div class="card-a-wrap">
+        <div class="card-a">答案：每人用 30 秒向大家介绍你的神奇发明！</div>
+      </div>
+    </div>
+    </div>
+    <footer>
+      <span>awesome-A4 · Free CC0 Printable (ZH)</span>
+      <span>github.com/Linghui/awesome-A4 · Page 2/2 (Cards 10–18)</span>
+    </footer>
+  </section>
+</body>
+</html>

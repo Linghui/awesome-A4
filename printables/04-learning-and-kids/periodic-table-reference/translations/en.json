@@ -1,0 +1,53 @@
+{
+  "name_idx": 6,
+  "title": "PERIODIC TABLE OF THE ELEMENTS",
+  "subtitle": "All 118 Elements · Monochrome Ink-Saving A4 Reference",
+  "key_z": "Atomic #",
+  "key_sym": "Symbol",
+  "key_name": "Name",
+  "key_mass": "Atomic Mass",
+  "lanth": "57–71 Lanthanides",
+  "actin": "89–103 Actinides",
+  "cats": [
+    [
+      "am",
+      "Alkali Metals"
+    ],
+    [
+      "ae",
+      "Alkaline Earth"
+    ],
+    [
+      "tm",
+      "Transition Metals"
+    ],
+    [
+      "pm",
+      "Post-Transition"
+    ],
+    [
+      "md",
+      "Metalloids"
+    ],
+    [
+      "nm",
+      "Nonmetals"
+    ],
+    [
+      "hg",
+      "Halogens"
+    ],
+    [
+      "ng",
+      "Noble Gases"
+    ],
+    [
+      "la",
+      "Lanthanides"
+    ],
+    [
+      "ac",
+      "Actinides"
+    ]
+  ]
+}

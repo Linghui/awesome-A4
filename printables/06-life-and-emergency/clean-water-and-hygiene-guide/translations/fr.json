@@ -1,0 +1,66 @@
+{
+  "title": "Mains Propres · Eau Potable · Réhydratation",
+  "subtitle": "Guide Essentiel de Santé Familiale et Scolaire (Basé sur les recommandations OMS / UNICEF)",
+  "s1_title": "1. SE LAVER LES MAINS AU SAVON (AU MOINS 20 SECONDES)",
+  "s1_when": "MOMENTS CLÉS : Avant de manger ou cuisiner · Après les toilettes · Après avoir changé un enfant · Après contact avec des animaux.",
+  "s1_steps": [
+    [
+      "1. Eau & Savon",
+      "Mouille les mains à l'eau propre et savonne (ou cendre propre sans savon)."
+    ],
+    [
+      "2. Paumes",
+      "Frotte paume contre paume."
+    ],
+    [
+      "3. Dos des mains",
+      "Lave le dos de chaque main."
+    ],
+    [
+      "4. Entre les doigts",
+      "Entrelace les doigts et frotte bien."
+    ],
+    [
+      "5. Pouces & Ongles",
+      "Nettoie les pouces et le bout des doigts."
+    ],
+    [
+      "6. Rincer & Sécher",
+      "Rince à l'eau propre versée ; laisse sécher à l'air."
+    ]
+  ],
+  "s2_title": "2. RENDRE L'EAU POTABLE SANS DANGER",
+  "s2_methods": [
+    [
+      "Méthode A · Faire bouillir (La plus sûre)",
+      "Filtre d'abord l'eau trouble avec un tissu propre. Porte à grosse ébullition pendant au moins 1 minute (3 min en altitude). Laisse refroidir à couvert."
+    ],
+    [
+      "Méthode B · Désinfection Solaire (SODIS)",
+      "Remplis une bouteille plastique transparente propre (max 2L) d'eau claire, secoue-la et expose-la au soleil direct pendant 6 heures (2 jours si nuageux). Les UV tuent les microbes !"
+    ],
+    [
+      "Stockage Hygiénique",
+      "Conserve l'eau potable dans un récipient propre et fermé. Verse l'eau sans jamais plonger les mains ou une tasse sale dedans."
+    ]
+  ],
+  "s3_title": "3. SOLUTION DE RÉHYDRATATION ORALE (SRO) MAISON",
+  "s3_intro": "La diarrhée fait perdre eau et sels vitaux, surtout chez les jeunes enfants. Sans sachet SRO médical, prépare soigneusement cette solution :",
+  "s3_recipe": [
+    [
+      "1 LITRE",
+      "D'eau potable propre (5 verres de 200 mL)"
+    ],
+    [
+      "6 c. à café RASES",
+      "De sucre (env. 30 g — cuillères rases !)"
+    ],
+    [
+      "½ c. à café RASE",
+      "De sel (env. 2,5 g — PAS plus salé que des larmes !)"
+    ]
+  ],
+  "s3_use": "Mélange jusqu'à dissolution complète. Donne de petites gorgées fréquentes. Prépare une nouvelle solution après 24 heures. Continue l'allaitement des bébés !",
+  "s3_warn_title": "CONSULTE UN CENTRE DE SANTÉ D'URGENCE SI :",
+  "s3_warn": "Impossible de boire ou vomissements répétés · Sang dans les selles · Forte fièvre · Yeux creusés, bouche très sèche ou somnolence extrême · Plus de 2 jours."
+}

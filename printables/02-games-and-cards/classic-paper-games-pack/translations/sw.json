@@ -1,0 +1,17 @@
+{
+  "title": "Michezo 4 ya Karatasi kwa Wachezaji 2",
+  "subtitle": "Karatasi 1 ya A4 na kalamu mbili tu — hakuna mkasi, anza mara moja!",
+  "g1_title": "1. Nukta na Visanduku (Dots & Boxes)",
+  "g1_rule": "Chora mstari 1 kati ya nukta mbili jirani kwa zamu. Ukikamilisha mraba, andika herufi yako na upate zamu nyingine. Visanduku vingi hushinda!",
+  "g2_title": "2. Tic-Tac-Toe Kubwa",
+  "g2_rule": "Cheza X au O kwenye sanduku dogo. Nafasi unayochagua humpeleka mwenzako kwenye sanduku kubwa linalolingana! Shinda masanduku 3 mfululizo.",
+  "g3_title": "3. Unganisha Nne (Chini kwenda Juu)",
+  "g3_rule": "Andika X au O kwenye duara tupu la CHINI kabisa katika safu yoyote. Wa kwanza kuunganisha 4 mfululizo hushinda.",
+  "g4_title": "4. Mchezo wa Hex (7×7)",
+  "g4_rule": "Mchezaji 1 (●) anaunganisha JUU hadi CHINI. Mchezaji 2 (✕) anaunganisha KUSHOTO hadi KULIA. Hakuna sare!",
+  "top": "JUU ●",
+  "bottom": "CHINI ●",
+  "left": "KUSHOTO ✕",
+  "right": "KULIA ✕",
+  "score": "Alama:  M1 ____  vs  M2 ____"
+}

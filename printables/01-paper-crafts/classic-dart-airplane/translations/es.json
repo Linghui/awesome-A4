@@ -1,0 +1,24 @@
+{
+  "model": "DART-01 · AVIÓN DE PAPEL",
+  "subtitle": "Imprimir al 100% en A4 · Sin tijeras",
+  "legend_title": "PASOS DE PLEGADO (1 → 6)",
+  "steps": [
+    "1. Dobla a lo largo por la Línea 1 y vuelve a abrir.",
+    "2. Dobla ambas esquinas superiores al centro (Líneas 2).",
+    "3. Dobla otra vez los bordes inclinados al centro (Líneas 3).",
+    "4. Dobla el avión por la mitad hacia atrás.",
+    "5. Baja ambas alas doblando por las Líneas 5.",
+    "6. Opcional: levanta los alerones por las Líneas 6."
+  ],
+  "trim_title": "AJUSTE DE VUELO",
+  "trim_tips": [
+    "• ¿Cae en picada? Sube un poco el borde trasero de las alas.",
+    "• ¿Sube y frena? Baja un poco el borde trasero de las alas.",
+    "• ¡Lánzalo suave y recto hacia adelante!"
+  ],
+  "valley": "Pliegue valle (hacia adentro)",
+  "mountain": "Pliegue central",
+  "wing_l": "ALA IZQUIERDA",
+  "wing_r": "ALA DERECHA",
+  "nose": "NARIZ ▲"
+}

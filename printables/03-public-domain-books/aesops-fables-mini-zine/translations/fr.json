@@ -1,0 +1,55 @@
+{
+  "doc_title": "Fables d'Ésope — Petit Livre de Poche (FR)",
+  "cover_eyebrow": "BIBLIOTHÈQUE LIBRE DE POCHE",
+  "cover_title": "Fables d'Ésope",
+  "cover_title_sub": "Six Histoires Classiques",
+  "cover_subtitle": "Six fables intemporelles en français clair pour les enfants, les familles et les écoles du monde entier.",
+  "cover_author": "Ésope (env. 620–564 av. J.-C.)",
+  "cover_badge": "LIVRE 1 FEUILLE",
+  "back_note": "Une seule feuille A4 peut contenir un trésor de sagesse. Plie ce petit livre gratuit, lis-le à voix haute et partage-le !",
+  "license_line": "Domaine Public · Design CC0 · Imprimez et partagez librement",
+  "pages": [
+    {
+      "num": 2,
+      "kicker": "FABLE I",
+      "title": "Le Lièvre et la Tortue",
+      "body_html": "<p>Un Lièvre très rapide se moquait d'une Tortue et la défia à la course. Dès le départ, le Lièvre fila loin devant.</p><p>Sûr de gagner, il s'allongea à l'ombre d'un arbre et s'endormit. Pas à pas, la Tortue continua d'avancer sans jamais s'arrêter.</p><p>Quand le Lièvre se réveilla et courut vers l'arrivée, la Tortue avait déjà franchi la ligne avec le sourire.</p>",
+      "moral": "Morale : Rien ne sert de courir ; la constance gagne la course."
+    },
+    {
+      "num": 3,
+      "kicker": "FABLE II",
+      "title": "La Corneille et la Cruche",
+      "body_html": "<p>Par une journée brûlante, une Corneille assoiffée trouva une grande cruche avec un peu d'eau tout au fond. Son bec ne pouvait l'atteindre.</p><p>Au lieu d'abandonner, elle ramassa de petits cailloux au sol et les laissa tomber un par un dans la cruche.</p><p>À chaque caillou, le niveau de l'eau monta — jusqu'à ce qu'elle puisse enfin boire à sa soif !</p>",
+      "moral": "Morale : L'intelligence résout ce que la force seule ne peut faire."
+    },
+    {
+      "num": 4,
+      "kicker": "FABLE III",
+      "title": "Le Lion et le Rat",
+      "body_html": "<p>Un petit Rat réveilla par erreur un Lion endormi. Le Lion l'attrapa, mais le Rat supplia : « Laisse-moi vivre ! Un jour je pourrai t'aider. »</p><p>Le Lion rit et le relâcha. Quelques jours plus tard, le Lion se retrouva prisonnier d'un filet de chasseur.</p><p>Le petit Rat accourut, rongea patiemment les grosses cordes avec ses dents et libéra le grand Lion.</p>",
+      "moral": "Morale : Aucun geste de bonté, même minuscule, n'est jamais perdu."
+    },
+    {
+      "num": 5,
+      "kicker": "FABLE IV",
+      "title": "La Fourmi et la Cigale",
+      "body_html": "<p>Tout l'été, une Fourmi travailleuse rapporta des grains dans son nid. Une Cigale chantait dans l'herbe et se moquait de ses efforts.</p><p>« Pourquoi travailler sous ce beau soleil ? » riait-elle. La Fourmi sourit et continua de faire ses réserves.</p><p>Quand les vents froids arrivèrent et que les champs furent vides, la Fourmi avait de quoi manger et rappela la valeur de la prévoyance.</p>",
+      "moral": "Morale : Prépare aujourd'hui ce dont tu auras besoin demain."
+    },
+    {
+      "num": 6,
+      "kicker": "FABLE V",
+      "title": "Le Renard et les Raisins",
+      "body_html": "<p>Un Renard affamé aperçut de beaux raisins bien mûrs tout en haut d'une treille. Il prit son élan et sauta — mais les manqua.</p><p>Il sauta une deuxième fois, puis une troisième, en étirant ses pattes au maximum. Les raisins restaient hors de portée.</p><p>Épuisé, le Renard s'éloigna en grognant : « De toute façon, ces raisins sont sûrement trop verts ! »</p>",
+      "moral": "Morale : Il est facile de mépriser ce qu'on ne réussit pas à atteindre."
+    },
+    {
+      "num": 7,
+      "kicker": "FABLE VI",
+      "title": "Le Faisceau de Bâtons",
+      "body_html": "<p>Un parent sage, voyant ses enfants se disputer, leur tendit un fagot de bâtons bien attachés. « Essayez de le casser », dit-il.</p><p>Chacun tira de toutes ses forces, sans réussir. Alors il dénoua la corde et donna un seul bâton à chaque enfant.</p><p>Chaque bâton se brisa net. « Voyez », sourit-il : « Unis, vous êtes invincibles ; divisés, vous êtes fragiles. »</p>",
+      "moral": "Morale : L'union et l'entraide donnent une force invincible."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "4-in-1 Two-Player Paper Games",
+  "subtitle": "Just print 1 A4 sheet & grab two pens — zero scissors, zero setup!",
+  "g1_title": "1. Dots & Boxes",
+  "g1_rule": "Take turns drawing 1 line between two neighboring dots. Complete a square to write your initial and take an extra turn. Most squares wins!",
+  "g2_title": "2. Ultimate Tic-Tac-Toe",
+  "g2_rule": "Play X or O inside a small board. The cell you pick sends your opponent to that matching big square! Win 3 big squares in a row.",
+  "g3_title": "3. Gravity Four-in-a-Row",
+  "g3_rule": "Play X or O, always marking the LOWEST empty circle in any column (like gravity!). First player to connect 4 in a row wins.",
+  "g4_title": "4. Hex Connection (7×7)",
+  "g4_rule": "Player 1 (●) connects TOP edge to BOTTOM edge. Player 2 (✕) connects LEFT edge to RIGHT edge. No draws are ever possible!",
+  "top": "TOP ●",
+  "bottom": "BOTTOM ●",
+  "left": "LEFT ✕",
+  "right": "RIGHT ✕",
+  "score": "Score:  P1 ____  vs  P2 ____"
+}

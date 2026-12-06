@@ -1,0 +1,53 @@
+{
+  "name_idx": 9,
+  "title": "TABLA PERIÓDICA DE LOS ELEMENTOS",
+  "subtitle": "Los 118 Elementos · Edición A4 Blanco y Negro Económica",
+  "key_z": "N.º atómico",
+  "key_sym": "Símbolo",
+  "key_name": "Nombre",
+  "key_mass": "Masa atómica",
+  "lanth": "57–71 Lantánidos",
+  "actin": "89–103 Actínidos",
+  "cats": [
+    [
+      "am",
+      "Alcalinos"
+    ],
+    [
+      "ae",
+      "Alcalinotérreos"
+    ],
+    [
+      "tm",
+      "Metales transición"
+    ],
+    [
+      "pm",
+      "Otros metales"
+    ],
+    [
+      "md",
+      "Metaloides"
+    ],
+    [
+      "nm",
+      "No metales"
+    ],
+    [
+      "hg",
+      "Halógenos"
+    ],
+    [
+      "ng",
+      "Gases nobles"
+    ],
+    [
+      "la",
+      "Lantánidos"
+    ],
+    [
+      "ac",
+      "Actínidos"
+    ]
+  ]
+}

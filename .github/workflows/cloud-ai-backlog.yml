@@ -1,0 +1,79 @@
+name: Cloud AI Backlog Creator (Optional)
+
+on:
+  schedule:
+    # Runs every Thursday at 06:00 UTC if GEMINI_API_KEY secret is configured
+    - cron: "0 6 * * 4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  ai-create-printable:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check if GEMINI_API_KEY is configured
+        id: check_key
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "Tip: Add GEMINI_API_KEY in Repo Settings -> Secrets -> Actions to enable autonomous AI backlog creation."
+          else
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install headless Chromium, PDF tools & fonts
+        if: steps.check_key.outputs.enabled == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            poppler-utils \
+            fonts-noto-core \
+            fonts-noto-cjk \
+            fonts-dejavu-core
+          python3 -m pip install --upgrade pip pillow
+          CHROME=$(which google-chrome google-chrome-stable chromium chromium-browser || true)
+          if [ -z "$CHROME" ]; then
+            sudo apt-get install -y chromium-browser || sudo apt-get install -y chromium
+            CHROME=$(which chromium chromium-browser google-chrome)
+          fi
+          echo "CHROME_BIN=$CHROME" >> "$GITHUB_ENV"
+
+      - name: Generate next 5-language printable from BACKLOG.md
+        if: steps.check_key.outputs.enabled == 'true'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/cloud_ai_creator.py
+
+      - name: Build & validate generated A4 PDFs
+        if: steps.check_key.outputs.enabled == 'true'
+        run: python3 scripts/build.py
+
+      - name: Create Pull Request with new printable
+        if: steps.check_key.outputs.enabled == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard)" ]; then
+            echo "No new files created."
+            exit 0
+          fi
+          BRANCH="cloud-ai/batch-$(date +%Y%m%d-%H%M)"
+          git config user.name "awesome-A4 Cloud AI"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add printables BACKLOG.md catalog.json README.md docs/catalog.json docs/data.js
+          git commit -m "feat(ai-cloud): add new 5-language A4 printable from backlog"
+          git push -u origin "$BRANCH"
+          gh pr create \
+            --title "feat(cloud): new 5-language A4 printable from backlog" \
+            --body "Automatically created and A4-verified in GitHub Actions cloud (EN, FR, SW, ES, ZH)." \
+            --base main \
+            --head "$BRANCH"

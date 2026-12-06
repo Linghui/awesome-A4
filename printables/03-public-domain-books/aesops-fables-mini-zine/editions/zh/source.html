@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>伊索寓言精选 — 一纸八页口袋书 (ZH)</title>
+<style>
+  @page {
+    size: 297mm 210mm;
+    margin: 0;
+  }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  html, body {
+    width: 297mm;
+    height: 210mm;
+    background: #fff;
+    color: #111;
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Noto Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    overflow: hidden;
+  }
+  .sheet {
+    position: relative;
+    width: 297mm;
+    height: 210mm;
+    display: grid;
+    grid-template-columns: repeat(4, 74.25mm);
+    grid-template-rows: repeat(2, 105mm);
+  }
+  .panel {
+    width: 74.25mm;
+    height: 105mm;
+    position: relative;
+    overflow: hidden;
+  }
+  .panel.rotated {
+    transform: rotate(180deg);
+  }
+  .panel-inner {
+    width: 100%;
+    height: 100%;
+    padding: 6.8mm 6mm 6.2mm 6mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .guides-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 20;
+  }
+  .cover-panel {
+    padding: 5.5mm;
+  }
+  .cover-frame {
+    width: 100%;
+    height: 100%;
+    border: 1.4pt solid #111;
+    outline: 0.5pt solid #111;
+    outline-offset: -2.2mm;
+    padding: 5.5mm 4.5mm 4.5mm 4.5mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+  }
+  .cover-eyebrow {
+    font-size: 6pt;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #444;
+    font-weight: 700;
+  }
+  .cover-ornament {
+    width: 26mm;
+    height: 24mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .cover-title {
+    font-family: Georgia, "Times New Roman", "Noto Serif CJK SC", "Songti SC", serif;
+    font-size: 14.5pt;
+    line-height: 1.22;
+    font-weight: 700;
+    color: #000;
+  }
+  .cover-title.cjk {
+    font-size: 16pt;
+    letter-spacing: 0.06em;
+  }
+  .cover-title-sub {
+    font-family: Georgia, serif;
+    font-size: 8.2pt;
+    font-style: italic;
+    color: #444;
+    margin-top: 1mm;
+  }
+  .cover-rule {
+    width: 22mm;
+    height: 0.7pt;
+    background: #111;
+  }
+  .cover-subtitle {
+    font-size: 6.9pt;
+    line-height: 1.45;
+    color: #333;
+    max-width: 53mm;
+  }
+  .cover-footer {
+    width: 100%;
+    border-top: 0.5pt solid #bbb;
+    padding-top: 2mm;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 5.8pt;
+    color: #444;
+  }
+  .badge {
+    border: 0.6pt solid #111;
+    padding: 0.4mm 1.5mm;
+    font-weight: 700;
+    font-size: 5.5pt;
+    letter-spacing: 0.06em;
+  }
+  .story-panel {
+    justify-content: flex-start;
+  }
+  .page-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 0.7pt solid #222;
+    padding-bottom: 1.2mm;
+    margin-bottom: 2.2mm;
+  }
+  .page-kicker {
+    font-size: 5.6pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #555;
+    font-weight: 700;
+  }
+  .page-num {
+    font-family: Georgia, serif;
+    font-size: 7.5pt;
+    font-weight: 700;
+    color: #111;
+  }
+  .story-title {
+    font-family: Georgia, "Times New Roman", "Noto Serif CJK SC", "Songti SC", serif;
+    font-size: 10pt;
+    line-height: 1.25;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 1.6mm;
+  }
+  .story-title.cjk {
+    font-size: 11pt;
+  }
+  .story-subtitle {
+    font-family: Georgia, serif;
+    font-size: 7pt;
+    font-style: italic;
+    color: #555;
+    margin-top: -1mm;
+    margin-bottom: 2mm;
+  }
+  .story-body {
+    flex: 1;
+    font-size: 7.3pt;
+    line-height: 1.52;
+    color: #1a1a1a;
+  }
+  .story-body p {
+    margin-bottom: 2.1mm;
+  }
+  .story-body .poem-zh {
+    font-family: "Noto Serif CJK SC", "Songti SC", "STSong", Georgia, serif;
+    font-size: 9.6pt;
+    line-height: 1.85;
+    letter-spacing: 0.1em;
+    text-align: center;
+    margin: 2.2mm 0 2.8mm 0;
+    color: #000;
+  }
+  .story-body .poem-verse {
+    font-family: Georgia, serif;
+    font-size: 7.5pt;
+    line-height: 1.65;
+    font-style: italic;
+    color: #222;
+    border-left: 1.2pt solid #444;
+    padding-left: 2.8mm;
+    margin: 2.2mm 0;
+  }
+  .story-body .poem-note {
+    font-size: 6.5pt;
+    line-height: 1.48;
+    color: #444;
+    margin-top: 2.2mm;
+  }
+  .page-moral {
+    margin-top: auto;
+    padding-top: 1.8mm;
+    border-top: 0.6pt dashed #888;
+    font-size: 6.8pt;
+    line-height: 1.4;
+    color: #111;
+    font-weight: 700;
+  }
+  .back-panel {
+    padding: 6.2mm 5.5mm;
+  }
+  .back-brand {
+    font-size: 6.2pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    border-bottom: 0.8pt solid #111;
+    padding-bottom: 1.2mm;
+    margin-bottom: 2.2mm;
+  }
+  .back-note {
+    font-size: 6.9pt;
+    line-height: 1.5;
+    color: #222;
+  }
+  .fold-guide-box {
+    border: 0.7pt solid #444;
+    padding: 2.2mm 2mm 1.5mm 2mm;
+    background: #fafafa;
+  }
+  .fold-guide-title {
+    font-size: 5.5pt;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-align: center;
+    margin-bottom: 1mm;
+    color: #111;
+  }
+  .fold-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .back-license {
+    border-top: 0.5pt solid #bbb;
+    padding-top: 1.8mm;
+    font-size: 5.5pt;
+    line-height: 1.4;
+    color: #555;
+    text-align: center;
+  }
+  .back-url {
+    font-family: Menlo, Consolas, monospace;
+    font-size: 5.8pt;
+    color: #111;
+    margin-top: 0.5mm;
+  }
+</style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="panel rotated">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">寓言六</span>
+            <span class="page-num">7</span>
+          </div>
+          <h2 class="story-title cjk">一捆木棍</h2>
+          
+          <div class="story-body"><p>一位智慧的长辈看见孩子们经常争吵，便递给他们一捆紧紧绑在一起的木棍：“试试看能不能把这捆木棍折断。”</p><p>每个孩子都拼尽全力去掰，木棍却纹丝不动。随后长辈解开绳子，给每人分了一根木棍。</p><p>只听“咔嚓”几声，每根木棍都轻轻松松折断了。长辈微笑着说：“团结一心便坚不可摧，各自为战就容易折断。”</p></div>
+          <div class="page-moral">寓意：团结合作能汇聚起任何困难都打不倒的力量。</div>
+        </div>
+        </div>
+    <div class="panel rotated">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">寓言五</span>
+            <span class="page-num">6</span>
+          </div>
+          <h2 class="story-title cjk">狐狸与葡萄</h2>
+          
+          <div class="story-body"><p>一只饥饿的狐狸看见高高的藤架上挂满晶莹多汁的葡萄。它退后助跑，使出全身力气一跃而起，却差了一截。</p><p>它跳了第二次、第三次，把爪子伸到最高，依然碰不到那串甜美的葡萄。</p><p>筋疲力尽的狐狸转身走开，嘴里嘟囔着：“哼，那些葡萄肯定是酸的，我才不稀罕呢！”</p></div>
+          <div class="page-moral">寓意：得不到时轻易贬低目标，不如诚实面对并提升自己。</div>
+        </div>
+        </div>
+    <div class="panel rotated">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">寓言四</span>
+            <span class="page-num">5</span>
+          </div>
+          <h2 class="story-title cjk">蚂蚁与蚱蜢</h2>
+          
+          <div class="story-body"><p>整个夏天，勤劳的蚂蚁都在忙着把谷粒搬回巢穴。蚱蜢却整天在暖洋洋的草地上唱歌，笑话蚂蚁太辛苦。</p><p>“今天阳光正好，何必操心明天？”蚱蜢笑着说。蚂蚁只是微笑着继续为寒冬储备口粮。</p><p>当凛冽的寒风吹过空荡荡的田野时，蚂蚁安稳过冬，也让大家懂得了未雨绸缪的可贵。</p></div>
+          <div class="page-moral">寓意：今日踏实准备，方能从容面对未来的考验。</div>
+        </div>
+        </div>
+    <div class="panel rotated">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">寓言三</span>
+            <span class="page-num">4</span>
+          </div>
+          <h2 class="story-title cjk">狮子与小老鼠</h2>
+          
+          <div class="story-body"><p>一只小老鼠不小心惊醒了熟睡的狮子。狮子按住它，小老鼠恳求道：“饶了我吧！也许将来我也能帮到您。”</p><p>狮子哈哈大笑放走了它。几天后，狮子掉进了猎人的绳网陷阱，动弹不得。</p><p>小老鼠听见吼声飞奔而来，用锋利的小牙咬断了粗绳，成功救出了百兽之王。</p></div>
+          <div class="page-moral">寓意：再微小的善意都不会白费，每个人都有自己的力量。</div>
+        </div>
+        </div>
+
+    <div class="panel">
+        <div class="panel-inner back-panel">
+          <div class="back-top">
+            <div class="back-brand">AWESOME-A4 · POCKET ZINE (ZH)</div>
+            <p class="back-note">一张纸就能装下一整个故事世界。折好这本免费口袋小书，大声读出来，读完后把它送给身边的朋友吧！</p>
+          </div>
+          <div class="fold-guide-box">
+            <div class="fold-guide-title">✂ 一张 A4 折成 8 页小书</div>
+            <svg viewBox="0 0 210 64" class="fold-svg" xmlns="http://www.w3.org/2000/svg">
+              <g transform="translate(2,3)">
+                <rect x="0" y="5" width="42" height="30" fill="none" stroke="#111" stroke-width="1.2"/>
+                <line x1="0" y1="20" x2="42" y2="20" stroke="#666" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+                <line x1="10.5" y1="5" x2="10.5" y2="35" stroke="#666" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+                <line x1="21" y1="5" x2="21" y2="35" stroke="#666" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+                <line x1="31.5" y1="5" x2="31.5" y2="35" stroke="#666" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+                <text x="21" y="48" text-anchor="middle" font-size="5.8" fill="#111" font-weight="700">1. 折出8等分</text>
+              </g>
+              <text x="48" y="23" font-size="8.5" fill="#444">→</text>
+              <g transform="translate(56,3)">
+                <rect x="6" y="5" width="28" height="30" fill="none" stroke="#111" stroke-width="1.2"/>
+                <line x1="6" y1="20" x2="20" y2="20" stroke="#111" stroke-width="1.8"/>
+                <circle cx="20" cy="20" r="1.5" fill="#111"/>
+                <text x="0" y="22.5" font-size="6.8" fill="#111">✂</text>
+                <text x="20" y="48" text-anchor="middle" font-size="5.8" fill="#111" font-weight="700">2. 对折剪中缝</text>
+              </g>
+              <text x="98" y="23" font-size="8.5" fill="#444">→</text>
+              <g transform="translate(107,3)">
+                <polygon points="4,20 21,11 38,20 21,29" fill="none" stroke="#111" stroke-width="1.2"/>
+                <line x1="4" y1="20" x2="11" y2="20" stroke="#111" stroke-width="1.2"/>
+                <line x1="31" y1="20" x2="38" y2="20" stroke="#111" stroke-width="1.2"/>
+                <text x="21" y="48" text-anchor="middle" font-size="5.8" fill="#111" font-weight="700">3. 纵向推成十字</text>
+              </g>
+              <text x="154" y="23" font-size="8.5" fill="#444">→</text>
+              <g transform="translate(163,3)">
+                <rect x="8" y="5" width="22" height="30" fill="#fff" stroke="#111" stroke-width="1.3"/>
+                <line x1="12" y1="5" x2="12" y2="35" stroke="#555" stroke-width="0.8"/>
+                <rect x="15" y="12" width="11" height="2" fill="#111"/>
+                <rect x="15" y="17" width="9" height="1.2" fill="#777"/>
+                <text x="19" y="48" text-anchor="middle" font-size="5.8" fill="#111" font-weight="700">4. 压平即成书</text>
+              </g>
+            </svg>
+          </div>
+          <div class="back-license">
+            <div>公有领域经典文本 · CC0 排版设计 · 欢迎无限免费印制与传播</div>
+            <div class="back-url">github.com/Linghui/awesome-A4</div>
+          </div>
+        </div>
+        </div>
+    <div class="panel">
+        <div class="panel-inner cover-panel">
+          <div class="cover-frame">
+            <div class="cover-eyebrow">公版经典 · 一纸口袋书</div>
+            <div class="cover-ornament">
+<svg viewBox="0 0 80 74" width="74" height="68" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="40" cy="37" r="32" fill="none" stroke="#111" stroke-width="1.3"/>
+  <circle cx="40" cy="37" r="28" fill="none" stroke="#111" stroke-width="0.5" stroke-dasharray="2,2"/>
+  <!-- Minimalist open book + rising sun -->
+  <path d="M 18 46 Q 29 41 40 46 Q 51 41 62 46 L 62 28 Q 51 23 40 28 Q 29 23 18 28 Z" fill="#fff" stroke="#111" stroke-width="1.3"/>
+  <line x1="40" y1="28" x2="40" y2="46" stroke="#111" stroke-width="1"/>
+  <circle cx="40" cy="18" r="4.2" fill="none" stroke="#111" stroke-width="1.1"/>
+  <line x1="40" y1="10" x2="40" y2="12.5" stroke="#111" stroke-width="1"/>
+  <line x1="31" y1="14" x2="33.5" y2="15.5" stroke="#111" stroke-width="1"/>
+  <line x1="49" y1="14" x2="46.5" y2="15.5" stroke="#111" stroke-width="1"/>
+  <line x1="25" y1="53" x2="55" y2="53" stroke="#111" stroke-width="0.9"/>
+</svg>
+</div>
+            <div>
+              <h1 class="cover-title cjk">伊索寓言精选</h1>
+              <div class="cover-title-sub">Aesop&#x27;s Fables · 六则经典</div>
+            </div>
+            <div class="cover-rule"></div>
+            <p class="cover-subtitle">一张普通 A4 纸，剪一刀折成 8 页随身小书。把流传两千五百年的智慧免费送给每一位小朋友。</p>
+            <div class="cover-footer">
+              <span>伊索（约公元前 620–564）</span>
+              <span class="badge">一纸八页</span>
+            </div>
+          </div>
+        </div>
+        </div>
+    <div class="panel">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">寓言一</span>
+            <span class="page-num">2</span>
+          </div>
+          <h2 class="story-title cjk">龟兔赛跑</h2>
+          
+          <div class="story-body"><p>跑得飞快的兔子嘲笑行动缓慢的乌龟，向它发起赛跑挑战。比赛一开始，兔子一溜烟就冲出老远。</p><p>兔子觉得胜券在握，便躺在大树荫下美美地睡起了大觉。乌龟却不慌不忙，一步一个脚印持续向前爬。</p><p>等兔子一觉醒来拼命冲向终点时，乌龟早已微笑着迈过了终点线。</p></div>
+          <div class="page-moral">寓意：不骄不躁、持之以恒，才能赢得最终胜利。</div>
+        </div>
+        </div>
+    <div class="panel">
+        <div class="panel-inner story-panel">
+          <div class="page-head">
+            <span class="page-kicker">寓言二</span>
+            <span class="page-num">3</span>
+          </div>
+          <h2 class="story-title cjk">乌鸦喝水</h2>
+          
+          <div class="story-body"><p>炎热干燥的一天，一只口渴的乌鸦找到一个高颈水瓶，可瓶底只有一点点水，它的长嘴怎么也够不着。</p><p>乌鸦没有放弃，它环顾四周，发现地上有许多小石子。于是它叼起石子，一颗接一颗放进水瓶里。</p><p>每放进一颗石子，水面就升高一点——很快，清凉的水漫到瓶口，乌鸦畅快地喝了个够！</p></div>
+          <div class="page-moral">寓意：遇事冷静动脑，智慧能解决蛮力办不到的难题。</div>
+        </div>
+        </div>
+
+    <svg class="guides-overlay" viewBox="0 0 297 210" xmlns="http://www.w3.org/2000/svg">
+      <line x1="74.25" y1="0" x2="74.25" y2="210" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="148.5" y1="0" x2="148.5" y2="210" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="222.75" y1="0" x2="222.75" y2="210" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="0" y1="105" x2="74.25" y2="105" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="222.75" y1="105" x2="297" y2="105" stroke="#cccccc" stroke-width="0.28" stroke-dasharray="2.5,2.5"/>
+      <line x1="74.25" y1="105" x2="222.75" y2="105" stroke="#111" stroke-width="0.65" stroke-dasharray="4,2"/>
+      <circle cx="74.25" cy="105" r="1.2" fill="#111"/>
+      <circle cx="222.75" cy="105" r="1.2" fill="#111"/>
+      <rect x="118" y="102.2" width="61" height="5.6" rx="1.2" fill="#fff" stroke="#111" stroke-width="0.35"/>
+      <text x="148.5" y="106.1" text-anchor="middle" font-size="3.1" font-weight="700" fill="#111" font-family="sans-serif">✂ 仅剪开此线段 ✂</text>
+    </svg>
+  </div>
+</body>
+</html>

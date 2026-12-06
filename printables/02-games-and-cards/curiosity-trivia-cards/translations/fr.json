@@ -1,0 +1,97 @@
+{
+  "title": "Cartes Quiz Curiosité du Monde",
+  "subtitle": "Découpe sur les pointillés (18 cartes) · Noir & Blanc · Réponses à l'envers en bas",
+  "ans_prefix": "Réponse : ",
+  "cards": [
+    [
+      "NATURE",
+      "Quel est l'animal terrestre le plus grand de la planète ?",
+      "La girafe (jusqu'à 5,5 mètres de haut) !"
+    ],
+    [
+      "SCIENCE",
+      "Quel gaz les plantes vertes libèrent-elles grâce au soleil ?",
+      "L'oxygène — l'air que nous respirons !"
+    ],
+    [
+      "TERRE",
+      "Quel grand fleuve d'Afrique est l'un des deux plus longs du monde ?",
+      "Le Nil (environ 6 650 km)."
+    ],
+    [
+      "CORPS",
+      "Combien de fois le cœur humain bat-il environ en une seule journée ?",
+      "Environ 100 000 fois par jour !"
+    ],
+    [
+      "ESPACE",
+      "Pourquoi la Lune brille-t-elle dans le ciel la nuit ?",
+      "Elle reflète la lumière du Soleil comme un miroir."
+    ],
+    [
+      "EAU",
+      "À quelle température (en °C) l'eau bout-elle au niveau de la mer ?",
+      "100 °C — faire bouillir l'eau tue les microbes !"
+    ],
+    [
+      "MATHS",
+      "Une agricultrice a 4 paniers de 6 mangues. Elle en offre 5. Combien en reste-t-il ?",
+      "19 mangues (4 × 6 − 5 = 19)."
+    ],
+    [
+      "ANIMAUX",
+      "Combien de cœurs possède une pieuvre ?",
+      "Trois cœurs — et du sang bleu !"
+    ],
+    [
+      "IDÉES",
+      "DÉFI DE GROUPE : Cite 3 façons simples d'économiser l'eau potable chaque jour.",
+      "Discussion ouverte — bravo à chaque bonne idée !"
+    ],
+    [
+      "SCIENCE",
+      "Pourquoi voit-on l'éclair AVANT d'entendre le tonnerre ?",
+      "La lumière voyage beaucoup plus vite que le son."
+    ],
+    [
+      "TERRE",
+      "Combien y a-t-il de continents sur la planète Terre ?",
+      "7 : Afrique, Asie, Europe, Amérique du N., du S., Océanie, Antarctique."
+    ],
+    [
+      "NATURE",
+      "Pourquoi les abeilles sont-elles si précieuses pour notre nourriture ?",
+      "Elles pollinisent les fleurs pour faire pousser fruits et récoltes."
+    ],
+    [
+      "CORPS",
+      "Quel organe utilise environ 20 % de toute l'énergie de ton corps ?",
+      "Ton cerveau !"
+    ],
+    [
+      "ESPACE",
+      "Combien de temps la Terre met-elle pour faire un tour complet du Soleil ?",
+      "Un an (environ 365 jours et quart)."
+    ],
+    [
+      "MATHS",
+      "Devinette : Je suis un nombre entre 10 et 20. Mes deux chiffres additionnés font 7. Qui suis-je ?",
+      "16 (1 + 6 = 7) !"
+    ],
+    [
+      "SANTÉ",
+      "Pendant combien de secondes faut-il se laver les mains au savon ?",
+      "Au moins 20 secondes (chante une petite chanson deux fois) !"
+    ],
+    [
+      "ANIMAUX",
+      "Quel est le seul mammifère capable de voler vraiment ?",
+      "La chauve-souris !"
+    ],
+    [
+      "IDÉES",
+      "JEU D'HISTOIRE : Si tu pouvais inventer une machine utile pour ton village ou école, que ferait-elle ?",
+      "Chacun a 30 secondes pour présenter son invention !"
+    ]
+  ]
+}

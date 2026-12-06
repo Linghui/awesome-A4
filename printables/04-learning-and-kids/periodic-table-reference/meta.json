@@ -1,0 +1,19 @@
+{
+  "id": "periodic-table-reference",
+  "category": "04-learning-and-kids",
+  "title_zh": "极简黑白省墨元素周期表（完整 118 种元素·多语言）",
+  "title_en": "Minimalist Ink-Saving Periodic Table (All 118 Elements)",
+  "summary_zh": "专为黑白打印机优化的 118 种元素完整周期表：含原子序数、符号、元素名与相对原子质量，用边框线型与角标区分金属/非金属/惰性气体。",
+  "summary_en": "Complete 118-element periodic table designed specifically for monochrome printers using crisp borders and badges instead of ink-heavy colors.",
+  "languages": ["en", "fr", "es", "zh"],
+  "pages": 1,
+  "orientation": "landscape",
+  "print_mode": "single-sided",
+  "tools_needed": ["none"],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": ["chemistry", "science", "periodic-table", "poster", "school", "multilingual"],
+  "created_at": "2026-12-07",
+  "instructions_zh": "横向单面打印 1 页 A4，适合贴在书桌前、教室墙上或夹在笔记本中速查。",
+  "instructions_en": "Print 1 landscape A4 page single-sided—ideal for classroom walls, student binders, and study desks."
+}

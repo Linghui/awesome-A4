@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>化学元素周期表（完整 118 种元素） - awesome-A4</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 297mm;
+    height: 210mm;
+    background: #fff;
+    color: #111;
+    font-family: "Noto Sans CJK SC", "PingFang SC", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+    overflow: hidden;
+  }
+  .page {
+    width: 297mm;
+    height: 210mm;
+    padding: 7.5mm 8.5mm 6.5mm 8.5mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1.4pt solid #111;
+    padding-bottom: 1.8mm;
+    margin-bottom: 2.2mm;
+  }
+  header h1 { font-size: 15pt; font-weight: 900; letter-spacing: 0.04em; }
+  header .sub { font-size: 8pt; color: #444; }
+  .ptable {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 5mm repeat(18, 1fr);
+    grid-template-rows: 4.5mm repeat(7, 1fr) 3mm repeat(2, 1fr);
+    gap: 1.1mm;
+  }
+  .grp, .per {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 6.5pt;
+    font-weight: 800;
+    color: #555;
+  }
+  .f-label {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding-right: 2mm;
+    font-size: 7pt;
+    font-weight: 700;
+    color: #222;
+  }
+  .el {
+    border: 0.75pt solid #222;
+    padding: 0.8mm 1mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #fff;
+    overflow: hidden;
+  }
+  .el.placeholder {
+    border-style: dashed;
+    align-items: center;
+    justify-content: center;
+    background: #f7f7f7;
+  }
+  .el-top { display: flex; justify-content: space-between; align-items: baseline; line-height: 1; }
+  .z { font-size: 5.8pt; font-weight: 800; }
+  .cmark { font-size: 4.3pt; color: #666; font-weight: 700; }
+  .sym { font-size: 10.5pt; font-weight: 900; text-align: center; line-height: 1.05; }
+  .nm { font-size: 4.9pt; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #222; }
+  .ms { font-size: 4.6pt; text-align: center; color: #555; font-family: Menlo, Consolas, monospace; }
+
+  /* Ink-saving monochrome category styling */
+  .cat-am { border-width: 1.2pt; background: #f2f2f2; }
+  .cat-ae { border-width: 1pt; background: #f8f8f8; }
+  .cat-tm { border: 0.7pt solid #333; }
+  .cat-pm { border: 0.7pt solid #444; border-bottom-width: 1.5pt; }
+  .cat-md { border: 0.9pt dashed #111; background: #f5f5f5; }
+  .cat-nm { border: 1.2pt solid #111; }
+  .cat-hg { border: 1.1pt double #111; background: #efefef; }
+  .cat-ng { border: 1.2pt solid #111; border-radius: 2mm; background: #f4f4f4; }
+  .cat-la { border: 0.75pt solid #222; border-top-width: 1.6pt; }
+  .cat-ac { border: 0.75pt dashed #222; border-top: 1.6pt solid #222; }
+
+  .legend-area {
+    display: flex;
+    align-items: center;
+    gap: 5mm;
+    padding: 2mm 4mm;
+  }
+  .sample-box {
+    display: flex;
+    align-items: center;
+    gap: 3mm;
+    border: 0.8pt solid #bbb;
+    padding: 2mm 3mm;
+    background: #fafafa;
+  }
+  .sample-el {
+    width: 18mm;
+    height: 21mm;
+    border: 1.3pt solid #111;
+    padding: 1.2mm 1.5mm;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .sample-el .sym { font-size: 14pt; }
+  .sample-el .nm { font-size: 6pt; }
+  .sample-notes { font-size: 6.5pt; line-height: 1.65; color: #222; }
+  .leg-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.4mm 3mm;
+    font-size: 6.8pt;
+  }
+  .leg-item { display: flex; align-items: center; gap: 1.5mm; }
+  .leg-sw {
+    display: inline-block;
+    width: 7.5mm;
+    text-align: center;
+    font-size: 5pt;
+    font-weight: 800;
+    padding: 0.5mm 0;
+  }
+  footer {
+    margin-top: 1.8mm;
+    border-top: 0.6pt solid #bbb;
+    padding-top: 1.2mm;
+    display: flex;
+    justify-content: space-between;
+    font-size: 6.6pt;
+    color: #555;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>化学元素周期表（完整 118 种元素）</h1>
+    <span class="sub">黑白省墨极简学习版 · A4 横版一页速查</span>
+  </header>
+  <div class="ptable">
+    <div class="grp" style="grid-row:1;grid-column:2;">1</div><div class="grp" style="grid-row:1;grid-column:3;">2</div><div class="grp" style="grid-row:1;grid-column:4;">3</div><div class="grp" style="grid-row:1;grid-column:5;">4</div><div class="grp" style="grid-row:1;grid-column:6;">5</div><div class="grp" style="grid-row:1;grid-column:7;">6</div><div class="grp" style="grid-row:1;grid-column:8;">7</div><div class="grp" style="grid-row:1;grid-column:9;">8</div><div class="grp" style="grid-row:1;grid-column:10;">9</div><div class="grp" style="grid-row:1;grid-column:11;">10</div><div class="grp" style="grid-row:1;grid-column:12;">11</div><div class="grp" style="grid-row:1;grid-column:13;">12</div><div class="grp" style="grid-row:1;grid-column:14;">13</div><div class="grp" style="grid-row:1;grid-column:15;">14</div><div class="grp" style="grid-row:1;grid-column:16;">15</div><div class="grp" style="grid-row:1;grid-column:17;">16</div><div class="grp" style="grid-row:1;grid-column:18;">17</div><div class="grp" style="grid-row:1;grid-column:19;">18</div><div class="per" style="grid-row:2;grid-column:1;">1</div><div class="per" style="grid-row:3;grid-column:1;">2</div><div class="per" style="grid-row:4;grid-column:1;">3</div><div class="per" style="grid-row:5;grid-column:1;">4</div><div class="per" style="grid-row:6;grid-column:1;">5</div><div class="per" style="grid-row:7;grid-column:1;">6</div><div class="per" style="grid-row:8;grid-column:1;">7</div><div class="el placeholder" style="grid-row:7;grid-column:4;"><div class="z">57–71</div><div class="sym">*</div></div><div class="el placeholder" style="grid-row:8;grid-column:4;"><div class="z">89–103</div><div class="sym">**</div></div><div class="f-label" style="grid-row:10;grid-column:1 / span 4;">* 57–71 镧系元素</div><div class="f-label" style="grid-row:11;grid-column:1 / span 4;">** 89–103 锕系元素</div><div class="el cat-nm" style="grid-row:2;grid-column:2;"><div class="el-top"><span class="z">1</span><span class="cmark">NM</span></div><div class="sym">H</div><div class="nm">氢</div><div class="ms">1.008</div></div><div class="el cat-ng" style="grid-row:2;grid-column:19;"><div class="el-top"><span class="z">2</span><span class="cmark">NG</span></div><div class="sym">He</div><div class="nm">氦</div><div class="ms">4.003</div></div><div class="el cat-am" style="grid-row:3;grid-column:2;"><div class="el-top"><span class="z">3</span><span class="cmark">AM</span></div><div class="sym">Li</div><div class="nm">锂</div><div class="ms">6.94</div></div><div class="el cat-ae" style="grid-row:3;grid-column:3;"><div class="el-top"><span class="z">4</span><span class="cmark">AE</span></div><div class="sym">Be</div><div class="nm">铍</div><div class="ms">9.012</div></div><div class="el cat-md" style="grid-row:3;grid-column:14;"><div class="el-top"><span class="z">5</span><span class="cmark">MD</span></div><div class="sym">B</div><div class="nm">硼</div><div class="ms">10.81</div></div><div class="el cat-nm" style="grid-row:3;grid-column:15;"><div class="el-top"><span class="z">6</span><span class="cmark">NM</span></div><div class="sym">C</div><div class="nm">碳</div><div class="ms">12.01</div></div><div class="el cat-nm" style="grid-row:3;grid-column:16;"><div class="el-top"><span class="z">7</span><span class="cmark">NM</span></div><div class="sym">N</div><div class="nm">氮</div><div class="ms">14.01</div></div><div class="el cat-nm" style="grid-row:3;grid-column:17;"><div class="el-top"><span class="z">8</span><span class="cmark">NM</span></div><div class="sym">O</div><div class="nm">氧</div><div class="ms">16.00</div></div><div class="el cat-hg" style="grid-row:3;grid-column:18;"><div class="el-top"><span class="z">9</span><span class="cmark">HG</span></div><div class="sym">F</div><div class="nm">氟</div><div class="ms">19.00</div></div><div class="el cat-ng" style="grid-row:3;grid-column:19;"><div class="el-top"><span class="z">10</span><span class="cmark">NG</span></div><div class="sym">Ne</div><div class="nm">氖</div><div class="ms">20.18</div></div><div class="el cat-am" style="grid-row:4;grid-column:2;"><div class="el-top"><span class="z">11</span><span class="cmark">AM</span></div><div class="sym">Na</div><div class="nm">钠</div><div class="ms">22.99</div></div><div class="el cat-ae" style="grid-row:4;grid-column:3;"><div class="el-top"><span class="z">12</span><span class="cmark">AE</span></div><div class="sym">Mg</div><div class="nm">镁</div><div class="ms">24.31</div></div><div class="el cat-pm" style="grid-row:4;grid-column:14;"><div class="el-top"><span class="z">13</span><span class="cmark">PM</span></div><div class="sym">Al</div><div class="nm">铝</div><div class="ms">26.98</div></div><div class="el cat-md" style="grid-row:4;grid-column:15;"><div class="el-top"><span class="z">14</span><span class="cmark">MD</span></div><div class="sym">Si</div><div class="nm">硅</div><div class="ms">28.09</div></div><div class="el cat-nm" style="grid-row:4;grid-column:16;"><div class="el-top"><span class="z">15</span><span class="cmark">NM</span></div><div class="sym">P</div><div class="nm">磷</div><div class="ms">30.97</div></div><div class="el cat-nm" style="grid-row:4;grid-column:17;"><div class="el-top"><span class="z">16</span><span class="cmark">NM</span></div><div class="sym">S</div><div class="nm">硫</div><div class="ms">32.06</div></div><div class="el cat-hg" style="grid-row:4;grid-column:18;"><div class="el-top"><span class="z">17</span><span class="cmark">HG</span></div><div class="sym">Cl</div><div class="nm">氯</div><div class="ms">35.45</div></div><div class="el cat-ng" style="grid-row:4;grid-column:19;"><div class="el-top"><span class="z">18</span><span class="cmark">NG</span></div><div class="sym">Ar</div><div class="nm">氩</div><div class="ms">39.95</div></div><div class="el cat-am" style="grid-row:5;grid-column:2;"><div class="el-top"><span class="z">19</span><span class="cmark">AM</span></div><div class="sym">K</div><div class="nm">钾</div><div class="ms">39.10</div></div><div class="el cat-ae" style="grid-row:5;grid-column:3;"><div class="el-top"><span class="z">20</span><span class="cmark">AE</span></div><div class="sym">Ca</div><div class="nm">钙</div><div class="ms">40.08</div></div><div class="el cat-tm" style="grid-row:5;grid-column:4;"><div class="el-top"><span class="z">21</span><span class="cmark">TM</span></div><div class="sym">Sc</div><div class="nm">钪</div><div class="ms">44.96</div></div><div class="el cat-tm" style="grid-row:5;grid-column:5;"><div class="el-top"><span class="z">22</span><span class="cmark">TM</span></div><div class="sym">Ti</div><div class="nm">钛</div><div class="ms">47.87</div></div><div class="el cat-tm" style="grid-row:5;grid-column:6;"><div class="el-top"><span class="z">23</span><span class="cmark">TM</span></div><div class="sym">V</div><div class="nm">钒</div><div class="ms">50.94</div></div><div class="el cat-tm" style="grid-row:5;grid-column:7;"><div class="el-top"><span class="z">24</span><span class="cmark">TM</span></div><div class="sym">Cr</div><div class="nm">铬</div><div class="ms">52.00</div></div><div class="el cat-tm" style="grid-row:5;grid-column:8;"><div class="el-top"><span class="z">25</span><span class="cmark">TM</span></div><div class="sym">Mn</div><div class="nm">锰</div><div class="ms">54.94</div></div><div class="el cat-tm" style="grid-row:5;grid-column:9;"><div class="el-top"><span class="z">26</span><span class="cmark">TM</span></div><div class="sym">Fe</div><div class="nm">铁</div><div class="ms">55.85</div></div><div class="el cat-tm" style="grid-row:5;grid-column:10;"><div class="el-top"><span class="z">27</span><span class="cmark">TM</span></div><div class="sym">Co</div><div class="nm">钴</div><div class="ms">58.93</div></div><div class="el cat-tm" style="grid-row:5;grid-column:11;"><div class="el-top"><span class="z">28</span><span class="cmark">TM</span></div><div class="sym">Ni</div><div class="nm">镍</div><div class="ms">58.69</div></div><div class="el cat-tm" style="grid-row:5;grid-column:12;"><div class="el-top"><span class="z">29</span><span class="cmark">TM</span></div><div class="sym">Cu</div><div class="nm">铜</div><div class="ms">63.55</div></div><div class="el cat-tm" style="grid-row:5;grid-column:13;"><div class="el-top"><span class="z">30</span><span class="cmark">TM</span></div><div class="sym">Zn</div><div class="nm">锌</div><div class="ms">65.38</div></div><div class="el cat-pm" style="grid-row:5;grid-column:14;"><div class="el-top"><span class="z">31</span><span class="cmark">PM</span></div><div class="sym">Ga</div><div class="nm">镓</div><div class="ms">69.72</div></div><div class="el cat-md" style="grid-row:5;grid-column:15;"><div class="el-top"><span class="z">32</span><span class="cmark">MD</span></div><div class="sym">Ge</div><div class="nm">锗</div><div class="ms">72.63</div></div><div class="el cat-md" style="grid-row:5;grid-column:16;"><div class="el-top"><span class="z">33</span><span class="cmark">MD</span></div><div class="sym">As</div><div class="nm">砷</div><div class="ms">74.92</div></div><div class="el cat-nm" style="grid-row:5;grid-column:17;"><div class="el-top"><span class="z">34</span><span class="cmark">NM</span></div><div class="sym">Se</div><div class="nm">硒</div><div class="ms">78.97</div></div><div class="el cat-hg" style="grid-row:5;grid-column:18;"><div class="el-top"><span class="z">35</span><span class="cmark">HG</span></div><div class="sym">Br</div><div class="nm">溴</div><div class="ms">79.90</div></div><div class="el cat-ng" style="grid-row:5;grid-column:19;"><div class="el-top"><span class="z">36</span><span class="cmark">NG</span></div><div class="sym">Kr</div><div class="nm">氪</div><div class="ms">83.80</div></div><div class="el cat-am" style="grid-row:6;grid-column:2;"><div class="el-top"><span class="z">37</span><span class="cmark">AM</span></div><div class="sym">Rb</div><div class="nm">铷</div><div class="ms">85.47</div></div><div class="el cat-ae" style="grid-row:6;grid-column:3;"><div class="el-top"><span class="z">38</span><span class="cmark">AE</span></div><div class="sym">Sr</div><div class="nm">锶</div><div class="ms">87.62</div></div><div class="el cat-tm" style="grid-row:6;grid-column:4;"><div class="el-top"><span class="z">39</span><span class="cmark">TM</span></div><div class="sym">Y</div><div class="nm">钇</div><div class="ms">88.91</div></div><div class="el cat-tm" style="grid-row:6;grid-column:5;"><div class="el-top"><span class="z">40</span><span class="cmark">TM</span></div><div class="sym">Zr</div><div class="nm">锆</div><div class="ms">91.22</div></div><div class="el cat-tm" style="grid-row:6;grid-column:6;"><div class="el-top"><span class="z">41</span><span class="cmark">TM</span></div><div class="sym">Nb</div><div class="nm">铌</div><div class="ms">92.91</div></div><div class="el cat-tm" style="grid-row:6;grid-column:7;"><div class="el-top"><span class="z">42</span><span class="cmark">TM</span></div><div class="sym">Mo</div><div class="nm">钼</div><div class="ms">95.95</div></div><div class="el cat-tm" style="grid-row:6;grid-column:8;"><div class="el-top"><span class="z">43</span><span class="cmark">TM</span></div><div class="sym">Tc</div><div class="nm">锝</div><div class="ms">(98)</div></div><div class="el cat-tm" style="grid-row:6;grid-column:9;"><div class="el-top"><span class="z">44</span><span class="cmark">TM</span></div><div class="sym">Ru</div><div class="nm">钌</div><div class="ms">101.1</div></div><div class="el cat-tm" style="grid-row:6;grid-column:10;"><div class="el-top"><span class="z">45</span><span class="cmark">TM</span></div><div class="sym">Rh</div><div class="nm">铑</div><div class="ms">102.9</div></div><div class="el cat-tm" style="grid-row:6;grid-column:11;"><div class="el-top"><span class="z">46</span><span class="cmark">TM</span></div><div class="sym">Pd</div><div class="nm">钯</div><div class="ms">106.4</div></div><div class="el cat-tm" style="grid-row:6;grid-column:12;"><div class="el-top"><span class="z">47</span><span class="cmark">TM</span></div><div class="sym">Ag</div><div class="nm">银</div><div class="ms">107.9</div></div><div class="el cat-tm" style="grid-row:6;grid-column:13;"><div class="el-top"><span class="z">48</span><span class="cmark">TM</span></div><div class="sym">Cd</div><div class="nm">镉</div><div class="ms">112.4</div></div><div class="el cat-pm" style="grid-row:6;grid-column:14;"><div class="el-top"><span class="z">49</span><span class="cmark">PM</span></div><div class="sym">In</div><div class="nm">铟</div><div class="ms">114.8</div></div><div class="el cat-pm" style="grid-row:6;grid-column:15;"><div class="el-top"><span class="z">50</span><span class="cmark">PM</span></div><div class="sym">Sn</div><div class="nm">锡</div><div class="ms">118.7</div></div><div class="el cat-md" style="grid-row:6;grid-column:16;"><div class="el-top"><span class="z">51</span><span class="cmark">MD</span></div><div class="sym">Sb</div><div class="nm">锑</div><div class="ms">121.8</div></div><div class="el cat-md" style="grid-row:6;grid-column:17;"><div class="el-top"><span class="z">52</span><span class="cmark">MD</span></div><div class="sym">Te</div><div class="nm">碲</div><div class="ms">127.6</div></div><div class="el cat-hg" style="grid-row:6;grid-column:18;"><div class="el-top"><span class="z">53</span><span class="cmark">HG</span></div><div class="sym">I</div><div class="nm">碘</div><div class="ms">126.9</div></div><div class="el cat-ng" style="grid-row:6;grid-column:19;"><div class="el-top"><span class="z">54</span><span class="cmark">NG</span></div><div class="sym">Xe</div><div class="nm">氙</div><div class="ms">131.3</div></div><div class="el cat-am" style="grid-row:7;grid-column:2;"><div class="el-top"><span class="z">55</span><span class="cmark">AM</span></div><div class="sym">Cs</div><div class="nm">铯</div><div class="ms">132.9</div></div><div class="el cat-ae" style="grid-row:7;grid-column:3;"><div class="el-top"><span class="z">56</span><span class="cmark">AE</span></div><div class="sym">Ba</div><div class="nm">钡</div><div class="ms">137.3</div></div><div class="el cat-tm" style="grid-row:7;grid-column:5;"><div class="el-top"><span class="z">72</span><span class="cmark">TM</span></div><div class="sym">Hf</div><div class="nm">铪</div><div class="ms">178.5</div></div><div class="el cat-tm" style="grid-row:7;grid-column:6;"><div class="el-top"><span class="z">73</span><span class="cmark">TM</span></div><div class="sym">Ta</div><div class="nm">钽</div><div class="ms">180.9</div></div><div class="el cat-tm" style="grid-row:7;grid-column:7;"><div class="el-top"><span class="z">74</span><span class="cmark">TM</span></div><div class="sym">W</div><div class="nm">钨</div><div class="ms">183.8</div></div><div class="el cat-tm" style="grid-row:7;grid-column:8;"><div class="el-top"><span class="z">75</span><span class="cmark">TM</span></div><div class="sym">Re</div><div class="nm">铼</div><div class="ms">186.2</div></div><div class="el cat-tm" style="grid-row:7;grid-column:9;"><div class="el-top"><span class="z">76</span><span class="cmark">TM</span></div><div class="sym">Os</div><div class="nm">锇</div><div class="ms">190.2</div></div><div class="el cat-tm" style="grid-row:7;grid-column:10;"><div class="el-top"><span class="z">77</span><span class="cmark">TM</span></div><div class="sym">Ir</div><div class="nm">铱</div><div class="ms">192.2</div></div><div class="el cat-tm" style="grid-row:7;grid-column:11;"><div class="el-top"><span class="z">78</span><span class="cmark">TM</span></div><div class="sym">Pt</div><div class="nm">铂</div><div class="ms">195.1</div></div><div class="el cat-tm" style="grid-row:7;grid-column:12;"><div class="el-top"><span class="z">79</span><span class="cmark">TM</span></div><div class="sym">Au</div><div class="nm">金</div><div class="ms">197.0</div></div><div class="el cat-tm" style="grid-row:7;grid-column:13;"><div class="el-top"><span class="z">80</span><span class="cmark">TM</span></div><div class="sym">Hg</div><div class="nm">汞</div><div class="ms">200.6</div></div><div class="el cat-pm" style="grid-row:7;grid-column:14;"><div class="el-top"><span class="z">81</span><span class="cmark">PM</span></div><div class="sym">Tl</div><div class="nm">铊</div><div class="ms">204.4</div></div><div class="el cat-pm" style="grid-row:7;grid-column:15;"><div class="el-top"><span class="z">82</span><span class="cmark">PM</span></div><div class="sym">Pb</div><div class="nm">铅</div><div class="ms">207.2</div></div><div class="el cat-pm" style="grid-row:7;grid-column:16;"><div class="el-top"><span class="z">83</span><span class="cmark">PM</span></div><div class="sym">Bi</div><div class="nm">铋</div><div class="ms">209.0</div></div><div class="el cat-md" style="grid-row:7;grid-column:17;"><div class="el-top"><span class="z">84</span><span class="cmark">MD</span></div><div class="sym">Po</div><div class="nm">钋</div><div class="ms">(209)</div></div><div class="el cat-hg" style="grid-row:7;grid-column:18;"><div class="el-top"><span class="z">85</span><span class="cmark">HG</span></div><div class="sym">At</div><div class="nm">砹</div><div class="ms">(210)</div></div><div class="el cat-ng" style="grid-row:7;grid-column:19;"><div class="el-top"><span class="z">86</span><span class="cmark">NG</span></div><div class="sym">Rn</div><div class="nm">氡</div><div class="ms">(222)</div></div><div class="el cat-am" style="grid-row:8;grid-column:2;"><div class="el-top"><span class="z">87</span><span class="cmark">AM</span></div><div class="sym">Fr</div><div class="nm">钫</div><div class="ms">(223)</div></div><div class="el cat-ae" style="grid-row:8;grid-column:3;"><div class="el-top"><span class="z">88</span><span class="cmark">AE</span></div><div class="sym">Ra</div><div class="nm">镭</div><div class="ms">(226)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:5;"><div class="el-top"><span class="z">104</span><span class="cmark">TM</span></div><div class="sym">Rf</div><div class="nm">𬬻</div><div class="ms">(267)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:6;"><div class="el-top"><span class="z">105</span><span class="cmark">TM</span></div><div class="sym">Db</div><div class="nm">𬭊</div><div class="ms">(268)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:7;"><div class="el-top"><span class="z">106</span><span class="cmark">TM</span></div><div class="sym">Sg</div><div class="nm">𬭳</div><div class="ms">(269)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:8;"><div class="el-top"><span class="z">107</span><span class="cmark">TM</span></div><div class="sym">Bh</div><div class="nm">𬭛</div><div class="ms">(270)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:9;"><div class="el-top"><span class="z">108</span><span class="cmark">TM</span></div><div class="sym">Hs</div><div class="nm">𬭶</div><div class="ms">(277)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:10;"><div class="el-top"><span class="z">109</span><span class="cmark">TM</span></div><div class="sym">Mt</div><div class="nm">鿏</div><div class="ms">(278)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:11;"><div class="el-top"><span class="z">110</span><span class="cmark">TM</span></div><div class="sym">Ds</div><div class="nm">𫟼</div><div class="ms">(281)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:12;"><div class="el-top"><span class="z">111</span><span class="cmark">TM</span></div><div class="sym">Rg</div><div class="nm">𬬭</div><div class="ms">(282)</div></div><div class="el cat-tm" style="grid-row:8;grid-column:13;"><div class="el-top"><span class="z">112</span><span class="cmark">TM</span></div><div class="sym">Cn</div><div class="nm">鿔</div><div class="ms">(285)</div></div><div class="el cat-pm" style="grid-row:8;grid-column:14;"><div class="el-top"><span class="z">113</span><span class="cmark">PM</span></div><div class="sym">Nh</div><div class="nm">鿭</div><div class="ms">(286)</div></div><div class="el cat-pm" style="grid-row:8;grid-column:15;"><div class="el-top"><span class="z">114</span><span class="cmark">PM</span></div><div class="sym">Fl</div><div class="nm">𫓧</div><div class="ms">(289)</div></div><div class="el cat-pm" style="grid-row:8;grid-column:16;"><div class="el-top"><span class="z">115</span><span class="cmark">PM</span></div><div class="sym">Mc</div><div class="nm">镆</div><div class="ms">(290)</div></div><div class="el cat-pm" style="grid-row:8;grid-column:17;"><div class="el-top"><span class="z">116</span><span class="cmark">PM</span></div><div class="sym">Lv</div><div class="nm">𫟷</div><div class="ms">(293)</div></div><div class="el cat-hg" style="grid-row:8;grid-column:18;"><div class="el-top"><span class="z">117</span><span class="cmark">HG</span></div><div class="sym">Ts</div><div class="nm">鿬</div><div class="ms">(294)</div></div><div class="el cat-ng" style="grid-row:8;grid-column:19;"><div class="el-top"><span class="z">118</span><span class="cmark">NG</span></div><div class="sym">Og</div><div class="nm">鿫</div><div class="ms">(294)</div></div><div class="el cat-la" style="grid-row:10;grid-column:5;"><div class="el-top"><span class="z">57</span><span class="cmark">LA</span></div><div class="sym">La</div><div class="nm">镧</div><div class="ms">138.9</div></div><div class="el cat-la" style="grid-row:10;grid-column:6;"><div class="el-top"><span class="z">58</span><span class="cmark">LA</span></div><div class="sym">Ce</div><div class="nm">铈</div><div class="ms">140.1</div></div><div class="el cat-la" style="grid-row:10;grid-column:7;"><div class="el-top"><span class="z">59</span><span class="cmark">LA</span></div><div class="sym">Pr</div><div class="nm">镨</div><div class="ms">140.9</div></div><div class="el cat-la" style="grid-row:10;grid-column:8;"><div class="el-top"><span class="z">60</span><span class="cmark">LA</span></div><div class="sym">Nd</div><div class="nm">钕</div><div class="ms">144.2</div></div><div class="el cat-la" style="grid-row:10;grid-column:9;"><div class="el-top"><span class="z">61</span><span class="cmark">LA</span></div><div class="sym">Pm</div><div class="nm">钷</div><div class="ms">(145)</div></div><div class="el cat-la" style="grid-row:10;grid-column:10;"><div class="el-top"><span class="z">62</span><span class="cmark">LA</span></div><div class="sym">Sm</div><div class="nm">钐</div><div class="ms">150.4</div></div><div class="el cat-la" style="grid-row:10;grid-column:11;"><div class="el-top"><span class="z">63</span><span class="cmark">LA</span></div><div class="sym">Eu</div><div class="nm">铕</div><div class="ms">152.0</div></div><div class="el cat-la" style="grid-row:10;grid-column:12;"><div class="el-top"><span class="z">64</span><span class="cmark">LA</span></div><div class="sym">Gd</div><div class="nm">钆</div><div class="ms">157.3</div></div><div class="el cat-la" style="grid-row:10;grid-column:13;"><div class="el-top"><span class="z">65</span><span class="cmark">LA</span></div><div class="sym">Tb</div><div class="nm">铽</div><div class="ms">158.9</div></div><div class="el cat-la" style="grid-row:10;grid-column:14;"><div class="el-top"><span class="z">66</span><span class="cmark">LA</span></div><div class="sym">Dy</div><div class="nm">镝</div><div class="ms">162.5</div></div><div class="el cat-la" style="grid-row:10;grid-column:15;"><div class="el-top"><span class="z">67</span><span class="cmark">LA</span></div><div class="sym">Ho</div><div class="nm">钬</div><div class="ms">164.9</div></div><div class="el cat-la" style="grid-row:10;grid-column:16;"><div class="el-top"><span class="z">68</span><span class="cmark">LA</span></div><div class="sym">Er</div><div class="nm">铒</div><div class="ms">167.3</div></div><div class="el cat-la" style="grid-row:10;grid-column:17;"><div class="el-top"><span class="z">69</span><span class="cmark">LA</span></div><div class="sym">Tm</div><div class="nm">铥</div><div class="ms">168.9</div></div><div class="el cat-la" style="grid-row:10;grid-column:18;"><div class="el-top"><span class="z">70</span><span class="cmark">LA</span></div><div class="sym">Yb</div><div class="nm">镱</div><div class="ms">173.0</div></div><div class="el cat-la" style="grid-row:10;grid-column:19;"><div class="el-top"><span class="z">71</span><span class="cmark">LA</span></div><div class="sym">Lu</div><div class="nm">镥</div><div class="ms">175.0</div></div><div class="el cat-ac" style="grid-row:11;grid-column:5;"><div class="el-top"><span class="z">89</span><span class="cmark">AC</span></div><div class="sym">Ac</div><div class="nm">锕</div><div class="ms">(227)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:6;"><div class="el-top"><span class="z">90</span><span class="cmark">AC</span></div><div class="sym">Th</div><div class="nm">钍</div><div class="ms">232.0</div></div><div class="el cat-ac" style="grid-row:11;grid-column:7;"><div class="el-top"><span class="z">91</span><span class="cmark">AC</span></div><div class="sym">Pa</div><div class="nm">镤</div><div class="ms">231.0</div></div><div class="el cat-ac" style="grid-row:11;grid-column:8;"><div class="el-top"><span class="z">92</span><span class="cmark">AC</span></div><div class="sym">U</div><div class="nm">铀</div><div class="ms">238.0</div></div><div class="el cat-ac" style="grid-row:11;grid-column:9;"><div class="el-top"><span class="z">93</span><span class="cmark">AC</span></div><div class="sym">Np</div><div class="nm">镎</div><div class="ms">(237)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:10;"><div class="el-top"><span class="z">94</span><span class="cmark">AC</span></div><div class="sym">Pu</div><div class="nm">钚</div><div class="ms">(244)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:11;"><div class="el-top"><span class="z">95</span><span class="cmark">AC</span></div><div class="sym">Am</div><div class="nm">镅</div><div class="ms">(243)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:12;"><div class="el-top"><span class="z">96</span><span class="cmark">AC</span></div><div class="sym">Cm</div><div class="nm">锔</div><div class="ms">(247)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:13;"><div class="el-top"><span class="z">97</span><span class="cmark">AC</span></div><div class="sym">Bk</div><div class="nm">锫</div><div class="ms">(247)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:14;"><div class="el-top"><span class="z">98</span><span class="cmark">AC</span></div><div class="sym">Cf</div><div class="nm">锎</div><div class="ms">(251)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:15;"><div class="el-top"><span class="z">99</span><span class="cmark">AC</span></div><div class="sym">Es</div><div class="nm">锿</div><div class="ms">(252)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:16;"><div class="el-top"><span class="z">100</span><span class="cmark">AC</span></div><div class="sym">Fm</div><div class="nm">镄</div><div class="ms">(257)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:17;"><div class="el-top"><span class="z">101</span><span class="cmark">AC</span></div><div class="sym">Md</div><div class="nm">钔</div><div class="ms">(258)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:18;"><div class="el-top"><span class="z">102</span><span class="cmark">AC</span></div><div class="sym">No</div><div class="nm">锘</div><div class="ms">(259)</div></div><div class="el cat-ac" style="grid-row:11;grid-column:19;"><div class="el-top"><span class="z">103</span><span class="cmark">AC</span></div><div class="sym">Lr</div><div class="nm">铹</div><div class="ms">(266)</div></div>
+    
+    <div class="legend-area" style="grid-row:2 / span 3;grid-column:4 / span 10;">
+      <div class="sample-box">
+        <div class="sample-el">
+          <div class="el-top"><span class="z">6</span><span class="cmark">NM</span></div>
+          <div class="sym">C</div>
+          <div class="nm">碳</div>
+          <div class="ms">12.01</div>
+        </div>
+        <div class="sample-notes">
+          <div><b>6</b> — 原子序数</div>
+          <div><b>C</b> — 元素符号</div>
+          <div><b>Name</b> — 中文名称</div>
+          <div><b>12.01</b> — 相对原子质量</div>
+        </div>
+      </div>
+      <div class="leg-grid"><span class="leg-item"><span class="leg-sw cat-am">AM</span> 碱金属</span><span class="leg-item"><span class="leg-sw cat-ae">AE</span> 碱土金属</span><span class="leg-item"><span class="leg-sw cat-tm">TM</span> 过渡金属</span><span class="leg-item"><span class="leg-sw cat-pm">PM</span> 贫金属</span><span class="leg-item"><span class="leg-sw cat-md">MD</span> 类金属</span><span class="leg-item"><span class="leg-sw cat-nm">NM</span> 非金属</span><span class="leg-item"><span class="leg-sw cat-hg">HG</span> 卤素</span><span class="leg-item"><span class="leg-sw cat-ng">NG</span> 稀有气体</span><span class="leg-item"><span class="leg-sw cat-la">LA</span> 镧系</span><span class="leg-item"><span class="leg-sw cat-ac">AC</span> 锕系</span></div>
+    </div>
+    
+  </div>
+  <footer>
+    <span>awesome-A4 · Free CC0 Chemistry Reference (ZH) · Standard IUPAC Atomic Weights</span>
+    <span>github.com/Linghui/awesome-A4</span>
+  </footer>
+</div>
+</body>
+</html>

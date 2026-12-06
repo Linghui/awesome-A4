@@ -1,0 +1,19 @@
+{
+  "id": "aesops-fables-mini-zine",
+  "category": "03-public-domain-books",
+  "title_zh": "一纸八页公版口袋书：《伊索寓言精选》（5 语言）",
+  "title_en": "Aesop's Fables — 1-Sheet 8-Page Pocket Book",
+  "summary_zh": "仅需 1 张 A4 纸，单面打印、中间剪一刀，即可折成一本 8 页随身小书！精选 6 则公版经典寓言，附 5 种语言独立版本。",
+  "summary_en": "Turn a single sheet of A4 paper into an 8-page pocket storybook with one simple cut! 6 timeless Public Domain Aesop's Fables in 5 languages.",
+  "languages": ["en", "fr", "sw", "es", "zh"],
+  "pages": 1,
+  "orientation": "landscape",
+  "print_mode": "single-sided",
+  "tools_needed": ["scissors"],
+  "ink_friendly": true,
+  "license": "Public Domain / CC0-1.0",
+  "tags": ["zine", "public-domain", "books", "fables", "kids", "reading", "multilingual"],
+  "created_at": "2026-12-07",
+  "instructions_zh": "横向 100% 实际大小单面打印 1 页 A4，按封底图示 4 步折叠并在中央实线处剪一刀，立成 8 页口袋书。",
+  "instructions_en": "Print 1 landscape A4 sheet single-sided at 100%, follow the 4-step fold diagram on the back cover, and cut the center slit only."
+}

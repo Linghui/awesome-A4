@@ -1,0 +1,36 @@
+# Dual License — awesome-A4
+
+This project is built to share free, high-quality, printable A4 content with everyone in the world.
+
+## 1. Printable Content (`printables/`) — CC0 1.0 Universal (Public Domain Dedication)
+
+Unless explicitly noted otherwise inside an item's `meta.json` (for example, `CC-BY-4.0` or classical works in the Public Domain), all original printable designs, layouts, SVG illustrations, and templates in `printables/` are dedicated to the public domain under **CC0 1.0 Universal**.
+
+You are free to:
+- **Print** as many copies as you want for home, classrooms, libraries, workshops, or communities.
+- **Share & redistribute** freely, offline or online, without asking permission.
+- **Translate, adapt, and remix** for local languages, curricula, or needs.
+
+Full text: https://creativecommons.org/publicdomain/zero/1.0/
+
+## 2. Scripts, Generators & Website (`scripts/`, `docs/`) — MIT License
+
+Copyright (c) 2026 Linghui and awesome-A4 contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

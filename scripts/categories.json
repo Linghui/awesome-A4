@@ -1,0 +1,66 @@
+[
+  {
+    "id": "01-paper-crafts",
+    "emoji": "✈️",
+    "name_zh": "纸艺与折纸",
+    "name_en": "Paper Crafts & Origami",
+    "desc_zh": "带精确折痕线的纸飞机、经典折纸、立体纸模与动手小手工。",
+    "desc_en": "Print-and-fold paper airplanes with exact crease lines, origami, hexaflexagons & DIY papercraft."
+  },
+  {
+    "id": "02-games-and-cards",
+    "emoji": "🎲",
+    "name_zh": "桌游与卡牌",
+    "name_en": "Games, Puzzles & Cards",
+    "desc_zh": "问答游戏卡、亲子破冰卡、双人纸笔对战游戏与单人纸笔谜题。",
+    "desc_en": "Trivia & conversation card decks, two-player pen-and-paper games, and solo logic puzzles."
+  },
+  {
+    "id": "03-public-domain-books",
+    "emoji": "📖",
+    "name_zh": "公版口袋书（Zine）",
+    "name_en": "Public Domain Pocket Books",
+    "desc_zh": "一张 A4 纸剪一刀折成 8 页的迷你经典读物，收录寓言、诗词、短篇与哲思。",
+    "desc_en": "One-sheet 8-page folded pocket zines and booklets of timeless public-domain literature."
+  },
+  {
+    "id": "04-learning-and-kids",
+    "emoji": "🔬",
+    "name_zh": "教育启蒙与科学",
+    "name_en": "Learning, Science & Kids",
+    "desc_zh": "一页知识海报、元素周期表、识字/单词卡、数学教具、练字帖与科学图解。",
+    "desc_en": "One-page science posters, periodic tables, flashcards, math manipulatives & practice sheets."
+  },
+  {
+    "id": "05-productivity-templates",
+    "emoji": "📝",
+    "name_zh": "效率纸张与手账",
+    "name_en": "Productivity & Paper Templates",
+    "desc_zh": "康奈尔笔记、点阵纸、五线谱、习惯打卡、一页计划表与实用折叠小物。",
+    "desc_en": "Cornell notes, 5mm dot grids, music staves, planners, habit trackers & foldable desk tools."
+  },
+  {
+    "id": "06-life-and-emergency",
+    "emoji": "🧭",
+    "name_zh": "生活实用与应急",
+    "name_en": "Everyday Life & Emergency Guides",
+    "desc_zh": "常用绳结、急救速查、厨房换算、旅行清单、跨语言沟通卡与健康拉伸。",
+    "desc_en": "Essential knots, first-aid quick cards, kitchen charts, checklists & everyday reference guides."
+  },
+  {
+    "id": "07-math-code-makers",
+    "emoji": "📐",
+    "name_zh": "理科、编程与工具",
+    "name_en": "Math, Code & Maker Tools",
+    "desc_zh": "1:1 精确打印尺、量角器、几何多面体展开图、编程与极客一页速查表。",
+    "desc_en": "True-scale rulers, protractors, geometric nets, and developer / maker cheat sheets."
+  },
+  {
+    "id": "08-art-and-mindfulness",
+    "emoji": "🎨",
+    "name_zh": "艺术、涂色与减压",
+    "name_en": "Art, Coloring & Mindfulness",
+    "desc_zh": "几何曼陀罗减压涂色、禅绕画练习、公版艺术卡片与可剪裁极简书签。",
+    "desc_en": "Geometric mandalas, mindful coloring pages, cutout bookmarks & classic art linework."
+  }
+]

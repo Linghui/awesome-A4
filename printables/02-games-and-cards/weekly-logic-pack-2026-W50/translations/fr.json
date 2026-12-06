@@ -1,0 +1,10 @@
+{
+  "title": "Cahier Hebdomadaire de Logique",
+  "subtitle": "2 Sudokus + Labyrinthe + Solutions · Impression A4 Noir & Blanc",
+  "easy": "A. Sudoku (Facile)",
+  "medium": "B. Sudoku (Moyen)",
+  "maze": "C. Trouve le chemin (Départ ▶ vers Étoile ★)",
+  "rules": "Règle du Sudoku : Remplis de 1 à 9 chaque ligne, colonne et bloc 3×3 sans répétition.",
+  "answers": "Corrigé / Solutions",
+  "edition_tag": "Numéro Cloud"
+}

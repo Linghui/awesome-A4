@@ -1,0 +1,19 @@
+{
+  "id": "clean-water-and-hygiene-guide",
+  "category": "06-life-and-emergency",
+  "title_zh": "基础生命健康海报：清洁饮水、科学洗手与口服补液 ORS（5 语言）",
+  "title_en": "Essential Health Poster: Clean Water, Handwashing & Homemade ORS",
+  "summary_zh": "基于 WHO/UNICEF 公共卫生常识：6 步肥皂洗手法、低成本安全饮水（煮沸与太阳光消毒 SODIS）、家庭自制防脱水口服补液（ORS）配方与就医警示。",
+  "summary_en": "WHO/UNICEF-aligned public health sheet: 6-step handwashing, safe drinking water (boiling & SODIS solar disinfection), and homemade ORS rehydration formula.",
+  "languages": ["en", "fr", "sw", "es", "zh"],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": ["none"],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": ["health", "clean-water", "handwashing", "ORS", "WHO", "community", "schools", "multilingual"],
+  "created_at": "2026-12-07",
+  "instructions_zh": "普通黑白 A4 单面打印，适合张贴在学校教室、社区取水点、家庭厨房或卫生间墙面。",
+  "instructions_en": "Print 1 B&W A4 sheet single-sided and post in classrooms, community water points, kitchens, or handwashing stations."
+}

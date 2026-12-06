@@ -1,0 +1,17 @@
+{
+  "title": "4 Juegos de Papel y Lápiz (2 Jugadores)",
+  "subtitle": "Solo 1 hoja A4 y dos lápices — ¡sin tijeras y listo para jugar!",
+  "g1_title": "1. Timbiriche (Puntos y Cajas)",
+  "g1_rule": "Dibuja por turnos 1 línea entre dos puntos vecinos. Al cerrar un cuadrado escribe tu inicial y repite turno. ¡Gana quien haga más cajas!",
+  "g2_title": "2. Tres en Raya Definitivo",
+  "g2_rule": "Marca X u O en un tablero pequeño. La casilla elegida envía a tu rival al tablero grande equivalente. Gana 3 tableros grandes en línea.",
+  "g3_title": "3. Cuatro en Línea (Gravedad)",
+  "g3_rule": "Escribe X u O siempre en el círculo vacío MÁS BAJO de cualquier columna. Gana el primero que conecte 4 en línea.",
+  "g4_title": "4. Conexión Hex (7×7)",
+  "g4_rule": "Jugador 1 (●) conecta ARRIBA con ABAJO. Jugador 2 (✕) conecta IZQUIERDA con DERECHA. ¡Nunca hay empate!",
+  "top": "ARRIBA ●",
+  "bottom": "ABAJO ●",
+  "left": "IZQ ✕",
+  "right": "DER ✕",
+  "score": "Puntos:  J1 ____  vs  J2 ____"
+}

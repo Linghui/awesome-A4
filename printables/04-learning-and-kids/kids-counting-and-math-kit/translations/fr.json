@@ -1,0 +1,24 @@
+{
+  "p1_title": "Cartes de Nombres et de Comptage (1–12)",
+  "p1_sub": "Découpe sur les pointillés · Compte les points et assemble deux cartes pour pratiquer l'addition !",
+  "p2_title": "Table de Multiplication et Disques de Fractions",
+  "p2_sub": "Apprends les tables (1–10) et découpe les fractions pour comparer les parts avec les mains !",
+  "mult_heading": "A. Table de Multiplication (1 × 1 à 10 × 10)",
+  "frac_heading": "B. Disques de Fractions à Découper (Compare : 1/2 = 2/4 = 3/6 = 4/8 !)",
+  "whole": "1 Entier",
+  "words": [
+    "un",
+    "deux",
+    "trois",
+    "quatre",
+    "cinq",
+    "six",
+    "sept",
+    "huit",
+    "neuf",
+    "dix",
+    "onze",
+    "douze"
+  ],
+  "tip": "Astuce classe/famille : Tirez 2 cartes et comptez tous les points ensemble pour découvrir l'addition !"
+}

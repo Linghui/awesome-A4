@@ -1,0 +1,97 @@
+{
+  "title": "World Curiosity Quiz Cards",
+  "subtitle": "Cut along dashed lines (18 Cards) · Single-sided B&W · Answers upside-down below each question",
+  "ans_prefix": "Answer: ",
+  "cards": [
+    [
+      "NATURE",
+      "Which animal is the tallest land animal on Earth?",
+      "The giraffe (up to 5.5 meters tall)!"
+    ],
+    [
+      "SCIENCE",
+      "What gas do green plants release into the air when they make food in sunlight?",
+      "Oxygen — the air we breathe!"
+    ],
+    [
+      "EARTH",
+      "Which river in Africa is one of the two longest rivers in the world?",
+      "The Nile River (~6,650 km)."
+    ],
+    [
+      "BODY",
+      "How many times does a healthy resting human heart beat in one single day?",
+      "About 100,000 times every day!"
+    ],
+    [
+      "SPACE",
+      "Why does the Moon shine bright in the night sky?",
+      "It reflects sunlight like a giant mirror."
+    ],
+    [
+      "WATER",
+      "At what temperature (in °C) does clean water boil at sea level?",
+      "100°C — boiling kills germs in water!"
+    ],
+    [
+      "MATH",
+      "A farmer has 4 baskets with 6 mangoes each. If she shares 5 mangoes, how many are left?",
+      "19 mangoes (4 × 6 − 5 = 19)."
+    ],
+    [
+      "ANIMALS",
+      "How many hearts does an octopus have?",
+      "Three hearts — and blue blood!"
+    ],
+    [
+      "IMAGINE",
+      "GROUP CHALLENGE: Name 3 ways your school or village could save clean water every day.",
+      "Open discussion — celebrate every creative idea!"
+    ],
+    [
+      "SCIENCE",
+      "Why do we see lightning BEFORE we hear thunder during a storm?",
+      "Light travels nearly a million times faster than sound."
+    ],
+    [
+      "EARTH",
+      "How many continents are there on planet Earth?",
+      "7: Africa, Asia, Europe, N. America, S. America, Oceania, Antarctica."
+    ],
+    [
+      "NATURE",
+      "Why are honeybees so important for the food humans eat?",
+      "They pollinate flowers so fruits, nuts & crops can grow."
+    ],
+    [
+      "BODY",
+      "Which organ in your body uses about 20% of all your energy even while resting?",
+      "Your brain!"
+    ],
+    [
+      "SPACE",
+      "How long does it take Earth to travel once completely around the Sun?",
+      "One year (about 365.25 days)."
+    ],
+    [
+      "MATH",
+      "Riddle: I am an odd number. Take away one letter and I become 'even'. What number am I?",
+      "SEVEN (remove 'S' → EVEN)!"
+    ],
+    [
+      "HEALTH",
+      "For how many seconds should you scrub your hands with soap to wash away germs?",
+      "At least 20 seconds (sing a short song twice!)."
+    ],
+    [
+      "ANIMALS",
+      "Which mammal can truly fly — not just glide?",
+      "The bat!"
+    ],
+    [
+      "IMAGINE",
+      "STORY GAME: If you could invent one helpful machine for your community, what would it do?",
+      "Everyone takes 30 seconds to pitch their invention!"
+    ]
+  ]
+}

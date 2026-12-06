@@ -1,0 +1,19 @@
+{
+  "id": "classic-paper-games-pack",
+  "category": "02-games-and-cards",
+  "title_zh": "一纸四玩：经典双人纸笔对战合集（5 语言）",
+  "title_en": "4-in-1 Classic Two-Player Paper Games Sheet",
+  "summary_zh": "无需剪刀和棋子，只需一张 A4 纸和两支笔！包含点格棋、终极井字棋、重力四子连线与六边形连线棋（Hex），附简明规则。",
+  "summary_en": "Zero scissors or pieces—just 1 A4 sheet and pens! Includes Dots & Boxes, Ultimate Tic-Tac-Toe, Gravity 4-in-a-Row & Hex.",
+  "languages": ["en", "fr", "sw", "es", "zh"],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": ["pen"],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": ["two-player", "kids", "classroom", "no-scissors", "strategy", "games"],
+  "created_at": "2026-12-07",
+  "instructions_zh": "黑白单面打印 1 页 A4，两人各拿一支笔即可直接对战，适合课间、旅途和亲子时光。",
+  "instructions_en": "Print 1 A4 page single-sided, grab two pens or pencils, and play 4 timeless strategy games anywhere."
+}

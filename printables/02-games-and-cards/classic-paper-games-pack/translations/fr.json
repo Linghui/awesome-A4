@@ -1,0 +1,17 @@
+{
+  "title": "4 Jeux Papier-Crayon pour 2 Joueurs",
+  "subtitle": "1 seule feuille A4 + deux crayons — sans ciseaux, prêt à jouer !",
+  "g1_title": "1. Pipopipette (Points et Boîtes)",
+  "g1_rule": "Trace à tour de rôle 1 trait entre deux points voisins. Ferme un carré pour y écrire ton initiale et rejouer. Plus de carrés gagne !",
+  "g2_title": "2. Morpion Ultime",
+  "g2_rule": "Joue X ou O dans une petite grille. La case choisie envoie l'adversaire dans la grande case correspondante ! Aligne 3 grandes cases.",
+  "g3_title": "3. Puissance 4 sur Papier",
+  "g3_rule": "Écris X ou O dans le cercle vide le PLUS BAS d'une colonne (gravité !). Le premier à aligner 4 symboles gagne.",
+  "g4_title": "4. Hex (7×7)",
+  "g4_rule": "Joueur 1 (●) relie le HAUT au BAS. Joueur 2 (✕) relie la GAUCHE à la DROITE. Match nul impossible !",
+  "top": "HAUT ●",
+  "bottom": "BAS ●",
+  "left": "GAUCHE ✕",
+  "right": "DROITE ✕",
+  "score": "Score :  J1 ____  vs  J2 ____"
+}

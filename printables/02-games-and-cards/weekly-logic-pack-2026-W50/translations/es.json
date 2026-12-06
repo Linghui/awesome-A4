@@ -1,0 +1,10 @@
+{
+  "title": "Cuaderno Semanal de Lógica",
+  "subtitle": "2 Sudokus + Laberinto + Soluciones · Impresión A4 Blanco y Negro",
+  "easy": "A. Sudoku (Fácil)",
+  "medium": "B. Sudoku (Medio)",
+  "maze": "C. Encuentra el camino (Inicio ▶ hasta Estrella ★)",
+  "rules": "Regla del Sudoku: Escribe del 1 al 9 en cada fila, columna y cuadro 3×3 sin repetir.",
+  "answers": "Soluciones",
+  "edition_tag": "Edición Nube"
+}

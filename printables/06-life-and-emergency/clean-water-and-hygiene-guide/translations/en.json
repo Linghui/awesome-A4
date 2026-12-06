@@ -1,0 +1,66 @@
+{
+  "title": "Healthy Hands · Safe Water · Rehydration",
+  "subtitle": "Essential Low-Cost Family & School Health Guide (Aligned with WHO / UNICEF Public Health Basics)",
+  "s1_title": "1. WASH HANDS WITH SOAP (AT LEAST 20 SECONDS)",
+  "s1_when": "CRITICAL TIMES: Before eating or cooking · After using the toilet · After cleaning a child · After touching animals.",
+  "s1_steps": [
+    [
+      "1. Wet & Soap",
+      "Wet hands with clean water and apply soap (or clean wood ash if no soap)."
+    ],
+    [
+      "2. Palms",
+      "Rub palms firmly together."
+    ],
+    [
+      "3. Backs",
+      "Wash the back of both hands."
+    ],
+    [
+      "4. Between Fingers",
+      "Interlace fingers and scrub well."
+    ],
+    [
+      "5. Thumbs & Nails",
+      "Clean around both thumbs and fingertips."
+    ],
+    [
+      "6. Rinse & Air Dry",
+      "Rinse with clean poured water; air dry."
+    ]
+  ],
+  "s2_title": "2. MAKE DRINKING WATER SAFE",
+  "s2_methods": [
+    [
+      "Method A · Boiling (Most Reliable)",
+      "Filter cloudy water through a clean folded cloth first. Bring water to a full rolling boil for at least 1 full minute (3 min at high altitude). Let cool in a covered clean container."
+    ],
+    [
+      "Method B · Solar Disinfection (SODIS)",
+      "Fill a clean, clear PET plastic bottle (up to 2L) with clear water, shake to add oxygen, and place flat in direct sunlight for 6 hours (2 full days if cloudy). UV rays kill germs!"
+    ],
+    [
+      "Safe Storage Rule",
+      "Always store safe water in a clean, covered narrow-neck container. Pour water out—never dip dirty cups or hands inside!"
+    ]
+  ],
+  "s3_title": "3. HOMEMADE ORAL REHYDRATION (ORS) — FIGHTING DEHYDRATION",
+  "s3_intro": "Diarrhea causes dangerous water & salt loss, especially in young children. If medical ORS packets are not available, prepare clean homemade ORS carefully:",
+  "s3_recipe": [
+    [
+      "1 LITER",
+      "Clean, safe drinking water (5 cups of 200 mL)"
+    ],
+    [
+      "6 LEVEL tsp",
+      "Sugar (approx. 30 grams — level, never heaped!)"
+    ],
+    [
+      "½ LEVEL tsp",
+      "Salt (approx. 2.5 grams — taste should be NO saltier than tears!)"
+    ]
+  ],
+  "s3_use": "Stir until completely dissolved. Give small, frequent sips (especially after each loose stool). Make a fresh batch every 24 hours. Keep breastfeeding infants!",
+  "s3_warn_title": "SEEK A HEALTH CLINIC IMMEDIATELY IF:",
+  "s3_warn": "Unable to drink or repeated vomiting · Blood in stool · High fever · Sunken eyes, very dry mouth, or extreme drowsiness · Symptoms last more than 2 days."
+}

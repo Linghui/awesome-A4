@@ -1,0 +1,24 @@
+{
+  "model": "DART-01 · AVION EN PAPIER",
+  "subtitle": "Imprimer à 100% sur A4 · Sans ciseaux",
+  "legend_title": "ÉTAPES DE PLIAGE (1 → 6)",
+  "steps": [
+    "1. Plie en deux dans la longueur (Ligne 1), puis déplie.",
+    "2. Rabats les deux coins du haut vers le centre (Lignes 2).",
+    "3. Rabats encore les bords inclinés vers le centre (Lignes 3).",
+    "4. Plie l'avion en deux vers l'arrière (rabats à l'intérieur).",
+    "5. Abaisse les deux ailes le long des Lignes 5.",
+    "6. Option : relève les petits ailerons (Lignes 6)."
+  ],
+  "trim_title": "RÉGLAGE DU VOL",
+  "trim_tips": [
+    "• Pique du nez ? Relève légèrement l'arrière des ailes.",
+    "• Remonte trop vite ? Baisse légèrement l'arrière des ailes.",
+    "• Lance doucement, droit devant toi !"
+  ],
+  "valley": "Pli vallée (vers soi)",
+  "mountain": "Pli central",
+  "wing_l": "AILE GAUCHE",
+  "wing_r": "AILE DROITE",
+  "nose": "NEZ ▲"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "printable-ruler-and-protractor",
+  "category": "07-math-code-makers",
+  "title_zh": "1:1 精确打印直尺、量角器与圆孔直径卡（全球通用）",
+  "title_en": "True-Scale 1:1 Metric/Imperial Ruler, Protractor & Gauge Sheet",
+  "summary_zh": "按 100% 原比例打印即可当真实工具使用：含 260mm 毫米尺、10 英寸尺、180° 可剪裁量角器、银行卡标准尺寸校准框、3–20mm 圆孔直径对比卡与 A 系列纸张比例图。",
+  "summary_en": "Print at 100% scale for real working tools: 260mm ruler, 10-inch ruler, 180° cutout protractor, credit-card calibration check, metric circle gauges & A-paper ratios.",
+  "languages": ["universal"],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": ["scissors"],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": ["ruler", "protractor", "math", "makers", "geometry", "true-scale", "classroom"],
+  "created_at": "2026-12-07",
+  "instructions_zh": "务必选择「100% 实际大小（Actual Size）」打印！打印后可用标准银行卡核对校准框，确认零缩放误差后再沿虚线剪下使用。",
+  "instructions_en": "MUST print at 100% Actual Size (no scaling). Verify accuracy with any standard credit/ID card on the calibration box before cutting."
+}

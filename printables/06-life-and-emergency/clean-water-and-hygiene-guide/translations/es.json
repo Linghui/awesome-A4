@@ -1,0 +1,66 @@
+{
+  "title": "Manos Limpias · Agua Segura · Rehidratación",
+  "subtitle": "Guía Esencial de Salud para Familias y Escuelas (Basada en principios básicos de OMS / UNICEF)",
+  "s1_title": "1. LÁVATE LAS MANOS CON JABÓN (AL MENOS 20 SEGUNDOS)",
+  "s1_when": "MOMENTOS CLAVE: Antes de comer o cocinar · Después de ir al baño · Tras limpiar a un bebé · Después de tocar animales.",
+  "s1_steps": [
+    [
+      "1. Agua y Jabón",
+      "Moja las manos con agua limpia y aplica jabón (o ceniza limpia si no hay)."
+    ],
+    [
+      "2. Palmas",
+      "Frota firmemente palma contra palma."
+    ],
+    [
+      "3. Dorsos",
+      "Lava el dorso de ambas manos."
+    ],
+    [
+      "4. Entre dedos",
+      "Entrelaza los dedos y frota bien."
+    ],
+    [
+      "5. Pulgares y Uñas",
+      "Limpia ambos pulgares y yemas."
+    ],
+    [
+      "6. Enjuagar",
+      "Enjuaga con agua limpia corriente y seca al aire."
+    ]
+  ],
+  "s2_title": "2. CÓMO HACER SEGURA EL AGUA PARA BEBER",
+  "s2_methods": [
+    [
+      "Método A · Hervir (Más confiable)",
+      "Filtra primero el agua turbia con un paño limpio. Hierve a borbotones durante al menos 1 minuto completo (3 min en altura). Enfría en recipiente tapado."
+    ],
+    [
+      "Método B · Desinfección Solar (SODIS)",
+      "Llena una botella plástica transparente limpia (máx. 2L) con agua clara, agítala y déjala al sol directo 6 horas (2 días si está nublado). ¡Los rayos UV matan gérmenes!"
+    ],
+    [
+      "Almacenamiento Seguro",
+      "Guarda siempre el agua limpia en un recipiente tapado y de boca estrecha. Vierte el agua; nunca metas manos ni tazas sucias."
+    ]
+  ],
+  "s3_title": "3. SUERO DE REHIDRATACIÓN ORAL CASERO (SRO)",
+  "s3_intro": "La diarrea provoca pérdida peligrosa de agua y sales, sobre todo en niños pequeños. Si no hay sobres médicos de SRO, prepara esta mezcla con exactitud:",
+  "s3_recipe": [
+    [
+      "1 LITRO",
+      "De agua limpia y segura (5 vasos de 200 mL)"
+    ],
+    [
+      "6 cditas RASAS",
+      "De azúcar (aprox. 30 g — ¡rasas, sin colmar!)"
+    ],
+    [
+      "½ cdita RASA",
+      "De sal (aprox. 2,5 g — ¡NO más salado que las lágrimas!)"
+    ]
+  ],
+  "s3_use": "Disuelve completamente. Da sorbos pequeños y frecuentes. Prepara mezcla nueva cada 24 horas. ¡Continúa la lactancia materna en bebés!",
+  "s3_warn_title": "ACUDE DE INMEDIATO A UN CENTRO DE SALUD SI:",
+  "s3_warn": "No puede beber o vomita seguido · Hay sangre en las heces · Fiebre alta · Ojos hundidos, boca muy seca o somnolencia extrema · Dura más de 2 días."
+}
