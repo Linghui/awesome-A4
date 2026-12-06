@@ -1,0 +1,228 @@
+(() => {
+'use strict';
+const catalog = window.AWESOME_A4_DATA;
+const locales = window.A4_LOCALES;
+const $ = id => document.getElementById(id);
+const gallery = $('gallery'), search = $('search'), selector = $('locale'), sort = $('sort');
+const cfg = typeof window.A4_LIKES_API === 'string' ? window.A4_LIKES_API.trim().replace(/\/$/, '') : '';
+const likesURL = cfg ? (cfg.endsWith('/api/likes') ? cfg : cfg + '/api/likes') : '';
+const storage = {
+  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  put(k,v) { try { localStorage.setItem(k,v); } catch { /* storage blocked */ } }
+};
+const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
+const base = code => code.split('-')[0];
+const configured = Object.keys(locales.chrome);
+const items = Array.isArray(catalog?.items) ? catalog.items : [];
+const categories = Array.isArray(catalog?.categories) ? catalog.categories : [];
+const editionKeys = [...new Set(items.flatMap(item => Object.keys(item.editions || {})))];
+const choices = [...new Set([...configured,...Object.keys(catalog?.languages || {}),...editionKeys,'universal'])];
+const canonical = x => choices.find(c => c.toLowerCase() === x?.toLowerCase());
+const matched = str => str && (canonical(str) || canonical(base(str)));
+const start = matched(new URL(location.href).searchParams.get('lang')) || matched(storage.get(localeKey)) || navigator.languages.map(matched).find(Boolean) || 'en';
+let lang = start, lastLang = start === 'universal' ? matched(storage.get(localeKey + '.ui')) || 'en' : start;
+const ui = () => lang === 'universal' ? lastLang : lang;
+const local = () => base(ui());
+const strings = () => locales.chrome[ui()] || locales.chrome[local()] || locales.chrome.en;
+const t = k => strings()[k];
+const num = n => new Intl.NumberFormat(ui()).format(n);
+const plural = (n,s,p) => num(n) + ' ' + t(n === 1 ? s : p);
+const native = (code, configuredName) => {
+  if (code==='universal') return t('universal');
+  try { return new Intl.DisplayNames([code], {type:'language', fallback:'none'}).of(code) || configuredName || code; }
+  catch { return configuredName || code; }
+};
+const categoryText = id => locales.categories[local()]?.[id] || categories.find(c=>c.id===id)?.['name_'+local()] || '';
+let category = 'all', order = 'latest', likesState = likesURL ? 'loading' : 'offline', errorMessage = '', loadSequence = 0;
+let counts = Object.create(null);
+const itemIds = new Set(items.map(x=>x.id)), busy = new Set();
+let timer = 0;
+let localLikes;
+try {
+  const saved = JSON.parse(storage.get(likesKey) || '[]');
+  localLikes = new Set(Array.isArray(saved) ? saved.filter(id => itemIds.has(id)) : []);
+} catch { localLikes = new Set(); }
+function makeVoter() {
+  const prior = storage.get(voterKey);
+  if (/^[a-f0-9-]{32,64}$/i.test(prior || '')) return prior;
+  const id = crypto.randomUUID?.() || Array.from(crypto.getRandomValues(new Uint8Array(16)), b=>b.toString(16).padStart(2,'0')).join('');
+  storage.put(voterKey,id);
+  return id;
+}
+const voter = makeVoter();
+function edition(item) {
+  const eds = item.editions || {};
+  return lang === 'universal' ? eds.universal : (eds[lang] || eds[base(lang)] || eds.universal);
+}
+function itemText(item) {
+  const code = local(), full = ui(), legacy = locales.items[code]?.[item.id];
+  const meta = item.localized?.[full] || item.localized?.[code] || item.i18n?.[full] || item.i18n?.[code] || {};
+  const title = meta.title || item['title_'+full] || item['title_'+code] || legacy?.[0] || categoryText(item.category) || t('untitled');
+  const summary = meta.summary || item['summary_'+full] || item['summary_'+code] || legacy?.[1] || '';
+  const instructions = meta.instructions || item['instructions_'+full] || item['instructions_'+code] || '';
+  return [title,summary,instructions];
+}
+function printablePath(path) {
+  if (typeof path !== 'string' || !path.startsWith('printables/')) return null;
+  const full = new URL(path, location.href);
+  return full.origin === location.origin && full.pathname.startsWith(new URL('./printables/',location.href).pathname) ? full.href : null;
+}
+function msgChrome() {
+  document.documentElement.lang = ui();
+  document.documentElement.dir = ['ar','fa','he','ur','ps','dv','ku','yi'].includes(local()) ? 'rtl' : 'ltr';
+  document.title = 'awesome-A4 · ' + t('collection');
+  document.querySelectorAll('[data-msg]').forEach(el => { el.textContent = t(el.dataset.msg); });
+  search.placeholder = t('searchLabel');
+  selector.setAttribute('aria-label',t('language'));
+  sort.setAttribute('aria-label', t('sortLabel'));
+  $('categories').setAttribute('aria-label',t('categories'));
+  selector.replaceChildren(...choices.map(code=> {
+    const o=new Option(native(code,catalog?.languages?.[code]?.native),code,code===lang,code===lang);
+    o.lang = code === 'universal' ? ui() : code;
+    o.dir='auto';
+    return o;
+  }));
+  sort.replaceChildren(new Option(t('latest'),'latest',order==='latest',order==='latest'),new Option(t('popular'),'popular',order==='popular',order==='popular'));
+}
+const fold = s => String(s || '').toLocaleLowerCase(ui()).normalize('NFD').replace(/\p{M}/gu,'');
+function buildCats() {
+  const active = new Set(items.filter(edition).map(i=>i.category));
+  const nav = $('categories');
+  nav.replaceChildren(...[['all',t('all')], ...categories.filter(c=>active.has(c.id)).map(c=>[c.id, categoryText(c.id)]).filter(([,name])=>name)].map(([id,label])=> {
+    const b=document.createElement('button'); b.type='button'; b.dataset.category=id; b.textContent=label; b.setAttribute('aria-pressed',String(id===category)); return b;
+  }));
+}
+function chooseList() {
+  const query = fold(search.value).trim().split(/\s+/).filter(Boolean);
+  return items.filter(item=> {
+    if (!edition(item) || (category!=='all' && item.category!==category)) return false;
+    const pool = fold(itemText(item).join(' ')+' '+categoryText(item.category));
+    return query.every(n=>pool.includes(n));
+  }).sort((a,b)=>{
+    if(order==='popular'&&likesState==='ready') {
+      const countDiff = (counts[b.id] || 0) - (counts[a.id] || 0);
+      if(countDiff) return countDiff;
+    }
+    return (b.created_at||'').localeCompare(a.created_at||'') || items.indexOf(b)-items.indexOf(a);
+  });
+}
+function paintStatus() {
+  const status=$('likes-status');
+  const selectedHasEditions=lang==='universal'||items.some(item=>item.editions?.[lang]||item.editions?.[base(lang)]);
+  const msg=errorMessage ? t(errorMessage) : likesState === 'offline' ? t('unavailable') : (!selectedHasEditions && items.length ? t('limited') : '');
+  status.textContent=msg;
+  status.hidden=!msg;
+}
+function paint() {
+  const focused=document.activeElement?.closest('button.like')?.dataset.id;
+  const visible=chooseList();
+  const fragment=document.createDocumentFragment();
+  visible.forEach(item=>{
+    const ed=edition(item), [title,summary,instructions]=itemText(item);
+    const card=$('card-template').content.firstElementChild.cloneNode(true);
+    const dl=card.querySelector('.download'), href=printablePath(ed.pdf);
+    if(!href) return;
+    card.querySelector('.card-category').textContent=categoryText(item.category);
+    card.querySelector('.card-title').textContent=title;
+    const detail=card.querySelector('.card-summary');
+    detail.textContent=summary; detail.hidden=!summary;
+    const help=card.querySelector('.print-help');
+    help.hidden=!instructions;
+    help.querySelector('summary').textContent=t('printHelp');
+    help.querySelector('p').textContent=instructions;
+    const img=card.querySelector('img');
+    const universal = ed === item.editions.universal;
+    const imgSrc = universal ? null : printablePath(ed.preview);
+    const preview=img.parentElement;
+    const hideImage=()=>{img.hidden=true; preview.classList.add('no-image');};
+    if(imgSrc) { img.addEventListener('error',hideImage,{once:true}); img.src=imgSrc; } else hideImage();
+    if(universal) { preview.classList.add('universal-preview'); if(['05-productivity-templates','07-math-code-makers','08-art-and-mindfulness'].includes(item.category)) preview.dataset.visual=item.category.slice(0,2); }
+    card.querySelector('.page-tag').textContent=(universal ? t('universal')+' · ' : '')+plural(item.pages||1,'page','pages');
+    dl.href=href; dl.download=''; dl.querySelector('span').textContent=t('download');
+    dl.setAttribute('aria-label',t('download')+': '+title);
+    const btn=card.querySelector('.like');
+    const liked=localLikes.has(item.id), ready=likesState==='ready';
+    btn.dataset.id=item.id; btn.dataset.title=title;
+    btn.setAttribute('aria-pressed', String(liked));
+    btn.setAttribute('aria-disabled', String(!ready || busy.has(item.id)));
+    btn.setAttribute('aria-label',(liked?t('unlike'):t('like'))+': '+title+(ready?' · '+num(counts[item.id]||0):''));
+    btn.title=ready?(liked?t('unlike'):t('like')):t(likesState==='loading'?'loadingLikes':'unavailable');
+    btn.querySelector('span').textContent=ready?num(counts[item.id]||0):'–';
+    fragment.append(card);
+  });
+  gallery.replaceChildren(fragment);
+  if(focused) [...gallery.querySelectorAll('.like')].find(b=>b.dataset.id===focused)?.focus({preventScroll:true});
+  const total=gallery.children.length;
+  gallery.setAttribute('aria-busy','false');
+  $('result-count').textContent=catalog?plural(total,'result','results'):'';
+  $('empty').hidden=total>0;
+  $('empty-title').textContent=catalog?t('emptyTitle'):t('loadError');
+  $('empty-copy').textContent=catalog?t('emptyCopy'):'';
+  $('clear').hidden=!catalog || (category==='all' && !search.value);
+  paintStatus();
+}
+async function loadLikes(options={}) {
+  if (!likesURL) { paintStatus(); return; }
+  if (busy.size) return;
+  const seq=++loadSequence;
+  try {
+    const response=await fetch(likesURL,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(6500)});
+    if(!response.ok) throw new Error('likes unavailable');
+    const data=await response.json();
+    if(!data.counts||typeof data.counts!=='object'||Array.isArray(data.counts)) throw new Error('invalid counts');
+    if(seq!==loadSequence||busy.size) return;
+    counts=Object.fromEntries(Object.entries(data.counts).filter(([id,n])=>itemIds.has(id)&&Number.isSafeInteger(n)&&n>=0));
+    likesState='ready';
+    if(options.clean) errorMessage='';
+  } catch {
+    if(seq!==loadSequence||busy.size) return;
+    likesState='offline';
+  }
+  paint();
+}
+async function setLike(id) {
+  if(!likesURL||busy.has(id)||!itemIds.has(id)) return;
+  if(likesState!=='ready') { await loadLikes({clean:true}); if(likesState!=='ready') return; }
+  ++loadSequence;
+  busy.add(id); errorMessage=''; paint();
+  const desired=!localLikes.has(id);
+  try {
+    const response=await fetch(likesURL,{
+      method:'POST',headers:{'Content-Type':'application/json'},credentials:'omit',
+      body:JSON.stringify({id,liked:desired,voter}),signal:AbortSignal.timeout(7000)
+    });
+    if(!response.ok) throw new Error('vote not saved');
+    const data=await response.json();
+    if(data.id!==id||typeof data.liked!=='boolean'||!Number.isSafeInteger(data.count)||data.count<0) throw new Error('invalid vote result');
+    counts[id]=data.count;
+    if(data.liked) localLikes.add(id); else localLikes.delete(id);
+    storage.put(likesKey,JSON.stringify([...localLikes]));
+  } catch { errorMessage='tryAgain'; }
+  finally { busy.delete(id); paint(); }
+}
+selector.addEventListener('change',()=>{
+  lang=selector.value;
+  if(lang!=='universal') lastLang=lang;
+  storage.put(localeKey,lang); storage.put(localeKey+'.ui',lastLang);
+  const url=new URL(location.href); url.searchParams.set('lang',lang); history.replaceState(null,'',url);
+  category='all'; search.value=''; msgChrome(); buildCats(); paint();
+});
+sort.addEventListener('change',()=>{order=sort.value; paint();});
+search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(paint,120);});
+$('categories').addEventListener('click', e => {
+  const b=e.target.closest('button[data-category]'); if(!b) return;
+  category=b.dataset.category;
+  $('categories').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  paint();
+});
+$('clear').addEventListener('click',()=>{ search.value=''; category='all'; buildCats(); paint(); search.focus(); });
+gallery.addEventListener('click',e=>{const b=e.target.closest('button.like'); if(b&&!busy.has(b.dataset.id)) setLike(b.dataset.id);});
+window.addEventListener('focus',()=>loadLikes({clean:true}));
+window.addEventListener('storage',e=>{
+  if(e.key === likesKey) {
+    try { const x=JSON.parse(e.newValue||'[]'); if(Array.isArray(x)) localLikes=new Set(x.filter(id=>itemIds.has(id))); } catch { /* ignore invalid state */ }
+    loadLikes();
+  }
+});
+msgChrome(); buildCats(); paint(); loadLikes();
+})();
