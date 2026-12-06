@@ -1,0 +1,15 @@
+# Language roadmap / 语言覆盖路线图
+
+Target the languages people can actually read and use, not just the number of locale buttons. Existing full-gallery baseline stays English, Chinese, French, Spanish, Kiswahili, Brazilian Portuguese and Arabic.
+
+| Milestone | Global users of the language | Done when |
+| --- | ---: | --- |
+| 1 | ≥5,000,000 | All verified in-scope languages have a usable edition of every public work |
+| 2 | ≥1,000,000 | Same acceptance criteria, cumulative with milestone 1 |
+| 3 | ≥200,000 | Same acceptance criteria, cumulative with milestones 1 and 2 |
+
+- Count worldwide **first- plus second-language users** when sources cover both without overlap; do not add conflicting estimates or use ethnic population, country population or official-language status alone. Where only an L1 lower bound is known, it can qualify a language above the threshold but does not exclude a below-threshold language. Record figure or range, observation year, territory, definition and public evidence; mark borderline values provisional. Prefer censuses and public community/language authority evidence. [Ethnologue methodology](https://www.ethnologue.com/Ethnologue-28-Global-Dataset-Doc.pdf) is a reference for definitions, not a dataset to copy. Use [Glottolog](https://glottolog.org/) and [ISO 639-3](https://iso639-3.sil.org/code_tables/download_tables) for identity; use standard locale/script tags for actual editions.
+- Do not sum a macrolanguage plus its individual languages or assume all varieties share a usable written edition. Distinguish script or orthography where people need it; agree on it with community contributors. Do not claim an edition for languages without a suitable written convention by substituting a national language. Use co-designed visual alternatives and report them separately.
+- Expand first through languages relevant to offline use where there is a viable reviewer route. Candidate pilots include Hausa, Amharic, Bengali, Urdu and Nepali; these are **not shipped locales or a verified complete milestone list**. Each language should have a source/reference record, usable fonts, script direction and punctuation rules, a review glossary, and a community review path.
+- Pilot representative puzzles, instructions and multi-page art before enabling a locale. Backfill and review the full published collection as new work arrives. Track **complete / review pending / missing** by locale and work. Only a readable, fully translated print file with its metadata, answers and assembly steps counts; a true wordless file counts only with localized use/print guidance. Don't add hreflang for draft or fallback editions.
+- Check type shaping and direction in complex scripts (Arabic-derived, Ethiopic, Indic, etc.), localized numerals, units, font coverage, PDF text layer and page layout. Use provisional machine drafts for iteration only, not evidence of equal quality. Field and language review take precedence over the release count.

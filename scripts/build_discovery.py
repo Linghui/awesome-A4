@@ -115,6 +115,7 @@ def build_discovery(root, catalog):
             source=asset(root,item["path"]+"/sources.md",".md")
             book[lang]=dict(path=f"works/{slug}/{lang}/",title=title,desc=summary,
                             instructions=instructions,pdf=pdf,image=image,universal=universal,
+                            size=f"{max(1, round((root / pdf).stat().st_size / 1024))} KiB",
                             source=REPO+"blob/main/"+source if source else REPO+"tree/main/"+quote(item["path"],safe="/-._"))
         paths={lang:v["path"] for lang,v in book.items()}
         for lang,v in book.items():
@@ -137,10 +138,10 @@ def build_discovery(root, catalog):
                 fact.append(w[10])
             facts="".join(f"<li>{h(term)}</li>" for term in fact)
             text=(f'<section><h2>{h(w[5])}</h2><p>{h(v["instructions"])}</p></section>' if v["instructions"] else "")
-            preview=(f'<figure class="discovery-preview"><img src="{up}{h(v["image"])}" alt="{h(w[11])}" decoding="async"></figure>' if v["image"] else "")
+            preview=(f'<figure class="discovery-preview"><img src="{up}{h(v["image"])}" alt="{h(w[11])}" loading="lazy" decoding="async"></figure>' if v["image"] else "")
             body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}browse/{lang}/">{h(w[1])}</a></header>
 <article><h1>{h(v['title'])}</h1><p class="discovery-lead">{h(v['desc'])}</p><ul class="discovery-facts">{facts}</ul>
-<div class="discovery-actions"><a class="primary" href="{up}{h(v['pdf'])}" download>{h(ui['download'])}</a>
+<div class="discovery-actions"><a class="primary" href="{up}{h(v['pdf'])}" download>{h(ui['download'])} · <bdi>{h(v['size'])}</bdi></a>
 <button class="discovery-share" data-confirm="{h(w[3])}" type="button" hidden>{h(w[2])}</button></div>
 <output id="share-status" role="status"></output>
 <details class="discovery-copy"><summary>{h(w[4])}</summary><input readonly aria-label="{h(w[4])}" value="{h(exact)}"></details>
@@ -155,8 +156,8 @@ def build_discovery(root, catalog):
             urls.append(exact)
     dirs={lang:f"browse/{lang}/" for lang in WORDS if records[lang]}
     for lang,path in dirs.items():
-        w=WORDS[lang]; up="../../"; entries="".join(
-            f'<li><a href="{up}{h(v["path"])}">{h(v["title"])}</a><p>{h(v["desc"])}</p></li>'
+        w=WORDS[lang]; ui=locales["chrome"][lang]; up="../../"; entries="".join(
+            f'<li><a href="{up}{h(v["path"])}">{h(v["title"])}</a> · <a href="{up}{h(v["pdf"])}" download>{h(ui["download"])} · <bdi>{h(v["size"])}</bdi></a><p>{h(v["desc"])}</p></li>'
             for v in records[lang])
         body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}?lang={lang}">{h(w[9])}</a></header>
 <h1>{h(w[8])}</h1><ul class="discovery-list">{entries}</ul>{switcher(dirs,lang,up)}"""

@@ -78,3 +78,8 @@ This script automatically:
 - Publish the same work, page count and educational intent in English, Chinese, French, Spanish, Kiswahili, Brazilian Portuguese and Arabic. Supply the full printable, answer key and assembly steps where relevant, not just a translated title. In `meta.json` add `i18n[language] = {title, summary, instructions}` with equivalent meaning. Use stable work IDs across all editions.
 - For Arabic, check right-to-left text and joined glyphs while keeping fixed artwork, grids, coordinates, formulas and measurement scales in their correct directions. Localize wordplay where a direct translation cannot work. Review every PDF at print size.
 - A truly language-neutral PDF may be marked `language_neutral: true`, with all seven localized metadata/usage notes. A bilingual PDF or an English fallback is not language-neutral. The Pages build checks edition parity before publishing.
+
+
+## Shared intake and language expansion
+
+Before producing a new printable, use the [shared intake and release guide](intake/README.md) to avoid parallel duplicate work and meet the low-data budget. See the [language roadmap](LANGUAGE-ROADMAP.md) for the 5M / 1M / 200k coverage milestones.

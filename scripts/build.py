@@ -29,6 +29,7 @@ from typing import Dict, List, Optional, Tuple
 from PIL import Image, ImageDraw
 from build_discovery import build_discovery
 from check_language_parity import check_language_parity
+from check_content_intake import check_content_intake
 
 ROOT = Path(__file__).resolve().parent.parent
 PRINTABLES_DIR = ROOT / "printables"
@@ -175,7 +176,7 @@ def make_framed_preview(page_pngs: List[Path], out_preview: Path) -> None:
     shown = page_pngs[:2]
     imgs = [Image.open(p).convert("RGB") for p in shown]
 
-    target_h = 860 if len(imgs) == 1 else 720
+    target_h = 520 if len(imgs) == 1 else 335
     resized = []
     for im in imgs:
         scale = target_h / im.height
@@ -205,7 +206,7 @@ def make_framed_preview(page_pngs: List[Path], out_preview: Path) -> None:
         x += im.width + gap
 
     out_preview.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(out_preview, "PNG", optimize=True)
+    canvas.convert("L").quantize(colors=32).save(out_preview, "PNG", optimize=True)
 
 
 def validate_a4(label: str, meta: Dict, actual_pages: int, sizes: List[Tuple[float, float]]) -> None:
@@ -497,6 +498,7 @@ def build_item(
 
 
 def main() -> None:
+    check_content_intake(ROOT)
     chrome = find_chrome()
     categories = json.loads(CATEGORIES_FILE.read_text(encoding="utf-8"))
     cat_order = {c["id"]: i for i, c in enumerate(categories)}

@@ -1,0 +1,10 @@
+{
+  "work_id": "borrow-and-return-cards",
+  "concept": "track-shared-object-lending",
+  "owner": "Jarvis",
+  "description": "Cut out reusable checkout cards for a shared book or tool shelf and track the due date without a device.",
+  "status": "claimed",
+  "source_ids": [],
+  "item_urls": [],
+  "fingerprints": []
+}
