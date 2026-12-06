@@ -140,11 +140,11 @@ function paint() {
     help.querySelector('p').textContent=instructions;
     const img=card.querySelector('img');
     const universal = ed === item.editions.universal;
-    const imgSrc = universal ? null : printablePath(ed.preview);
+    const imgSrc = printablePath(ed.preview);
     const preview=img.parentElement;
     const hideImage=()=>{img.hidden=true; preview.classList.add('no-image');};
     if(imgSrc) { img.addEventListener('error',hideImage,{once:true}); img.src=imgSrc; } else hideImage();
-    if(universal) { preview.classList.add('universal-preview'); if(['05-productivity-templates','07-math-code-makers','08-art-and-mindfulness'].includes(item.category)) preview.dataset.visual=item.category.slice(0,2); }
+    if(universal && !imgSrc) { preview.classList.add('universal-preview'); if(['05-productivity-templates','07-math-code-makers','08-art-and-mindfulness'].includes(item.category)) preview.dataset.visual=item.category.slice(0,2); }
     card.querySelector('.page-tag').textContent=(universal ? t('universal')+' · ' : '')+plural(item.pages||1,'page','pages');
     dl.href=href; dl.download=''; dl.querySelector('span').textContent=t('download')+(ed.pdf_kb>0?' · '+num(Math.max(1,Math.round(ed.pdf_kb)))+' KiB':'');
     dl.setAttribute('aria-label',t('download')+': '+title);

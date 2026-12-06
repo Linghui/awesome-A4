@@ -112,7 +112,7 @@ def build_discovery(root, catalog):
             pdf=asset(root,ed.get("pdf"),".pdf")
             if not all((title,summary,pdf)):
                 continue
-            image=None if universal else asset(root,ed.get("preview"),".png")
+            image=asset(root,ed.get("preview"),".png")
             source=asset(root,item["path"]+"/sources.md",".md")
             book[lang]=dict(path=f"works/{slug}/{lang}/",title=title,desc=summary,
                             instructions=instructions,pdf=pdf,image=image,universal=universal,
