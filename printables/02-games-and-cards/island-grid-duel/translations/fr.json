@@ -1,0 +1,12 @@
+{
+  "title": "Îles secrètes",
+  "series": "JEU DE GRILLE À DEUX",
+  "subtitle": "Cache trois îles, puis trouve celles de ton adversaire.",
+  "islands": "Mes îles",
+  "guesses": "Mes essais",
+  "setup": "Entoure en secret trois suites de 3, 2 et 2 cases. Chaque suite est en ligne ou en colonne. Les îles peuvent se toucher, mais pas se chevaucher.",
+  "turn": "À tour de rôle, annonce une case non testée, par ex. C4. L’autre répond « terre » ou « eau ». Note le résultat à droite.",
+  "win": "Qui trouve en premier les 7 cases de terre gagne. Cache tes deux grilles.",
+  "legend": "× Terre   ·   ○ Eau",
+  "cut": "PLIER ET DÉCHIRER OU DÉCOUPER ICI"
+}

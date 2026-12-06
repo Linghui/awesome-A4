@@ -346,6 +346,84 @@
       }
     },
     {
+      "id": "island-grid-duel",
+      "category": "02-games-and-cards",
+      "title_zh": "隐秘群岛：双人坐标寻岛",
+      "title_en": "Hidden Islands: A Two-Player Grid Game",
+      "summary_zh": "一张 A4 分成两张地图。秘密布置三座岛，用 A–H 和 1–8 报坐标，先找到对方全部七格陆地者获胜。无需手机或棋子。",
+      "summary_en": "Split one A4 sheet into two private maps. Hide three islands and call out grid coordinates. First to find all seven land squares wins. No app or tokens.",
+      "languages": [
+        "en",
+        "fr",
+        "sw",
+        "es",
+        "zh"
+      ],
+      "pages": 1,
+      "orientation": "portrait",
+      "print_mode": "single-sided",
+      "tools_needed": [
+        "pen"
+      ],
+      "ink_friendly": true,
+      "license": "CC0-1.0",
+      "tags": [
+        "coordinates",
+        "grid",
+        "two-player",
+        "classroom",
+        "offline"
+      ],
+      "created_at": "2026-12-07",
+      "instructions_zh": "单面黑白打印，沿中线折后撕开（也可剪开）。两人各拿一半和一支笔，别让对方看见自己的地图。",
+      "instructions_en": "Print single-sided in black and white. Fold and tear, or cut along the middle line. Give each player one half and a pen.",
+      "path": "printables/02-games-and-cards/island-grid-duel",
+      "default_edition": "en",
+      "preview": "printables/02-games-and-cards/island-grid-duel/preview.png",
+      "editions": {
+        "en": {
+          "lang": "en",
+          "label": "English",
+          "pdf": "printables/02-games-and-cards/island-grid-duel/editions/en/printable.pdf",
+          "html": "printables/02-games-and-cards/island-grid-duel/editions/en/source.html",
+          "preview": "printables/02-games-and-cards/island-grid-duel/editions/en/preview.png",
+          "pdf_kb": 36.0
+        },
+        "fr": {
+          "lang": "fr",
+          "label": "Français",
+          "pdf": "printables/02-games-and-cards/island-grid-duel/editions/fr/printable.pdf",
+          "html": "printables/02-games-and-cards/island-grid-duel/editions/fr/source.html",
+          "preview": "printables/02-games-and-cards/island-grid-duel/editions/fr/preview.png",
+          "pdf_kb": 34.6
+        },
+        "sw": {
+          "lang": "sw",
+          "label": "Kiswahili",
+          "pdf": "printables/02-games-and-cards/island-grid-duel/editions/sw/printable.pdf",
+          "html": "printables/02-games-and-cards/island-grid-duel/editions/sw/source.html",
+          "preview": "printables/02-games-and-cards/island-grid-duel/editions/sw/preview.png",
+          "pdf_kb": 35.6
+        },
+        "es": {
+          "lang": "es",
+          "label": "Español",
+          "pdf": "printables/02-games-and-cards/island-grid-duel/editions/es/printable.pdf",
+          "html": "printables/02-games-and-cards/island-grid-duel/editions/es/source.html",
+          "preview": "printables/02-games-and-cards/island-grid-duel/editions/es/preview.png",
+          "pdf_kb": 35.0
+        },
+        "zh": {
+          "lang": "zh",
+          "label": "中文",
+          "pdf": "printables/02-games-and-cards/island-grid-duel/editions/zh/printable.pdf",
+          "html": "printables/02-games-and-cards/island-grid-duel/editions/zh/source.html",
+          "preview": "printables/02-games-and-cards/island-grid-duel/editions/zh/preview.png",
+          "pdf_kb": 162.5
+        }
+      }
+    },
+    {
       "id": "weekly-logic-pack-2026-W50",
       "category": "02-games-and-cards",
       "title_zh": "每周逻辑与迷宫合集（2026-W50）",

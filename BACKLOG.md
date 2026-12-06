@@ -22,7 +22,7 @@ Status legend: `[x]` Published · `[ ]` Planned
 - [x] 4-in-1 Two-Player Paper Games Pack (`classic-paper-games-pack`)
 - [ ] Family Dinner & Bedtime Story Prompt Cards (18 Cards)
 - [ ] Story Cubes Cutout Dice Pack (3 Illustrated Dice = 18 Story Icons)
-- [ ] Mini Battleship Fold-in-Half Two-Player Sheet
+- [x] Hidden Islands — Two-Player Coordinate Sheet (`island-grid-duel`)
 - [ ] Logic Puzzle Sampler (Sudoku + Nonogram + Slitherlink + Maze with Answers)
 - [ ] Travel Road-Trip Bingo & Scavenger Hunt Cards
 - [ ] Printable Chess / Checkers Travel Board & Cutout Pieces

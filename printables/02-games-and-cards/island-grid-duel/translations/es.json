@@ -1,0 +1,12 @@
+{
+  "title": "Islas secretas",
+  "series": "JUEGO DE CUADRÍCULA PARA DOS",
+  "subtitle": "Esconde tres islas y encuentra las de tu rival.",
+  "islands": "Mis islas",
+  "guesses": "Mis intentos",
+  "setup": "Rodea en secreto tres grupos de 3, 2 y 2 casillas seguidas, en fila o en columna. Se pueden tocar, pero no superponer.",
+  "turn": "Por turnos, di una casilla nueva, p. ej. C4. La otra persona dice «tierra» o «agua». Marca el resultado a la derecha.",
+  "win": "Gana quien encuentre primero las 7 casillas de tierra. No muestres tus cuadrículas.",
+  "legend": "× Tierra   ·   ○ Agua",
+  "cut": "DOBLA Y RASGA O CORTA POR AQUÍ"
+}

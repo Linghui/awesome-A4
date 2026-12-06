@@ -1,0 +1,12 @@
+{
+  "title": "Hidden Islands",
+  "series": "A TWO-PLAYER GRID GAME",
+  "subtitle": "Hide three islands. Then find the other player’s.",
+  "islands": "My islands",
+  "guesses": "My guesses",
+  "setup": "Secretly circle chains of 3, 2 and 2 squares. Each chain is straight: across or down, never diagonal. Chains may touch but not overlap.",
+  "turn": "Take turns calling one unused square, e.g. C4. The other player says land or water. Mark the result under My guesses.",
+  "win": "First to find all 7 land squares wins. Keep both grids hidden from the other player.",
+  "legend": "× Land   ·   ○ Water",
+  "cut": "FOLD AND TEAR OR CUT HERE"
+}

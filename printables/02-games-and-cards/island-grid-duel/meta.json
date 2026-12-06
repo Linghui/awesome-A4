@@ -1,0 +1,19 @@
+{
+  "id": "island-grid-duel",
+  "category": "02-games-and-cards",
+  "title_zh": "隐秘群岛：双人坐标寻岛",
+  "title_en": "Hidden Islands: A Two-Player Grid Game",
+  "summary_zh": "一张 A4 分成两张地图。秘密布置三座岛，用 A–H 和 1–8 报坐标，先找到对方全部七格陆地者获胜。无需手机或棋子。",
+  "summary_en": "Split one A4 sheet into two private maps. Hide three islands and call out grid coordinates. First to find all seven land squares wins. No app or tokens.",
+  "languages": ["en", "fr", "sw", "es", "zh"],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": ["pen"],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": ["coordinates", "grid", "two-player", "classroom", "offline"],
+  "created_at": "2026-12-07",
+  "instructions_zh": "单面黑白打印，沿中线折后撕开（也可剪开）。两人各拿一半和一支笔，别让对方看见自己的地图。",
+  "instructions_en": "Print single-sided in black and white. Fold and tear, or cut along the middle line. Give each player one half and a pen."
+}

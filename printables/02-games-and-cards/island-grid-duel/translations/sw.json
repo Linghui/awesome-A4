@@ -1,0 +1,12 @@
+{
+  "title": "Visiwa vya siri",
+  "series": "MCHEZO WA GRIDI WA WATU WAWILI",
+  "subtitle": "Ficha visiwa vitatu, kisha tafuta vya mwenzako.",
+  "islands": "Visiwa vyangu",
+  "guesses": "Makisio yangu",
+  "setup": "Kwa siri, zungushia makundi ya visanduku 3, 2 na 2. Vikae mfululizo kwa mlalo au wima. Visiwa vinaweza kugusana, lakini visipishane.",
+  "turn": "Kwa zamu, taja kisanduku ambacho hujakisia, k.m. C4. Mwenzako aseme «ardhi» au «maji». Andika jibu kwenye gridi ya kulia.",
+  "win": "Wa kwanza kupata visanduku vyote 7 vya ardhi anashinda. Mfichie mwenzako gridi zote mbili.",
+  "legend": "× Ardhi   ·   ○ Maji",
+  "cut": "KUNJA NA URARUE AU UKATE HAPA"
+}
