@@ -24,3 +24,5 @@
 - Target **≤150 KiB** for a simple one-page PDF, **≤500 KiB** for a typical multi-page kit, and **≤40 KiB** per gallery preview. Prefer clean vector geometry and cropped/downsampled photos where necessary. If an exceptional work exceeds budget, document the reason and offer a smaller edition where feasible; never mislabel a larger original as lightweight.
 - Show the actual edition size before download; only download on request. Preserve the text-only catalogue for slow connections. Measure bytes for each requested locale, review both 100% grayscale print and on-screen legibility, and measure a cold first visit on a constrained connection.
 - SEO/GEO: lead with what the work lets people do offline and how many sheets/tools it requires. Index only real localized versions, never copy/fallback pages, and make print specs, source and licence readable without JS.
+
+[Open work packets / 下一批协作选题](NEXT-BATCHES.md)
