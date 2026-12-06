@@ -397,7 +397,7 @@ def generate_readme_for_lang(
             pref_lang = lang if lang in editions else it["default_edition"]
             pages_base = "https://linghui.github.io/awesome-A4"
             primary_pdf = f"{pages_base}/{editions[pref_lang]['pdf']}"
-            img_rel = f"{pages_base}/{it['preview']}"
+            img_rel = it["preview"]
 
             loc = it.get("i18n", {}).get(lang, {})
             title_main = loc.get("title") or (it["title_zh"] if lang == "zh" else it["title_en"])
