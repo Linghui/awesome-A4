@@ -1,0 +1,55 @@
+{
+  "doc_title": "Methali za Hekima Duniani — Kitabu cha Mfukoni (SW)",
+  "cover_eyebrow": "MALI YA UMMA · HEKIMA YA PAMOJA",
+  "cover_title": "Methali za Dunia",
+  "cover_title_sub": "Hekima Kutoka Mabara Yote",
+  "cover_subtitle": "Methali za hekima kutoka Afrika, Asia, Amerika Kusini na Uarabuni kwenye karatasi moja ya A4.",
+  "cover_author": "Hekima za Jadi",
+  "cover_badge": "KARATASI 1 · 8P",
+  "back_note": "Hekima ni mali ya wanadamu wote. Kunja kitabu hiki cha bure, soma kwa sauti, na mpe rafiki yako!",
+  "license_line": "Mali ya Umma · CC0 · Chapisha na sambaza bure",
+  "pages": [
+    {
+      "num": 2,
+      "kicker": "I · UMOJA",
+      "title": "Kutembea Pamoja",
+      "body_html": "<p>“Ukitaka kwenda haraka, nenda peke yako. Ukitaka kwenda mbali, nenda na wenzako.” — <i>Methali ya Kiafrika</i></p><p>“Utando wa buibui ukiungana unaweza kumfunga simba.” — <i>Methali ya Ethiopia</i></p><p>“Kidole kimoja hakivunji chawa.” — <i>Methali ya Kiswahili</i></p>",
+      "moral": "Tafakari: Ni nani amekusaidia kufika ulipo leo?"
+    },
+    {
+      "num": 3,
+      "kicker": "II · SUBIRA",
+      "title": "Haba na Haba",
+      "body_html": "<p>“Haba na haba hujaza kibaba.” — <i>Methali ya Kiswahili</i></p><p>“Safari ya maili elfu huanza na hatua moja.” — <i>Methali ya Kichina</i></p><p>“Tone baada ya tone hujaza ndoo.” — <i>Hekima ya Dunia</i></p>",
+      "moral": "Tafakari: Ni tabia gani ndogo ya kila siku itakayobadilisha maisha yako?"
+    },
+    {
+      "num": 4,
+      "kicker": "III · ELIMU",
+      "title": "Kutafuta Maarifa",
+      "body_html": "<p>“Maarifa ni kama shamba: usipolima hutavuna.” — <i>Methali ya Guinea</i></p><p>“Tafuta elimu tangu utotoni hadi uzee.” — <i>Methali ya Kiarabu</i></p><p>“Kuuliza si ujinga; ni njia ya kujua.” — <i>Methali ya Kiswahili</i></p>",
+      "moral": "Tafakari: Ni swali gani jipya unataka kulichunguza leo?"
+    },
+    {
+      "num": 5,
+      "kicker": "IV · WEMA",
+      "title": "Moyo wa Ukarimu",
+      "body_html": "<p>“Mshumaa haupotezi mwanga wake kwa kuwasha mshumaa mwingine.” — <i>Hekima ya Dunia</i></p><p>“Neno jema huleta joto wakati wa baridi.” — <i>Methali ya Asia</i></p><p>“Mkono unaotoa hubarikiwa.” — <i>Methali ya Afrika</i></p>",
+      "moral": "Tafakari: Unaweza kufurahisha moyo wa nani leo?"
+    },
+    {
+      "num": 6,
+      "kicker": "V · UJASIRI",
+      "title": "Kuvuka Dhoruba",
+      "body_html": "<p>“Bahari tulivu haimtengenezi nahodha hodari.” — <i>Methali ya Kiafrika</i></p><p>“Anguka mara saba, inuka mara nane.” — <i>Methali ya Kijapani</i></p><p>“Hata usiku uwe mrefu kiasi gani, asubuhi itafika.” — <i>Methali ya Afrika Magharibi</i></p>",
+      "moral": "Tafakari: Ni changamoto gani iliyokufanya uwe imara zaidi?"
+    },
+    {
+      "num": 7,
+      "kicker": "VI · TUMAINI",
+      "title": "Kupanda Miti",
+      "body_html": "<p>“Wakati bora wa kupanda mti ulikuwa miaka 20 iliyopita. Wakati wa pili bora ni leo.” — <i>Methali ya Kale</i></p><p>“Hatukurithi Dunia kutoka kwa mababu; tumeiazima kutoka kwa watoto wetu.”</p><p>“Hata mbuyu mkubwa ulianza kama mbegu ndogo.” — <i>Methali ya Afrika</i></p>",
+      "moral": "Tafakari: Ni mbegu gani njema unayoweza kupanda leo?"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "doc_title": "Proverbes de Sagesse du Monde — Livre de Poche (FR)",
+  "cover_eyebrow": "DOMAINE PUBLIC · SAGESSE PARTAGÉE",
+  "cover_title": "Proverbes du Monde",
+  "cover_title_sub": "Sagesse des Continents",
+  "cover_subtitle": "Proverbes traditionnels d'Afrique, d'Asie, d'Amérique latine et du monde réunis sur une seule feuille A4.",
+  "cover_author": "Sagesse Populaire",
+  "cover_badge": "1 FEUILLE · 8P",
+  "back_note": "La sagesse appartient à toute l'humanité. Plie ce livret gratuit, lis ton proverbe préféré et offre-le !",
+  "license_line": "Domaine Public · Design CC0 · Imprimez et partagez librement",
+  "pages": [
+    {
+      "num": 2,
+      "kicker": "I · UNION",
+      "title": "Marcher Ensemble",
+      "body_html": "<p>« Tout seul on va plus vite, ensemble on va plus loin. » — <i>Proverbe africain</i></p><p>« Quand les toiles d'araignées s'unissent, elles peuvent attacher un lion. » — <i>Proverbe éthiopien</i></p><p>« Un seul doigt ne peut ramasser un caillou. » — <i>Proverbe traditionnel</i></p>",
+      "moral": "Réflexion : Qui t'a aidé à avancer cette semaine ?"
+    },
+    {
+      "num": 3,
+      "kicker": "II · PATIENCE",
+      "title": "Petit à Petit",
+      "body_html": "<p>« Petit à petit, l'oiseau fait son nid. » — <i>Proverbe francophone</i></p><p>« Un voyage de mille lieues commence toujours par un premier pas. » — <i>Proverbe chinois</i></p><p>« Goutte à goutte, l'eau creuse la pierre. » — <i>Proverbe latin</i></p>",
+      "moral": "Réflexion : Quel petit pas peux-tu faire dès aujourd'hui ?"
+    },
+    {
+      "num": 4,
+      "kicker": "III · SAVOIR",
+      "title": "Cultiver la Connaissance",
+      "body_html": "<p>« La connaissance est un jardin : si on ne la cultive pas, on ne peut la récolter. » — <i>Proverbe guinéen</i></p><p>« Cherche le savoir du berceau jusqu'au tombeau. » — <i>Proverbe arabe</i></p><p>« Celui qui pose une question risque de paraître ignorant 5 minutes ; celui qui ne demande jamais le reste toute sa vie. »</p>",
+      "moral": "Réflexion : Quelle question aimerais-tu explorer aujourd'hui ?"
+    },
+    {
+      "num": 5,
+      "kicker": "IV · BONTÉ",
+      "title": "Cœurs Généreux",
+      "body_html": "<p>« Une bougie ne perd rien en allumant une autre bougie. » — <i>Sagesse universelle</i></p><p>« Une parole douce réchauffe trois mois d'hiver. » — <i>Proverbe asiatique</i></p><p>« La main qui donne est toujours au-dessus de celle qui reçoit. » — <i>Proverbe africain</i></p>",
+      "moral": "Réflexion : Quelle bonne parole peux-tu offrir aujourd'hui ?"
+    },
+    {
+      "num": 6,
+      "kicker": "V · COURAGE",
+      "title": "Traverser l'Orage",
+      "body_html": "<p>« Une mer calme n'a jamais formé un marin habile. » — <i>Proverbe africain</i></p><p>« Tombe sept fois, relève-toi huit fois. » — <i>Proverbe japonais</i></p><p>« Aussi longue que soit la nuit, le soleil finit toujours par se lever. » — <i>Proverbe d'Afrique de l'Ouest</i></p>",
+      "moral": "Réflexion : Quelle épreuve t'a rendu plus fort ?"
+    },
+    {
+      "num": 7,
+      "kicker": "VI · ESPOIR",
+      "title": "Planter des Arbres",
+      "body_html": "<p>« Le meilleur moment pour planter un arbre était il y a 20 ans. Le deuxième meilleur moment, c'est aujourd'hui. »</p><p>« Nous n'héritons pas de la Terre de nos ancêtres, nous l'empruntons à nos enfants. »</p><p>« Même le plus grand baobab a commencé par une graine minuscule. »</p>",
+      "moral": "Réflexion : Quelle graine de bien peux-tu semer pour demain ?"
+    }
+  ]
+}

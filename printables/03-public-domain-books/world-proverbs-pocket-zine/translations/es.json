@@ -1,0 +1,55 @@
+{
+  "doc_title": "Proverbios de Sabiduría del Mundo — Librito (ES)",
+  "cover_eyebrow": "DOMINIO PÚBLICO · SABIDURÍA COMPARTIDA",
+  "cover_title": "Proverbios del Mundo",
+  "cover_title_sub": "Sabiduría entre Continentes",
+  "cover_subtitle": "Proverbios tradicionales de África, Asia, América Latina y el mundo en una sola hoja A4 plegada.",
+  "cover_author": "Sabiduría Popular",
+  "cover_badge": "1 HOJA · 8P",
+  "back_note": "La sabiduría pertenece a toda la humanidad. ¡Dobla este librito gratuito, compártelo en voz alta y regálalo!",
+  "license_line": "Dominio Público · Diseño CC0 · Imprime y comparte libremente",
+  "pages": [
+    {
+      "num": 2,
+      "kicker": "I · UNIÓN",
+      "title": "Caminar Juntos",
+      "body_html": "<p>«Si quieres ir rápido, camina solo; si quieres llegar lejos, camina acompañado.» — <i>Proverbio africano</i></p><p>«Cuando las telarañas se unen, pueden atar a un león.» — <i>Proverbio etíope</i></p><p>«Un solo dedo no puede levantar una piedra.» — <i>Proverbio tradicional</i></p>",
+      "moral": "Reflexiona: ¿Quién te ha ayudado a avanzar últimamente?"
+    },
+    {
+      "num": 3,
+      "kicker": "II · PACIENCIA",
+      "title": "Poco a Poco",
+      "body_html": "<p>«Poco a poco se llena la medida.» — <i>Proverbio suajili</i></p><p>«Un viaje de mil millas comienza con un solo paso.» — <i>Proverbio chino</i></p><p>«Gota a gota el agua horada la piedra.» — <i>Proverbio latino</i></p>",
+      "moral": "Reflexiona: ¿Qué pequeño hábito diario transformará tu año?"
+    },
+    {
+      "num": 4,
+      "kicker": "III · SABER",
+      "title": "Curiosidad y Estudio",
+      "body_html": "<p>«El conocimiento es como un jardín: si no se cultiva, no se cosecha.» — <i>Proverbio guineano</i></p><p>«Busca el saber desde la cuna hasta la tumba.» — <i>Proverbio árabe</i></p><p>«Quien pregunta es ignorante cinco minutos; quien nunca pregunta, lo es toda la vida.»</p>",
+      "moral": "Reflexiona: ¿Qué pregunta nueva quieres investigar hoy?"
+    },
+    {
+      "num": 5,
+      "kicker": "IV · BONDAD",
+      "title": "Corazones Generosos",
+      "body_html": "<p>«Una vela no pierde nada por encender otra vela.» — <i>Sabiduría universal</i></p><p>«Una palabra amable abriga tres meses de invierno.» — <i>Proverbio asiático</i></p><p>«La mano que da siempre recoge frutos.» — <i>Proverbio de África Occidental</i></p>",
+      "moral": "Reflexiona: ¿A quién puedes alegrar hoy con un gesto amable?"
+    },
+    {
+      "num": 6,
+      "kicker": "V · VALENTÍA",
+      "title": "En la Tormenta",
+      "body_html": "<p>«Un mar en calma nunca hizo a un marinero experto.» — <i>Proverbio africano</i></p><p>«Cae siete veces, levántate ocho.» — <i>Proverbio japonés</i></p><p>«Por más larga que sea la noche, siempre llega el amanecer.» — <i>Proverbio africano</i></p>",
+      "moral": "Reflexiona: ¿Qué reto difícil te hizo más fuerte?"
+    },
+    {
+      "num": 7,
+      "kicker": "VI · ESPERANZA",
+      "title": "Plantar Árboles",
+      "body_html": "<p>«El mejor momento para plantar un árbol fue hace 20 años. El segundo mejor momento es hoy.»</p><p>«No heredamos la Tierra de nuestros ancestros; la tomamos prestada de nuestros hijos.»</p><p>«Hasta el árbol más alto nació de una semilla diminuta.»</p>",
+      "moral": "Reflexiona: ¿Qué buena semilla puedes plantar hoy para el futuro?"
+    }
+  ]
+}

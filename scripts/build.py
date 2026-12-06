@@ -23,17 +23,24 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import uuid
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 from PIL import Image, ImageDraw
+try:
+    from pypdf import PdfReader, PdfWriter
+except ImportError:
+    PdfReader = None
+    PdfWriter = None
 from build_discovery import build_discovery
 from check_language_parity import check_language_parity
 from check_content_intake import check_content_intake
+from readme_i18n import README_FILES, generate_readme_for_lang
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(os.environ.get("AWESOME_A4_ROOT", Path(__file__).resolve().parent.parent)).resolve()
 PRINTABLES_DIR = ROOT / "printables"
-SCRIPTS_DIR = ROOT / "scripts"
+SCRIPTS_DIR = Path(__file__).resolve().parent
 DOCS_DIR = ROOT / "docs"
 CATEGORIES_FILE = SCRIPTS_DIR / "categories.json"
 
@@ -100,9 +107,56 @@ def render_html_to_pdf(chrome: str, html_path: Path, pdf_path: Path, profile_dir
     if profile_dir:
         cmd.append(f"--user-data-dir={profile_dir}")
     cmd.append(html_path.resolve().as_uri())
-    res = subprocess.run(cmd, capture_output=True, text=True)
+    res = subprocess.run(cmd, capture_output=True, text=True, timeout=60)
     if res.returncode != 0 or not pdf_path.exists() or pdf_path.stat().st_size == 0:
         raise RuntimeError(f"Chrome PDF export failed for {html_path}:\n{res.stderr}")
+
+
+def optimize_pdf_lossless(pdf_path: Path, tmp_dir: Path) -> None:
+    """Losslessly compress PDF to minimize mobile data usage while keeping 100% crisp vector quality."""
+    best_path = pdf_path
+    uid = uuid.uuid4().hex[:10]
+
+    if PdfReader and PdfWriter:
+        py_out = tmp_dir / f"py_{uid}.pdf"
+        try:
+            reader = PdfReader(str(pdf_path))
+            writer = PdfWriter()
+            for page in reader.pages:
+                writer.add_page(page)
+            for page in writer.pages:
+                page.compress_content_streams(level=9)
+            writer.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+            writer.add_metadata({"/Producer": "awesome-A4"})
+            with open(py_out, "wb") as f:
+                writer.write(f)
+            if py_out.exists() and 0 < py_out.stat().st_size < best_path.stat().st_size:
+                best_path = py_out
+        except Exception as e:
+            print(f"[warn] pypdf compression skipped for {pdf_path}: {e}", file=sys.stderr)
+
+    qpdf = shutil.which("qpdf")
+    if qpdf:
+        q_out = tmp_dir / f"qpdf_{uid}.pdf"
+        res = subprocess.run(
+            [
+                qpdf,
+                "--object-streams=generate",
+                "--compress-streams=y",
+                "--recompress-flate",
+                "--compression-level=9",
+                "--remove-unreferenced-resources=yes",
+                str(best_path),
+                str(q_out),
+            ],
+            capture_output=True,
+            text=True,
+        )
+        if res.returncode in (0, 3) and q_out.exists() and 0 < q_out.stat().st_size < best_path.stat().st_size:
+            best_path = q_out
+
+    if best_path != pdf_path:
+        shutil.copyfile(best_path, pdf_path)
 
 
 def inspect_pdf_linux(pdf_path: Path) -> Tuple[int, List[Tuple[float, float]]]:
@@ -404,7 +458,12 @@ def build_item(
 
     if render_py.exists():
         # Multilingual edition-based printable
-        if should_render:
+        editions_dir = item_dir / "editions"
+        trans_dir = item_dir / "translations"
+        expected_langs = {p.stem for p in trans_dir.glob("*.json")} if trans_dir.exists() else set()
+        existing_langs = {d.name for d in editions_dir.iterdir() if d.is_dir() and (d / "source.html").exists()} if editions_dir.exists() else set()
+        need_render_py = should_render or (not editions_dir.exists()) or bool(expected_langs - existing_langs)
+        if need_render_py:
             print(f"-> Generating HTML editions for {rel_path} ...")
             res = subprocess.run(
                 [sys.executable, str(render_py)],
@@ -415,7 +474,6 @@ def build_item(
             if res.returncode != 0:
                 raise RuntimeError(f"render.py failed for {rel_path}:\n{res.stderr}\n{res.stdout}")
 
-        editions_dir = item_dir / "editions"
         lang_dirs = [d for d in editions_dir.iterdir() if d.is_dir() and (d / "source.html").exists()]
         if not lang_dirs:
             raise RuntimeError(f"No edition source.html generated in {editions_dir}")
@@ -431,9 +489,10 @@ def build_item(
             pdf_path = lang_dir / "printable.pdf"
             preview_path = lang_dir / "preview.png"
 
-            if should_render or not pdf_path.exists():
+            if should_render or not pdf_path.exists() or not preview_path.exists():
                 prof = tmp_dir / f"prof_{item_id}_{lang}"
                 render_html_to_pdf(chrome, html_path, pdf_path, profile_dir=prof)
+                optimize_pdf_lossless(pdf_path, tmp_dir)
                 page_tmp = tmp_dir / f"{item_id}_{lang}"
                 actual_pages, sizes, pngs = render_pdf_pages(swift_bin, pdf_path, page_tmp, dpi=135)
                 validate_a4(f"{item_id}/{lang}", meta, actual_pages, sizes)
@@ -448,7 +507,8 @@ def build_item(
                 "pdf_kb": round(pdf_path.stat().st_size / 1024.0, 1) if pdf_path.exists() else 0,
             }
 
-        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        workers = 2 if sys.platform == "darwin" else 4
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
             for lang, ed_info in pool.map(build_one_edition, sorted_lang_dirs):
                 editions_data[lang] = ed_info
 
@@ -471,6 +531,7 @@ def build_item(
         if should_render or not pdf_path.exists():
             print(f"-> Building {rel_path} ...")
             render_html_to_pdf(chrome, html_path, pdf_path)
+            optimize_pdf_lossless(pdf_path, tmp_dir)
             page_tmp = tmp_dir / item_id
             actual_pages, sizes, pngs = render_pdf_pages(swift_bin, pdf_path, page_tmp, dpi=135)
             validate_a4(item_id, meta, actual_pages, sizes)
@@ -503,7 +564,10 @@ def main() -> None:
     categories = json.loads(CATEGORIES_FILE.read_text(encoding="utf-8"))
     cat_order = {c["id"]: i for i, c in enumerate(categories)}
 
-    only_slugs = set(sys.argv[1:]) if len(sys.argv) > 1 else None
+    args = sys.argv[1:]
+    incremental = "--incremental" in args
+    slug_args = [a for a in args if not a.startswith("--")]
+    only_slugs = set(slug_args) if slug_args else None
     meta_files = sorted(PRINTABLES_DIR.glob("*/*/meta.json"))
     if not meta_files:
         print("No printables found under printables/*/*/.")
@@ -512,14 +576,14 @@ def main() -> None:
     with tempfile.TemporaryDirectory(prefix="awesome_a4_build_") as td:
         tmp_dir = Path(td)
         swift_bin = compile_swift_renderer(tmp_dir)
-        print(f"Using Chrome: {chrome}")
+        print(f"Using Chrome: {chrome} | incremental={incremental}")
         print(f"PDF renderer: {'macOS PDFKit (swift)' if swift_bin else 'poppler/sips'}")
 
         catalog_items: List[Dict] = []
         for meta_path in meta_files:
             item_dir = meta_path.parent
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
-            should_render = (only_slugs is None) or (meta["id"] in only_slugs)
+            should_render = (not incremental) and ((only_slugs is None) or (meta["id"] in only_slugs))
             entry = build_item(item_dir, chrome, swift_bin, tmp_dir, should_render)
             catalog_items.append(entry)
 
@@ -537,18 +601,20 @@ def main() -> None:
         catalog_json_str = json.dumps(catalog_payload, ensure_ascii=False, indent=2) + "\n"
         (ROOT / "catalog.json").write_text(catalog_json_str, encoding="utf-8")
         DOCS_DIR.mkdir(parents=True, exist_ok=True)
-        (DOCS_DIR / "catalog.json").write_text(catalog_json_str, encoding="utf-8")
+        compact_json = json.dumps(catalog_payload, ensure_ascii=False, separators=(",", ":"))
+        (DOCS_DIR / "catalog.json").write_text(compact_json, encoding="utf-8")
         (DOCS_DIR / "data.js").write_text(
-            f"window.AWESOME_A4_DATA = {catalog_json_str};\n", encoding="utf-8"
+            f"window.AWESOME_A4_DATA={compact_json};\n", encoding="utf-8"
         )
 
         build_discovery(ROOT, catalog_payload)
 
-        readme_md = generate_readme(categories, catalog_items)
-        (ROOT / "README.md").write_text(readme_md, encoding="utf-8")
+        for code, fname, _ in README_FILES:
+            md = generate_readme_for_lang(code, categories, catalog_items, LANG_META, sort_langs)
+            (ROOT / fname).write_text(md, encoding="utf-8")
 
         total_pdfs = sum(len(i["editions"]) for i in catalog_items)
-        print(f"\nDone! Built {len(catalog_items)} titles ({total_pdfs} A4 PDFs) across {len(categories)} categories.")
+        print(f"\nDone! Built {len(catalog_items)} titles ({total_pdfs} A4 PDFs) + 7 language READMEs across {len(categories)} categories.")
 
 
 if __name__ == "__main__":

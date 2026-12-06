@@ -1,0 +1,67 @@
+{
+  "id": "monthly-planner-2026-12",
+  "category": "05-productivity-templates",
+  "title_zh": "2026 年 12 月一页横版月历 + 习惯追踪表",
+  "title_en": "December 2026 Minimalist A4 Calendar & Habit Tracker",
+  "summary_zh": "清晰黑白一页横版 A4 月历，右侧附本月核心目标与每日习惯打卡条，超省墨即打即用。",
+  "summary_en": "Clean landscape A4 calendar for December 2026 with top goals box and 31-day habit tracker grid.",
+  "language_neutral": true,
+  "languages": [
+    "universal"
+  ],
+  "pages": 1,
+  "orientation": "landscape",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "i18n": {
+    "en": {
+      "title": "December 2026 A4 Calendar & Habit Tracker",
+      "summary": "Clean landscape A4 monthly calendar for December 2026 with goals box & habit grid.",
+      "instructions": "Print 1 landscape A4 sheet single-sided for desk or wall planning."
+    },
+    "zh": {
+      "title": "2026 年 12 月横版月历与习惯打卡表",
+      "summary": "黑白省墨一页横版 A4 月历，含本月重点目标与 31 天习惯追踪表。",
+      "instructions": "横向单面打印 1 页 A4，贴在书桌前规划整月日程。"
+    },
+    "fr": {
+      "title": "Calendrier Mensuel & Suivi d'Habitudes (2026-12)",
+      "summary": "Calendrier A4 paysage épuré avec objectifs mensuels et grille d'habitudes.",
+      "instructions": "Imprimez 1 feuille A4 en paysage sur papier ordinaire."
+    },
+    "es": {
+      "title": "Calendario Mensual A4 y Hábitos (2026-12)",
+      "summary": "Calendario mensual apaisado en 1 hoja A4 con metas y registro diario de hábitos.",
+      "instructions": "Imprime 1 hoja A4 en horizontal a una cara."
+    },
+    "sw": {
+      "title": "Kalenda ya Mwezi na Ufuatiliaji wa Tabia (2026-12)",
+      "summary": "Kalenda safi ya A4 ya mwezi pamoja na sehemu ya malengo na orodha ya tabia.",
+      "instructions": "Chapisha karatasi 1 ya A4 kwa mlalo na bandika ukutani au mezani."
+    },
+    "pt": {
+      "title": "Calendário Mensal A4 e Hábitos (2026-12)",
+      "summary": "Calendário mensal em paisagem A4 com metas do mês e tabela diária de hábitos.",
+      "instructions": "Imprima 1 folha A4 em paisagem."
+    },
+    "ar": {
+      "title": "تقويم شهري A4 ومتابع العادات (2026-12)",
+      "summary": "تقويم شهري أفقي بسيط بورقة A4 واحدة مع أهداف الشهر وجدول العادات اليومية.",
+      "instructions": "اطبع صفحة A4 أفقية على وجه واحد لتنظيم الشهر."
+    }
+  },
+  "tags": [
+    "calendar",
+    "planner",
+    "habit-tracker",
+    "productivity",
+    "templates"
+  ],
+  "created_at": "2026-12-07",
+  "instructions_zh": "横向单面黑白打印 1 页 A4，贴在书桌或墙上规划整月行程与习惯。",
+  "instructions_en": "Print 1 landscape A4 sheet single-sided for desk or wall planning."
+}

@@ -1,0 +1,65 @@
+name: Cloud Daily 8-Category Content Engine
+
+on:
+  schedule:
+    # Runs EVERY DAY at 04:00 UTC in GitHub's cloud (rotates across all 8 categories, zero local PC needed!)
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Category slot 0..7 (leave blank for automatic daily rotation)"
+        required: false
+        default: ""
+      tag:
+        description: "Optional issue tag (e.g. 2026-12-08)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  daily-content-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install headless Chrome, poppler, qpdf & multilingual fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            poppler-utils qpdf \
+            fonts-noto-core fonts-noto-cjk fonts-hosny-amiri fonts-dejavu-core
+          python3 -m pip install --upgrade pip pillow pypdf
+          CHROME=$(which google-chrome google-chrome-stable chromium chromium-browser 2>/dev/null | head -n 1 || true)
+          if [ -z "$CHROME" ]; then
+            sudo apt-get install -y chromium-browser || sudo apt-get install -y chromium
+            CHROME=$(which chromium chromium-browser google-chrome 2>/dev/null | head -n 1)
+          fi
+          echo "CHROME_BIN=$CHROME" >> "$GITHUB_ENV"
+
+      - name: Generate next rotating category printable
+        run: |
+          if [ -n "${{ github.event.inputs.slot }}" ] && [ -n "${{ github.event.inputs.tag }}" ]; then
+            python3 scripts/cloud_daily_engine.py "${{ github.event.inputs.slot }}" "${{ github.event.inputs.tag }}"
+          elif [ -n "${{ github.event.inputs.slot }}" ]; then
+            python3 scripts/cloud_daily_engine.py "${{ github.event.inputs.slot }}"
+          else
+            python3 scripts/cloud_daily_engine.py
+          fi
+
+      - name: Build, compress PDFs & previews, and regenerate 7-language READMEs + site data
+        run: python3 scripts/build.py --incremental
+
+      - name: Commit and push new cloud-generated printables
+        run: |
+          git config user.name "awesome-A4 Cloud Bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add printables catalog.json README*.md docs/catalog.json docs/data.js
+          if git diff --cached --quiet; then
+            echo "No new changes to commit."
+          else
+            git commit -m "feat(cloud): add daily rotating A4 printable & compress assets"
+            git push
+          fi

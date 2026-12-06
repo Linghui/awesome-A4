@@ -23,15 +23,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Install headless Chromium, PDF tools & CJK/Latin fonts
+      - name: Install headless Chromium, PDF tools, qpdf & 7-language fonts
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
             poppler-utils \
+            qpdf \
             fonts-noto-core \
             fonts-noto-cjk \
+            fonts-hosny-amiri \
             fonts-dejavu-core
-          python3 -m pip install --upgrade pip pillow
+          python3 -m pip install --upgrade pip pillow pypdf
 
       - name: Locate Chromium / Chrome
         run: |
@@ -42,8 +44,8 @@ jobs:
           fi
           echo "CHROME_BIN=$CHROME" >> "$GITHUB_ENV"
 
-      - name: Build & validate all A4 PDFs and previews
-        run: python3 scripts/build.py
+      - name: Build, losslessly compress & validate all A4 PDFs and previews
+        run: python3 scripts/build.py --incremental
 
       - name: Stage static GitHub Pages bundle
         if: github.event_name != 'pull_request'

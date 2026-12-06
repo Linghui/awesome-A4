@@ -1,0 +1,68 @@
+{
+  "id": "platonic-solids-nets-2026-W50",
+  "category": "07-math-code-makers",
+  "title_zh": "3D 几何多面体剪贴展开图：正方体 + 正四面体（2026-W50）",
+  "title_en": "3D Geometry Cut-and-Fold Nets: Cube & Tetrahedron (2026-W50)",
+  "summary_zh": "带粘贴折耳的精确正方体（Cube）与正四面体（Tetrahedron）展开图，附欧拉公式 V−E+F=2 动手验证框。",
+  "summary_en": "Exact cut-and-glue 3D nets with glue tabs for a Cube & Regular Tetrahedron plus Euler's Formula (V − E + F = 2) classroom lab.",
+  "language_neutral": true,
+  "languages": [
+    "universal"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "i18n": {
+    "en": {
+      "title": "3D Geometry Cut-and-Fold Nets: Cube & Tetrahedron (2026-W50)",
+      "summary": "Exact 3D nets with glue tabs for a Cube & Tetrahedron plus Euler's Formula lab.",
+      "instructions": "Cut outer solid lines, fold dashed lines inward, and glue shaded tabs."
+    },
+    "zh": {
+      "title": "3D 立体几何剪贴展开图：正方体与正四面体（2026-W50）",
+      "summary": "带粘贴折耳的精确正方体与正四面体展开图，附欧拉公式动手验证框。",
+      "instructions": "沿外侧实线剪下，沿虚线内折，在灰色粘耳涂胶粘合成型。"
+    },
+    "fr": {
+      "title": "Patrons 3D à Découper : Cube & Tétraèdre (2026-W50)",
+      "summary": "Patrons géométriques précis avec languettes de collage et formule d'Euler.",
+      "instructions": "Découpez les contours pleins, pliez les pointillés et collez les languettes."
+    },
+    "es": {
+      "title": "Plantillas 3D Recortables: Cubo y Tetraedro (2026-W50)",
+      "summary": "Moldes exactos con pestañas para armar un cubo y tetraedro con la fórmula de Euler.",
+      "instructions": "Recorta el borde continuo, dobla por los puntitos y pega las pestañas."
+    },
+    "sw": {
+      "title": "Maumbo ya 3D ya Kukata: Mchemraba na Piramidi (2026-W50)",
+      "summary": "Mifumo sahihi ya kukata na kugundisha maumbo ya 3D na fomula ya Euler.",
+      "instructions": "Kata mistari ya nje, kunja mistari yenye nukta ndani na gundisha sehemu za kijivu."
+    },
+    "pt": {
+      "title": "Moldes 3D Recortáveis: Cubo e Tetraedro (2026-W50)",
+      "summary": "Moldes geométricos exatos com abas de colagem e laboratório da Fórmula de Euler.",
+      "instructions": "Recorte nas linhas externas, dobre nos pontilhados e cole as abas."
+    },
+    "ar": {
+      "title": "شبكات مجسمات ثلاثية الأبعاد: مكعب ورباعي وجوه (2026-W50)",
+      "summary": "نماذج قص ولصق دقيقة لصنع مكعب وهرم ثلاثي مع تجربة معادلة أويلر.",
+      "instructions": "قص الخطوط الخارجية، اطوِ الخطوط المتقطعة للداخل والصق الألسنة الرمادية."
+    }
+  },
+  "tags": [
+    "geometry",
+    "3d-nets",
+    "math",
+    "kids",
+    "classroom",
+    "makers"
+  ],
+  "created_at": "2026-12-07",
+  "instructions_zh": "沿外侧实线剪下，沿虚线向内折起，在灰色斜线粘耳处涂胶粘合即可建成 3D 立体模型。",
+  "instructions_en": "Cut along outer solid lines, fold dashed creases inward, and glue the shaded tabs to build real 3D geometry solids!"
+}

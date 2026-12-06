@@ -1,0 +1,73 @@
+{
+  "id": "kids-math-practice-2026-W50",
+  "category": "04-learning-and-kids",
+  "title_zh": "儿童阶梯数学口算练习卷（2026-W50 · 7 语言）",
+  "title_en": "Kids Progressive Math Practice Pack (2026-W50 · 7 Languages)",
+  "summary_zh": "48 道全新加减乘与巧填空格练习题 + 第 2 页完整答案，7 种语言独立单语版，适合小学课堂与家庭日常练习。",
+  "summary_en": "48 fresh addition, subtraction, multiplication & missing-number problems with full answer key in 7 native languages.",
+  "languages": [
+    "en",
+    "fr",
+    "sw",
+    "es",
+    "pt",
+    "ar",
+    "zh"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "math",
+    "kids",
+    "classroom",
+    "practice",
+    "arithmetic",
+    "multilingual"
+  ],
+  "created_at": "2026-12-07",
+  "instructions_zh": "课堂可只打印第 1 页给学生练习，第 2 页留作老师或家长核对答案。",
+  "instructions_en": "Print Page 1 for students/kids and keep Page 2 as the quick answer key.",
+  "i18n": {
+    "en": {
+      "title": "Kids Progressive Math Practice Pack (2026-W50)",
+      "summary": "48 fresh addition, subtraction, multiplication & missing-number problems with complete answer key.",
+      "instructions": "Print Page 1 for kids/classrooms and keep Page 2 as the quick answer key."
+    },
+    "zh": {
+      "title": "儿童阶梯数学口算练习卷（2026-W50）",
+      "summary": "48 道全新加减乘与巧填空格练习题 + 第 2 页完整答案，7 种语言独立单语版。",
+      "instructions": "可只打印第 1 页给孩子练习，第 2 页留作家长或老师核对答案。"
+    },
+    "fr": {
+      "title": "Fiche d'Exercices de Calcul Enfants (2026-W50)",
+      "summary": "48 calculs (additions, soustractions, multiplications, nombres manquants) avec corrigé complet.",
+      "instructions": "Imprimez la page 1 pour la classe et gardez la page 2 comme corrigé."
+    },
+    "es": {
+      "title": "Hoja de Práctica de Matemáticas (2026-W50)",
+      "summary": "48 ejercicios nuevos de sumas, restas, multiplicaciones y número oculto con hoja de soluciones.",
+      "instructions": "Imprime la página 1 para practicar y guarda la página 2 con las soluciones."
+    },
+    "sw": {
+      "title": "Karatasi ya Mazoezi ya Hesabu (2026-W50)",
+      "summary": "Maswali 48 mapya ya kujumlisha, kutoa, kuzidisha na namba inayokosekana pamoja na majibu.",
+      "instructions": "Chapisha ukurasa wa 1 kwa wanafunzi na hifadhi ukurasa wa 2 kwa majibu."
+    },
+    "pt": {
+      "title": "Folha de Exercícios de Matemática (2026-W50)",
+      "summary": "48 questões novas de adição, subtração, multiplicação e número faltando com gabarito completo.",
+      "instructions": "Imprima a página 1 para os alunos e guarde a página 2 como gabarito."
+    },
+    "ar": {
+      "title": "ورقة تمارين الحساب التدريجية للأطفال (2026-W50)",
+      "summary": "٤٨ مسألة جديدة في الجمع والطرح والضرب والرقم الناقص مع صفحة الإجابات الكاملة.",
+      "instructions": "اطبع الصفحة 1 للطلاب واحتفظ بالصفحة 2 لمراجعة الإجابات."
+    }
+  }
+}

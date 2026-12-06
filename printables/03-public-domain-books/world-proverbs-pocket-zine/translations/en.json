@@ -1,0 +1,55 @@
+{
+  "doc_title": "World Wisdom Proverbs — 8-Page Pocket Book (EN)",
+  "cover_eyebrow": "PUBLIC DOMAIN · SHARED WISDOM",
+  "cover_title": "World Proverbs",
+  "cover_title_sub": "Wisdom Across Continents",
+  "cover_subtitle": "Timeless traditional proverbs from Africa, Asia, Latin America, Arabia & Europe in one folded A4 booklet.",
+  "cover_author": "Traditional Folk Wisdom",
+  "cover_badge": "1-SHEET · 8P",
+  "back_note": "Wisdom belongs to all humanity. Fold this free booklet, share your favorite proverb aloud, and gift it to a friend!",
+  "license_line": "Public Domain Folk Wisdom · CC0 Design · Print & Share Freely",
+  "pages": [
+    {
+      "num": 2,
+      "kicker": "I · UNITY",
+      "title": "Walking Together",
+      "body_html": "<p>“If you want to go fast, go alone. If you want to go far, go together.” — <i>African Proverb</i></p><p>“When spider webs unite, they can tie up a lion.” — <i>Ethiopian Proverb</i></p><p>“One finger cannot lift a pebble.” — <i>Hopi Proverb</i></p>",
+      "moral": "Reflect: Who helped you reach where you are today?"
+    },
+    {
+      "num": 3,
+      "kicker": "II · PATIENCE",
+      "title": "Little by Little",
+      "body_html": "<p>“Little by little fills the measure (Haba na haba hujaza kibaba).” — <i>Swahili Proverb</i></p><p>“A journey of a thousand miles begins with a single step.” — <i>Chinese Proverb</i></p><p>“Drops of water hollow out solid stone.” — <i>Latin Proverb</i></p>",
+      "moral": "Reflect: What small daily habit will change your year?"
+    },
+    {
+      "num": 4,
+      "kicker": "III · LEARNING",
+      "title": "Curiosity & Knowledge",
+      "body_html": "<p>“Knowledge is like a garden: if it is not cultivated, it cannot be harvested.” — <i>Guinean Proverb</i></p><p>“Seek knowledge from the cradle to the grave.” — <i>Arabic Proverb</i></p><p>“He who asks a question is a fool for five minutes; he who never asks remains one forever.” — <i>Chinese Proverb</i></p>",
+      "moral": "Reflect: What is one question you want to explore today?"
+    },
+    {
+      "num": 5,
+      "kicker": "IV · KINDNESS",
+      "title": "Generous Hearts",
+      "body_html": "<p>“A candle loses nothing by lighting another candle.” — <i>World Proverb</i></p><p>“A warm word can keep three winter months warm.” — <i>East Asian Proverb</i></p><p>“The hand that gives gathers.” — <i>West African Proverb</i></p>",
+      "moral": "Reflect: Whose day can you brighten with a kind word?"
+    },
+    {
+      "num": 6,
+      "kicker": "V · COURAGE",
+      "title": "Through Storms",
+      "body_html": "<p>“Smooth seas never made a skilled sailor.” — <i>African Proverb</i></p><p>“Fall seven times, stand up eight.” — <i>Japanese Proverb</i></p><p>“However long the night, the dawn will break.” — <i>West African Proverb</i></p>",
+      "moral": "Reflect: What difficult moment made you stronger?"
+    },
+    {
+      "num": 7,
+      "kicker": "VI · HOPE",
+      "title": "Planting Trees",
+      "body_html": "<p>“The best time to plant a tree was 20 years ago. The second best time is today.” — <i>Classic Proverb</i></p><p>“We do not inherit the Earth from our ancestors; we borrow it from our children.” — <i>Indigenous Proverb</i></p><p>“Even the tallest tree began as a tiny seed.” — <i>Universal Wisdom</i></p>",
+      "moral": "Reflect: What good seed can you plant for tomorrow?"
+    }
+  ]
+}

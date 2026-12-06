@@ -1,0 +1,74 @@
+{
+  "id": "world-proverbs-pocket-zine",
+  "category": "03-public-domain-books",
+  "title_zh": "一纸八页口袋书：《世界智慧谚语集》（7 语言独立版）",
+  "title_en": "World Wisdom Proverbs — 1-Sheet 8-Page Pocket Book (7 Languages)",
+  "summary_zh": "收录来自非洲、亚洲、拉美、阿拉伯与古希腊的传统公版智慧谚语，按「学习、团结、善良、坚持、勇气、谦逊」6 大主题编排，1 张 A4 纸折成 8 页小书，覆盖 7 种语言。",
+  "summary_en": "Timeless traditional proverbs from Africa, Asia, Latin America, Arabia & Greece grouped into 6 themes—folds from 1 A4 sheet into an 8-page pocket book in 7 languages.",
+  "languages": [
+    "en",
+    "fr",
+    "sw",
+    "es",
+    "pt",
+    "ar",
+    "zh"
+  ],
+  "pages": 1,
+  "orientation": "landscape",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors"
+  ],
+  "ink_friendly": true,
+  "license": "Public Domain / CC0-1.0",
+  "tags": [
+    "zine",
+    "public-domain",
+    "proverbs",
+    "books",
+    "reading",
+    "kids",
+    "multilingual"
+  ],
+  "created_at": "2026-12-07",
+  "instructions_zh": "横向 100% 实际大小单面打印 1 页 A4，按封底 4 步图示折出 8 页随身小书。",
+  "instructions_en": "Print 1 landscape A4 sheet at 100% scale, cut center slit only, and fold into an 8-page pocket booklet.",
+  "i18n": {
+    "en": {
+      "title": "World Wisdom Proverbs — 8-Page Pocket Book",
+      "summary": "Timeless traditional proverbs from Africa, Asia, Latin America, Arabia & Greece folded from 1 A4 sheet.",
+      "instructions": "Print 1 landscape A4 sheet at 100%, cut center slit only, and fold into an 8-page booklet."
+    },
+    "zh": {
+      "title": "一纸八页口袋书：《世界智慧谚语集》",
+      "summary": "收录非洲、亚洲、拉美、阿拉伯与古希腊传统公版智慧谚语，1 张 A4 折成 8 页小书。",
+      "instructions": "横向 100% 原比例单面打印 1 页 A4，剪开中央实线后按封底 4 步折成 8 页小书。"
+    },
+    "fr": {
+      "title": "Proverbes de Sagesse du Monde (Livre 8 pages)",
+      "summary": "Proverbes traditionnels d'Afrique, d'Asie, d'Amérique latine et du monde pliés avec 1 feuille A4.",
+      "instructions": "Imprimez à 100 % en paysage, coupez uniquement la fente centrale et pliez en livre."
+    },
+    "es": {
+      "title": "Proverbios de Sabiduría del Mundo (Librito 8 pág.)",
+      "summary": "Proverbios tradicionales de África, Asia, América Latina y el mundo en una sola hoja A4.",
+      "instructions": "Imprime en horizontal al 100 %, corta solo la línea central y dobla el librito."
+    },
+    "sw": {
+      "title": "Methali za Hekima Duniani (Kitabu cha Kurasa 8)",
+      "summary": "Methali za hekima kutoka Afrika, Asia, Amerika Kusini na Uarabuni kwenye karatasi 1 ya A4.",
+      "instructions": "Chapisha kwa mlalo 100%, kata mstari wa katikati pekee kisha kunja kuwa kitabu."
+    },
+    "pt": {
+      "title": "Provérbios de Sabedoria do Mundo (Livrinho 8 pág.)",
+      "summary": "Provérbios tradicionais de África, Ásia, América Latina e do mundo numa folha A4 dobrada.",
+      "instructions": "Imprima em paisagem a 100%, corte apenas o traço central e dobre em livrinho."
+    },
+    "ar": {
+      "title": "حِكَم وأمثال العالم — كتيب جيب من 8 صفحات",
+      "summary": "أمثال شعبية خالدة من أفريقيا وآسيا والعالم العربي وأمريكا اللاتينية تُطوى من ورقة A4 واحدة.",
+      "instructions": "اطبع الورقة أفقياً بالحجم الفعلي 100%، قصّ الخط الأوسط فقط واطوها ككتيب."
+    }
+  }
+}

@@ -1,85 +1,60 @@
-# Contributing to awesome-A4 / 参与贡献指南
+# Contributing & Pull Request Rules / PR 贡献与合并规范
 
-Thank you for helping make great, printable A4 content freely accessible to everyone on Earth!  
-感谢你一起把有趣、有用的 A4 可打印内容免费分享给全世界！
-
----
-
-## Core Design Principles / 核心设计原则
-
-1. **Standard A4 (`210 × 297 mm`)** — Design strictly for A4 (`portrait` or `landscape`) with safe printable margins (`≥ 8 mm`, except deliberate full-bleed fold lines).
-2. **Ink-Saving & Monochrome-Friendly / 黑白省墨优先** — Every page must look sharp on a cheap black-and-white printer. Use crisp lines, whitespace, and subtle gray accents; avoid heavy black fills.
-3. **100% Open & Legal / 版权清白** — Only submit original work (`CC0-1.0` or `CC-BY-4.0`) or verified Public Domain works. Never upload copyrighted books or paid templates.
-4. **Zero-Dependency Source / 自包含源码** — Every printable lives in `printables/<category>/<slug>/` with:
-   - `meta.json` — structured metadata
-   - `source.html` — standalone HTML + inline CSS/SVG (no external CDNs or remote fonts required to render)
-   - `printable.pdf` — generated vector A4 PDF
-   - `preview.png` — generated preview image
+Welcome to **awesome-A4**! Every printable or translation you share helps children, teachers, families, and low-resource communities worldwide print great content for pennies.  
+欢迎向 **awesome-A4** 提交新作品或新语种翻译！你的每一次贡献都将通过几分钱的 A4 纸惠及世界各地的人。
 
 ---
 
-## Folder Structure / 单个作品目录规范
+## Mandatory PR Quality Gates / PR 强制审查标准
 
-```text
-printables/<category>/<slug>/
-├── meta.json        # Metadata (title, summary, print mode, tools, license, tags)
-├── source.html      # Self-contained printable HTML/SVG source
-├── printable.pdf    # Auto-generated A4 PDF
-└── preview.png      # Auto-generated preview thumbnail
-```
+Every Pull Request is automatically checked in the cloud by **PR Guardian** (`.github/workflows/pr-guardian.yml`). A PR must satisfy **all 6 rules**:
 
-### `meta.json` Schema
-
-```json
-{
-  "id": "classic-dart-airplane",
-  "category": "01-paper-crafts",
-  "title_zh": "经典高速滑翔纸飞机（打印即折版）",
-  "title_en": "Classic Dart Paper Airplane (Print & Fold)",
-  "summary_zh": "直接印在 A4 纸上的精确折痕线，按 1-6 步骤折叠即可飞出流畅直线。",
-  "summary_en": "Print directly on A4 with mathematically aligned crease lines and numbered steps.",
-  "languages": ["zh", "en"],
-  "pages": 1,
-  "orientation": "portrait",
-  "print_mode": "single-sided",
-  "tools_needed": ["none"],
-  "ink_friendly": true,
-  "license": "CC0-1.0",
-  "tags": ["origami", "paper-airplane", "kids", "print-and-fold"],
-  "created_at": "2026-12-07",
-  "instructions_zh": "100% 实际大小单面打印，按编号虚线依次折叠。",
-  "instructions_en": "Print single-sided at 100% scale and fold along numbered creases."
-}
-```
+1. **100% Open & Legal License / 版权绝对清白**
+   - Allowed `meta.json` `license` values ONLY:
+     - `CC0-1.0`
+     - `CC-BY-4.0`
+     - `Public Domain`
+     - `Public Domain / CC0-1.0`
+   - Never upload copyrighted books, commercial worksheets, or scraped paid PDFs.
+2. **Exact Standard A4 Dimensions & Page Count / 精确 A4 尺寸与页数**
+   - Portrait `210 × 297 mm` or Landscape `297 × 210 mm` (`±2 mm` tolerance).
+   - Actual rendered PDF page count must **exactly match** `meta.json["pages"]` (no accidental overflow blank pages).
+3. **Monochrome & Ink-Saving / 黑白省墨优先**
+   - Must print crisply on a cheap black-and-white printer (high contrast, clean vector lines, avoid large dark fills).
+4. **Low-Bandwidth File Size Budget / 流量友好体积上限**
+   - Latin / Universal printables: **`≤ 200 KB` per A4 page** (target `< 80 KB`).
+   - CJK / Arabic printables: **`≤ 650 KB` per A4 page** (auto-compressed losslessly by `pypdf` + `qpdf` in cloud).
+   - Never commit huge raster images inside HTML/SVG; use crisp inline SVG.
+5. **Offline Self-Contained & Security-Clean / 安全离线无外链**
+   - `source.html` must contain **zero** `<script>` tags, **zero** inline JS event handlers (`onclick=`, `onload=`, etc.), **zero** `<iframe>`/`<object>`/`<embed>`, and **zero** remote `http://` or `https://` asset loads (`src=`, `href=`, `url(`).
+6. **Valid Folder & Metadata / 规范目录结构**
+   - Place items under `printables/<01..08-category>/<lowercase-kebab-slug>/`.
+   - Include a valid `meta.json` matching the schema below.
 
 ---
 
-## Building Locally / 本地构建与预览
+## Automated Review & Merge Policy / 自动审查与合并机制
 
+- **⚡ Fast-Track Cloud Auto-Merge Eligible**：
+  - PRs that **only** add or improve translation JSON files (`printables/*/*/translations/*.json`) OR add/update **pure static** A4 printables (`meta.json` + sanitized `source.html`, no Python code) **and pass 100% of PR Guardian checks** (A4 validation, license, security scan, file-size budget) are automatically marked `auto-merge-eligible` and merged automatically in the cloud!
+- **🔒 Manual Maintainer Review Required (`needs-maintainer-review`)**：
+  - Any PR modifying `.github/workflows/`, `scripts/`, `docs/`, `LICENSE`, or adding/editing Python (`*.py`) scripts is **never auto-merged** and waits for maintainer review.
+
+---
+
+## Easiest Ways to Contribute / 最简单的两种参与方式
+
+### Option A: Add a New Language Translation (2 minutes!)
+1. Pick any multilingual item under `printables/<category>/<slug>/translations/`.
+2. Copy `en.json` to `<your-lang-code>.json` (e.g., `ha.json` Hausa, `am.json` Amharic, `hi.json` Hindi, `id.json` Indonesian, `vi.json` Vietnamese, `ur.json` Urdu).
+3. Translate the text values cleanly and open a Pull Request! Cloud CI builds the compressed A4 PDF and updates the website automatically.
+
+### Option B: Submit a Brand-New Static A4 Printable
+Create `printables/<category>/<your-slug>/`:
+- `meta.json` (required fields: `id`, `category`, `title_en`, `title_zh`, `summary_en`, `summary_zh`, `languages`, `pages`, `orientation`, `print_mode`, `tools_needed`, `ink_friendly`, `license`, `tags`, `created_at`, `instructions_en`, `instructions_zh`)
+- `source.html` (standalone offline HTML + inline SVG with `@page { size: 210mm 297mm; margin: 0; }` or `297mm 210mm`)
+
+Build & verify locally (optional — Cloud CI also builds for you):
 ```bash
-python3 scripts/build.py
+python3 scripts/build.py <your-slug>
 ```
-
-This script automatically:
-1. Renders every `source.html` to a crisp A4 vector `printable.pdf` via headless Chrome.
-2. Verifies exact A4 page dimensions and page count.
-3. Exports `preview.png` thumbnails.
-4. Rebuilds `catalog.json`, `README.md`, and `docs/catalog.json`.
-
----
-
-## Ideas Welcome! / 欢迎提建议与翻译
-
-- **Translate**: Fork any `source.html` and add your language (Spanish, French, Japanese, Arabic, Hindi, etc.)!
-- **Suggest**: Open an Issue or check [BACKLOG.md](BACKLOG.md) to pick an upcoming printable to craft.
-
-## Seven-language publication rule / 七语言同质同量
-
-- Publish the same work, page count and educational intent in English, Chinese, French, Spanish, Kiswahili, Brazilian Portuguese and Arabic. Supply the full printable, answer key and assembly steps where relevant, not just a translated title. In `meta.json` add `i18n[language] = {title, summary, instructions}` with equivalent meaning. Use stable work IDs across all editions.
-- For Arabic, check right-to-left text and joined glyphs while keeping fixed artwork, grids, coordinates, formulas and measurement scales in their correct directions. Localize wordplay where a direct translation cannot work. Review every PDF at print size.
-- A truly language-neutral PDF may be marked `language_neutral: true`, with all seven localized metadata/usage notes. A bilingual PDF or an English fallback is not language-neutral. The Pages build checks edition parity before publishing.
-
-
-## Shared intake and language expansion
-
-Before producing a new printable, use the [shared intake and release guide](intake/README.md) to avoid parallel duplicate work and meet the low-data budget. See the [language roadmap](LANGUAGE-ROADMAP.md) for the 5M / 1M / 200k coverage milestones.
