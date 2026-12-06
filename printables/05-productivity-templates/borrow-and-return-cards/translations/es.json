@@ -1,0 +1,7 @@
+{
+  "title": "Tarjetas de préstamo y devolución",
+  "body": "Recorta seis tarjetas. Usa una por cada libro o herramienta compartida. En cada préstamo anota un apodo o código acordado y la fecha prevista de devolución. Marca la devolución y usa la siguiente línea. Guarda las tarjetas con quien gestiona los préstamos, sin datos de contacto.",
+  "heading": "Libro o herramienta",
+  "labels": "Código|Préstamo|Vence|Devuelto",
+  "print": "Imprime en A4 al 100 %, por una cara."
+}

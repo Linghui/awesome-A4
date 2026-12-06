@@ -61,6 +61,7 @@ def document(lang, path, title, desc, body, links, up, image=None, structured=No
     image_meta = f'<meta property="og:image" content="{h(ORIGIN+image)}">\n' if image else ""
     ld = ('<script type="application/ld+json">'+
           json.dumps(structured,ensure_ascii=False).replace("<",r"\u003c")+"</script>") if structured else ""
+    script = f'<script src="{up}discovery-share.js" defer></script>' if structured else ""
     return f"""<!doctype html>
 <html lang="{h(lang)}" dir="{direction}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -75,7 +76,7 @@ def document(lang, path, title, desc, body, links, up, image=None, structured=No
 {image_meta}{ld}
 <link rel="stylesheet" href="{up}gallery.css">
 <link rel="stylesheet" href="{up}discovery.css">
-<script src="{up}discovery-share.js" defer></script>
+{script}
 </head><body><main class="shell discovery-shell">
 {body}
 </main></body></html>

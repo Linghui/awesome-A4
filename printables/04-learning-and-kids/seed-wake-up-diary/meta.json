@@ -1,0 +1,70 @@
+{
+  "id": "seed-wake-up-diary",
+  "category": "04-learning-and-kids",
+  "i18n": {
+    "en": {
+      "title": "A Seed Wakes Up",
+      "summary": "Place a bean on damp paper in a shallow dish. Keep the paper damp, not flooded. Look at the seed at the same time for seven days. Draw what you see each day, even if nothing has changed. Do not eat the seed used in this activity.",
+      "instructions": "Print single-sided at 100% on A4."
+    },
+    "zh": {
+      "title": "种子醒来了",
+      "summary": "把一粒豆子放在浅盘里的湿纸上。保持纸湿润，不要积水。连续七天在同一时间观察，每天画下所见，即使没有变化也照样记录。不要食用做实验的豆子。",
+      "instructions": "用 A4 纸按 100% 实际大小单面打印。"
+    },
+    "fr": {
+      "title": "Une graine se réveille",
+      "summary": "Pose un haricot sur du papier humide dans une coupelle. Garde le papier humide, sans eau stagnante. Observe à la même heure pendant sept jours. Dessine ce que tu vois chaque jour, même sans changement. Ne mange pas le haricot utilisé.",
+      "instructions": "Imprime sur A4 à 100 %, au recto seul."
+    },
+    "es": {
+      "title": "Una semilla despierta",
+      "summary": "Pon un frijol sobre papel húmedo en un plato bajo. Mantén el papel húmedo, sin encharcarlo. Observa a la misma hora durante siete días. Dibuja lo que ves cada día aunque nada cambie. No comas el frijol del experimento.",
+      "instructions": "Imprime en A4 al 100 %, por una cara."
+    },
+    "sw": {
+      "title": "Mbegu inaamka",
+      "summary": "Weka punje ya maharagwe juu ya karatasi yenye unyevunyevu kwenye sahani isiyo na kina. Karatasi iwe na unyevunyevu bila maji kutuama. Angalia kwa wakati uleule kwa siku saba. Chora unachoona kila siku, hata kama hakuna kilichobadilika. Usile punje uliyotumia.",
+      "instructions": "Chapisha kwenye A4 kwa ukubwa wa 100%, upande mmoja."
+    },
+    "pt": {
+      "title": "Uma semente acorda",
+      "summary": "Coloque um feijão sobre papel úmido em um prato raso. Mantenha o papel úmido, sem encharcar. Observe no mesmo horário durante sete dias. Desenhe o que vê todos os dias, mesmo sem mudanças. Não coma o feijão usado na atividade.",
+      "instructions": "Imprima em A4 a 100%, em um só lado."
+    },
+    "ar": {
+      "title": "بذرة تستيقظ",
+      "summary": "ضع حبة فاصولياء على ورق رطب في طبق ضحل. أبق الورق رطبا من دون ماء راكد. راقب الحبة في الوقت نفسه على مدى سبعة أيام. ارسم ما تراه كل يوم حتى إن لم يتغير شيء. لا تأكل الحبة المستخدمة في النشاط.",
+      "instructions": "اطبع على ورق A4 بالحجم الفعلي 100% على وجه واحد."
+    }
+  },
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "seed",
+    "low-data"
+  ],
+  "created_at": "2026-12-07",
+  "layout": "seed",
+  "title_en": "A Seed Wakes Up",
+  "summary_en": "Place a bean on damp paper in a shallow dish. Keep the paper damp, not flooded. Look at the seed at the same time for seven days. Draw what you see each day, even if nothing has changed. Do not eat the seed used in this activity.",
+  "instructions_en": "Print single-sided at 100% on A4.",
+  "title_zh": "种子醒来了",
+  "summary_zh": "把一粒豆子放在浅盘里的湿纸上。保持纸湿润，不要积水。连续七天在同一时间观察，每天画下所见，即使没有变化也照样记录。不要食用做实验的豆子。",
+  "instructions_zh": "用 A4 纸按 100% 实际大小单面打印。"
+}

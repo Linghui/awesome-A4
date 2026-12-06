@@ -3,8 +3,10 @@
   "concept": "map-environmental-sounds",
   "owner": "Jarvis",
   "description": "Make a sound map while staying still, marking where ordinary sounds come from and discussing what changed.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [],
   "item_urls": [],
-  "fingerprints": []
+  "fingerprints": [
+    "98d03353375e057e4619580486f2c4e40f2d129f4d71ae59885620f0309a02a4"
+  ]
 }

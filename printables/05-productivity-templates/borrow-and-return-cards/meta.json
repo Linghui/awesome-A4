@@ -1,0 +1,71 @@
+{
+  "id": "borrow-and-return-cards",
+  "category": "05-productivity-templates",
+  "i18n": {
+    "en": {
+      "title": "Borrow and Return Cards",
+      "summary": "Cut out six cards. Keep one with each shared book or tool. Each time it is borrowed, note a nickname or agreed code and the due date. Mark the return and use the next line. Keep the cards with the person who runs the shelf; there is no need to write contact details.",
+      "instructions": "Print single-sided at 100% on A4."
+    },
+    "zh": {
+      "title": "借出和归还卡",
+      "summary": "剪出六张卡，每本共享书或每件工具配一张。借出时记昵称或约定代号、借出日期和应还日期，归还后在最后一栏做记号。再次借用就填下一行。卡片由管理共享架的人保管，不必写联系方式。",
+      "instructions": "用 A4 纸按 100% 实际大小单面打印。"
+    },
+    "fr": {
+      "title": "Fiches de prêt et de retour",
+      "summary": "Découpe six fiches. Garde-en une par livre ou outil partagé. À chaque prêt, note un surnom ou un code convenu et la date prévue de retour. Coche le retour et passe à la ligne suivante. Confie les fiches à la personne qui gère le prêt, sans coordonnées personnelles.",
+      "instructions": "Imprime sur A4 à 100 %, au recto seul."
+    },
+    "es": {
+      "title": "Tarjetas de préstamo y devolución",
+      "summary": "Recorta seis tarjetas. Usa una por cada libro o herramienta compartida. En cada préstamo anota un apodo o código acordado y la fecha prevista de devolución. Marca la devolución y usa la siguiente línea. Guarda las tarjetas con quien gestiona los préstamos, sin datos de contacto.",
+      "instructions": "Imprime en A4 al 100 %, por una cara."
+    },
+    "sw": {
+      "title": "Kadi za kukopa na kurudisha",
+      "summary": "Kata kadi sita. Tumia kadi moja kwa kila kitabu au kifaa cha pamoja. Mtu akikopa, andika jina la utani au msimbo mliokubaliana na tarehe ya kurudisha. Weka alama kitu kinaporudishwa na tumia mstari unaofuata. Msimamizi wa rafu ahifadhi kadi bila taarifa za mawasiliano.",
+      "instructions": "Chapisha kwenye A4 kwa ukubwa wa 100%, upande mmoja."
+    },
+    "pt": {
+      "title": "Cartões de empréstimo e devolução",
+      "summary": "Recorte seis cartões. Use um para cada livro ou ferramenta compartilhada. A cada empréstimo, anote um apelido ou código combinado e a data prevista de devolução. Marque quando voltar e use a linha seguinte. Deixe os cartões com quem cuida da estante, sem anotar contatos.",
+      "instructions": "Imprima em A4 a 100%, em um só lado."
+    },
+    "ar": {
+      "title": "بطاقات الاستعارة والإرجاع",
+      "summary": "قص ست بطاقات. خصص بطاقة لكل كتاب أو أداة مشتركة. عند الاستعارة سجل اسما مستعارا أو رمزا متفقا عليه وتاريخ الإرجاع المتوقع. ضع علامة عند الإرجاع ثم استخدم السطر التالي. اترك البطاقات مع مسؤول الرف دون تسجيل معلومات اتصال.",
+      "instructions": "اطبع على ورق A4 بالحجم الفعلي 100% على وجه واحد."
+    }
+  },
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors",
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "borrow",
+    "low-data"
+  ],
+  "created_at": "2026-12-07",
+  "layout": "borrow",
+  "title_en": "Borrow and Return Cards",
+  "summary_en": "Cut out six cards. Keep one with each shared book or tool. Each time it is borrowed, note a nickname or agreed code and the due date. Mark the return and use the next line. Keep the cards with the person who runs the shelf; there is no need to write contact details.",
+  "instructions_en": "Print single-sided at 100% on A4.",
+  "title_zh": "借出和归还卡",
+  "summary_zh": "剪出六张卡，每本共享书或每件工具配一张。借出时记昵称或约定代号、借出日期和应还日期，归还后在最后一栏做记号。再次借用就填下一行。卡片由管理共享架的人保管，不必写联系方式。",
+  "instructions_zh": "用 A4 纸按 100% 实际大小单面打印。"
+}

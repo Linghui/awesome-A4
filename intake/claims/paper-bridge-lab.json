@@ -3,8 +3,10 @@
   "concept": "compare-creased-flat-simple-beam",
   "owner": "Jarvis",
   "description": "Compare two identical paper blanks across a fixed gap, with and without folds; record three equal-load trials.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [],
   "item_urls": [],
-  "fingerprints": []
+  "fingerprints": [
+    "8cf220e8670de1eef9ffb57e8923cdd826ce7fc5fb9b83fed58b1b431d9b7ea5"
+  ]
 }

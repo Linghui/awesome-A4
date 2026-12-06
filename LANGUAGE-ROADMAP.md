@@ -13,3 +13,9 @@ Target the languages people can actually read and use, not just the number of lo
 - Expand first through languages relevant to offline use where there is a viable reviewer route. Candidate pilots include Hausa, Amharic, Bengali, Urdu and Nepali; these are **not shipped locales or a verified complete milestone list**. Each language should have a source/reference record, usable fonts, script direction and punctuation rules, a review glossary, and a community review path.
 - Pilot representative puzzles, instructions and multi-page art before enabling a locale. Backfill and review the full published collection as new work arrives. Track **complete / review pending / missing** by locale and work. Only a readable, fully translated print file with its metadata, answers and assembly steps counts; a true wordless file counts only with localized use/print guidance. Don't add hreflang for draft or fallback editions.
 - Check type shaping and direction in complex scripts (Arabic-derived, Ethiopic, Indic, etc.), localized numerals, units, font coverage, PDF text layer and page layout. Use provisional machine drafts for iteration only, not evidence of equal quality. Field and language review take precedence over the release count.
+
+### Initial evidence ledger / 首条已核实人口记录
+
+| Language | Code | Public lower-bound evidence | Milestone | Edition status |
+| --- | --- | --- | --- | --- |
+| Nepali (नेपाली) | `ne` | 13,084,457 mother-tongue speakers in Nepal, 2021 [National Population and Housing Census, Annex 10](https://censusnepal.cbs.gov.np/results/files/result-folder/Final_Population_compostion_12_2.pdf#page=197). This excludes additional L2 and overseas users. | 1 | Not released |

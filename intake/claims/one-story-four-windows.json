@@ -3,8 +3,10 @@
   "concept": "sequence-observed-event",
   "owner": "Jarvis",
   "description": "Turn one real event into a wordless four-panel storyboard; retell it to another person from the drawings.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [],
   "item_urls": [],
-  "fingerprints": []
+  "fingerprints": [
+    "fb935eb3067c38b5f950432d5930b1a3c73626385c9a8e55c70ae7a7daf471e4"
+  ]
 }

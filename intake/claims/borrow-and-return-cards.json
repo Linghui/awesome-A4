@@ -3,8 +3,10 @@
   "concept": "track-shared-object-lending",
   "owner": "Jarvis",
   "description": "Cut out reusable checkout cards for a shared book or tool shelf and track the due date without a device.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [],
   "item_urls": [],
-  "fingerprints": []
+  "fingerprints": [
+    "e461f9e0ef3c177174b8a0fbf096e32bac54af443cde7447c3599c88f68b0091"
+  ]
 }

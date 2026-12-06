@@ -1,0 +1,70 @@
+{
+  "id": "listening-map",
+  "category": "04-learning-and-kids",
+  "i18n": {
+    "en": {
+      "title": "Map the Sounds Around You",
+      "summary": "Sit somewhere safe and stay still for two minutes. You are at the centre of the map. Mark each sound with a little drawing where it seemed to come from. Near sounds go close to the centre. Listen from the same spot at another time and mark the second map. Compare what stayed and what changed.",
+      "instructions": "Print single-sided at 100% on A4."
+    },
+    "zh": {
+      "title": "画下身边的声音",
+      "summary": "找个安全的地方，坐着不动听两分钟。图的中心就是你。用小图案标出每个声音传来的方向，近处的声音画得靠中心些。换个时间在同一地点再听一次，填第二张图，看看哪些声音还在，哪些变了。",
+      "instructions": "用 A4 纸按 100% 实际大小单面打印。"
+    },
+    "fr": {
+      "title": "Cartographie les sons qui t’entourent",
+      "summary": "Assieds-toi dans un endroit sûr et écoute sans bouger pendant deux minutes. Tu es au centre de la carte. Dessine chaque son dans la direction d’où il semble venir. Place les sons proches près du centre. Recommence au même endroit à un autre moment et compare les deux cartes.",
+      "instructions": "Imprime sur A4 à 100 %, au recto seul."
+    },
+    "es": {
+      "title": "Dibuja los sonidos a tu alrededor",
+      "summary": "Siéntate en un lugar seguro y escucha sin moverte durante dos minutos. Tú estás en el centro del mapa. Dibuja cada sonido en la dirección de donde parece venir. Coloca los sonidos cercanos cerca del centro. Escucha en el mismo sitio en otro momento y compara los mapas.",
+      "instructions": "Imprime en A4 al 100 %, por una cara."
+    },
+    "sw": {
+      "title": "Chora ramani ya sauti zilizo karibu nawe",
+      "summary": "Kaa mahali salama bila kusogea kwa dakika mbili ukisikiliza. Upo katikati ya ramani. Chora alama ndogo upande ambao kila sauti ilisikika kutoka. Weka sauti za karibu karibu na katikati. Sikiliza tena mahali hapo wakati mwingine, kisha linganisha ramani hizo.",
+      "instructions": "Chapisha kwenye A4 kwa ukubwa wa 100%, upande mmoja."
+    },
+    "pt": {
+      "title": "Mapeie os sons à sua volta",
+      "summary": "Sente-se em um lugar seguro e escute sem se mexer por dois minutos. Você está no centro do mapa. Faça um desenho para cada som na direção de onde parece vir. Sons próximos ficam perto do centro. Ouça no mesmo lugar em outro momento e compare os mapas.",
+      "instructions": "Imprima em A4 a 100%, em um só lado."
+    },
+    "ar": {
+      "title": "ارسم خريطة الأصوات من حولك",
+      "summary": "اجلس في مكان آمن واستمع دون حركة لدقيقتين. أنت في مركز الخريطة. ارسم رمزا لكل صوت في الاتجاه الذي يبدو أنه أتى منه. ضع الأصوات القريبة قرب المركز. استمع مرة أخرى من المكان نفسه في وقت مختلف ثم قارن الخريطتين.",
+      "instructions": "اطبع على ورق A4 بالحجم الفعلي 100% على وجه واحد."
+    }
+  },
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "listen",
+    "low-data"
+  ],
+  "created_at": "2026-12-07",
+  "layout": "listen",
+  "title_en": "Map the Sounds Around You",
+  "summary_en": "Sit somewhere safe and stay still for two minutes. You are at the centre of the map. Mark each sound with a little drawing where it seemed to come from. Near sounds go close to the centre. Listen from the same spot at another time and mark the second map. Compare what stayed and what changed.",
+  "instructions_en": "Print single-sided at 100% on A4.",
+  "title_zh": "画下身边的声音",
+  "summary_zh": "找个安全的地方，坐着不动听两分钟。图的中心就是你。用小图案标出每个声音传来的方向，近处的声音画得靠中心些。换个时间在同一地点再听一次，填第二张图，看看哪些声音还在，哪些变了。",
+  "instructions_zh": "用 A4 纸按 100% 实际大小单面打印。"
+}

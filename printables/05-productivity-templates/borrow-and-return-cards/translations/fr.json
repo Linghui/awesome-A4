@@ -1,0 +1,7 @@
+{
+  "title": "Fiches de prêt et de retour",
+  "body": "Découpe six fiches. Garde-en une par livre ou outil partagé. À chaque prêt, note un surnom ou un code convenu et la date prévue de retour. Coche le retour et passe à la ligne suivante. Confie les fiches à la personne qui gère le prêt, sans coordonnées personnelles.",
+  "heading": "Livre ou outil",
+  "labels": "Code|Prêt|Échéance|Retour",
+  "print": "Imprime sur A4 à 100 %, au recto seul."
+}

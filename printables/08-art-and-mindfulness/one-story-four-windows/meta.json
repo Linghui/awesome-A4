@@ -1,0 +1,70 @@
+{
+  "id": "one-story-four-windows",
+  "category": "08-art-and-mindfulness",
+  "i18n": {
+    "en": {
+      "title": "One Story, Four Windows",
+      "summary": "Choose something that really happened. Draw where it began, what changed, what someone did, and how it ended. Use pictures and no words. Ask a partner to tell the story from your drawings, then compare their version with yours.",
+      "instructions": "Print single-sided at 100% on A4."
+    },
+    "zh": {
+      "title": "四格里的一个故事",
+      "summary": "选一件真实发生过的事。用四幅图画出开头、事情的变化、人物的行动和结尾，不写字。请同伴看图复述，然后比较你们的讲法。",
+      "instructions": "用 A4 纸按 100% 实际大小单面打印。"
+    },
+    "fr": {
+      "title": "Une histoire, quatre cases",
+      "summary": "Choisis un événement réel. Dessine son début, ce qui a changé, ce qu’une personne a fait, puis la fin. Utilise des images sans mots. Demande à quelqu’un de raconter l’histoire d’après tes dessins, puis comparez vos versions.",
+      "instructions": "Imprime sur A4 à 100 %, au recto seul."
+    },
+    "es": {
+      "title": "Una historia en cuatro viñetas",
+      "summary": "Elige algo que pasó de verdad. Dibuja el inicio, lo que cambió, lo que hizo alguien y el final. Usa dibujos sin palabras. Pide a otra persona que cuente la historia mirando tus dibujos y compara las dos versiones.",
+      "instructions": "Imprime en A4 al 100 %, por una cara."
+    },
+    "sw": {
+      "title": "Hadithi moja katika picha nne",
+      "summary": "Chagua tukio lililotokea kweli. Chora jinsi lilivyoanza, kilichobadilika, alichofanya mtu na jinsi lilivyoisha. Tumia picha bila maneno. Mwombe mwenzako asimulie hadithi kwa kutazama michoro yako, kisha linganisheni masimulizi yenu.",
+      "instructions": "Chapisha kwenye A4 kwa ukubwa wa 100%, upande mmoja."
+    },
+    "pt": {
+      "title": "Uma história em quatro quadros",
+      "summary": "Escolha algo que aconteceu de verdade. Desenhe o começo, o que mudou, o que alguém fez e como terminou. Use imagens sem palavras. Peça a alguém para contar a história a partir dos desenhos e compare as duas versões.",
+      "instructions": "Imprima em A4 a 100%, em um só lado."
+    },
+    "ar": {
+      "title": "قصة واحدة في أربع لقطات",
+      "summary": "اختر حدثا وقع فعلا. ارسم كيف بدأ، وما الذي تغير، وما فعله أحد الأشخاص، وكيف انتهى. استخدم الصور بلا كلمات. اطلب من زميل أن يروي القصة من الرسوم ثم قارنا الروايتين.",
+      "instructions": "اطبع على ورق A4 بالحجم الفعلي 100% على وجه واحد."
+    }
+  },
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "story",
+    "low-data"
+  ],
+  "created_at": "2026-12-07",
+  "layout": "story",
+  "title_en": "One Story, Four Windows",
+  "summary_en": "Choose something that really happened. Draw where it began, what changed, what someone did, and how it ended. Use pictures and no words. Ask a partner to tell the story from your drawings, then compare their version with yours.",
+  "instructions_en": "Print single-sided at 100% on A4.",
+  "title_zh": "四格里的一个故事",
+  "summary_zh": "选一件真实发生过的事。用四幅图画出开头、事情的变化、人物的行动和结尾，不写字。请同伴看图复述，然后比较你们的讲法。",
+  "instructions_zh": "用 A4 纸按 100% 实际大小单面打印。"
+}

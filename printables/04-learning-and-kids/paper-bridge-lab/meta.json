@@ -1,0 +1,71 @@
+{
+  "id": "paper-bridge-lab",
+  "category": "04-learning-and-kids",
+  "i18n": {
+    "en": {
+      "title": "Paper Bridge Lab",
+      "summary": "Cut out both strips. Keep A flat; fold B up at both dashed lines. Set two equal-height supports 120 mm apart. Test each bridge with the same small counters, one at a time at the centre, until it sags off the supports. Record the last number held in three trials. Use a fresh pair when creased or torn.",
+      "instructions": "Print single-sided at 100% on A4."
+    },
+    "zh": {
+      "title": "纸桥实验室",
+      "summary": "剪下两条纸。A 保持平整，沿虚线把 B 的两边向上折。把两个等高支撑相隔 120 毫米摆好。用同样的小筹码逐个加在纸桥中央，直到纸桥滑落。每座桥试三次，记录掉落前承住的数量。纸有折伤或破损就换一对新的。",
+      "instructions": "用 A4 纸按 100% 实际大小单面打印。"
+    },
+    "fr": {
+      "title": "Laboratoire du pont en papier",
+      "summary": "Découpe les deux bandes. Laisse A à plat et relève les deux bords de B le long des pointillés. Espace deux supports de même hauteur de 120 mm. Ajoute les mêmes petits jetons un à un au centre jusqu’à ce que le pont tombe. Note le dernier nombre supporté lors de trois essais. Remplace les deux bandes si elles sont abîmées.",
+      "instructions": "Imprime sur A4 à 100 %, au recto seul."
+    },
+    "es": {
+      "title": "Laboratorio del puente de papel",
+      "summary": "Recorta las dos tiras. Deja A plana y dobla hacia arriba los dos bordes de B por las líneas punteadas. Separa dos soportes de igual altura 120 mm. Añade las mismas fichas pequeñas de una en una en el centro hasta que caiga el puente. Anota cuántas aguantó en tres pruebas. Cambia ambas tiras si se dañan.",
+      "instructions": "Imprime en A4 al 100 %, por una cara."
+    },
+    "sw": {
+      "title": "Maabara ya daraja la karatasi",
+      "summary": "Kata vipande vyote viwili. A ibaki bapa; kunja kingo za B juu kwenye mistari ya nukta. Weka viegemezo viwili vya kimo sawa umbali wa mm 120. Ongeza vihesabio vidogo vya aina moja katikati, kimoja baada ya kingine, hadi daraja lianguke. Andika idadi iliyobebwa kabla ya kuanguka katika majaribio matatu. Badili vipande vyote vikiharibika.",
+      "instructions": "Chapisha kwenye A4 kwa ukubwa wa 100%, upande mmoja."
+    },
+    "pt": {
+      "title": "Laboratório da ponte de papel",
+      "summary": "Recorte as duas tiras. Deixe A plana; dobre as duas bordas de B para cima nas linhas pontilhadas. Separe dois apoios de mesma altura por 120 mm. Coloque fichas pequenas iguais no centro, uma por vez, até a ponte cair. Em três tentativas, anote quantas ela segurou antes de cair. Troque as duas tiras se estiverem danificadas.",
+      "instructions": "Imprima em A4 a 100%, em um só lado."
+    },
+    "ar": {
+      "title": "مختبر الجسر الورقي",
+      "summary": "قص الشريطين. اترك أ مسطحا، واثن حافتي ب إلى أعلى عند الخطوط المنقطة. ضع دعامتين متساويتين في الارتفاع تفصل بينهما مسافة 120 مم. أضف قطعا صغيرة متماثلة في المنتصف واحدة تلو الأخرى حتى يسقط الجسر. سجل آخر عدد تحمله كل جسر في ثلاث محاولات. استبدل الشريطين إذا تلفا.",
+      "instructions": "اطبع على ورق A4 بالحجم الفعلي 100% على وجه واحد."
+    }
+  },
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors",
+    "ruler"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "bridge",
+    "low-data"
+  ],
+  "created_at": "2026-12-07",
+  "layout": "bridge",
+  "title_en": "Paper Bridge Lab",
+  "summary_en": "Cut out both strips. Keep A flat; fold B up at both dashed lines. Set two equal-height supports 120 mm apart. Test each bridge with the same small counters, one at a time at the centre, until it sags off the supports. Record the last number held in three trials. Use a fresh pair when creased or torn.",
+  "instructions_en": "Print single-sided at 100% on A4.",
+  "title_zh": "纸桥实验室",
+  "summary_zh": "剪下两条纸。A 保持平整，沿虚线把 B 的两边向上折。把两个等高支撑相隔 120 毫米摆好。用同样的小筹码逐个加在纸桥中央，直到纸桥滑落。每座桥试三次，记录掉落前承住的数量。纸有折伤或破损就换一对新的。",
+  "instructions_zh": "用 A4 纸按 100% 实际大小单面打印。"
+}

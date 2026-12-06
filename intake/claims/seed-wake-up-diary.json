@@ -3,8 +3,10 @@
   "concept": "observe-seed-germination",
   "owner": "Jarvis",
   "description": "Observe visible changes in a germinating seed for seven days; make a drawing and record qualitative observations.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [],
   "item_urls": [],
-  "fingerprints": []
+  "fingerprints": [
+    "cd9949b35151b3ee8d67d207ee7b2454bcb2529f0856d6ae21a860ab1d5dff2a"
+  ]
 }
