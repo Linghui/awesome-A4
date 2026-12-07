@@ -1,0 +1,2 @@
+# Sources and rights
+Inspired by Dettamada’s [Deck’n’po](https://dettamada.itch.io/decknpo), an open-source physical game whose asset license is listed as CC0 1.0 on the creator’s page. This printable is an independent five-card exercise: we did not copy its wording, diagrams, files, or artwork. No claim of exact rules compatibility or of creator endorsement. Original artwork, copy, worked example and localized editions are CC0 1.0.
