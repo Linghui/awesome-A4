@@ -1,0 +1,73 @@
+{
+  "id": "isometric-dot-paper",
+  "category": "07-math-code-makers",
+  "license": "CC0-1.0",
+  "pages": 3,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil",
+    "ruler"
+  ],
+  "ink_friendly": true,
+  "created_at": "2026-12-07",
+  "tags": [
+    "isometric",
+    "3d-drawing",
+    "dot-grid",
+    "geometry",
+    "cubes"
+  ],
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "i18n": {
+    "en": {
+      "title": "Isometric dot paper: draw in 3D",
+      "summary": "A 1 cm triangular dot grid for drawing cubes and boxes, with a three-step guide and four practice panels.",
+      "instructions": "Three A4 pages, one side · pencil and ruler · one dot step = 1 cm along any axis"
+    },
+    "zh": {
+      "title": "等距点阵纸：画出立体",
+      "summary": "1 厘米三角点阵，用来画正方体和长方体；附三步画法指南和四张练习格。",
+      "instructions": "A4 三页 · 单面 · 铅笔和直尺 · 沿任一方向，相邻两点就是 1 厘米"
+    },
+    "fr": {
+      "title": "Papier pointé isométrique : dessine en 3D",
+      "summary": "Une grille de points espacés de 1 cm pour dessiner cubes et pavés, avec un guide en trois étapes et quatre grilles d'entraînement.",
+      "instructions": "Trois pages A4, recto · crayon et règle · un pas de point = 1 cm dans chaque direction"
+    },
+    "es": {
+      "title": "Papel punteado isométrico: dibuja en 3D",
+      "summary": "Una malla triangular de puntos separados 1 cm para dibujar cubos y cajas, con una guía en tres pasos y cuatro cuadrículas de práctica.",
+      "instructions": "Tres páginas A4, una cara · lápiz y regla · un paso de punto = 1 cm en cualquier dirección"
+    },
+    "sw": {
+      "title": "Karatasi ya nukta ya isometriki: chora kwa 3D",
+      "summary": "Gridi ya nukta zenye sm 1 kwa kuchora mchemraba na masanduku, pamoja na mwongozo wa hatua tatu na gridi nne za mazoezi.",
+      "instructions": "Kurasa tatu za A4, upande mmoja · penseli na rula · hatua moja ya nukta = sm 1 kwa kila mwelekeo"
+    },
+    "pt": {
+      "title": "Papel pontilhado isométrico: desenhe em 3D",
+      "summary": "Uma malha triangular de pontos espaçados 1 cm para desenhar cubos e caixas, com um guia em três passos e quatro grades de prática.",
+      "instructions": "Três páginas A4, um lado · lápis e régua · um passo de ponto = 1 cm em qualquer direção"
+    },
+    "ar": {
+      "title": "ورق منقّط أيزومتري: ارسم بالبعد الثالث",
+      "summary": "شبكة نقاط مثلثية متباعدة 1 سم لرسم المكعبات والصناديق، مع دليل من ثلاث خطوات وأربع شبكات للتدريب.",
+      "instructions": "ثلاث صفحات A4، وجه واحد · قلم رصاص ومِسطرة · خطوة نقطة واحدة = 1 سم في أي اتجاه"
+    }
+  },
+  "title_en": "Isometric dot paper: draw in 3D",
+  "summary_en": "A 1 cm triangular dot grid for drawing cubes and boxes, with a three-step guide and four practice panels.",
+  "instructions_en": "Three A4 pages, one side · pencil and ruler · one dot step = 1 cm along any axis",
+  "title_zh": "等距点阵纸：画出立体",
+  "summary_zh": "1 厘米三角点阵，用来画正方体和长方体；附三步画法指南和四张练习格。",
+  "instructions_zh": "A4 三页 · 单面 · 铅笔和直尺 · 沿任一方向，相邻两点就是 1 厘米"
+}
