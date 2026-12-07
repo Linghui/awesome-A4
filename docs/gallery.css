@@ -101,3 +101,11 @@ html:has(.image-preview[open]) { overflow:hidden; }
 }
 
 .pilot-cta{margin:1rem 0 0}.pilot-apply{background:var(--accent);max-inline-size:100%;text-align:start;border:1px solid transparent}.pilot-apply:hover{background:#82250d}.pilot-apply svg{flex:none;inline-size:1rem;block-size:1rem}[dir=rtl] .pilot-apply svg{transform:scaleX(-1)}
+
+/* Keep the social row above the catalogue and outside the clipping hero. */
+.hero:has(+ .home-social){margin-block-end:.85rem}
+.home-social{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.4rem .8rem;margin-block-end:2rem}
+.home-social .home-x{display:inline-flex;align-items:center;gap:.32rem;min-block-size:44px;padding-inline:.12rem}
+.home-social .home-x bdi{font-weight:780;color:var(--accent)}
+.home-social .page-share{margin-inline-start:auto}
+@media(max-width:540px){.home-social{margin-block-end:1.45rem}}

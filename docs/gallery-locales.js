@@ -1,6 +1,12 @@
 window.A4_LOCALES = {
   "chrome": {
     "en": {
+      "followOnX": "Follow on X",
+      "sharePage": "Share page",
+      "shareEmail": "Email",
+      "shareCopy": "Copy link",
+      "shareCopied": "Link copied",
+      "shareMore": "More apps",
       "skip": "Skip to collection",
       "language": "Language",
       "eyebrow": "THE A4 PRINT LIBRARY",
@@ -47,6 +53,12 @@ window.A4_LOCALES = {
       "printHelp": "Print tips"
     },
     "zh": {
+      "followOnX": "在 X 关注我们",
+      "sharePage": "分享页面",
+      "shareEmail": "电子邮件",
+      "shareCopy": "复制链接",
+      "shareCopied": "链接已复制",
+      "shareMore": "更多应用",
       "skip": "转到作品库",
       "language": "语言",
       "eyebrow": "A4 打印作品库",
@@ -93,6 +105,12 @@ window.A4_LOCALES = {
       "printHelp": "打印提示"
     },
     "fr": {
+      "followOnX": "Suivez-nous sur X",
+      "sharePage": "Partager la page",
+      "shareEmail": "E-mail",
+      "shareCopy": "Copier le lien",
+      "shareCopied": "Lien copié",
+      "shareMore": "Autres applications",
       "skip": "Aller à la collection",
       "language": "Langue",
       "eyebrow": "LA BIBLIOTHÈQUE A4",
@@ -139,6 +157,12 @@ window.A4_LOCALES = {
       "printHelp": "Conseils d’impression"
     },
     "sw": {
+      "followOnX": "Tufuate kwenye X",
+      "sharePage": "Shiriki ukurasa",
+      "shareEmail": "Barua pepe",
+      "shareCopy": "Nakili kiungo",
+      "shareCopied": "Kiungo kimenakiliwa",
+      "shareMore": "Programu zaidi",
       "skip": "Nenda kwenye mkusanyo",
       "language": "Lugha",
       "eyebrow": "MAKTABA YA KUCHAPISHA A4",
@@ -185,6 +209,12 @@ window.A4_LOCALES = {
       "printHelp": "Vidokezo vya kuchapisha"
     },
     "es": {
+      "followOnX": "Síguenos en X",
+      "sharePage": "Compartir página",
+      "shareEmail": "Correo electrónico",
+      "shareCopy": "Copiar enlace",
+      "shareCopied": "Enlace copiado",
+      "shareMore": "Más aplicaciones",
       "skip": "Ir a la colección",
       "language": "Idioma",
       "eyebrow": "LA BIBLIOTECA A4",
@@ -231,6 +261,12 @@ window.A4_LOCALES = {
       "printHelp": "Consejos para imprimir"
     },
     "pt": {
+      "followOnX": "Siga a gente no X",
+      "sharePage": "Compartilhar página",
+      "shareEmail": "E-mail",
+      "shareCopy": "Copiar link",
+      "shareCopied": "Link copiado",
+      "shareMore": "Mais aplicativos",
       "skip": "Ir para a coleção",
       "language": "Idioma",
       "eyebrow": "A BIBLIOTECA A4",
@@ -277,6 +313,12 @@ window.A4_LOCALES = {
       "printHelp": "Dicas de impressão"
     },
     "ar": {
+      "followOnX": "تابعونا على X",
+      "sharePage": "مشاركة الصفحة",
+      "shareEmail": "البريد الإلكتروني",
+      "shareCopy": "نسخ الرابط",
+      "shareCopied": "تم نسخ الرابط",
+      "shareMore": "تطبيقات أخرى",
       "skip": "الانتقال إلى المجموعة",
       "language": "اللغة",
       "eyebrow": "مكتبة الطباعة A4",

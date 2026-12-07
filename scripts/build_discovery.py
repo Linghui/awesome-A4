@@ -3,6 +3,7 @@ import json
 import re
 import shutil
 from html import escape
+from page_tools import page_tools
 from pathlib import Path
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
@@ -23,8 +24,6 @@ WORDS = {
     "pt": ["Ver detalhes","Catálogo simples","Compartilhar","Link copiado","Copie este link","Configurações de impressão","Fonte","Licença","Materiais A4 gratuitos para imprimir","Ver a galeria","PDF universal","Prévia do PDF","Retrato","Paisagem","Um lado","Frente e verso"],
     "ar": ["تفاصيل العمل","الفهرس المبسّط","مشاركة","تم نسخ الرابط","انسخ هذا الرابط","إعدادات الطباعة","المصدر","الترخيص","مواد مجانية للطباعة بحجم A4","تصفّح المعرض","ملف PDF عام","معاينة ملف PDF","عمودي","أفقي","وجه واحد","الوجهان"],
 }
-NAMES = {"en":"English","zh":"中文","fr":"Français","es":"Español","sw":"Kiswahili",
-         "pt":"Português","ar":"العربية"}
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,95}$", re.I)
 RTL = {"ar", "fa", "he", "ur"}
 
@@ -50,18 +49,13 @@ def alt_links(links):
     return "".join(f'<link rel="alternate" hreflang="{h(lang)}" href="{h(ORIGIN+path)}">\n'
                    for lang,path in links.items())
 
-def switcher(links, lang, up):
-    switches = "".join(f'<a href="{up}{h(path)}" lang="{h(other)}" hreflang="{h(other)}">{h(NAMES[other])}</a>'
-                       for other,path in links.items() if other != lang)
-    return f'<nav class="discovery-switch">{switches}</nav>' if switches else ""
-
 def document(lang, path, title, desc, body, links, up, image=None, structured=None):
     exact = ORIGIN + path
     direction = "rtl" if lang in RTL else "ltr"
     image_meta = f'<meta property="og:image" content="{h(ORIGIN+image)}">\n' if image else ""
     ld = ('<script type="application/ld+json">'+
           json.dumps(structured,ensure_ascii=False).replace("<",r"\u003c")+"</script>") if structured else ""
-    script = f'<script src="{up}discovery-share.js" defer></script>' if structured else ""
+    script = f'<script src="{up}page-share.js" defer></script>'
     if structured:
         script += f'\n<script src="{up}a4-analytics.js?v=1" defer></script>'
     return f"""<!doctype html>
@@ -78,6 +72,7 @@ def document(lang, path, title, desc, body, links, up, image=None, structured=No
 {image_meta}{ld}
 <link rel="stylesheet" href="{up}gallery.css">
 <link rel="stylesheet" href="{up}discovery.css">
+<link rel="stylesheet" href="{up}page-tools.css">
 {script}
 </head><body><main class="shell discovery-shell">
 {body}
@@ -142,15 +137,15 @@ def build_discovery(root, catalog):
             facts="".join(f"<li>{h(term)}</li>" for term in fact)
             text=(f'<section><h2>{h(w[5])}</h2><p>{h(v["instructions"])}</p></section>' if v["instructions"] else "")
             preview=(f'<figure class="discovery-preview"><img src="{up}{h(v["image"])}" alt="{h(w[11])}" loading="lazy" decoding="async"></figure>' if v["image"] else "")
-            body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}browse/{lang}/">{h(w[1])}</a></header>
+            tools = page_tools(paths,lang,up,exact,v["title"])
+            body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}browse/{lang}/">{h(w[1])}</a>{tools}</header>
 <article><h1>{h(v['title'])}</h1><p class="discovery-lead">{h(v['desc'])}</p><ul class="discovery-facts">{facts}</ul>
 <div class="discovery-actions"><a class="primary" href="{up}{h(v['pdf'])}" download>{h(ui['download'])} · <bdi>{h(v['size'])}</bdi></a>
-<button class="discovery-share" data-confirm="{h(w[3])}" type="button" hidden>{h(w[2])}</button></div>
-<output id="share-status" role="status"></output>
+</div>
 <details class="discovery-copy"><summary>{h(w[4])}</summary><input readonly aria-label="{h(w[4])}" value="{h(exact)}"></details>
 {preview}{text}
 <p class="discovery-credits"><a href="{h(v['source'])}">{h(w[6])}</a> · <a rel="license" href="{h(LICENSES[item['license']])}">{h(w[7])}: <bdi>{h(item['license'])}</bdi></a></p>
-</article>{switcher(paths,lang,up)}"""
+</article>"""
             structured={"@context":"https://schema.org","@type":"CreativeWork","name":v["title"],
                         "description":v["desc"],"url":exact,"inLanguage":lang,
                         "isAccessibleForFree":True,"license":LICENSES[item["license"]],
@@ -162,8 +157,9 @@ def build_discovery(root, catalog):
         w=WORDS[lang]; ui=locales["chrome"][lang]; up="../../"; entries="".join(
             f'<li><a href="{up}{h(v["path"])}">{h(v["title"])}</a> · <a href="{up}{h(v["pdf"])}" download>{h(ui["download"])} · <bdi>{h(v["size"])}</bdi></a><p>{h(v["desc"])}</p></li>'
             for v in records[lang])
-        body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}?lang={lang}">{h(w[9])}</a></header>
-<h1>{h(w[8])}</h1><ul class="discovery-list">{entries}</ul>{switcher(dirs,lang,up)}"""
+        tools = page_tools(dirs,lang,up,ORIGIN+path,w[8])
+        body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}?lang={lang}">{h(w[9])}</a>{tools}</header>
+<h1>{h(w[8])}</h1><ul class="discovery-list">{entries}</ul>"""
         write_page(docs,lang,path,w[8],locales["chrome"][lang]["intro"],body,dirs,up)
         urls.append(ORIGIN+path)
     manifest={"works":works,"directories":dirs,"strings":{lang:w[:2] for lang,w in WORDS.items()}}
