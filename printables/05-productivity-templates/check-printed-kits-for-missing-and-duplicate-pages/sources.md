@@ -1,0 +1,3 @@
+# Source and editorial notes
+
+All scenarios, symbols, illustration and text are original AwesomeA4 material, CC0 1.0. This printable checks the identities of components and a repaired kit before distributing, not expected number of paper sheets or printer calibration. No third-party assets or real school records. Each kit should contain exactly a guide, game, and answer sheet. Kit 2 has guide/game/game. Place one game in the spares and move the spare answers into Kit 2; now Kits 1–3 all contain one of each. No scissors required. Reuse the paper for volunteer training; a verified real kit can be set aside as a model.
