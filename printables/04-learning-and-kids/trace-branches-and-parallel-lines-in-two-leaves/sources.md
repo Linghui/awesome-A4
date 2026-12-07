@@ -1,0 +1,4 @@
+# Trace two patterns in leaf veins
+Original CC0 1.0 illustrations, activity, typesetting and translations. Factual background only: [NC State Extension Gardener Handbook: Botany](https://content.ces.ncsu.edu/extension-gardener-handbook/3-botany), leaf venation discussion. No source imagery or text reproduced.
+
+A depicts five dominant long nearby paths, in the same direction through the leaf. B shows six explicitly checked branch positions with a pair of smaller veins leaving an obvious heavier central vein from each; small secondary marks suggest finer detail without being required to answer. Generic patterns, not a scientific drawing of a particular species or proof of taxonomic identity, and smaller or linking veins are not universally absent. Dry run traces two long lines in A and a branch away from B's middle using one finger, compares without using the outer edge, switches roles, and needs no marks or living objects.

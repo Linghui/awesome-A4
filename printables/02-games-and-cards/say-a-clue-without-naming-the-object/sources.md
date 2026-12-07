@@ -1,0 +1,1 @@
+Original CC0 1.0 word game, cup/bowl/sock/key outline art, practice examples and seven localizations. Clues are evaluated only against the pictured objects. Water suggests cup and bowl; combining that with the cup's side loop leaves the cup. A foot can be put inside the sock among this set. No external imagery, timing, drawing or acted motion necessary.
