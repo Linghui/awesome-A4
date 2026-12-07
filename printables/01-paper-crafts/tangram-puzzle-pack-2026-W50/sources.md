@@ -1,0 +1,1 @@
+Same existing CC0 tangram and its original exact seven-piece square, with old illustrative silhouettes replaced by three certified original challenges and printed solutions. Placements were independently solved and verified on an exact 4-element triangular cell grid. No third-party artwork. The work ID and underlying activity are unchanged.
