@@ -1,0 +1,5 @@
+# Read the marks in a woodcut
+
+Albrecht Dürer, *The Rhinoceros*, 1515, woodcut. The Metropolitan Museum of Art, accession 19.73.159. Gift of Junius Spencer Morgan, 1919. [Collection item](https://www.metmuseum.org/art/collection/search/356497) · [Met Open Access API item 356497](https://collectionapi.metmuseum.org/public/collection/v1/objects/356497). The museum identifies the image as public domain. Our questions, worksheet layout and translations are CC0 1.0. We do not claim copyright in the source work.
+
+Two images are real grayscale snippets from the Met's public 600 × 480 JPEG (DT241450.jpg; SHA-256 4c7bd73526ead868e844acdb1bcc3f4ee5fdd860338c99359e3a5fb591ec78a2). Boxes in original pixels, right/bottom excluded: (298,163,387,268) and (208,390,279,453). Pillow: convert to L, crop, 1%-cutoff autocontrast, thumbnail to fit 79 × 91 with Lanczos, optimize JPEG at quality 66 and 73 respectively, then base64. No individual marks were redrawn. The same 7,016 base64 characters are reused across all editions. The original Met JPEG is not bundled.
