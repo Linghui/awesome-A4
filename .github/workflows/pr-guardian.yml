@@ -1,69 +1,36 @@
-name: Cloud PR Guardian (Validate & Safe Auto-Merge)
+name: PR Guardian (read-only technical screening)
 
 on:
-  pull_request_target:
+  pull_request:
+    branches: [main]
     types: [opened, synchronize, reopened, ready_for_review]
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
 
 jobs:
   pr-guardian:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout base scripts safely (trusted main branch)
+      - name: Check out trusted base validator
         uses: actions/checkout@v4
         with:
-          ref: main
-          path: trusted_tools
-
-      - name: Checkout PR head (no code executed from PR unless static/safe)
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: trusted
+          persist-credentials: false
+      - name: Check out proposed files as data
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
-
-      - name: Fetch base branch
-        run: git fetch origin main:refs/remotes/origin/main
-
-      - name: Install headless Chrome, PDF tools, qpdf & fonts
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends \
-            poppler-utils qpdf \
-            fonts-noto-core fonts-noto-cjk fonts-hosny-amiri fonts-dejavu-core
-          python3 -m pip install --upgrade pip pillow pypdf
-          CHROME=$(which google-chrome google-chrome-stable chromium chromium-browser 2>/dev/null | head -n 1 || true)
-          if [ -z "$CHROME" ]; then
-            sudo apt-get install -y chromium-browser || sudo apt-get install -y chromium
-            CHROME=$(which chromium chromium-browser google-chrome 2>/dev/null | head -n 1)
-          fi
-          echo "CHROME_BIN=$CHROME" >> "$GITHUB_ENV"
-
-      - name: Run trusted PR Guardian validator
-        id: validate
-        continue-on-error: true
-        run: python3 trusted_tools/scripts/pr_validator.py origin/main pr_report.md
-
-      - name: Post PR Guardian report comment
+          path: proposed
+          persist-credentials: false
+      - name: Static metadata, asset and HTML screening
+        working-directory: proposed
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
+          A4_GUARDIAN_STATIC_ONLY: "1"
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
-          if [ -f pr_report.md ]; then
-            gh pr comment "$PR_NUMBER" --body-file pr_report.md
-          fi
-
-      - name: Auto-merge verified static/translation PRs
-        if: steps.validate.outputs.auto_merge_safe == 'true' && github.event.pull_request.draft == false
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-        run: |
-          echo "PR passed 100% of static/translation, license, A4, size-budget & security checks! Merging..."
-          gh pr merge "$PR_NUMBER" --squash --delete-branch || echo "Auto-merge skipped (check repo merge permissions)."
-
-      - name: Fail check if validation found blocking errors
-        if: steps.validate.outputs.passed != 'true'
-        run: exit 1
+          rc=0
+          python3 -I ../trusted/scripts/pr_validator.py "$BASE_SHA" pr_report.md || rc=$?
+          if test -f pr_report.md; then cat pr_report.md >> "$GITHUB_STEP_SUMMARY"; fi
+          exit "$rc"

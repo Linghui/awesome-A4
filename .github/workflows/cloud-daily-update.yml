@@ -1,4 +1,4 @@
-name: Cloud Daily 8-Category Content Engine
+name: Cloud Daily Content Candidate (not published)
 
 on:
   schedule:
@@ -16,7 +16,7 @@ on:
         default: ""
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   daily-content-update:
@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Install headless Chrome, poppler, qpdf & multilingual fonts
         run: |
@@ -40,11 +42,14 @@ jobs:
           echo "CHROME_BIN=$CHROME" >> "$GITHUB_ENV"
 
       - name: Generate next rotating category printable
+        env:
+          A4_SLOT: ${{ github.event.inputs.slot }}
+          A4_TAG: ${{ github.event.inputs.tag }}
         run: |
-          if [ -n "${{ github.event.inputs.slot }}" ] && [ -n "${{ github.event.inputs.tag }}" ]; then
-            python3 scripts/cloud_daily_engine.py "${{ github.event.inputs.slot }}" "${{ github.event.inputs.tag }}"
-          elif [ -n "${{ github.event.inputs.slot }}" ]; then
-            python3 scripts/cloud_daily_engine.py "${{ github.event.inputs.slot }}"
+          if [ -n "$A4_SLOT" ] && [ -n "$A4_TAG" ]; then
+            python3 scripts/cloud_daily_engine.py "$A4_SLOT" "$A4_TAG"
+          elif [ -n "$A4_SLOT" ]; then
+            python3 scripts/cloud_daily_engine.py "$A4_SLOT"
           else
             python3 scripts/cloud_daily_engine.py
           fi
@@ -52,14 +57,9 @@ jobs:
       - name: Build, compress PDFs & previews, and regenerate 7-language READMEs + site data
         run: python3 scripts/build.py --incremental
 
-      - name: Commit and push new cloud-generated printables
-        run: |
-          git config user.name "awesome-A4 Cloud Bot"
-          git config user.email "actions@users.noreply.github.com"
-          git add printables catalog.json README*.md docs/catalog.json docs/data.js
-          if git diff --cached --quiet; then
-            echo "No new changes to commit."
-          else
-            git commit -m "feat(cloud): add daily rotating A4 printable & compress assets"
-            git push
-          fi
+      - name: Keep an unreviewed candidate artifact only
+        uses: actions/upload-artifact@v4
+        with:
+          name: a4-unreviewed-content-candidate
+          path: printables/
+          retention-days: 7
