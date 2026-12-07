@@ -1,0 +1,1 @@
+Original AwesomeA4 cooperative storytelling game, text and layout dedicated CC0 1.0. Twelve fictional prompt cards and one fictional worked example; no external assets, franchise characters, or participant records. Digital checks only; no physical print test or native-speaker signoff.
