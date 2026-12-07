@@ -134,8 +134,8 @@ def page2(t):
     </div>
     <div class="sources"><h2>{escape(t['sources_heading'])}</h2>
       <p>{escape(t['sources_text'])}</p>
-      <p><bdi dir="ltr"><a href="{CDC_URL}">cdc.gov · Household Water Treatment</a></bdi></p>
-      <p><bdi dir="ltr"><a href="{WHO_URL}">who.int · Household water treatment and safe storage</a></bdi></p>
+      <p><bdi dir="ltr">cdc.gov/global-water-sanitation-hygiene · Household Water Treatment</bdi></p>
+      <p><bdi dir="ltr">who.int/water-sanitation-health · Household water treatment and safe storage</bdi></p>
     </div>
     <div class="disclaimer">{escape(t['disclaimer'])}</div>
     <footer><span>AwesomeA4 · CC0 1.0</span><span dir="ltr">2 / 2</span></footer>
