@@ -69,41 +69,108 @@ function printablePath(path) {
   return full.origin === location.origin && full.pathname.startsWith(new URL('./printables/',location.href).pathname) ? full.href : null;
 }
 const previewDialog=$('image-preview'), previewBody=$('image-preview-body');
-const previewStatus=$('image-preview-status'), previewClose=$('image-preview-close');
-const previewDownload=$('image-preview-download');
-let previewImage=null, previewItem=null, pressedBackdrop=false;
+const previewPages=$('image-preview-pages'), previewClose=$('image-preview-close');
+const previewDownload=$('image-preview-download'), previewZoom=$('image-preview-zoom');
+const previewCount=$('image-preview-count'), previewFallback=$('image-preview-fallback');
+let previewItem=null, previewLoad=null, pressedBackdrop=false;
+const pageLabel=(page,total)=>t('previewPage').replace('{page}',num(page)).replace('{total}',num(total));
+function setPreviewZoom(zoomed) {
+  previewZoom.setAttribute('aria-pressed',String(zoomed));
+  previewZoom.lastElementChild.textContent=t(zoomed?'fitPreview':'zoomPreview');
+  previewZoom.firstElementChild.textContent=zoomed?'−':'＋';
+  previewBody.classList.toggle('is-zoomed',zoomed);
+  if (!zoomed) previewBody.scrollLeft=0;
+}
 function openPreview(id) {
-  if (typeof previewDialog?.showModal!=='function' || previewDialog.open) return;
+  if (typeof previewDialog?.showModal!=='function' || !previewPages || previewDialog.open) return;
   const item=items.find(x=>x.id===id);
   if (!item) return;
-  const ed=edition(item), src=printablePath(ed?.preview), href=printablePath(ed?.pdf);
-  if (!src || !href) return;
-  const [title]=itemText(item);
+  const ed=edition(item), thumb=printablePath(ed?.preview), href=printablePath(ed?.pdf);
+  if (!href || !new URL(href).pathname.endsWith('/printable.pdf')) return;
+  const [title]=itemText(item), pages=Number(item.pages);
+  if (!Number.isSafeInteger(pages) || pages<1 || pages>1000) return;
   $('image-preview-title').textContent=title;
+  previewCount.textContent=t('hdPreview')+' · '+plural(pages,'page','pages');
   previewDownload.href=href;
   previewDownload.setAttribute('aria-label',t('download')+': '+title);
-  previewStatus.textContent=t('loadingPreview');
-  previewStatus.hidden=false;
   previewItem=id;
   pressedBackdrop=false;
-  const img=document.createElement('img');
-  img.alt=title;
-  img.decoding='async';
-  img.hidden=true;
-  img.addEventListener('load',()=>{
-    if (img!==previewImage || !previewDialog.open) return;
-    img.hidden=false;
-    previewStatus.hidden=true;
-  },{once:true});
-  img.addEventListener('error',()=>{
-    if (img!==previewImage || !previewDialog.open) return;
-    previewStatus.textContent=t('previewError');
-  },{once:true});
-  previewImage=img;
-  previewBody.append(img);
+  const landscape=item.orientation==='landscape';
+  previewBody.classList.toggle('is-landscape',landscape);
+  setPreviewZoom(false);
+  const load={observer:null, fallback:false, observe:null, observing:false};
+  previewLoad=load;
+  function showFallback(fig) {
+    if (load!==previewLoad || !previewDialog.open || !thumb || load.fallback) return;
+    load.fallback=true;
+    fig.after(previewFallback);
+    const img=document.createElement('img');
+    img.alt=title;
+    img.decoding='async';
+    img.addEventListener('load',()=>{if(load===previewLoad && previewDialog.open) previewFallback.hidden=false;},{once:true});
+    previewFallback.append(img);
+    img.src=thumb;
+  }
+  const loaders=new Map();
+  for (let number=1; number<=pages; number++) {
+    const fig=document.createElement('figure');
+    fig.className='image-preview-page';
+    const caption=document.createElement('figcaption');
+    caption.textContent=pageLabel(number,pages);
+    const sheet=document.createElement('div');
+    sheet.className='image-preview-sheet';
+    const status=document.createElement('p');
+    status.textContent=t('loadingPreview');
+    status.setAttribute('role','status');
+    sheet.append(status);
+    fig.append(caption,sheet);
+    previewPages.append(fig);
+    const startPage=()=>{
+      if (load!==previewLoad || !previewDialog.open || !loaders.delete(fig)) return;
+      load.observer?.unobserve(fig);
+      const img=document.createElement('img');
+      img.alt=title+' · '+caption.textContent;
+      img.decoding='async';
+      img.hidden=true;
+      img.addEventListener('load',()=>{
+        if (load!==previewLoad || !previewDialog.open) return;
+        status.hidden=true;
+        img.hidden=false;
+        sheet.classList.add('is-ready');
+        if (number===1 && previewBody.scrollHeight<=previewBody.clientHeight) load.observe?.();
+      },{once:true});
+      img.addEventListener('error',()=>{
+        if (load!==previewLoad || !previewDialog.open) return;
+        status.textContent=t('previewError');
+        sheet.classList.add('is-missing');
+        img.remove();
+        showFallback(fig);
+        if (number===1 && previewBody.scrollHeight<=previewBody.clientHeight) load.observe?.();
+      },{once:true});
+      sheet.append(img);
+      img.src=new URL('preview-pages/'+String(number).padStart(2,'0')+'.webp',href).href;
+    };
+    loaders.set(fig,startPage);
+  }
   previewDialog.showModal();
-  img.src=src;
+  previewBody.scrollTop=0;
+  previewBody.scrollLeft=0;
+  load.observe=()=>{
+    if (load!==previewLoad || load.observing || !previewDialog.open) return;
+    load.observing=true;
+    if (typeof IntersectionObserver==='function') {
+      load.observer=new IntersectionObserver(entries=>{
+        for (const entry of entries) if (entry.isIntersecting) loaders.get(entry.target)?.();
+      },{root:previewBody,rootMargin:'72px 0px'});
+      for (const fig of loaders.keys()) load.observer.observe(fig);
+    } else for (const start of loaders.values()) start();
+  };
+  loaders.values().next().value?.();
 }
+previewBody?.addEventListener('scroll',()=>{
+  if (previewBody.scrollTop>0) previewLoad?.observe?.();
+},{passive:true});
+previewZoom?.addEventListener('click',()=>setPreviewZoom(previewZoom.getAttribute('aria-pressed')!=='true'));
 previewClose?.addEventListener('click',()=>previewDialog.close());
 previewDialog?.addEventListener('pointerdown',e=>{pressedBackdrop=e.target===previewDialog;});
 previewDialog?.addEventListener('click',e=>{
@@ -111,8 +178,13 @@ previewDialog?.addEventListener('click',e=>{
   pressedBackdrop=false;
 });
 previewDialog?.addEventListener('close',()=>{
-  previewImage?.remove();
-  previewImage=null;
+  previewLoad?.observer?.disconnect();
+  previewLoad=null;
+  previewPages?.replaceChildren();
+  if (previewFallback) {
+    previewFallback.hidden=true;
+    previewFallback.querySelector('img')?.remove();
+  }
   const id=previewItem;
   previewItem=null;
   const button=[...gallery.querySelectorAll('button.preview-trigger')].find(b=>b.dataset.previewId===id&&!b.hidden);
@@ -194,17 +266,14 @@ function paint() {
     const imgSrc = printablePath(ed.preview);
     const preview=img.parentElement;
     const trigger=preview.querySelector('.preview-trigger');
-    const hideImage=()=>{img.hidden=true; if(trigger) trigger.hidden=true; preview.classList.add('no-image');};
-    if(imgSrc) {
-      img.addEventListener('error',hideImage,{once:true});
-      if (trigger && typeof previewDialog?.showModal==='function') {
-        trigger.hidden=false;
-        trigger.dataset.previewId=item.id;
-        trigger.setAttribute('aria-label',t('enlargePreview')+': '+title);
-        trigger.title=t('enlargePreview');
-      }
-      img.src=imgSrc;
-    } else hideImage();
+    const hideImage=()=>{img.hidden=true; preview.classList.add('no-image');};
+    if (trigger && previewPages && typeof previewDialog?.showModal==='function') {
+      trigger.hidden=false;
+      trigger.dataset.previewId=item.id;
+      trigger.setAttribute('aria-label',t('enlargePreview')+': '+title);
+      trigger.title=t('enlargePreview');
+    }
+    if(imgSrc) { img.addEventListener('error',hideImage,{once:true}); img.src=imgSrc; } else hideImage();
     if(universal && !imgSrc) { preview.classList.add('universal-preview'); if(['05-productivity-templates','07-math-code-makers','08-art-and-mindfulness'].includes(item.category)) preview.dataset.visual=item.category.slice(0,2); }
     card.querySelector('.page-tag').textContent=(universal ? t('universal')+' · ' : '')+plural(item.pages||1,'page','pages');
     dl.href=href; dl.download=''; dl.querySelector('span').textContent=t('download')+(ed.pdf_kb>0?' · '+num(Math.max(1,Math.round(ed.pdf_kb)))+' KiB':'');

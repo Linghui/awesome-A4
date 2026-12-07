@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Render exact printable pages to on-demand WebP files in the Pages artifact."""
+import argparse
+import concurrent.futures
+import io
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import tempfile
+
+from PIL import Image
+
+DPI = 150
+SOFT_BYTES = 122_880
+
+def write_page(src, target):
+    with Image.open(src) as src_image:
+        im = src_image.convert("RGB")
+        small = io.BytesIO()
+        im.save(small, "WEBP", lossless=True, method=4)
+        best = small.getvalue()
+        if len(best) > SOFT_BYTES:
+            for quality in (88, 82, 76):
+                b = io.BytesIO()
+                im.save(b, "WEBP", quality=quality, method=4)
+                v = b.getvalue()
+                if len(v) < len(best):
+                    best = v
+                if len(best) <= SOFT_BYTES:
+                    break
+    pending = target.with_suffix(".webp.tmp")
+    pending.write_bytes(best)
+    pending.replace(target)
+    return len(best)
+
+def build(task):
+    pdf, expected = task
+    out = pdf.parent / "preview-pages"
+    with tempfile.TemporaryDirectory(prefix="a4-preview-") as tmp:
+        prefix = Path(tmp) / "page"
+        subprocess.run(["pdftoppm", "-png", "-r", str(DPI), str(pdf), str(prefix)],
+                       check=True, capture_output=True, timeout=65)
+        images = sorted(Path(tmp).glob("page-*.png"), key=lambda a: int(a.stem.split("-")[-1]))
+        if not images or len(images) > 12:
+            raise ValueError("unexpected PDF page count")
+        if len(images) != expected:
+            raise ValueError(f"catalog says {expected} pages; PDF has {len(images)}")
+        out.mkdir(exist_ok=True)
+        results = [write_page(p, out / f"{i:02}.webp") for i, p in enumerate(images, 1)]
+        for page in out.glob("*.webp"):
+            if page.stem.isdecimal() and int(page.stem) > len(images):
+                page.unlink()
+    return len(results), sum(results), max(results)
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("site", type=Path)
+    parser.add_argument("--slug", action="append", default=[])
+    args = parser.parse_args()
+    repo = args.site.resolve()
+    catalog = json.loads((repo / "catalog.json").read_text(encoding="utf-8"))
+    work = {}
+    missing = []
+    for item in catalog["items"]:
+        if args.slug and item["id"] not in args.slug:
+            continue
+        for edition in item["editions"].values():
+            rel = edition.get("pdf")
+            if not isinstance(rel, str) or not re.fullmatch(r"printables/[A-Za-z0-9._/-]+/printable\.pdf", rel):
+                raise ValueError(f"invalid printable address for {item['id']}")
+            pdf = (repo / rel).resolve()
+            if not pdf.is_relative_to(repo / "printables") or not pdf.is_file():
+                missing.append(rel)
+                continue
+            work[pdf] = item["pages"]
+    if missing:
+        raise ValueError(f"missing staged PDF editions: {missing[:10]}")
+    if not work or not shutil.which("pdftoppm"):
+        raise RuntimeError("No matched PDF editions or missing pdftoppm")
+    pages = size = largest = 0
+    errors = []
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(4, os.cpu_count() or 1)) as pool:
+        tasks = {pool.submit(build, (pdf, expected)): pdf for pdf, expected in work.items()}
+        for job in concurrent.futures.as_completed(tasks):
+            try:
+                count, n, high = job.result()
+                pages += count
+                size += n
+                largest = max(largest, high)
+            except (ValueError, OSError, subprocess.SubprocessError) as exc:
+                name=tasks[job].relative_to(repo).as_posix()
+                errors.append(name)
+                print(f"::warning::Preview not rendered for {name} ({type(exc).__name__})", flush=True)
+    if not pages:
+        raise RuntimeError("No full-page previews generated")
+    print(f"HD previews: {pages} pages, {len(work)-len(errors)}/{len(work)} editions; {size:,} bytes total, largest {largest:,} bytes.")
+    print(f"Uncompressed staged site: {sum(p.stat().st_size for p in repo.rglob('*') if p.is_file()):,} bytes.")
+if __name__ == "__main__":
+    main()
