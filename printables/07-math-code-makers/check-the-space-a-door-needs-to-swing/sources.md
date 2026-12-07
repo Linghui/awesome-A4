@@ -1,0 +1,4 @@
+# Check the space a door needs to swing
+Original CC0 1.0 plan diagrams, labels, and questions. This is a unitless, ideal flat geometry model, not physical clearance, installation or code advice. The worksheet involves no real doors or other supplies.
+
+Coordinates in the two SVG diagrams (x right, y down): hinge=(24,74), length=50, closed tip=(74,74), open tip=(24,24). The swept quarter disk is x≥24, y≤74, (x−24)²+(y−74)²≤2500. Rectangle A (x44–56,y45–56) is strictly inside: all four corners have distance squared ≤1865 from the hinge, and the two radial ends miss the rectangle. Rectangle B (x56–68,y16–27) is entirely outside the full disk: even its nearest point has squared distance 3233. These bounds confirm the conclusion for the continuous motion, not just selected positions. The arc, the hinge and endpoints remain physically fixed on RTL pages. Digital checks only; no field test.
