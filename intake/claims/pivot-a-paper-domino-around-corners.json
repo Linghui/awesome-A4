@@ -1,0 +1,10 @@
+{
+  "work_id": "pivot-a-paper-domino-around-corners",
+  "owner": "awesome-A4 editorial team (Jarvis)",
+  "status": "claimed",
+  "concept": "rotate-a-two-cell-shape-about-either-occupied-cell-to-reach-oriented-goal",
+  "description": "Two partners take turns advising which end of the domino to keep fixed; turn the other end a quarter turn onto an open cell, do not slide. Two blocked grids and exact A/B end orientation; best paths 6 and 8 moves. Reset the same game piece; no copyrighted graphic or copy.",
+  "source_ids": [],
+  "item_urls": [],
+  "fingerprints": []
+}
