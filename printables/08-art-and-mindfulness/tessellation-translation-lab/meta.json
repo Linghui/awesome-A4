@@ -1,0 +1,74 @@
+{
+  "id": "tessellation-translation-lab",
+  "category": "08-art-and-mindfulness",
+  "license": "CC0-1.0",
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors",
+    "tape",
+    "pencil"
+  ],
+  "ink_friendly": true,
+  "created_at": "2026-12-07",
+  "tags": [
+    "tessellation",
+    "translation",
+    "tiling",
+    "geometry",
+    "paper-craft"
+  ],
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "i18n": {
+    "en": {
+      "title": "Cut a square into a tile that tiles",
+      "summary": "Cut two notches from a square, tape them to the opposite edges, and slide the new tile across a grid.",
+      "instructions": "Two A4 pages, one side · scissors, tape, pencil · page 1 makes the tile, page 2 is the tiling grid"
+    },
+    "zh": {
+      "title": "把正方形剪成能铺满的瓷砖",
+      "summary": "从正方形上剪下两个缺口，贴到对边，再把新的瓷砖在网格上平移铺开。",
+      "instructions": "A4 两页 · 单面 · 剪刀、胶带、铅笔 · 第 1 页做瓷砖，第 2 页是铺砖网格"
+    },
+    "fr": {
+      "title": "Découpe un carré en une tuile qui pave",
+      "summary": "Découpe deux encoches dans un carré, colle-les sur les côtés opposés, puis fais glisser la nouvelle tuile sur une grille.",
+      "instructions": "Deux pages A4, recto · ciseaux, ruban adhésif, crayon · page 1 : la tuile ; page 2 : la grille"
+    },
+    "es": {
+      "title": "Corta un cuadrado en una pieza que tesela",
+      "summary": "Recorta dos muescas de un cuadrado, pégalas en los lados opuestos y desliza la nueva pieza por una cuadrícula.",
+      "instructions": "Dos páginas A4, una cara · tijeras, cinta, lápiz · la página 1 hace la pieza, la 2 es la cuadrícula"
+    },
+    "sw": {
+      "title": "Kata mraba kuwa kigae kinachojaza",
+      "summary": "Kata pembe mbili kwenye mraba, zibandike kwenye pande zilizo kinyume, kisha sogeza kigae kipya kwenye gridi.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · mkasi, tepe, penseli · ukurasa wa 1 hutengeneza kigae, wa 2 ni gridi"
+    },
+    "pt": {
+      "title": "Corte um quadrado em uma peça que ladrilha",
+      "summary": "Recorte duas reentrâncias de um quadrado, cole-as nas bordas opostas e deslize a nova peça por uma grade.",
+      "instructions": "Duas páginas A4, um lado · tesoura, fita, lápis · a página 1 faz a peça, a 2 é a grade"
+    },
+    "ar": {
+      "title": "اقطع مربّعاً لتحصل على بلاطة تُغطّي السطح",
+      "summary": "اقطع فتحتين من مربّع وألصقهما على الضلعين المتقابلين، ثم حرّك البلاطة الجديدة على شبكة.",
+      "instructions": "صفحتان A4، وجه واحد · مقص وشريط لاصق وقلم · الصفحة 1 لصنع البلاطة، والصفحة 2 شبكة التغطية"
+    }
+  },
+  "title_en": "Cut a square into a tile that tiles",
+  "summary_en": "Cut two notches from a square, tape them to the opposite edges, and slide the new tile across a grid.",
+  "instructions_en": "Two A4 pages, one side · scissors, tape, pencil · page 1 makes the tile, page 2 is the tiling grid",
+  "title_zh": "把正方形剪成能铺满的瓷砖",
+  "summary_zh": "从正方形上剪下两个缺口，贴到对边，再把新的瓷砖在网格上平移铺开。",
+  "instructions_zh": "A4 两页 · 单面 · 剪刀、胶带、铅笔 · 第 1 页做瓷砖，第 2 页是铺砖网格"
+}
