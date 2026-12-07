@@ -1,0 +1,73 @@
+{
+  "id": "family-emergency-plan-sheet",
+  "category": "06-life-and-emergency",
+  "title_en": "Our household emergency plan",
+  "title_zh": "我们的家庭应急计划",
+  "summary_en": "Fill in the people, places and numbers your household needs on one calm afternoon, then practice it together.",
+  "summary_zh": "找一个平静的下午，把家人、地点和电话填好，再一起演练一次。",
+  "instructions_en": "Two A4 pages, one side · print both · fill in with a pencil · keep the completed sheet private",
+  "instructions_zh": "A4 两页 · 单面 · 两页都打印 · 用铅笔填写 · 填好后妥善保管",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "emergency",
+    "household",
+    "planning",
+    "meeting-place",
+    "contacts",
+    "privacy"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "Our household emergency plan",
+      "summary": "Fill in the people, places and numbers your household needs on one calm afternoon, then practice it together.",
+      "instructions": "Two A4 pages, one side · print both · fill in with a pencil · keep the completed sheet private"
+    },
+    "zh": {
+      "title": "我们的家庭应急计划",
+      "summary": "找一个平静的下午，把家人、地点和电话填好，再一起演练一次。",
+      "instructions": "A4 两页 · 单面 · 两页都打印 · 用铅笔填写 · 填好后妥善保管"
+    },
+    "fr": {
+      "title": "Notre plan d’urgence familial",
+      "summary": "Remplissez ensemble les personnes, les lieux et les numéros utiles un après-midi tranquille, puis faites un exercice.",
+      "instructions": "Deux pages A4, recto · imprimez les deux · remplissez au crayon · gardez la fiche remplie privée"
+    },
+    "es": {
+      "title": "Nuestro plan de emergencia familiar",
+      "summary": "Rellenen juntos las personas, los lugares y los números que necesita su hogar en una tarde tranquila, y practíquenlo.",
+      "instructions": "Dos páginas A4, una cara · imprime las dos · rellena con lápiz · guarda la hoja completada en privado"
+    },
+    "sw": {
+      "title": "Mpango wetu wa dharura wa nyumbani",
+      "summary": "Jazeni pamoja watu, mahali na namba mnazohitaji katika alasiri moja tulivu, kisha fanyeni mazoezi.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · chapisha zote · jaza kwa penseli · weka karatasi iliyojazwa faragha"
+    },
+    "pt": {
+      "title": "Nosso plano de emergência da casa",
+      "summary": "Preencham juntos as pessoas, os lugares e os números de que a casa precisa numa tarde tranquila, e depois pratiquem.",
+      "instructions": "Duas páginas A4, um lado · imprima as duas · preencha a lápis · guarde a folha preenchida em privado"
+    },
+    "ar": {
+      "title": "خطة الطوارئ المنزلية",
+      "summary": "املأوا معاً الأشخاص والأماكن والأرقام التي تحتاجها أسرتكم في أصيل هادئ، ثم تدرّبوا عليها.",
+      "instructions": "صفحتان A4، وجه واحد · اطبع الصفحتين · املأ بقلم رصاص · احفظ الورقة المكتملة في مكان خاص"
+    }
+  }
+}
