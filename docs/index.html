@@ -11,13 +11,13 @@
 <meta property="og:title" content="awesome-A4 · Share knowledge and joy, one sheet at a time">
 <meta property="og:description" content="Free multilingual A4 printables to share knowledge and joy offline. Print, translate, contribute and pass them on.">
 <meta property="og:url" content="https://linghui.github.io/awesome-A4/">
-<link rel="stylesheet" href="gallery.css?v=preview-1">
+<link rel="stylesheet" href="gallery.css?v=preview-2">
 <link rel="stylesheet" href="discovery.css">
 <script defer src="data.js"></script>
-<script defer src="gallery-locales.js?v=preview-1"></script>
+<script defer src="gallery-locales.js?v=preview-2"></script>
 <script defer src="likes-config.js"></script>
 <script defer src="discovery-data.js"></script>
-<script defer src="gallery.js?v=preview-1"></script>
+<script defer src="gallery.js?v=preview-2"></script>
 <script defer src="a4-analytics.js?v=1"></script>
 </head>
 <body>
@@ -54,7 +54,8 @@
 </template>
 <dialog id="image-preview" class="image-preview" aria-labelledby="image-preview-title">
   <header class="image-preview-head"><h2 id="image-preview-title"></h2><button type="button" id="image-preview-close" autofocus><span aria-hidden="true">×</span><span data-msg="closePreview">Close preview</span></button></header>
-  <div class="image-preview-body" id="image-preview-body"><p id="image-preview-status" role="status"></p></div>
+  <div class="image-preview-tools"><p id="image-preview-count"></p><button type="button" id="image-preview-zoom" aria-pressed="false"><span aria-hidden="true">＋</span><span data-msg="zoomPreview">Zoom in</span></button></div>
+  <div class="image-preview-body" id="image-preview-body" tabindex="0" role="region" aria-labelledby="image-preview-count"><div id="image-preview-pages"></div><figure class="image-preview-fallback" id="image-preview-fallback" hidden><figcaption data-msg="previewFallback">Low-resolution thumbnail (may show only part of the document)</figcaption></figure></div>
   <footer class="image-preview-foot"><a class="download" id="image-preview-download" download><span data-msg="download">Download PDF</span></a></footer>
 </dialog>
 </body>

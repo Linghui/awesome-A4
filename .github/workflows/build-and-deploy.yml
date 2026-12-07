@@ -49,6 +49,7 @@ jobs:
           mkdir -p _site
           cp -r docs/* _site/
           cp -r printables _site/printables
+          python3 scripts/build_preview_pages.py _site
 
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
