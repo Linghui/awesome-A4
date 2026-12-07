@@ -52,7 +52,7 @@ def alt_links(links):
     return "".join(f'<link rel="alternate" hreflang="{h(lang)}" href="{h(ORIGIN+path)}">\n'
                    for lang,path in links.items())
 
-def document(lang, path, title, desc, body, links, up, image=None, structured=None, recognition=False):
+def document(lang, path, title, desc, body, links, up, image=None, structured=None, recognition=False, directory_analytics=False):
     exact = ORIGIN + path
     direction = "rtl" if lang in RTL else "ltr"
     image_meta = f'<meta property="og:image" content="{h(ORIGIN+image)}">\n' if image else ""
@@ -61,7 +61,7 @@ def document(lang, path, title, desc, body, links, up, image=None, structured=No
     script = f'<script src="{up}page-share.js" defer></script>'
     credit_styles = f'<link rel="stylesheet" href="{up}contributor-recognition.css">' if (structured or recognition) else ""
     index_policy = '<meta name="robots" content="noindex">' if recognition else ""
-    if structured:
+    if structured or directory_analytics:
         script += f'\n<script src="{up}a4-analytics.js?v=1" defer></script>'
     return f"""<!doctype html>
 <html lang="{h(lang)}" dir="{direction}"><head><meta charset="utf-8">
@@ -171,7 +171,7 @@ def build_discovery(root, catalog):
         tools = page_tools(dirs,lang,up,ORIGIN+path,w[8])
         body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}?lang={lang}">{h(w[9])}</a>{tools}</header>
 <h1>{h(w[8])}</h1><ul class="discovery-list">{entries}</ul>"""
-        write_page(docs,lang,path,w[8],locales["chrome"][lang]["intro"],body,dirs,up)
+        write_page(docs,lang,path,w[8],locales["chrome"][lang]["intro"],body,dirs,up, directory_analytics=True)
         urls.append(ORIGIN+path)
     rankings={lang:f"recognition/{lang}/" for lang in RECOGNITION}
     for lang in rankings:
