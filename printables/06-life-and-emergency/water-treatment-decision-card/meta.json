@@ -1,0 +1,73 @@
+{
+  "id": "water-treatment-decision-card",
+  "category": "06-life-and-emergency",
+  "title_en": "Make drinking water safe",
+  "title_zh": "把饮用水变安全",
+  "summary_en": "A household decision card: settle cloudy water, choose boiling, chlorine, filtration or sunlight, and store it safely.",
+  "summary_zh": "家庭饮水处理决策卡：先沉淀浑浊水，再选择煮沸、加氯、过滤或日晒，并安全存放。",
+  "instructions_en": "Two A4 pages, one side · keep near the water container · not a substitute for local health advice",
+  "instructions_zh": "A4 两页 · 单面 · 打印后放在水容器旁 · 不能替代当地卫生部门的建议",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "none"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "water",
+    "safe-water",
+    "household",
+    "health",
+    "emergency",
+    "low-resource"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Make drinking water safe",
+      "summary": "A household decision card: settle cloudy water, choose boiling, chlorine, filtration or sunlight, and store it safely.",
+      "instructions": "Two A4 pages, one side · keep near the water container · not a substitute for local health advice"
+    },
+    "zh": {
+      "title": "把饮用水变安全",
+      "summary": "家庭饮水处理决策卡：先沉淀浑浊水，再选择煮沸、加氯、过滤或日晒，并安全存放。",
+      "instructions": "A4 两页 · 单面 · 打印后放在水容器旁 · 不能替代当地卫生部门的建议"
+    },
+    "fr": {
+      "title": "Rendre l'eau potable sûre",
+      "summary": "Une fiche décisionnelle pour la maison : laisser décanter l'eau trouble, choisir ébullition, chlore, filtration ou soleil, puis stocker sans risque.",
+      "instructions": "Deux pages A4, recto · à garder près du récipient d'eau · ne remplace pas les conseils sanitaires locaux"
+    },
+    "es": {
+      "title": "Hacer segura el agua de beber",
+      "summary": "Una tarjeta de decisión para el hogar: dejar asentar el agua turbia, elegir ebullición, cloro, filtro o sol, y guardarla de forma segura.",
+      "instructions": "Dos páginas A4, una cara · guárdala junto al recipiente de agua · no sustituye el consejo sanitario local"
+    },
+    "sw": {
+      "title": "Kufanya maji ya kunywa kuwa salama",
+      "summary": "Kadi ya maamuzi ya nyumbani: acha maji ya ukungu yatue, chagua kuchemsha, klorini, kichujio au jua, kisha hifadhi salama.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · iweke karibu na chombo cha maji · si mbadala wa ushauri wa afya wa eneo lako"
+    },
+    "pt": {
+      "title": "Tornar a água de beber segura",
+      "summary": "Um cartão de decisão para a casa: deixar assentar a água turva, escolher fervura, cloro, filtro ou sol, e guardar com segurança.",
+      "instructions": "Duas páginas A4, um lado · mantenha junto ao recipiente de água · não substitui a orientação sanitária local"
+    },
+    "ar": {
+      "title": "اجعل ماء الشرب آمناً",
+      "summary": "بطاقة قرار منزلية: اترك الماء العكر يترسّب، ثم اختر الغلي أو الكلور أو الترشيح أو الشمس، وخزّنه بأمان.",
+      "instructions": "صفحتان A4، وجه واحد · احتفظ بها قرب وعاء الماء · لا تُغني عن إرشادات السلطة الصحية المحلية"
+    }
+  }
+}
