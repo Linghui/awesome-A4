@@ -1,0 +1,6 @@
+# Provenance and QA
+
+All artwork, rules, copy and localized layouts are original CC0 1.0. Exactly nine cards (one each of start/finish, three straight and four bends). A symbolic circle and square supplement the localized end labels when cards are turned. Every cut card is designed as a 36 mm square; rotating is allowed, but flipping is not needed. The example above the cut area is not a card. The activity uses a real cut-and-play deck, not just a diagram.
+
+Both goals are possible with identical stocks. Geometry audit: endpoint dots have one opening, straight cards two opposite openings, bend cards two adjacent openings. Every opening is at its card edge midpoint. In 0-based (row, column) positions, the ordinary solution is 00→01→02→12→11→10→20→21→22, and the center-finish solution is 00→01→02→12→22→21→20→10→11. Every consecutive pair shares an edge, each visits every cell once, and each uses exactly three straight/four bend internal tiles with two endpoint cards. Separately enumerated all nine-cell simple walks from 00 and computed reachable finish cells for that stock. No physical play or user testing; digital QA only.
+Vector cutline check: all 7 PDFs contain nine cut squares, measured dimensions within 0.4 mm of 36 mm on each axis. Arabic preview visually checked; physical top-left and bottom-right positions in Arabic are not reversed.
