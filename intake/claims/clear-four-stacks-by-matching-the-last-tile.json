@@ -1,14 +1,1 @@
-{
-  "work_id": "clear-four-stacks-by-matching-the-last-tile",
-  "concept": "clear-physical-stacks-by-matching-the-last-shape-or-number-from-exposed-tops",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "description": "Original portable 12-tile elimination challenge inspired by James Kyle’s CC0 Tula. Two fixed stack layouts, only exposed tops accessible, success depends on choice order. Unlike drawing or domino chains, stacked cards reveal new options after removal.",
-  "status": "claimed",
-  "source_ids": [
-    "piecepack:james-kyle:tula:1.0.1"
-  ],
-  "item_urls": [
-    "https://ludism.org/piecepack/org/rules/Tula.pdf"
-  ],
-  "fingerprints": []
-}
+{"work_id":"clear-four-stacks-by-matching-the-last-tile","concept":"clear-physical-stacks-by-matching-the-last-shape-or-number-from-exposed-tops","owner":"awesome-A4 editorial team (Jarvis)","description":"Original portable 12-tile elimination challenge inspired by James Kyle’s CC0 Tula. Two fixed stack layouts, only exposed tops accessible, success depends on choice order. Unlike drawing or domino chains, stacked cards reveal new options after removal.","status":"published","source_ids":["piecepack:james-kyle:tula:1.0.1"],"item_urls":["https://ludism.org/piecepack/org/rules/Tula.pdf"],"fingerprints":["715a948fda80da3c4567ae92db2136c8bfe220aa4ad474f576a83761cb5ea1a7"]}
