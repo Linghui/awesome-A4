@@ -168,6 +168,10 @@ def build_discovery(root, catalog):
         urls.append(ORIGIN+path)
     manifest={"works":works,"directories":dirs,"strings":{lang:w[:2] for lang,w in WORDS.items()}}
     (docs/"discovery-data.js").write_text("window.A4_DISCOVERY = "+json.dumps(manifest,ensure_ascii=False)+";\n",encoding="utf-8")
+    for lang in WORDS:
+        pilot_path = f"community-print/{lang}/"
+        if (docs / pilot_path / "index.html").is_file():
+            urls.append(ORIGIN + pilot_path)
     ns="http://www.sitemaps.org/schemas/sitemap/0.9"; ET.register_namespace("",ns)
     tag=lambda s:"{"+ns+"}"+s
     xml=ET.Element(tag("urlset"))
