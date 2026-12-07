@@ -196,10 +196,10 @@ function msgChrome() {
   const siteTitles={en:'Free Low-Ink A4 Printables in Seven Languages',zh:'七语免费 A4 黑白打印作品',fr:'Imprimables A4 gratuits et sobres en encre',es:'Imprimibles A4 gratuitos de bajo consumo de tinta',sw:'Vifaa vya bure vya A4 vinavyotumia wino kidogo',pt:'Materiais A4 gratuitos e econômicos para imprimir',ar:'أنشطة A4 مجانية للطباعة بقليل من الحبر'};
   document.title = 'AwesomeA4 · ' + (siteTitles[ui()]||siteTitles.en);
   const pilot = $('community-print-link');
-  const pilotLabels={en:'Volunteer printing pilot',zh:'社区志愿打印试点',fr:'Essai d’impression avec des bénévoles',es:'Piloto de impresión con voluntariado',sw:'Jaribio la uchapishaji la kujitolea',pt:'Projeto-piloto de impressão voluntária',ar:'مبادرة تجريبية للطباعة التطوعية'};
+  const pilotLabels={en:'Apply for the volunteer printing pilot',zh:'社区志愿打印试点申请',fr:'Candidater au projet pilote d’impression',es:'Solicitar participar en el piloto de impresión',sw:'Omba kushiriki katika jaribio la uchapishaji',pt:'Inscreva-se no projeto-piloto de impressão',ar:'التقدّم للمشاركة في مبادرة الطباعة التجريبية'};
   if (pilot && Object.hasOwn(pilotLabels,ui())) {
     pilot.href='community-print/'+ui()+'/';
-    pilot.textContent=pilotLabels[ui()];
+    pilot.querySelector('span').textContent=pilotLabels[ui()];
   }
   document.querySelectorAll('[data-msg]').forEach(el => { el.textContent = t(el.dataset.msg); });
   search.placeholder = t('searchLabel');

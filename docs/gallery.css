@@ -99,3 +99,5 @@ html:has(.image-preview[open]) { overflow:hidden; }
 @media (max-height:560px) {
   .image-preview-head,.image-preview-foot { padding-block:.28rem; }
 }
+
+.pilot-cta{margin:1rem 0 0}.pilot-apply{background:var(--accent);max-inline-size:100%;text-align:start;border:1px solid transparent}.pilot-apply:hover{background:#82250d}.pilot-apply svg{flex:none;inline-size:1rem;block-size:1rem}[dir=rtl] .pilot-apply svg{transform:scaleX(-1)}
