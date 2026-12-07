@@ -1,10 +1,1 @@
-{
-  "work_id": "avoid-your-own-triangle-with-paper-edge-tokens",
-  "concept": "avoid-closing-a-monochrome-triangle-while-claiming-edges-on-six-nodes",
-  "description": "Two players alternate claiming named edges of six nodes; first to own a triangle loses. A fixed diagram and reusable dot/hatch pieces need no pen or special supplies. Based on the Sim game credited to Gustavus Simmons, using new diagrams and text.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"avoid-your-own-triangle-with-paper-edge-tokens","concept":"avoid-closing-a-monochrome-triangle-while-claiming-edges-on-six-nodes","description":"Two players alternate claiming named edges of six nodes; first to own a triangle loses. A fixed diagram and reusable dot/hatch pieces need no pen or special supplies. Based on the Sim game credited to Gustavus Simmons, using new diagrams and text.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["eb23ea0d1a951b57b20509c9606941216baced11b94e95e091ba76d217b4ee37"]}

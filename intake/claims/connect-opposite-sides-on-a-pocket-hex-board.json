@@ -1,10 +1,1 @@
-{
-  "work_id": "connect-opposite-sides-on-a-pocket-hex-board",
-  "concept": "compete-to-connect-own-opposite-sides-with-shared-edge-hex-cells",
-  "description": "Pocket Hex: players place reusable symbol tokens on a common 4×4 hex board aiming at different opposing sides; shared edges only. Switch starters on subsequent games. Original words, tiles and worked example with historical credit.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"connect-opposite-sides-on-a-pocket-hex-board","concept":"compete-to-connect-own-opposite-sides-with-shared-edge-hex-cells","description":"Pocket Hex: players place reusable symbol tokens on a common 4×4 hex board aiming at different opposing sides; shared edges only. Switch starters on subsequent games. Original words, tiles and worked example with historical credit.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["1e96efca41632e94be81c8c55ff2f8fa5e7314c737a48f5c22fbe67c139cd3d3"]}

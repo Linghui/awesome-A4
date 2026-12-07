@@ -1,10 +1,1 @@
-{
-  "work_id": "compare-slopes-with-the-same-contour-interval",
-  "concept": "use-same-elevation-rise-and-different-horizontal-runs-to-compare-drawn-terrain-steepness",
-  "description": "Use two traced routes of an invented terrain map with a fixed scale and contour interval to compare steepness, not infer actual route safety. Two readers predict and compare orally, all diagrams original, no writing required.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"compare-slopes-with-the-same-contour-interval","concept":"use-same-elevation-rise-and-different-horizontal-runs-to-compare-drawn-terrain-steepness","description":"Use two traced routes of an invented terrain map with a fixed scale and contour interval to compare steepness, not infer actual route safety. Two readers predict and compare orally, all diagrams original, no writing required.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["cf5a45ecea498caeb48444b06a0e2fc549efef74beb7b534c62ca8386d6a204e"]}

@@ -1,10 +1,1 @@
-{
-  "work_id": "compare-two-package-prices-per-100g",
-  "concept": "compare-fictional-unit-prices-with-total-cost-for-the-amount-needed",
-  "description": "Use fictional 300 g and 450 g offers to compare cost at the same quantity, then explain the difference between lower unit price and lower spend for one small serving. Original reusable oral classroom activity, no real prices or private data.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"compare-two-package-prices-per-100g","concept":"compare-fictional-unit-prices-with-total-cost-for-the-amount-needed","description":"Use fictional 300 g and 450 g offers to compare cost at the same quantity, then explain the difference between lower unit price and lower spend for one small serving. Original reusable oral classroom activity, no real prices or private data.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["5c75ed2b38392a293b7379fd9dab5905f69396222fb0fcd97ac58062ae126951"]}

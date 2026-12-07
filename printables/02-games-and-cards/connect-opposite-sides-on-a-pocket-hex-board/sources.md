@@ -1,0 +1,2 @@
+# Sources and licence
+David Gale, [The Game of Hex and the Brouwer Fixed-Point Theorem](https://doi.org/10.1080/00029890.1979.11994922), factual rules, attribution, and no-draw mathematical context; [author paper as hosted by CMU](https://www.cs.cmu.edu/afs/cs/academic/class/15859-f01/www/notes/brouwer-hex.pdf). No published figures or wording are reproduced. The 4×4 pocket board, black-and-white symbols, example and independently authored explanation are CC0-1.0.
