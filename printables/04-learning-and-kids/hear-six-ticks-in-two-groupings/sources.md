@@ -1,0 +1,5 @@
+# Six ticks, two ways to group them
+
+Original CC0 1.0 strip graphics, activity and translations. For factual context only: [Open University OpenLearn, An introduction to music theory](https://www.open.edu/openlearn/mod/oucontent/view.php?id=1791&printable=1), the section on how a steady pulse can be grouped through stronger and weaker stresses. No borrowed examples, art, wording, staff notation or specific music.
+
+Both strips plot the same six dots at x = 10,30,50,70,90,110 SVG units. The only difference is which dots receive identical stronger-marker boxes: 1 and 4 versus 1, 3 and 5. Program checks group lengths (3,3) and (2,2,2), both summing to six. Every edition keeps position 1 at the left and 6 at the right, including Arabic; prose follows RTL with isolated numbers. At a steady pace the activity changes the emphasis, not the count or speed. A silent dry run can use larger finger gestures on boxed positions, count groups by pointing twice, and swap roles; nothing is written on the paper. Optional soft tapping is not needed for any decision.
