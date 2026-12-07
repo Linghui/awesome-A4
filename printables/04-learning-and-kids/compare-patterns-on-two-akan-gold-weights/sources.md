@@ -1,0 +1,8 @@
+# Compare two Akan gold weights
+
+Original CC0 1.0 oral comparison exercise, layout, and localized wording. No copied museum prose. Both photographs are designated Public Domain on the Met item page and `isPublicDomain: true` in the item API.
+
+- [Geometric gold weight, Met item 317675](https://www.metmuseum.org/art/collection/search/317675), Akan artist, 16th–17th century; Ghana; Côte d’Ivoire as catalogued; brass. The Metropolitan Museum of Art, accession 1994.312.3, Gift of Ernst Anspach, 1994. Original 600 × 542 photograph SHA-256 b605ccb2f51c01d9dffaa76eb48d4e84213850c76aff5a220c0e36159ee479fe; crop box (142,170,447,410).
+- [Geometric gold weight, Met item 317677](https://www.metmuseum.org/art/collection/search/317677), Akan artist, 18th–19th century, Ghana as catalogued; brass. The Metropolitan Museum of Art, accession 1994.312.5, Gift of Ernst Anspach, 1994. Original 599 × 615 photograph SHA-256 c81d4118643bb2eb1efc7fa54902dcad0e15095216378f912cacb7dea36c3032; crop box (36,31,562,556).
+
+Reproduction: Pillow L grayscale, crop (exclusive right/bottom), 1% autocontrast cutoff, thumbnail to fit 123 × 119 pixels with Lanczos, optimize JPEG quality 76. The inline crops total 9,740 base64 characters. We neither redraw the patterns nor imply full-resolution image or physical size. An observation dry run finds two adjacent comb-like forms in A; follows the V and finds repeated dark slots at an edge in B; then acknowledges that exact mass and maker's intended meaning are not established by these images. No measurement, symbolism, price, trade or ritual claims. Reuse the printed page without marking it.
