@@ -3,12 +3,14 @@
   "concept": "meiping-silhouette-pattern-zine",
   "owner": "awesome-A4 editorial team (Jarvis)",
   "description": "Two-sheet Jingdezhen vase shape and pattern observation with an original museum label.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [
     "met:42190"
   ],
   "item_urls": [
     "https://www.metmuseum.org/art/collection/search/42190"
   ],
-  "fingerprints": []
+  "fingerprints": [
+    "79aa3a39197673b3f6a71a04416b7ed1e8ee7b4f1606d5bc860e570fae3f3e07"
+  ]
 }

@@ -1,0 +1,81 @@
+{
+  "id": "great-wave-depth-composition",
+  "category": "08-art-and-mindfulness",
+  "languages": [
+    "en",
+    "zh",
+    "es",
+    "fr",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "drawing",
+    "art",
+    "museum",
+    "perspective",
+    "pencil"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "How a flat picture feels deep",
+      "summary": "One sheet: mark the three depth layers in a wave scene, then redraw the same shapes in a different order and explain how overlap changes the view.",
+      "instructions": "Print one side, in black and white at 100% on A4. Use a pencil; no scissors or internet needed."
+    },
+    "zh": {
+      "title": "平面画怎样画出远近？",
+      "summary": "一张纸：标出海浪示意图中的三个远近层次，再重画三个形状的前后关系，说说遮挡怎样影响远近感。",
+      "instructions": "用 A4 纸按 100% 实际尺寸黑白单面打印。准备铅笔，无需剪刀或网络。"
+    },
+    "es": {
+      "title": "Cómo dar profundidad a un dibujo plano",
+      "summary": "Una hoja: distingue tres planos en una escena con una ola, cambia el orden de las formas y explica cómo la superposición cambia la profundidad.",
+      "instructions": "Imprime en A4, por una sola cara, al 100 % y en blanco y negro. Basta un lápiz; no necesitas tijeras ni internet."
+    },
+    "fr": {
+      "title": "Donner de la profondeur à un dessin",
+      "summary": "Une feuille pour repérer trois plans, réorganiser les formes d’une scène de vague et expliquer le rôle du chevauchement.",
+      "instructions": "Imprime en noir et blanc, au recto d’une feuille A4 à 100 %. Il suffit d’un crayon, sans ciseaux ni Internet."
+    },
+    "sw": {
+      "title": "Jinsi mchoro unavyoonyesha umbali",
+      "summary": "Karatasi moja ya kutambua sehemu tatu za mchoro wa wimbi, kupanga maumbo upya na kueleza jinsi kufunikana kunavyoonyesha umbali.",
+      "instructions": "Chapisha kwenye karatasi ya A4 kwa ukubwa wa asilimia 100, upande mmoja, kwa rangi nyeusi na nyeupe. Unahitaji penseli tu; hakuna mkasi wala intaneti."
+    },
+    "pt": {
+      "title": "Como dar profundidade a um desenho",
+      "summary": "Uma folha: identifique três planos em uma cena com ondas, reorganize as formas e explique como a sobreposição muda a profundidade.",
+      "instructions": "Imprima em A4, só na frente, em preto e branco e em escala de 100%. Use um lápis; não precisa de tesoura nem internet."
+    },
+    "ar": {
+      "title": "كيف نُظهر العمق في رسم مسطّح؟",
+      "summary": "ورقة واحدة لتمييز ثلاثة مستويات في مشهد موجة، وإعادة ترتيب الأشكال، وشرح كيف يغيّر التداخل الإحساس بالعمق.",
+      "instructions": "اطبع بالأبيض والأسود على ورقة بحجم A4، على وجهٍ واحد وبمقياس 100٪. تحتاج إلى قلم رصاص فقط، بلا مقصّ أو إنترنت."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/36491",
+      "title": "The Metropolitan Museum of Art · Under the Wave off Kanagawa",
+      "license": "Public Domain",
+      "source_id": "met:36491",
+      "credit": "Katsushika Hokusai, ca. 1830–32; source of inspiration only; original activity artwork, not the Museum’s image."
+    }
+  ],
+  "title_en": "How a flat picture feels deep",
+  "summary_en": "One sheet: mark the three depth layers in a wave scene, then redraw the same shapes in a different order and explain how overlap changes the view.",
+  "instructions_en": "Print one side, in black and white at 100% on A4. Use a pencil; no scissors or internet needed.",
+  "title_zh": "平面画怎样画出远近？",
+  "summary_zh": "一张纸：标出海浪示意图中的三个远近层次，再重画三个形状的前后关系，说说遮挡怎样影响远近感。",
+  "instructions_zh": "用 A4 纸按 100% 实际尺寸黑白单面打印。准备铅笔，无需剪刀或网络。"
+}

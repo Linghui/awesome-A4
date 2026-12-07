@@ -1,0 +1,82 @@
+{
+  "id": "orchid-shape-field-notes",
+  "category": "04-learning-and-kids",
+  "title_en": "Orchid shape field notes",
+  "title_zh": "蝴蝶兰形状观察笔记",
+  "summary_en": "See a mirror line in an orchid, complete a missing contour, then sketch a nearby leaf or flower.",
+  "summary_zh": "寻找蝴蝶兰图中的对称轴，补画缺少的轮廓，再观察身边的一片叶子或一朵花。",
+  "instructions_en": "Print one A4 sheet in black and white at actual size. Use a pencil; no scissors or internet.",
+  "instructions_zh": "用 A4 纸按实际大小黑白单面打印。只需一支铅笔，不用剪刀或网络。",
+  "languages": [
+    "en",
+    "zh",
+    "es",
+    "fr",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "plants",
+    "botany",
+    "symmetry",
+    "drawing",
+    "observation",
+    "field-notes"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Orchid shape field notes",
+      "summary": "See a mirror line in an orchid, complete a missing contour, then sketch a nearby leaf or flower.",
+      "instructions": "Print one A4 sheet in black and white at actual size. Use a pencil; no scissors or internet."
+    },
+    "zh": {
+      "title": "蝴蝶兰形状观察笔记",
+      "summary": "寻找蝴蝶兰图中的对称轴，补画缺少的轮廓，再观察身边的一片叶子或一朵花。",
+      "instructions": "用 A4 纸按实际大小黑白单面打印。只需一支铅笔，不用剪刀或网络。"
+    },
+    "es": {
+      "title": "Cuaderno de formas: la orquídea",
+      "summary": "Encuentra un eje de simetría, completa un contorno y dibuja una hoja o flor cercana.",
+      "instructions": "Imprime una hoja A4 en blanco y negro, a tamaño real. Usa un lápiz; no hacen falta tijeras ni internet."
+    },
+    "fr": {
+      "title": "Carnet des formes : l’orchidée",
+      "summary": "Repère un axe de symétrie, complète un contour et dessine une feuille ou une fleur du voisinage.",
+      "instructions": "Imprime une feuille A4 en noir et blanc, à taille réelle. Un crayon suffit, sans ciseaux ni Internet."
+    },
+    "sw": {
+      "title": "Daftari la maumbo: okidi",
+      "summary": "Tafuta mstari wa ulinganifu, kamilisha umbo, kisha chora jani au ua ulilo nalo karibu.",
+      "instructions": "Chapisha karatasi moja ya A4 kwa rangi nyeusi na nyeupe, kwa ukubwa halisi. Tumia penseli tu; huhitaji mkasi wala intaneti."
+    },
+    "pt": {
+      "title": "Caderno de formas: a orquídea",
+      "summary": "Encontre um eixo de simetria, complete um contorno e desenhe uma folha ou flor perto de você.",
+      "instructions": "Imprima uma folha A4 em preto e branco, no tamanho real. Use um lápis; não precisa de tesoura nem de internet."
+    },
+    "ar": {
+      "title": "دفتر ملاحظات عن شكل الأوركيد",
+      "summary": "اعثر على محور التناظر، وأكمل الرسم، ثم ارسم ورقة أو زهرة من نبات قريب منك.",
+      "instructions": "اطبع ورقة واحدة بالأبيض والأسود على ورق A4 بالحجم الفعلي. يكفي قلم رصاص، ولا حاجة إلى مقص أو إنترنت."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.si.edu/object/phalaenopsis-orchid-botanical-illustration%3Anmnhbotany_16306266",
+      "title": "Phalaenopsis orchid (Botanical illustration)",
+      "source_id": "si:16306266",
+      "license": "Public Domain (media); CC0 (metadata)",
+      "credit": "Alice R. Tangerini; Smithsonian National Museum of Natural History. Illustration not embedded."
+    }
+  ]
+}

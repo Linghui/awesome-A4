@@ -3,12 +3,14 @@
   "concept": "compare-perspective-depth-in-art",
   "owner": "awesome-A4 editorial team (Jarvis)",
   "description": "Rearrange foreground, middle-ground and far silhouettes to explore depth.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [
     "met:36491"
   ],
   "item_urls": [
     "https://www.metmuseum.org/art/collection/search/36491"
   ],
-  "fingerprints": []
+  "fingerprints": [
+    "507bc7e471872c7ff4881b8bd9b2f1bf4981853737dfe0f60f6d750853f3aa5a"
+  ]
 }

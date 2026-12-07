@@ -1,0 +1,82 @@
+{
+  "id": "meiping-silhouette-pattern-zine",
+  "category": "08-art-and-mindfulness",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "museum",
+    "jingdezhen",
+    "ceramics",
+    "art",
+    "observation",
+    "pattern"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Meet a Jingdezhen vase",
+      "summary": "Two sheets: observe the shape of a Jingdezhen vase, design a repeating band, and write a short museum label.",
+      "instructions": "Print both pages single-sided in black and white. Use only a pencil; no cutting or internet needed."
+    },
+    "zh": {
+      "title": "认识景德镇梅瓶",
+      "summary": "两张纸：观察景德镇梅瓶的器形、设计重复纹样，再为作品写一张小展签。",
+      "instructions": "黑白单面打印两页，用一支铅笔即可完成；无需剪裁或联网。"
+    },
+    "fr": {
+      "title": "Un vase de Jingdezhen",
+      "summary": "Deux feuilles pour observer un vase de Jingdezhen, inventer une frise et rédiger un petit cartel.",
+      "instructions": "Imprimez les deux pages en noir et blanc, au recto. Ni découpage ni Internet : un crayon suffit."
+    },
+    "es": {
+      "title": "Un jarrón de Jingdezhen",
+      "summary": "Dos hojas para observar un jarrón de Jingdezhen, diseñar una franja con un motivo repetido y escribir una cartela.",
+      "instructions": "Imprime ambas páginas en blanco y negro, por una sola cara. Basta con un lápiz; no necesitas tijeras ni internet."
+    },
+    "sw": {
+      "title": "Chunguza chombo cha Jingdezhen",
+      "summary": "Karatasi mbili za kuchunguza umbo la chombo cha Jingdezhen, kubuni mchoro unaojirudia na kuandika kibandiko cha maonyesho.",
+      "instructions": "Chapisha kurasa zote mbili kwa wino mweusi upande mmoja. Unahitaji penseli tu, si mkasi wala intaneti."
+    },
+    "pt": {
+      "title": "Um vaso de Jingdezhen",
+      "summary": "Duas folhas para observar um vaso de Jingdezhen, criar uma faixa com motivos repetidos e escrever uma etiqueta de museu.",
+      "instructions": "Imprima as duas páginas em preto e branco, só na frente. Basta um lápis; sem recortes nem internet."
+    },
+    "ar": {
+      "title": "تعرّف على مزهرية من جينغدتشن",
+      "summary": "ورقتان لتأمّل مزهرية من جينغدتشن، وتصميم شريط زخرفي متكرّر، وكتابة بطاقة عرض متحفية.",
+      "instructions": "اطبع الصفحتين بالأبيض والأسود وعلى وجه واحد. تحتاج إلى قلم رصاص فقط، بلا قصّ أو إنترنت."
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.metmuseum.org/art/collection/search/42190",
+      "title": "The Metropolitan Museum of Art · Vase in Meiping Shape with Phoenix",
+      "license": "Public Domain",
+      "source_id": "met:42190",
+      "credit": "Gift of Mrs. Eugene L. Garbáty, in memory of Eugene L. Garbáty, 1979; 1979.109. Adapted as original educational vector linework; museum photo not reproduced."
+    }
+  ],
+  "title_en": "Meet a Jingdezhen vase",
+  "summary_en": "Two sheets: observe the shape of a Jingdezhen vase, design a repeating band, and write a short museum label.",
+  "instructions_en": "Print both pages single-sided in black and white. Use only a pencil; no cutting or internet needed.",
+  "title_zh": "认识景德镇梅瓶",
+  "summary_zh": "两张纸：观察景德镇梅瓶的器形、设计重复纹样，再为作品写一张小展签。",
+  "instructions_zh": "黑白单面打印两页，用一支铅笔即可完成；无需剪裁或联网。"
+}

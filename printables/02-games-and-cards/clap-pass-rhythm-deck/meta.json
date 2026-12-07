@@ -1,0 +1,72 @@
+{
+  "id": "clap-pass-rhythm-deck",
+  "category": "02-games-and-cards",
+  "title_zh": "拍手、停一拍、传下去",
+  "title_en": "Clap, rest, pass",
+  "summary_zh": "2–5 人的四拍节奏游戏，可以拍出声音，也可以安静地玩。",
+  "summary_en": "A four-beat rhythm game for 2–5 players. Play with sound or quietly.",
+  "instructions_zh": "A4 黑白单面打印，选择 100% 实际大小。沿虚线剪卡；没有剪刀时，直接指着卡片玩。",
+  "instructions_en": "Print one A4 page at 100%, single-sided, in black and white. Cut along the dashed lines. Scissors are optional: point to cards instead.",
+  "languages": [
+    "en",
+    "zh",
+    "es",
+    "fr",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "optional scissors"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "cooperation",
+    "music",
+    "rhythm",
+    "classroom",
+    "offline"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Clap, rest, pass",
+      "summary": "A four-beat rhythm game for 2–5 players. Play with sound or quietly.",
+      "instructions": "Print one A4 page at 100%, single-sided, in black and white. Cut along the dashed lines. Scissors are optional: point to cards instead."
+    },
+    "zh": {
+      "title": "拍手、停一拍、传下去",
+      "summary": "2–5 人的四拍节奏游戏，可以拍出声音，也可以安静地玩。",
+      "instructions": "A4 黑白单面打印，选择 100% 实际大小。沿虚线剪卡；没有剪刀时，直接指着卡片玩。"
+    },
+    "es": {
+      "title": "Aplaude, descansa, pasa",
+      "summary": "Un juego de ritmo de cuatro pulsos para 2–5 personas, con opción silenciosa.",
+      "instructions": "Imprime una hoja A4 en blanco y negro, a una cara y al 100 %. Recorta por las líneas discontinuas o juega señalando las tarjetas sin cortarlas."
+    },
+    "fr": {
+      "title": "Frappe, pause, passe",
+      "summary": "Un jeu de rythme à quatre temps pour 2 à 5 personnes, avec une variante silencieuse.",
+      "instructions": "Imprime une feuille A4 en noir et blanc, au recto et à 100 %. Découpe en suivant les pointillés, ou montre simplement les cartes sans les découper."
+    },
+    "sw": {
+      "title": "Piga makofi, tulia, mpe mwenzako zamu",
+      "summary": "Mchezo wa midundo minne kwa watu 2–5, wenye njia ya kucheza bila sauti.",
+      "instructions": "Chapisha kwenye karatasi moja ya A4, upande mmoja, kwa ukubwa wa 100%, kwa rangi nyeusi na nyeupe. Kata kwenye mistari ya nukta au onyesha kadi bila kuzikata."
+    },
+    "pt": {
+      "title": "Bata palmas, pare, passe a vez",
+      "summary": "Um jogo de ritmo de quatro tempos para 2 a 5 pessoas, com opção silenciosa.",
+      "instructions": "Imprima uma folha A4 em preto e branco, só na frente e em tamanho real (100%). Recorte nas linhas tracejadas ou aponte para as cartas sem cortar."
+    },
+    "ar": {
+      "title": "صفّق، اسكن، مرّر الدور",
+      "summary": "لعبة إيقاع من أربع نبضات لشخصين إلى خمسة أشخاص، ولها طريقة صامتة.",
+      "instructions": "اطبع ورقة A4 بالأبيض والأسود، على وجه واحد وبالحجم الفعلي (١٠٠٪). قصّ على الخطوط المتقطعة أو أشر إلى البطاقات دون قصّها."
+    }
+  }
+}
