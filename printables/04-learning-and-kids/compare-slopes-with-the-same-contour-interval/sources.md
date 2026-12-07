@@ -1,0 +1,2 @@
+# Source and licence
+U.S. Geological Survey, [Teaching with topographic maps, Lesson 4](https://pubs.usgs.gov/gip/70039472/lesson-4.pdf), verifies closer contour lines imply steeper slopes with constant contour intervals and equivalent map scales. This printable uses fictitious independently drawn routes with 10 m intervals and a shared map scale; no source graphics or text reused. Original diagrams and words CC0-1.0. Not for real navigation.

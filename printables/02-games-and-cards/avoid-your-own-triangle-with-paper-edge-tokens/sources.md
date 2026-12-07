@@ -1,0 +1,2 @@
+# Sources and licence
+Gustavus J. Simmons, *The Game of SIM*, Journal of Recreational Mathematics 2(2), 1969, is credited for the game. [Mathematical Association of America, Sim](https://connect.maa.org/viewdocument/sim?CommunityKey=23b1e210-33fb-4cc6-b294-019eb20eba58&tab=librarydocuments) confirms the six-point edge game and its no-draw property. Source text and graphic assets are not used. The original printable edge-slot diagram, marker artwork, example and localized wording are CC0-1.0.

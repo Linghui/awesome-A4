@@ -1,0 +1,15 @@
+import json,re
+from pathlib import Path
+from html import escape
+root=Path(__file__).resolve().parent
+css='''@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;color:#181818;font:11pt/1.27 Arial,"Noto Sans","Noto Sans CJK SC",sans-serif}main{width:210mm;min-height:297mm;padding:11.5mm 13mm}h1,h2,h3,p{margin:0}h1{font-size:21pt;line-height:1.17}h2{font-size:12.6pt}h3{font-size:13.3pt}.sub{margin:1mm 0}.tiny{font-size:8.7pt}.sep{border-bottom:.28mm solid #666;padding-bottom:2.5mm;margin-bottom:2.5mm}.packs{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin:3mm 0}.pack{border:.34mm solid #555;border-radius:1mm;text-align:center;padding:3mm}.pack b{display:block;font-size:16pt;line-height:1.23}.pack .cost{margin-top:1.5mm;font-weight:bold}.line{display:grid;grid-template-columns:5mm 1fr;gap:1mm;margin-top:1.6mm}.line b{font-weight:700}.box{border:.25mm solid #aaa;padding:2.4mm}.key{border-top:.28mm solid #777;margin-top:3mm;padding-top:2mm}.replay{margin-top:2.6mm}.rtl{font-family:"Noto Sans Arabic","Noto Sans",sans-serif}bdi{unicode-bidi:isolate}footer{border-top:.24mm solid #aaa;margin-top:3mm;padding-top:1.4mm}svg{display:block;margin:1mm auto;max-width:100%}'''
+def bag(scale):
+ return f'<svg viewBox="0 0 44 30" width="41mm" height="28mm" aria-hidden="true" direction="ltr" xmlns="http://www.w3.org/2000/svg"><g transform="translate(22 15) scale({scale}) translate(-22 -15)" fill="none" stroke="#333" stroke-width=".84" stroke-linejoin="round"><path d="M16 1h12l-1.6 6.5 8 16.4q1.7 4.2-4.4 4.8H14q-6.2-.7-4.4-4.8l8-16.4Z"/><path d="M17.5 7.5h9m-9.7 3h10.4"/><rect x="16" y="15" width="12" height="7.2" rx=".65"/><path d="M18 17.6h8m-8 2.2h6" stroke-width=".53"/></g></svg>'
+for f in sorted((root/'translations').glob('*.json')):
+ l=f.stem;t=json.loads(f.read_text());loc={'zh':'zh-Hans','pt':'pt-BR'}.get(l,l);rtl=l=='ar'
+ o=root/'editions'/l;o.mkdir(parents=True,exist_ok=True)
+ def e(k):
+  s=escape(t[k]);return re.sub(r'\d+[.,]\d+',lambda m:f'<bdi dir="ltr">{m[0]}</bdi>',s) if rtl else s
+ def block(k,p,n,scale):return f'<section class="pack"><h3>{e(k)}</h3>{bag(scale)}<b><bdi>{n} g</bdi></b><p class="cost">{e(p)}</p></section>'
+ def items(prefix):return ''.join(f'<div class="line"><b>{i}.</b><p>{e(prefix+str(i))}</p></div>' for i in range(1,4))
+ (o/'source.html').write_text(f'''<!doctype html><html lang="{loc}" dir="{'rtl' if rtl else 'ltr'}"><meta charset="utf-8"><title>{e('title')}</title><style>{css}</style><main class="{'rtl' if rtl else 'ltr'}"><header class="sep"><h1>{e('title')}</h1><p class="sub">{e('summary')}</p><p class="tiny">{e('instructions')}</p></header><h2>{e('setuphead')}</h2><p>{e('setup')}</p><div class="packs">{block('small','price_a',300,.76)}{block('large','price_b',450,.99)}</div><section class="box"><h2>{e('qhead')}</h2>{items('q')}</section><section class="key"><h2>{e('ahead')}</h2>{items('a')}</section><p class="replay">{e('replay')}</p><footer class="tiny">{e('foot')} <bdi>AwesomeA4 · CC0 1.0</bdi></footer></main></html>''',encoding='utf-8')
