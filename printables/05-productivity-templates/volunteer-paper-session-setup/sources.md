@@ -1,0 +1,1 @@
+Original AwesomeA4 worksheet, copy, layout and translation drafts, dedicated CC0 1.0. No assets or data about real participants. The fictional worked example uses 8 × 2 + 3 = 19 sheets. No material promises, pilot claims or official accessibility compliance. Digital checks only; no physical printing or native-speaker signoff.

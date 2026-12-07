@@ -1,0 +1,1 @@
+Original AwesomeA4 activity, diagrams, wording and translations; CC0 1.0. No external artwork or content. Equal tick pitch and example geometry are defined in the renderer. Independent checks: −3 + 5 = 2, −2 + 6 = 4, 3 − 7 = −4. Storage folds lie strictly between labeled ticks. This is a digitally checked paper layout; no physical print or folding trial was performed.
