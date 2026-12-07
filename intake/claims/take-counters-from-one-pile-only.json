@@ -1,0 +1,10 @@
+{
+  "work_id": "take-counters-from-one-pile-only",
+  "concept": "learn-matching-responses-and-three-pile-removals-in-a-reusable-normal-play-nim-set",
+  "owner": "awesome-A4 editorial team (Jarvis)",
+  "description": "Original print-and-cut counters and three labeled pile spaces, two people remove a positive number from any one pile and last removal wins. Contrast equal two-pile reply strategy and a three-pile start; unlike the existing single track with 1/2 moving forward, decisions select piles rather than move one marker.",
+  "status": "claimed",
+  "source_ids": [],
+  "item_urls": [],
+  "fingerprints": []
+}

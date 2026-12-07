@@ -1,0 +1,14 @@
+{
+  "work_id": "guide-four-tokens-to-the-summit",
+  "concept": "solve-a-two-row-summit-grid-with-moves-matched-to-unoccupied-distance",
+  "owner": "awesome-A4 editorial team (Jarvis)",
+  "description": "Original low-ink mini adaptation of James Kyle’s CC0 Fujisan. Reuse four paper markers on two fixed solvable boards, use target digits to count free spaces and swap rows only in the same column. Different from pushing adjacent crates or routing printed path cards.",
+  "status": "claimed",
+  "source_ids": [
+    "piecepack:james-kyle:fujisan:1.0.1"
+  ],
+  "item_urls": [
+    "https://ludism.org/piecepack/org/rules/Fujisan.pdf"
+  ],
+  "fingerprints": []
+}
