@@ -1,14 +1,1 @@
-{
-  "work_id": "honeysuckle-repeat-tile",
-  "concept": "translate-a-design-across-matching-tile-edges",
-  "description": "Explore planar repeat and border matching via an original plant design inspired by the Met's Honeysuckle.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [
-    "met:222341"
-  ],
-  "item_urls": [
-    "https://www.metmuseum.org/art/collection/search/222341"
-  ],
-  "fingerprints": []
-}
+{"work_id":"honeysuckle-repeat-tile","concept":"translate-a-design-across-matching-tile-edges","description":"Explore planar repeat and border matching via an original plant design inspired by the Met's Honeysuckle.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":["met:222341"],"item_urls":["https://www.metmuseum.org/art/collection/search/222341"],"fingerprints":["f4202518f579679f0dfcbcff12f52c988229d52cac648bfb657d156cb9114974"]}

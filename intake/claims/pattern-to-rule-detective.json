@@ -1,10 +1,1 @@
-{
-  "work_id": "pattern-to-rule-detective",
-  "concept": "infer-rules-and-test-counterexamples",
-  "description": "Play a cooperative clue game: infer a rule, test examples and identify a counterexample.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"pattern-to-rule-detective","concept":"infer-rules-and-test-counterexamples","description":"Play a cooperative clue game: infer a rule, test examples and identify a counterexample.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["c7e3ccc8b5ab3ff92eab0b8fd0cf56cb96e2416e40033beeff83b64b004117d6"]}
