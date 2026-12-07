@@ -1,0 +1,1 @@
+Localization only of the existing original CC0 December 2026 monthly planner. The Gregorian calendar is fixed to December 2026 (31 days, starting on a Tuesday); first column is Monday in reading order. This is not a new work.
