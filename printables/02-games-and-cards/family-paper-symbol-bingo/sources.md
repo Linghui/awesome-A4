@@ -1,0 +1,2 @@
+# Sources and rights
+Original cooperative rules, shape drawings, clue arrangement, and layout contributed to Awesome A4 under CC0 1.0 Universal. Uses the ordinary bingo convention of making a straight line, with a shared board and visual attribute clues; no proprietary sheet or artwork was reused. Seven full editions are included: English, Simplified Chinese, Spanish, French, Swahili, Brazilian Portuguese and Arabic. No physical playtest or native-editor review is claimed.

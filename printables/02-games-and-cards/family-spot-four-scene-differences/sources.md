@@ -1,0 +1,1 @@
+Original activity, vector drawings, clues, answers and localized copy, dedicated to the public domain under CC0 1.0. No externally sourced artwork or quotations. Four intentionally changed SVG feature groups only; the remaining geometry is shared verbatim. No cutter or additional cards required.
