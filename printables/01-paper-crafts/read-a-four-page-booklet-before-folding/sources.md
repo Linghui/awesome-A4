@@ -1,0 +1,5 @@
+# Read a four-page booklet before folding
+
+Concept reference only: [Adobe InDesign Help — Booklet types](https://helpx.adobe.com/indesign/desktop/print/print-booklets/booklet-types.html), folded two-page spreads and booklet print order. The worksheet's text, diagrams, one-sheet examples and verification are original CC0 1.0. No source text, imagery or software controls copied.
+
+Flat face examples list page positions left to right, each face consulted upright. Turning the sheet around its vertical centerline sends x→−x, leaving y (including the top orientation) unchanged. Left-bound editions: outside [4,1], inside [2,3], left half of inside folds over the right. Arabic right-bound layout: outside [1,4], inside [3,2], right half of inside folds over the left. Either fold leaves page 1 face-up as the cover and places pages 2/3 inside, so the sequence is [1,2,3,4]. Reversing the inside halves puts page 3 behind page 1 in both bindings, yielding [1,3,2,4]. The digital test models the same physical half from opposite faces, including opening direction and upright tops. No physical or printer test.
