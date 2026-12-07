@@ -4,6 +4,8 @@ import re
 import shutil
 from html import escape
 from page_tools import page_tools
+from contributor_credits import load_public_credits
+from contributor_recognition import WORDS as RECOGNITION
 from pathlib import Path
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
@@ -49,13 +51,15 @@ def alt_links(links):
     return "".join(f'<link rel="alternate" hreflang="{h(lang)}" href="{h(ORIGIN+path)}">\n'
                    for lang,path in links.items())
 
-def document(lang, path, title, desc, body, links, up, image=None, structured=None):
+def document(lang, path, title, desc, body, links, up, image=None, structured=None, recognition=False):
     exact = ORIGIN + path
     direction = "rtl" if lang in RTL else "ltr"
     image_meta = f'<meta property="og:image" content="{h(ORIGIN+image)}">\n' if image else ""
     ld = ('<script type="application/ld+json">'+
           json.dumps(structured,ensure_ascii=False).replace("<",r"\u003c")+"</script>") if structured else ""
     script = f'<script src="{up}page-share.js" defer></script>'
+    credit_styles = f'<link rel="stylesheet" href="{up}contributor-recognition.css">' if (structured or recognition) else ""
+    index_policy = '<meta name="robots" content="noindex">' if recognition else ""
     if structured:
         script += f'\n<script src="{up}a4-analytics.js?v=1" defer></script>'
     return f"""<!doctype html>
@@ -63,6 +67,7 @@ def document(lang, path, title, desc, body, links, up, image=None, structured=No
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{h(title)} · awesome-A4</title>
 <meta name="description" content="{h(desc)}">
+{index_policy}
 <link rel="canonical" href="{h(exact)}">
 {alt_links(links)}<meta property="og:type" content="website">
 <meta property="og:site_name" content="awesome-A4">
@@ -73,6 +78,7 @@ def document(lang, path, title, desc, body, links, up, image=None, structured=No
 <link rel="stylesheet" href="{up}gallery.css">
 <link rel="stylesheet" href="{up}discovery.css">
 <link rel="stylesheet" href="{up}page-tools.css">
+{credit_styles}
 {script}
 </head><body><main class="shell discovery-shell">
 {body}
@@ -91,6 +97,7 @@ def build_discovery(root, catalog):
     if not match:
         raise ValueError("Gallery locale catalogue is not available")
     locales=json.loads(match[1])
+    public_credits=load_public_credits(root)
     records={lang:[] for lang in WORDS}
     works={}
     urls=[ORIGIN]
@@ -138,8 +145,11 @@ def build_discovery(root, catalog):
             text=(f'<section><h2>{h(w[5])}</h2><p>{h(v["instructions"])}</p></section>' if v["instructions"] else "")
             preview=(f'<figure class="discovery-preview"><img src="{up}{h(v["image"])}" alt="{h(w[11])}" loading="lazy" decoding="async"></figure>' if v["image"] else "")
             tools = page_tools(paths,lang,up,exact,v["title"])
+            display_name=public_credits.get(slug)
+            credit=(f'<p class="work-contributor"><span>{h(RECOGNITION[lang][0])}</span> '
+                    f'<bdi dir="auto">{h(display_name)}</bdi></p>') if display_name else ""
             body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}browse/{lang}/">{h(w[1])}</a>{tools}</header>
-<article><h1>{h(v['title'])}</h1><p class="discovery-lead">{h(v['desc'])}</p><ul class="discovery-facts">{facts}</ul>
+<article><h1>{h(v['title'])}</h1>{credit}<p class="discovery-lead">{h(v['desc'])}</p><ul class="discovery-facts">{facts}</ul>
 <div class="discovery-actions"><a class="primary" href="{up}{h(v['pdf'])}" download>{h(ui['download'])} · <bdi>{h(v['size'])}</bdi></a>
 </div>
 <details class="discovery-copy"><summary>{h(w[4])}</summary><input readonly aria-label="{h(w[4])}" value="{h(exact)}"></details>
@@ -162,12 +172,33 @@ def build_discovery(root, catalog):
 <h1>{h(w[8])}</h1><ul class="discovery-list">{entries}</ul>"""
         write_page(docs,lang,path,w[8],locales["chrome"][lang]["intro"],body,dirs,up)
         urls.append(ORIGIN+path)
-    manifest={"works":works,"directories":dirs,"strings":{lang:w[:2] for lang,w in WORDS.items()}}
+    rankings={lang:f"recognition/{lang}/" for lang in RECOGNITION}
+    for lang,path in rankings.items():
+        _,title,status,explanation,policy,submit=RECOGNITION[lang]
+        up="../../"
+        tools=page_tools(rankings,lang,up,ORIGIN+path,title)
+        form=REPO+"issues/new?template=a4-content-suggestion.md"
+        body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a>{tools}</header>
+<h1>{h(title)}</h1>
+<section class="recognition-empty" aria-labelledby="rank-status"><h2 id="rank-status">{h(status)}</h2>
+<p>{h(explanation)}</p>
+<div class="discovery-actions">
+<a class="primary" href="{up}contribute/{lang}/">{h(policy)}</a>
+<a class="quiet" href="{h(form)}">{h(submit)}</a>
+</div></section>"""
+        write_page(docs,lang,path,title,explanation,body,rankings,up,recognition=True)
+    manifest={"works":works,"directories":dirs,"strings":{lang:w[:2] for lang,w in WORDS.items()},
+              "recognition":{lang:{"path":path,"label":RECOGNITION[lang][1],"byline":RECOGNITION[lang][0]}
+                             for lang,path in rankings.items()}}
     (docs/"discovery-data.js").write_text("window.A4_DISCOVERY = "+json.dumps(manifest,ensure_ascii=False)+";\n",encoding="utf-8")
     for lang in WORDS:
         pilot_path = f"community-print/{lang}/"
         if (docs / pilot_path / "index.html").is_file():
             urls.append(ORIGIN + pilot_path)
+    for lang in WORDS:
+        path = f"contribute/{lang}/"
+        if (docs / path / "index.html").is_file():
+            urls.append(ORIGIN + path)
     ns="http://www.sitemaps.org/schemas/sitemap/0.9"; ET.register_namespace("",ns)
     tag=lambda s:"{"+ns+"}"+s
     xml=ET.Element(tag("urlset"))

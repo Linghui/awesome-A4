@@ -26,6 +26,7 @@ const ui = () => lang === 'universal' ? lastLang : lang;
 const local = () => base(ui());
 const strings = () => locales.chrome[ui()] || locales.chrome[local()] || locales.chrome.en;
 const t = k => strings()[k];
+const recognition = () => discovery?.recognition?.[local()] || discovery?.recognition?.en;
 const num = n => new Intl.NumberFormat(ui()).format(n);
 const plural = (n,s,p) => num(n) + ' ' + t(n === 1 ? s : p);
 const native = (code, configuredName) => {
@@ -201,6 +202,12 @@ function msgChrome() {
     pilot.href='community-print/'+ui()+'/';
     pilot.querySelector('span').textContent=pilotLabels[ui()];
   }
+  const contributorLabels={en:'Contributor programme',zh:'贡献者计划',fr:'Programme de contribution',es:'Programa de colaboración',sw:'Mpango wa wachangiaji',pt:'Programa de colaboração',ar:'برنامج المساهمين'};
+  document.querySelectorAll('[data-contributor-cta]').forEach(el => {
+    const l=Object.hasOwn(contributorLabels,ui())?ui():'en';
+    el.href='contribute/'+l+'/';
+    el.textContent=contributorLabels[l];
+  });
   document.querySelectorAll('[data-msg]').forEach(el => { el.textContent = t(el.dataset.msg); });
   const share = $('home-share');
   if (share) {
@@ -260,6 +267,11 @@ function paintStatus() {
   status.hidden=!msg;
 }
 function paint() {
+  const ranking = $('recognition-link'), rank = recognition();
+  if (ranking && rank) {
+    ranking.href=rank.path;
+    ranking.textContent=rank.label;
+  }
   const focused=document.activeElement?.closest('button.like')?.dataset.id;
   const focusedPreview=document.activeElement?.closest('button.preview-trigger')?.dataset.previewId;
   const visible=chooseList();
@@ -274,6 +286,17 @@ function paint() {
     if (work) {
       const a=document.createElement('a'); a.href=work; a.textContent=title; heading.append(a);
     } else heading.textContent=title;
+    const contributor=item.contributor_credit;
+    if (typeof contributor==='string' && contributor) {
+      const credit=document.createElement('p');
+      credit.className='work-contributor';
+      const prefix=document.createElement('span'), name=document.createElement('bdi');
+      prefix.textContent=recognition()?.byline || 'Contributor';
+      name.dir='auto';
+      name.textContent=contributor;
+      credit.append(prefix, ' ', name);
+      heading.after(credit);
+    }
     const detail=card.querySelector('.card-summary');
     detail.textContent=summary; detail.hidden=!summary;
     const help=card.querySelector('.print-help');
