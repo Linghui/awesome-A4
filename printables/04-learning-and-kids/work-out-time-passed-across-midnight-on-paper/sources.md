@@ -1,0 +1,3 @@
+# Source and editorial notes
+
+All timelines, time pairs, activities, translations, and layout are original AwesomeA4 (CC0 1.0). No transport timetable, organization, time zone or DST schedule represented. Tick step 5 min and constant 3.07 mm/min within and across diagrams. From 23:45 to midnight is 15 min; onward to 00:30 is 30, total 45. From 23:50 to midnight is 10; onward to 00:15 is 15, total 25. From 21:55 to 22:00 is 5; onward to 22:20 is 20, total 25 on same day. Use the same sheet, cover bottom answers, choose a new next-day time aloud. Different from the existing analog-clock reading and fictional transit timetables: solve elapsed time across a calendar boundary.
