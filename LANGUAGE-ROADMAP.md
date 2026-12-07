@@ -1,6 +1,8 @@
 # Language roadmap / 语言覆盖路线图
 
-Target the languages people can actually read and use, not just the number of locale buttons. Existing full-gallery baseline stays English, Chinese, French, Spanish, Kiswahili, Brazilian Portuguese and Arabic.
+See the [three-tier language candidate register](LANGUAGE-MILESTONES.md) for the first public screening, its selection limits, the current PDF coverage baseline, and the initial rollout order. 候选不等于达标；独立语言覆盖任务按真实 PDF 和全库进度验收。
+
+Target the languages people can actually read and use, not just the number of locale buttons. Current site locale baseline is English, Chinese, French, Spanish, Kiswahili, Brazilian Portuguese and Arabic.
 
 | Milestone | Global users of the language | Done when |
 | --- | ---: | --- |
