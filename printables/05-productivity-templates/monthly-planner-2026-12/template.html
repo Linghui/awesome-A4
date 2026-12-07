@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="UTF-8">
+<title>{{month}} · AwesomeA4</title>
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 297mm; height: 210mm; background: #fff; color: #111; font-family: Helvetica, Arial, "Noto Sans CJK SC", "PingFang SC", sans-serif; overflow: hidden; }
+  .page { width: 297mm; height: 210mm; padding: 10mm 10mm 10mm 10mm; display: flex; flex-direction: column; justify-content: space-between; }
+  header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1.5pt solid #111; padding-bottom: 2mm; }
+  h1 { font-size: 18pt; font-weight: 900; letter-spacing: 0.03em; }
+  .sub { font-size: 8.5pt; color: #555; }
+  .main-area { flex: 1; display: grid; grid-template-columns: 1fr 56mm; gap: 5mm; margin: 3mm 0; }
+  table.cal { width: 100%; height: 100%; border-collapse: collapse; table-layout: fixed; border: 1.2pt solid #111; }
+  table.cal th { background: #f2f2f2; border: 0.6pt solid #444; font-size: 8pt; font-weight: 800; height: 7mm; }
+  table.cal td { border: 0.6pt solid #888; vertical-align: top; padding: 1.5mm 2mm; }
+  .dnum { font-size: 9pt; font-weight: 800; }
+  .side { border: 1pt solid #222; padding: 3mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .side h2 { font-size: 9pt; font-weight: 800; border-bottom: 0.7pt solid #111; padding-bottom: 1mm; margin-bottom: 2mm; }
+  .line-list div { border-bottom: 0.45pt solid #ccc; height: 7.5mm; }
+  .habit-wrap { margin-top: 2mm; }
+  .habit-title { font-size: 8pt; font-weight: 800; margin-bottom: 1.2mm; }
+  table.hab { width: 100%; border-collapse: collapse; table-layout: fixed; border: 0.9pt solid #111; }
+  table.hab th, table.hab td { border: 0.45pt solid #888; text-align: center; font-size: 6pt; height: 4.8mm; }
+  table.hab th { background: #f4f4f4; font-weight: 700; }
+  table.hab th.hcol, table.hab td.hname { width: 38mm; text-align: start; padding-inline-start: 1.5mm; }
+  footer { margin-top: 1.8mm; font-size: 6.8pt; color: #666; display: flex; justify-content: space-between; }
+:lang(ar) { font-family:"Noto Sans Arabic","Noto Sans",sans-serif; }
+  :lang(ar) h1 { letter-spacing: normal; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1>{{month}}</h1>
+    <span class="sub">{{sub}}</span>
+  </header>
+  <div class="main-area">
+    <table class="cal">
+      <tr><th>{{d1}}</th><th>{{d2}}</th><th>{{d3}}</th><th>{{d4}}</th><th>{{d5}}</th><th>{{d6}}</th><th>{{d7}}</th></tr>
+      <tr><td><div class="dnum"></div></td><td><div class="dnum">1</div></td><td><div class="dnum">2</div></td><td><div class="dnum">3</div></td><td><div class="dnum">4</div></td><td><div class="dnum">5</div></td><td><div class="dnum">6</div></td></tr><tr><td><div class="dnum">7</div></td><td><div class="dnum">8</div></td><td><div class="dnum">9</div></td><td><div class="dnum">10</div></td><td><div class="dnum">11</div></td><td><div class="dnum">12</div></td><td><div class="dnum">13</div></td></tr><tr><td><div class="dnum">14</div></td><td><div class="dnum">15</div></td><td><div class="dnum">16</div></td><td><div class="dnum">17</div></td><td><div class="dnum">18</div></td><td><div class="dnum">19</div></td><td><div class="dnum">20</div></td></tr><tr><td><div class="dnum">21</div></td><td><div class="dnum">22</div></td><td><div class="dnum">23</div></td><td><div class="dnum">24</div></td><td><div class="dnum">25</div></td><td><div class="dnum">26</div></td><td><div class="dnum">27</div></td></tr><tr><td><div class="dnum">28</div></td><td><div class="dnum">29</div></td><td><div class="dnum">30</div></td><td><div class="dnum">31</div></td><td><div class="dnum"></div></td><td><div class="dnum"></div></td><td><div class="dnum"></div></td></tr>
+    </table>
+    <div class="side">
+      <div>
+        <h2>{{goals}}</h2>
+        <div class="line-list"><div></div><div></div><div></div><div></div><div></div></div>
+      </div>
+      <div>
+        <h2>{{notes}}</h2>
+        <div class="line-list"><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="habit-wrap">
+    <div class="habit-title">{{tracker}}</div>
+    <table class="hab">
+      <tr><th class="hcol">{{habit}}</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th><th>16</th><th>17</th><th>18</th><th>19</th><th>20</th><th>21</th><th>22</th><th>23</th><th>24</th><th>25</th><th>26</th><th>27</th><th>28</th><th>29</th><th>30</th><th>31</th></tr>
+      <tr><td class='hname'></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class='hname'></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class='hname'></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class='hname'></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td class='hname'></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    </table>
+  </div>
+  <footer><span>{{credit}}</span><span><bdi>linghui.github.io/awesome-A4</bdi></span></footer>
+</div>
+</body>
+</html>
