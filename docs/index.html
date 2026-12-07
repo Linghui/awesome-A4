@@ -11,13 +11,13 @@
 <meta property="og:title" content="awesome-A4 · Share knowledge and joy, one sheet at a time">
 <meta property="og:description" content="Free multilingual A4 printables to share knowledge and joy offline. Print, translate, contribute and pass them on.">
 <meta property="og:url" content="https://linghui.github.io/awesome-A4/">
-<link rel="stylesheet" href="gallery.css">
+<link rel="stylesheet" href="gallery.css?v=preview-1">
 <link rel="stylesheet" href="discovery.css">
 <script defer src="data.js"></script>
-<script defer src="gallery-locales.js"></script>
+<script defer src="gallery-locales.js?v=preview-1"></script>
 <script defer src="likes-config.js"></script>
 <script defer src="discovery-data.js"></script>
-<script defer src="gallery.js"></script>
+<script defer src="gallery.js?v=preview-1"></script>
 </head>
 <body>
 <a class="skip" href="#collection" data-msg="skip">Skip to collection</a>
@@ -46,10 +46,15 @@
 <footer class="shell footer"><a class="brand footer-brand" href="./"><span class="brandmark" aria-hidden="true">A4</span><span>awesome-A4</span></a><p data-msg="footer">Free to print and share. Content CC0 · Code MIT.</p><a id="plain-catalogue" href="browse/en/">Plain catalogue</a><a href="https://github.com/Linghui/awesome-A4/blob/main/CONTRIBUTING.md" data-msg="contribute">Contribute</a></footer>
 <template id="card-template">
   <article class="card">
-    <div class="preview"><img loading="lazy" decoding="async" alt="" width="480" height="390"><span class="page-tag"></span></div>
+    <div class="preview"><img loading="lazy" decoding="async" alt="" width="480" height="390"><span class="page-tag"></span><button type="button" class="preview-trigger" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M8 10.5h5m-2.5-2.5v5m4.3 1.8 4.5 4.5"/></svg></button></div>
     <div class="card-main"><div class="card-category"></div><h3 class="card-title"></h3><p class="card-summary"></p><details class="print-help" hidden><summary></summary><p></p></details></div>
     <footer class="card-foot"><a class="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span></span></a><button class="like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 5.7a4.6 4.6 0 0 0-6.5 0L12 7.5l-2-1.8a4.6 4.6 0 1 0-6.5 6.5l2 2L12 21l6.5-6.8 2-2a4.6 4.6 0 0 0 0-6.5Z"/></svg><span class="like-count"></span></button></footer>
   </article>
 </template>
+<dialog id="image-preview" class="image-preview" aria-labelledby="image-preview-title">
+  <header class="image-preview-head"><h2 id="image-preview-title"></h2><button type="button" id="image-preview-close" autofocus><span aria-hidden="true">×</span><span data-msg="closePreview">Close preview</span></button></header>
+  <div class="image-preview-body" id="image-preview-body"><p id="image-preview-status" role="status"></p></div>
+  <footer class="image-preview-foot"><a class="download" id="image-preview-download" download><span data-msg="download">Download PDF</span></a></footer>
+</dialog>
 </body>
 </html>

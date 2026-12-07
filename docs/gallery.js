@@ -68,6 +68,56 @@ function printablePath(path) {
   const full = new URL(path, location.href);
   return full.origin === location.origin && full.pathname.startsWith(new URL('./printables/',location.href).pathname) ? full.href : null;
 }
+const previewDialog=$('image-preview'), previewBody=$('image-preview-body');
+const previewStatus=$('image-preview-status'), previewClose=$('image-preview-close');
+const previewDownload=$('image-preview-download');
+let previewImage=null, previewItem=null, pressedBackdrop=false;
+function openPreview(id) {
+  if (typeof previewDialog?.showModal!=='function' || previewDialog.open) return;
+  const item=items.find(x=>x.id===id);
+  if (!item) return;
+  const ed=edition(item), src=printablePath(ed?.preview), href=printablePath(ed?.pdf);
+  if (!src || !href) return;
+  const [title]=itemText(item);
+  $('image-preview-title').textContent=title;
+  previewDownload.href=href;
+  previewDownload.setAttribute('aria-label',t('download')+': '+title);
+  previewStatus.textContent=t('loadingPreview');
+  previewStatus.hidden=false;
+  previewItem=id;
+  pressedBackdrop=false;
+  const img=document.createElement('img');
+  img.alt=title;
+  img.decoding='async';
+  img.hidden=true;
+  img.addEventListener('load',()=>{
+    if (img!==previewImage || !previewDialog.open) return;
+    img.hidden=false;
+    previewStatus.hidden=true;
+  },{once:true});
+  img.addEventListener('error',()=>{
+    if (img!==previewImage || !previewDialog.open) return;
+    previewStatus.textContent=t('previewError');
+  },{once:true});
+  previewImage=img;
+  previewBody.append(img);
+  previewDialog.showModal();
+  img.src=src;
+}
+previewClose?.addEventListener('click',()=>previewDialog.close());
+previewDialog?.addEventListener('pointerdown',e=>{pressedBackdrop=e.target===previewDialog;});
+previewDialog?.addEventListener('click',e=>{
+  if (e.target===previewDialog && pressedBackdrop) previewDialog.close();
+  pressedBackdrop=false;
+});
+previewDialog?.addEventListener('close',()=>{
+  previewImage?.remove();
+  previewImage=null;
+  const id=previewItem;
+  previewItem=null;
+  const button=[...gallery.querySelectorAll('button.preview-trigger')].find(b=>b.dataset.previewId===id&&!b.hidden);
+  (button||search).focus({preventScroll:true});
+});
 function msgChrome() {
   document.documentElement.lang = ui();
   document.documentElement.dir = ['ar','fa','he','ur','ps','dv','ku','yi'].includes(local()) ? 'rtl' : 'ltr';
@@ -120,6 +170,7 @@ function paintStatus() {
 }
 function paint() {
   const focused=document.activeElement?.closest('button.like')?.dataset.id;
+  const focusedPreview=document.activeElement?.closest('button.preview-trigger')?.dataset.previewId;
   const visible=chooseList();
   const fragment=document.createDocumentFragment();
   visible.forEach(item=>{
@@ -142,8 +193,18 @@ function paint() {
     const universal = ed === item.editions.universal;
     const imgSrc = printablePath(ed.preview);
     const preview=img.parentElement;
-    const hideImage=()=>{img.hidden=true; preview.classList.add('no-image');};
-    if(imgSrc) { img.addEventListener('error',hideImage,{once:true}); img.src=imgSrc; } else hideImage();
+    const trigger=preview.querySelector('.preview-trigger');
+    const hideImage=()=>{img.hidden=true; if(trigger) trigger.hidden=true; preview.classList.add('no-image');};
+    if(imgSrc) {
+      img.addEventListener('error',hideImage,{once:true});
+      if (trigger && typeof previewDialog?.showModal==='function') {
+        trigger.hidden=false;
+        trigger.dataset.previewId=item.id;
+        trigger.setAttribute('aria-label',t('enlargePreview')+': '+title);
+        trigger.title=t('enlargePreview');
+      }
+      img.src=imgSrc;
+    } else hideImage();
     if(universal && !imgSrc) { preview.classList.add('universal-preview'); if(['05-productivity-templates','07-math-code-makers','08-art-and-mindfulness'].includes(item.category)) preview.dataset.visual=item.category.slice(0,2); }
     card.querySelector('.page-tag').textContent=(universal ? t('universal')+' · ' : '')+plural(item.pages||1,'page','pages');
     dl.href=href; dl.download=''; dl.querySelector('span').textContent=t('download')+(ed.pdf_kb>0?' · '+num(Math.max(1,Math.round(ed.pdf_kb)))+' KiB':'');
@@ -160,6 +221,7 @@ function paint() {
   });
   gallery.replaceChildren(fragment);
   if(focused) [...gallery.querySelectorAll('.like')].find(b=>b.dataset.id===focused)?.focus({preventScroll:true});
+  if(focusedPreview) [...gallery.querySelectorAll('.preview-trigger')].find(b=>b.dataset.previewId===focusedPreview&&!b.hidden)?.focus({preventScroll:true});
   const total=gallery.children.length;
   gallery.setAttribute('aria-busy','false');
   $('result-count').textContent=catalog?plural(total,'result','results'):'';
@@ -224,7 +286,12 @@ $('categories').addEventListener('click', e => {
   paint();
 });
 $('clear').addEventListener('click',()=>{ search.value=''; category='all'; buildCats(); paint(); search.focus(); });
-gallery.addEventListener('click',e=>{const b=e.target.closest('button.like'); if(b&&!busy.has(b.dataset.id)) setLike(b.dataset.id);});
+gallery.addEventListener('click',e=>{
+  const preview=e.target.closest('button.preview-trigger');
+  if (preview) { openPreview(preview.dataset.previewId); return; }
+  const b=e.target.closest('button.like');
+  if(b&&!busy.has(b.dataset.id)) setLike(b.dataset.id);
+});
 window.addEventListener('focus',()=>loadLikes({clean:true}));
 window.addEventListener('storage',e=>{
   if(e.key === likesKey) {
