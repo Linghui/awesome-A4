@@ -1,0 +1,11 @@
+from pathlib import Path
+from html import escape
+import json
+D=Path(__file__).resolve().parent
+CSS='''@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;color:#171717;background:white;font:11.7pt/1.42 "Noto Sans","Noto Sans CJK SC",sans-serif}main{width:210mm;padding:12mm 12mm 10mm}h1,h2,p{margin:0}h1{font-size:23pt;line-height:1.24}h2{font-size:14pt}header{border-bottom:.4mm solid #333;padding-bottom:3mm;margin-bottom:4mm}.print{font-size:9pt;margin-top:1mm}.story{border:.28mm solid #555;padding:3mm;margin-bottom:4mm}.intro{margin:.8mm 0 2mm}.qs{display:grid;grid-template-columns:1fr;gap:2.1mm}.q,.a{display:grid;grid-template-columns:6mm 1fr;align-items:baseline;gap:1.1mm}.q>div{min-height:15mm;border-block-end:.22mm solid #888;padding-bottom:4mm}.q strong,.a strong{font-size:10pt}.keys{margin-top:5mm;border-top:.4mm dashed #555;padding-top:2mm;font-size:10.4pt}.keys h2{font-size:11.8pt;margin-bottom:1mm}.a+.a{margin-top:1mm}footer{font-size:8.5pt;margin-top:3mm}html[lang=zh] body{font-family:"Noto Sans CJK SC",sans-serif}html[lang=zh] *{font-weight:400}html[lang=ar] body{font-family:"Noto Sans Arabic","DejaVu Sans",sans-serif;line-height:1.52}'''
+for f in sorted((D/'translations').glob('*.json')):
+ l=f.stem;d=json.loads(f.read_text());e=lambda k:escape(d[k])
+ def rows(k,cls):
+  return ''.join(f'<div class="{cls}"><strong>{chr(0x660+i) if l=="ar" else i}.</strong><div>{escape(t)}</div></div>' for i,t in enumerate(d[k],1))
+ p=D/'editions'/l;p.mkdir(parents=True,exist_ok=True)
+ (p/'source.html').write_text(f'''<!doctype html><html lang="{l}" dir="{'rtl' if l=='ar' else 'ltr'}"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e('title')}</title><style>{CSS}</style><main><header><h1>{e('title')}</h1><p>{e('summary')}</p><p class="print"><bdi>{e('instructions')}</bdi></p></header><article class="story"><h2>{e('storyhead')}</h2><p>{e('story')}</p></article><section><h2>{e('taskhead')}</h2><p class="intro">{e('prompt')}</p><div class="qs">{rows('questions','q')}</div></section><section class="keys"><h2>{e('keyhead')}</h2>{rows('answers','a')}</section><footer><bdi>AwesomeA4 · CC0 1.0</bdi></footer></main></html>\n''')
