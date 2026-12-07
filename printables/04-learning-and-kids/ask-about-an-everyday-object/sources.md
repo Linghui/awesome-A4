@@ -1,0 +1,3 @@
+# Ask about an everyday object
+Original CC0 1.0 prompts, tin drawing, translations and one-page layout. No external assets.
+Dry run with a **fictional** lidded tin: the interviewer asks about the tin's use, the lid can come off (checkable on this object), and a guest remembers hearing buttons rattle inside (not proof that buttons are inside today). The interviewer repeats what the guest remembers, without changing it to a factual claim, and asks whether they understood it correctly. The draft can be left entirely blank. No identifying details are needed to participate. No physical test has been conducted.
