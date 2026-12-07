@@ -34,6 +34,33 @@ REQUIRED_META_FIELDS = {
     "ink_friendly", "license", "tags", "created_at", "instructions_en", "instructions_zh",
 }
 
+# These exact public identities predate the lowercase policy. Keep their links and
+# favourites stable when editing a published work, without allowing new legacy IDs.
+LEGACY_ID_AT_PATH = {
+    "printables/01-paper-crafts/tangram-puzzle-pack-2026-W50/meta.json": "tangram-puzzle-pack-2026-W50",
+    "printables/07-math-code-makers/platonic-solids-nets-2026-W50/meta.json": "platonic-solids-nets-2026-W50",
+    "printables/08-art-and-mindfulness/geometric-mandala-2026-W50/meta.json": "geometric-mandala-2026-W50",
+}
+
+
+def unchanged_legacy_id(meta_path: Path, value: str, base_ref: str) -> bool:
+    rel = meta_path.relative_to(ROOT).as_posix()
+    if not re.fullmatch(r"[a-fA-F0-9]{40,64}", base_ref or ""):
+        return False
+    if value != LEGACY_ID_AT_PATH.get(rel):
+        return False
+    prior = subprocess.run(
+        ["git", "show", f"{base_ref}:{rel}"],
+        cwd=ROOT, capture_output=True, text=True, check=False,
+    )
+    if prior.returncode:
+        return False
+    try:
+        return json.loads(prior.stdout).get("id") == value
+    except (ValueError, AttributeError):
+        return False
+
+
 FORBIDDEN_HTML_PATTERNS = [
     (re.compile(r"<\s*script\b", re.I), "Forbidden <script> tag"),
     (re.compile(r"<\s*(iframe|object|embed|applet)\b", re.I), "Forbidden embedded active tag"),
@@ -70,7 +97,7 @@ def is_safe_static_path(rel: str) -> bool:
     return p.suffix.lower() in {".json", ".html", ".pdf", ".png", ".webp", ".md"}
 
 
-def validate_meta(meta_path: Path, errors: List[str]) -> dict:
+def validate_meta(meta_path: Path, errors: List[str], base_ref: str = "") -> dict:
     try:
         meta = json.loads(meta_path.read_text(encoding="utf-8"))
     except Exception as e:
@@ -91,8 +118,9 @@ def validate_meta(meta_path: Path, errors: List[str]) -> dict:
         errors.append(f"`{meta_path.relative_to(ROOT)}`: Invalid orientation `{meta.get('orientation')}`")
     if not isinstance(meta.get("pages"), int) or not (1 <= meta["pages"] <= 12):
         errors.append(f"`{meta_path.relative_to(ROOT)}`: `pages` must be an integer between 1 and 12")
-    if not re.match(r"^[a-z0-9][a-z0-9-]{2,64}$", str(meta.get("id", ""))):
-        errors.append(f"`{meta_path.relative_to(ROOT)}`: `id` must be lowercase kebab-case")
+    value = str(meta.get("id", ""))
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{2,64}", value) and not unchanged_legacy_id(meta_path, value, base_ref):
+        errors.append(f"`{meta_path.relative_to(ROOT)}`: `id` must be lowercase kebab-case (except unchanged published legacy IDs)")
     return meta
 
 
@@ -150,7 +178,7 @@ def main() -> None:
     slugs_to_build: List[str] = []
     meta_by_dir = {}
     for d in sorted(affected_dirs):
-        meta = validate_meta(d / "meta.json", errors)
+        meta = validate_meta(d / "meta.json", errors, base_ref)
         meta_by_dir[d] = meta
         for hf in d.rglob("*.html"):
             scan_html_security(hf, errors)
