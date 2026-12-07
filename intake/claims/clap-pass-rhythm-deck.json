@@ -3,8 +3,10 @@
   "concept": "cooperative-clap-rest-turn-taking",
   "owner": "awesome-A4 editorial team (Jarvis)",
   "description": "Original pattern cards for passing a rhythm, with a no-sound version.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [],
   "item_urls": [],
-  "fingerprints": []
+  "fingerprints": [
+    "f364e9a2e04524cc47015d2bf9e54d5a435f3f3be4eda311ba8c8cf6ae470f13"
+  ]
 }

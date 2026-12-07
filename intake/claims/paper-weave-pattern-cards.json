@@ -3,8 +3,10 @@
   "concept": "paper-over-under-structural-weaving",
   "owner": "awesome-A4 editorial team (Jarvis)",
   "description": "Two sheets with a slotted paper loom and original over-under pattern cards.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [],
   "item_urls": [],
-  "fingerprints": []
+  "fingerprints": [
+    "da9909de463478b7b4f8e7af3ccf243ac894a669b0c41522ebd0682e4c06f6b8"
+  ]
 }

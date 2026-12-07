@@ -3,12 +3,14 @@
   "concept": "recognize-plant-symmetry-and-contour",
   "owner": "awesome-A4 editorial team (Jarvis)",
   "description": "Observe symmetry and compare an orchid diagram and a locally observed plant.",
-  "status": "claimed",
+  "status": "published",
   "source_ids": [
     "si:16306266"
   ],
   "item_urls": [
     "https://www.si.edu/object/phalaenopsis-orchid-botanical-illustration%3Anmnhbotany_16306266"
   ],
-  "fingerprints": []
+  "fingerprints": [
+    "82abe992ae869a3184df4ce6b7fa6e2159dff1a67710a281502c16d52c566448"
+  ]
 }

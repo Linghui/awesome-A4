@@ -1,0 +1,71 @@
+{
+  "id": "paper-weave-pattern-cards",
+  "category": "01-paper-crafts",
+  "license": "CC0-1.0",
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors"
+  ],
+  "ink_friendly": true,
+  "created_at": "2026-12-07",
+  "tags": [
+    "paper-craft",
+    "weaving",
+    "classroom",
+    "black-and-white"
+  ],
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "pt",
+    "sw",
+    "ar"
+  ],
+  "i18n": {
+    "en": {
+      "title": "Paper Weave Pattern Cards",
+      "summary": "Cut a paper loom and make three patterns by passing strips over and under its bands.",
+      "instructions": "Print both A4 pages single-sided at 100%. You need scissors. Do not cut past the marked dots."
+    },
+    "zh": {
+      "title": "纸条编织图案卡",
+      "summary": "剪一张纸织机，用纸条在经带上穿上绕下，编出三种花样。",
+      "instructions": "两页 A4 均按 100% 单面打印。需要剪刀。不要剪过圆点。"
+    },
+    "fr": {
+      "title": "Cartes de motifs de tissage en papier",
+      "summary": "Découpez un métier en papier et réalisez trois motifs en passant des bandes dessus et dessous.",
+      "instructions": "Imprimez les deux pages A4 au recto à 100 %. Prévoyez des ciseaux. Ne dépassez pas les points."
+    },
+    "es": {
+      "title": "Tarjetas de patrones para tejer papel",
+      "summary": "Recorta un telar de papel y crea tres diseños pasando las tiras por encima y por debajo.",
+      "instructions": "Imprime las dos páginas A4 por una sola cara al 100 %. Necesitas tijeras. No cortes más allá de los puntos."
+    },
+    "pt": {
+      "title": "Cartões de padrões para tecer papel",
+      "summary": "Recorte um tear de papel e crie três padrões passando tiras por cima e por baixo das faixas.",
+      "instructions": "Imprima as duas páginas A4 em um só lado, em tamanho real (100%). Use uma tesoura. Não ultrapasse os pontos."
+    },
+    "sw": {
+      "title": "Kadi za miundo ya kusuka karatasi",
+      "summary": "Kata kiunzi cha karatasi na usuke miundo mitatu kwa kupitisha vipande juu na chini ya mikanda yake.",
+      "instructions": "Chapisha kurasa mbili za A4 upande mmoja kwa ukubwa kamili (100%). Tumia mkasi. Usikate kupita nukta."
+    },
+    "ar": {
+      "title": "بطاقات أنماط لنسج الورق",
+      "summary": "قصّ نولًا ورقيًا واصنع ثلاثة أنماط بتمرير الأشرطة فوق شرائح النول وتحتها.",
+      "instructions": "اطبع ورقتَي A4 على وجه واحد بالحجم الفعلي (100%). تحتاج إلى مقص. لا تتجاوز نقاط التوقّف عند القصّ."
+    }
+  },
+  "title_zh": "纸条编织图案卡",
+  "summary_zh": "剪一张纸织机，用纸条在经带上穿上绕下，编出三种花样。",
+  "instructions_zh": "两页 A4 均按 100% 单面打印。需要剪刀。不要剪过圆点。",
+  "title_en": "Paper Weave Pattern Cards",
+  "summary_en": "Cut a paper loom and make three patterns by passing strips over and under its bands.",
+  "instructions_en": "Print both A4 pages single-sided at 100%. You need scissors. Do not cut past the marked dots."
+}

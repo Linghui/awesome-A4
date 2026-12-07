@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh" dir="ltr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拍手、停一拍、传下去</title>
+<style>
+@page{size:A4 portrait;margin:12mm}
+*{box-sizing:border-box}
+body{margin:0;color:#111;background:#fff;font:11pt/1.42 "Noto Sans CJK SC","Noto Sans",system-ui,sans-serif}
+body:lang(ar){font-family:Amiri,"Noto Naskh Arabic",serif;font-size:13pt;line-height:1.32}
+main{max-width:186mm;margin:auto}
+h1{font-size:24pt;line-height:1.15;margin:4mm 0 2mm;font-weight:850}
+p{margin:0 0 3mm}
+.intro{font-size:12pt;font-weight:600;margin-bottom:6mm}
+.steps{border-block-start:1.5pt solid;padding-block-start:3mm}
+ol{margin:0 0 5mm;padding-inline-start:7mm}
+li{padding-inline-start:1.5mm;margin-bottom:2.2mm}
+h2{font-size:13pt;margin:0 0 2.5mm}
+.legend{display:flex;flex-wrap:wrap;gap:2mm 9mm;align-items:center;margin:0 0 5mm;font-size:10pt}
+.legend>span{display:inline-flex;gap:2mm;align-items:center}
+.mark{display:inline-block;width:4.6mm;height:4.6mm;border:0.35mm solid #111;border-radius:50%}
+.mark.hit{background:#111;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.cards{display:grid;grid-template-columns:1fr 1fr;border:1.1pt dashed;break-inside:avoid}
+article{min-block-size:44mm;padding:4mm;break-inside:avoid}
+article:nth-child(odd){border-inline-end:1.1pt dashed}
+article:nth-child(-n+2){border-block-end:1.1pt dashed}
+.cardTop{display:flex;align-items:baseline;justify-content:space-between;margin-block-end:4mm;gap:3mm}
+.cardTop bdi{font-size:17pt;font-weight:850}
+.count{font-size:9pt;font-weight:600;text-align:end}
+.beats{display:grid;grid-template-columns:repeat(4,1fr);border:.85pt solid;text-align:center}
+.beat{display:grid;justify-items:center;align-content:center;gap:1.6mm;min-block-size:19mm}
+.beat+ .beat{border-inline-start:.6pt solid}
+.beat small{font-size:9pt;font-weight:650}
+.answer{margin:7mm 0 4mm;padding:3mm 0 0;border-top:1pt dashed;font-size:10pt}
+footer{font:8pt/1.2 system-ui,sans-serif;border-block-start:.5pt solid;padding-top:2mm;text-align:center;color:#444}
+@media screen{main{padding:6mm}}
+@media print{main{padding:0}}
+</style>
+<main>
+<header><h1>拍手、停一拍、传下去</h1><p class="intro">2–5 人的四拍节奏游戏，可以拍出声音，也可以安静地玩。</p></header>
+<section class="steps"><ol><li>A4 黑白单面打印，选择 100% 实际大小。沿虚线剪卡；没有剪刀时，直接指着卡片玩。</li><li>抽一张或选一张。领拍人按顺序每拍指一格，速度保持均匀。看到 ● 就拍手，看到 ○ 就静止一拍。安静玩法：看到 ● 时，用一根手指轻点另一只手的掌心。</li><li>第 4 拍结束后，让下一位接着领拍，不多停一拍。进阶：连玩两张卡，从头到尾速度不变。</li></ol></section>
+<h2>节奏卡</h2>
+<div class="legend"><span><i class="mark hit" aria-hidden="true"></i>拍手／轻点</span><span><i class="mark" aria-hidden="true"></i>静止一拍</span></div>
+<section class="cards" aria-label="节奏卡"><article><div class="cardTop"><span class="count">从这里开始 →</span><bdi dir="ltr">A</bdi></div><div class="beats"><div class="beat" aria-label="1: 拍手／轻点"><small>1</small><i class="mark hit" aria-hidden="true"></i></div><div class="beat" aria-label="2: 静止一拍"><small>2</small><i class="mark" aria-hidden="true"></i></div><div class="beat" aria-label="3: 拍手／轻点"><small>3</small><i class="mark hit" aria-hidden="true"></i></div><div class="beat" aria-label="4: 静止一拍"><small>4</small><i class="mark" aria-hidden="true"></i></div></div></article><article><div class="cardTop"><span class="count">从这里开始 →</span><bdi dir="ltr">B</bdi></div><div class="beats"><div class="beat" aria-label="1: 拍手／轻点"><small>1</small><i class="mark hit" aria-hidden="true"></i></div><div class="beat" aria-label="2: 静止一拍"><small>2</small><i class="mark" aria-hidden="true"></i></div><div class="beat" aria-label="3: 静止一拍"><small>3</small><i class="mark" aria-hidden="true"></i></div><div class="beat" aria-label="4: 拍手／轻点"><small>4</small><i class="mark hit" aria-hidden="true"></i></div></div></article><article><div class="cardTop"><span class="count">从这里开始 →</span><bdi dir="ltr">C</bdi></div><div class="beats"><div class="beat" aria-label="1: 拍手／轻点"><small>1</small><i class="mark hit" aria-hidden="true"></i></div><div class="beat" aria-label="2: 拍手／轻点"><small>2</small><i class="mark hit" aria-hidden="true"></i></div><div class="beat" aria-label="3: 拍手／轻点"><small>3</small><i class="mark hit" aria-hidden="true"></i></div><div class="beat" aria-label="4: 静止一拍"><small>4</small><i class="mark" aria-hidden="true"></i></div></div></article><article><div class="cardTop"><span class="count">从这里开始 →</span><bdi dir="ltr">D</bdi></div><div class="beats"><div class="beat" aria-label="1: 静止一拍"><small>1</small><i class="mark" aria-hidden="true"></i></div><div class="beat" aria-label="2: 拍手／轻点"><small>2</small><i class="mark hit" aria-hidden="true"></i></div><div class="beat" aria-label="3: 拍手／轻点"><small>3</small><i class="mark hit" aria-hidden="true"></i></div><div class="beat" aria-label="4: 静止一拍"><small>4</small><i class="mark" aria-hidden="true"></i></div></div></article></section>
+<p class="answer">对答案：B 卡只在第 1、4 拍拍手。先玩 A 再玩 D，八拍中只在第 1、3、6、7 拍拍手。</p>
+<footer>Awesome-A4 · CC0 1.0</footer>
+</main>
+</html>
