@@ -1,0 +1,1 @@
+Original CC0 text, worksheet and layout. All six card scenarios and the demonstration are fictional. The choice cards encourage players to give a reason; the cards do not promise that any named material is recyclable locally. Anonymous blank worksheets require no identifiers; no third-party assets, collection advice, machinery, chemical or hazardous-waste instructions.
