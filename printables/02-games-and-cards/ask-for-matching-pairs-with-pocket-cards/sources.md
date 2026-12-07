@@ -1,0 +1,2 @@
+# Sources and rights
+Traditional Go Fish is a general background reference (see [Bicycle Cards’ rules](https://bicyclecards.com/how-to-play/go-fish)). This original two-person mini deck uses pairs instead of books, a twelve-card deck, and switches turns even when a match succeeds. No Bicycle cards, imagery, text, files, or endorsement are included. Original icons, layout, translations, examples and print files are CC0 1.0.

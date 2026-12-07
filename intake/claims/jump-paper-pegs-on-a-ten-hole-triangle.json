@@ -1,10 +1,1 @@
-{
-  "work_id": "jump-paper-pegs-on-a-ten-hole-triangle",
-  "concept": "solve-two-triangular-peg-jump-puzzles-with-reusable-paper-tokens",
-  "description": "Original diagram for a traditional peg-jump mechanism with ten positions, nine reusable paper tokens, two verified starting gaps and optional alternatives. Remove the jumped peg, aim to leave only one. Unlike alignment play, this is a solo elimination puzzle.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"jump-paper-pegs-on-a-ten-hole-triangle","concept":"solve-two-triangular-peg-jump-puzzles-with-reusable-paper-tokens","description":"Original diagram for a traditional peg-jump mechanism with ten positions, nine reusable paper tokens, two verified starting gaps and optional alternatives. Remove the jumped peg, aim to leave only one. Unlike alignment play, this is a solo elimination puzzle.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["0e9d951d775b63c5559e7ba6e4d7091d2f84b05b293cf0d15925e86940c5f399"]}
