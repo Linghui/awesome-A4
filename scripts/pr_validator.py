@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import List, Set, Tuple
 
 ROOT = Path.cwd().resolve()
+STATIC_ONLY = os.environ.get("A4_GUARDIAN_STATIC_ONLY") == "1"
 TRUSTED_SCRIPTS = Path(__file__).resolve().parent
 CATEGORIES = {c["id"] for c in json.loads((TRUSTED_SCRIPTS / "categories.json").read_text(encoding="utf-8"))}
 
@@ -167,7 +168,17 @@ def main() -> None:
             slugs_to_build.append(meta["id"])
 
     # Build & validate A4 dimensions + lossless compression for safe changed printables
-    if slugs_to_build and not errors:
+    if STATIC_ONLY:
+        raw_diff = subprocess.run(["git", "diff", "--no-ext-diff", "--no-color", f"{base_ref}...HEAD"], cwd=ROOT, capture_output=True, check=True).stdout
+        text_chars = len(raw_diff.decode("utf-8", errors="replace"))
+        notes.append(f"Review diff: {text_chars:,} characters; {len(raw_diff):,} UTF-8 bytes.")
+        if max(text_chars, len(raw_diff)) > 120_000:
+            errors.append("Review budget exceeded (120,000 chars or bytes); split or remove generated catalog/README files before review.")
+        warnings.append("Technical screening only; no submitted code ran and no content was approved. Review final rendered PDFs and every locale separately.")
+        for d in sorted(affected_dirs):
+            if isinstance(meta_by_dir[d].get("pages"), int):
+                check_pdf_budgets(d, meta_by_dir[d], errors, notes)
+    if slugs_to_build and not errors and not STATIC_ONLY:
         env = dict(os.environ)
         env["AWESOME_A4_ROOT"] = str(ROOT)
         res = subprocess.run(
@@ -184,7 +195,7 @@ def main() -> None:
                 if meta_by_dir[d].get("id") in slugs_to_build:
                     check_pdf_budgets(d, meta_by_dir[d], errors, notes)
 
-    auto_merge_safe = (len(errors) == 0) and (len(unsafe_paths) == 0) and (len(affected_dirs) > 0)
+    auto_merge_safe = (not STATIC_ONLY) and (len(errors) == 0) and (len(unsafe_paths) == 0) and (len(affected_dirs) > 0)
 
     status_badge = "✅ PASSED" if not errors else "❌ CHANGES REQUESTED"
     merge_verdict = (
