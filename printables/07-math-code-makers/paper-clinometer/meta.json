@@ -1,0 +1,77 @@
+{
+  "id": "paper-clinometer",
+  "category": "07-math-code-makers",
+  "title_en": "Paper clinometer",
+  "title_zh": "纸制测角仪",
+  "summary_en": "Print, cut and pin a 90° clinometer, then measure the height of a tree or building with one distance and one angle.",
+  "summary_zh": "打印、剪裁、穿线，做一个 90° 测角仪；量一段距离和一个仰角，就能算出树或楼的高度。",
+  "instructions_en": "Two A4 pages, one side · print page 1 on card stock · scissors, straw, string, small weight, pin",
+  "instructions_zh": "A4 两页 · 单面 · 第 1 页用卡纸打印 · 剪刀、吸管、细线、小重物、针",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors",
+    "straw",
+    "string",
+    "weight",
+    "pin"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "clinometer",
+    "measurement",
+    "trigonometry",
+    "tangent",
+    "stem",
+    "outdoor"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "Paper clinometer",
+      "summary": "Print, cut and pin a 90° clinometer, then measure the height of a tree or building with one distance and one angle.",
+      "instructions": "Two A4 pages, one side · print page 1 on card stock · scissors, straw, string, small weight, pin"
+    },
+    "zh": {
+      "title": "纸制测角仪",
+      "summary": "打印、剪裁、穿线，做一个 90° 测角仪；量一段距离和一个仰角，就能算出树或楼的高度。",
+      "instructions": "A4 两页 · 单面 · 第 1 页用卡纸打印 · 剪刀、吸管、细线、小重物、针"
+    },
+    "fr": {
+      "title": "Clinimètre en papier",
+      "summary": "Imprime, découpe et monte un clinimètre de 90°, puis mesure la hauteur d’un arbre ou d’un bâtiment avec une distance et un angle.",
+      "instructions": "Deux pages A4, recto · imprime la page 1 sur du carton · ciseaux, paille, ficelle, petit poids, épingle"
+    },
+    "es": {
+      "title": "Clinómetro de papel",
+      "summary": "Imprime, recorta y monta un clinómetro de 90°; luego mide la altura de un árbol o edificio con una distancia y un ángulo.",
+      "instructions": "Dos páginas A4, una cara · imprime la página 1 en cartulina · tijeras, pajita, cuerda, un peso pequeño, alfiler"
+    },
+    "sw": {
+      "title": "Klinomita ya karatasi",
+      "summary": "Chapisha, kata na kusanya klinomita ya 90°, kisha pima urefu wa mti au jengo kwa umbali mmoja na pembe moja.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · chapisha ukurasa wa 1 kwenye kadibodi · mkasi, majani ya kunywea, uzi, kitu kizito kidogo, sindano"
+    },
+    "pt": {
+      "title": "Clinómetro de papel",
+      "summary": "Imprima, recorte e monte um clinómetro de 90°; depois meça a altura de uma árvore ou edifício com uma distância e um ângulo.",
+      "instructions": "Duas páginas A4, um lado · imprima a página 1 em cartão · tesoura, palhinha, fio, peso pequeno, alfinete"
+    },
+    "ar": {
+      "title": "مقياس ميل ورقي",
+      "summary": "اطبع واقصص وركّب مقياس ميل بزاوية 90°، ثم قِس ارتفاع شجرة أو بناية بمسافة واحدة وزاوية واحدة.",
+      "instructions": "صفحتان A4، وجه واحد · اطبع الصفحة 1 على ورق مقوّى · مقص، مصاصة، خيط، ثقل صغير، دبوس"
+    }
+  }
+}
