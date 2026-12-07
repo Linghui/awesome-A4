@@ -1,0 +1,10 @@
+{
+  "work_id": "sort-five-cards-by-swapping-neighbours",
+  "concept": "minimise-adjacent-swaps-in-a-reusable-five-card-number-deck",
+  "description": "Print and cut five number cards. Use only one adjacent swap at a time, compare the shortest solutions for two example orders, or replay with a new shuffle. Unlike story sequencing, it teaches optimal adjacent swaps.",
+  "owner": "awesome-A4 editorial team (Jarvis)",
+  "status": "claimed",
+  "source_ids": [],
+  "item_urls": [],
+  "fingerprints": []
+}
