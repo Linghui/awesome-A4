@@ -1,0 +1,2 @@
+# Sources and rights
+Factual reference: [OpenStax, Introductory Statistics 2e — Measures of the Center of the Data](https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data). Original fictional data, design, instructions and translations are CC0 1.0. No original source illustration or example reproduced. Replacing a value preserves the median here because the middle rank and value do not change; it is not a universal rule.
