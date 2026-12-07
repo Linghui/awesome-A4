@@ -1,0 +1,3 @@
+# See how a club vote changes
+Original CC0 1.0 story fixtures, worksheet, and translations; no external assets, real identities, real civic elections or voting advice. These are only the rules of this fictional club game.
+Numbered votes 1–9 occur exactly once in each printed row. Round 1 is AAAABBBCC (A=4, B=3, C=2); A and B progress. Story 1 is AAAABBBBB (B=5, A=4); story 2 is AAAABBBAB (A=5, B=4). The first seven roles preserve their choices; only choices 8 and 9 change. Renderer assertions enumerate each tally. A finger can track the numbered boxes while counting aloud; no marks are needed, and the same sheet can be unfolded and replayed, without modifying the paper. RTL rows place box 1 at the right consistently.
