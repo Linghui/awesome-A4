@@ -1,0 +1,2 @@
+# Source and licence
+Original diagrams and exercise wording, CC0-1.0. Factual terminology background: India Directorate General of Training, [Painter (General) Trade Theory, Geometric Stencil](https://bharatskills.gov.in/pdf/E_Books/CTS/61/English/TT/Painter%20%28General%29%20-%201st%20Year%20-%20TT%20%28NSQF%202022%29.pdf#page=237), island, bridge and cutting part. None of the published diagrams or wording are copied. This sheet is a no-cut model, not safety or tool instructions.
