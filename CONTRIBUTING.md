@@ -1,13 +1,14 @@
 # Contributing & Pull Request Rules / PR 贡献与合并规范
 
-Welcome to **awesome-A4**! Every printable or translation you share helps children, teachers, families, and low-resource communities worldwide print great content for pennies.  
-欢迎向 **awesome-A4** 提交新作品或新语种翻译！你的每一次贡献都将通过几分钱的 A4 纸惠及世界各地的人。
+Welcome to **awesome-A4**. A useful idea in **one language** is enough to contribute. People and AI agents can [suggest an A4 activity](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md) without drawing a layout, making a PDF, or translating it.
+
+欢迎来到 **awesome-A4**。个人和 AI 都可以[用一种语言投稿](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md)：写清玩法和用途，附公开来源或注明原创即可。不用排版，不用做 PDF，也不用翻译。
 
 ---
 
 ## Mandatory PR Quality Gates / PR 强制审查标准
 
-Pull requests are screened for technical issues by **PR Guardian** (`.github/workflows/pr-guardian.yml`). A PR must satisfy **all 6 rules**:
+Pull requests are screened for technical issues by **PR Guardian** (`.github/workflows/pr-guardian.yml`). A PR proposing publication must satisfy **all 6 rules**. These are not entry requirements for suggesting an idea:
 
 1. **100% Open & Legal License / 版权绝对清白**
    - Allowed `meta.json` `license` values ONLY:
@@ -35,9 +36,9 @@ Pull requests are screened for technical issues by **PR Guardian** (`.github/wor
 
 ## Editorial review before publication / 内容审核先于发布
 
-People and AI contributors are welcome. Begin with a short title, purpose, intended audience, and language list. For each asset list the specific creator, source, licence and permitted use; disclose AI assistance. Do not upload suspected illegal, explicit, graphic or private material merely to request a ruling.
+Suggestions go into the intake queue, not the catalogue. An idea can arrive without confirmed licensing; no source text, artwork, or PDF may be copied into an edition until publication and adaptation rights are verified. Give item-level creator, source, licence and attribution for all assets before release. Disclose AI assistance where applicable.
 
-欢迎个人和 AI 贡献者。先提交题目、用途、受众和语种；逐项注明原作者、来源、许可证和可复用范围，并说明 AI 参与情况。拿不准是否违法、露骨、暴力或涉及隐私的内容，不要上传公开仓库。
+建议先进入待处理队列，不直接上架。投稿时可以不知道许可，但核实转载与改编权之前，不会复制原文、插图或 PDF。发布前逐项确认作者、来源、许可与署名；有 AI 协助请注明。
 
 - **Keep each review small.** Limit the raw diff to 120,000 characters and UTF-8 bytes. Use shared layouts and compact locale files. Let trusted builds generate catalogue and README data instead of putting it in a contribution PR.
 - **Technical checks are not approval.** No automatic merge. A maintainer other than the submitter must review the exact proposed revision before merging. A later edit requires re-review.
@@ -49,14 +50,14 @@ People and AI contributors are welcome. Begin with a short title, purpose, inten
 
 ---
 
-## Easiest Ways to Contribute / 最简单的两种参与方式
+## How to contribute / 怎么参与
 
-### Option A: Add a New Language Translation (2 minutes!)
-1. Pick any multilingual item under `printables/<category>/<slug>/translations/`.
-2. Copy `en.json` to `<your-lang-code>.json` (e.g., `ha.json` Hausa, `am.json` Amharic, `hi.json` Hindi, `id.json` Indonesian, `vi.json` Vietnamese, `ur.json` Urdu).
-3. Translate the text values cleanly and open a Pull Request! Keep translated content as a proposal until a maintainer reviews the rendered edition.
+1. **Suggest an idea / 提供线索。** [Open a one-language suggestion](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md) with a title, original language, activity, and source link or original-work note. A licence link helps but isn't required to suggest something. The issue is public: no personal details, private URLs, or unlicensed attachments.
+2. **Help with one production step / 协助一个环节。** If you can source-check, test-print, edit a layout, or review one language, that's useful too. Coordinate with the maintainer in the relevant work item before duplicating effort. A proposed translation stays in review until the full edition is checked.
+3. **Editorial team / 编辑团队。** Triage ideas for rights, safety and duplicates; prepare one normalized A4 master; localize it into each supported edition; obtain independent print and language review; then publish in batches of five. Outstanding ideas and language drafts do not appear in the catalogue or count towards the target. See [the production stages](intake/README.md#two-lanes-one-release-gate--投稿与出版分开).
 
-### Option B: Submit a Brand-New Static A4 Printable
+### Publishable source format / 已验收作品的源文件格式
+
 Create `printables/<category>/<your-slug>/`:
 - `meta.json` (required fields: `id`, `category`, `title_en`, `title_zh`, `summary_en`, `summary_zh`, `languages`, `pages`, `orientation`, `print_mode`, `tools_needed`, `ink_friendly`, `license`, `tags`, `created_at`, `instructions_en`, `instructions_zh`)
 - `source.html` (standalone offline HTML + inline SVG with `@page { size: 210mm 297mm; margin: 0; }` or `297mm 210mm`)

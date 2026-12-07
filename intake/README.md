@@ -2,6 +2,25 @@
 
 **用一张纸，把知识和快乐分享给更多人。** 作品打印后，应能在没网、没电的地方独立使用。
 
+## Two lanes, one release gate / 投稿与出版分开
+
+**Discovery lane / 收集。** [Suggest an activity in one language](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md). Describe who would use it and what they would do; give a public source URL or say it is original. Licence evidence is welcome, not a condition of making a suggestion. Do not upload third-party source content without permission or disclose private information. Duplicate issues can be linked to the same work. Issues are the intake inbox, not publishable files.
+
+**Production lane / 整理、翻译与出版。** The editorial team owns the handoff after submission, even if the contributor can only provide the original language:
+
+| Stage / 阶段 | Exit check / 完成标准 |
+| --- | --- |
+| Collected / 已收集 | Title, original language, practical use, source or original-work note. No PDF or translation needed. |
+| Reviewed / 已审核 | Check exact redistribution/adaptation rights, safety and privacy, and compare the source and purpose against existing works and claims. Missing rights or unclear provenance stays pending; unsafe material is rejected. |
+| Normalized / 已整理 | Claim the work, build the canonical A4 master with an editable layout, tools, materials, rules, answer key if applicable and source/attribution. Keep drafts outside `printables/`. |
+| Localized / 已本地化 | Produce actual editions with translated instructions, labels, examples and answers in English, Simplified Chinese, French, Spanish, Kiswahili, Brazilian Portuguese and Arabic; see [language milestones](../LANGUAGE-ROADMAP.md) for expansion and backfill. |
+| Independently checked / 已独立验收 | A reviewer other than the submitter checks that each rendered edition works offline, is faithful, legible, print-safe and within the download budget. Check Arabic RTL and that the metadata matches the files. |
+| Released / 已发布 | Put approved work in `printables/`, update claims, verify Pages deployment for the batch of five. Count the work once. |
+
+Ideas and in-progress editions stay in the issue or editorial queue, never in the built catalogue, sitemap or public release count. Only add a new language to catalogue-wide parity claims after verifying and backfilling its actual editions against the applicable milestone. Unknown rights are not a licence; publication must preserve the upstream terms.
+
+贡献者只负责提供好线索，编辑团队负责核权、查重、A4 规范化、各语种翻译与独立验收。未完成的作品不进目录、不进站点地图，也不计入数量。
+
 ## Claim before making / 先认领，再做
 
 1. Fetch latest `main`; search the catalogue, `BACKLOG.md`, all `intake/claims/`, and open content PRs. Compare how the work is used, not just its name. Claim a bounded collection/category range or a specific work; do not duplicate another contributor's active scope. Coordinate unpublished local work through the same registry.
