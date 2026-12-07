@@ -1,0 +1,1 @@
+Original cooperative game, grid arrangements, worked example, vector artwork, and localized wording released under CC0 1.0. No external images, fonts distributed with the source, or copied prose. No physical-print or audience playtesting claimed.
