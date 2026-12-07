@@ -1,10 +1,1 @@
-{
-  "work_id": "shadow-trace-field-log",
-  "concept": "compare-shadow-tips-over-time",
-  "description": "Trace and measure a fixed object's projected shadow at several times using a safe observation routine.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"shadow-trace-field-log","concept":"compare-shadow-tips-over-time","description":"Trace and measure a fixed object's projected shadow at several times using a safe observation routine.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["5b84edef7cf34dbc7b9fc3665a8fb9619344f8cddd587f8dd1fb4f15f7060ce8"]}

@@ -1,10 +1,1 @@
-{
-  "work_id": "paper-dialogue-slider",
-  "concept": "mechanical-pull-tab-dialogue-sequencing",
-  "description": "Build a paper pull-tab to sequence a four-turn dialogue.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"paper-dialogue-slider","concept":"mechanical-pull-tab-dialogue-sequencing","description":"Build a paper pull-tab to sequence a four-turn dialogue.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["f8f868b947dee5f300e681f7db68336dfd9427c39351ba090326dfb88e1f5f1e"]}

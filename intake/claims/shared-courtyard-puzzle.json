@@ -1,10 +1,1 @@
-{
-  "work_id": "shared-courtyard-puzzle",
-  "concept": "cooperative-grid-accessible-route-packing",
-  "description": "Fit cutout furniture while keeping a traversable route for a shared courtyard.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"shared-courtyard-puzzle","concept":"cooperative-grid-accessible-route-packing","description":"Fit cutout furniture while keeping a traversable route for a shared courtyard.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["00d9ba928a9f4f6ded8f19883373214c105f39c658b7833aa76dc87222bdc834"]}
