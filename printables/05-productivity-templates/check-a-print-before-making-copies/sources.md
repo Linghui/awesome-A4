@@ -1,0 +1,4 @@
+# Check one print before making copies
+Technical reference: [Adobe Acrobat Help — Adjust page size for printing PDFs](https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html): Actual Size does not rescale; Fit resizes to fit the printable area. Original CC0 text, diagrams, and checklist; no source wording copied.
+
+Mark centers are 50 mm apart in the vector PDF itself, independently tested. The physical printer has not been tested. This line checks scaling on this separate worksheet, not the separate material: use the same printer, paper, orientation where applicable and print settings to reproduce a scale check. Check intended dimensions on a separate template if the template provides a known measurement. No ruler is needed for the four ordinary layout checks.

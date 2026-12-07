@@ -1,0 +1,3 @@
+# Build a hint ladder
+Original CC0 1.0 artwork, grid, puzzle, hints, article and translations. No external assets.
+Enumerating all permutations of four different shapes gives 24 arrangements. Placing the triangle in box 4 gives 6. Keeping the square immediately before the star reduces the candidates to two ordered rows: square, star, circle, triangle; and circle, square, star, triangle. Prohibiting the circle at either end eliminates only the latter. The clues expose these stages without displaying a completed row prematurely. Box numbers increase right to left in Arabic and left to right elsewhere.
