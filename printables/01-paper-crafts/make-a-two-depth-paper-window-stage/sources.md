@@ -1,0 +1,3 @@
+# Scope
+- [Smithsonian Libraries, Paper Engineering: Fold, Pull, Pop and Turn](https://library.si.edu/digital-library/exhibition/paper-engineering) documents historic layered paper scenes and tunnel books. This reusable tabletop activity uses original silhouettes, simple folded feet and a position mat, not reproduced exhibit art or historical patterns.
+- An offline family or workshop storytelling prop. Compare with paper-dialogue slider (moving text inside paper), tabletop message stand (fold-to-lock sign), and visual parallax sheet (fixed markers + viewpoint displacement): the children build and repeatedly rearrange a physical foreground/backdrop in a stationary tabletop stage. No need to print after each story.
