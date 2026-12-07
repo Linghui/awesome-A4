@@ -1,0 +1,1 @@
+Original printable, viewfinder layout, vector demonstration, and localized text released under CC0 1.0. In both demonstration frames the same original mug-and-pear drawing is shifted beneath a fixed clipping window. No camera, personal images, external illustrations, or copied text.

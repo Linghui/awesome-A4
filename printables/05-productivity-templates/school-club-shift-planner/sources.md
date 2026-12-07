@@ -1,0 +1,1 @@
+Original AwesomeA4 club-role rotation sheet, layout, fictional worked example and translations dedicated CC0 1.0. No sourced artwork, individual identifiers, attendance records or commitments. For two or more groups to share four roles over two rounds; one pencil. Digital checks only; no physical print trial or native-speaker signoff.

@@ -1,0 +1,2 @@
+# Sources and rights
+Original instructional wording, fictional numbers, and artwork/layout contributed to Awesome A4 under CC0 1.0 Universal. Uses the basic arithmetic definition of unit price. No outside data, quotes, prices, brand references, or existing worksheet was copied. Seven full editions are included: English, Simplified Chinese, Spanish, French, Swahili, Brazilian Portuguese, and Arabic. No physical trial or native-editor review is claimed.
