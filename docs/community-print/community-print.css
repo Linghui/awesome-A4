@@ -1,0 +1,29 @@
+:root{color-scheme:light;--paper:#fbfaf7;--card:#fff;--ink:#252221;--muted:#655d55;--accent:#843518;--accent-dark:#713016;--warm:#fae6d7;--line:#e8e0d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--accent-dark);text-decoration-thickness:.07em;text-underline-offset:.16em}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:4px;border-radius:.2rem}
+.wrap{inline-size:min(100% - 2rem,47rem);margin-inline:auto;overflow-wrap:anywhere}
+.sitebar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.55rem;padding-block:1.15rem;border-block-end:1px solid var(--line)}
+.wordmark{font-weight:810;letter-spacing:-.02em;color:var(--ink);font-size:1.12rem;text-decoration:none}
+.hero{padding-block:clamp(2rem,6vw,4.4rem) 1.5rem}
+.eyebrow{margin:0;color:var(--accent-dark);font-size:.78rem;font-weight:770;letter-spacing:.07em}
+h1{font-size:clamp(2rem,6vw,3.8rem);line-height:1.1;margin:.45rem 0 1rem;letter-spacing:-.025em}
+h2{font-size:clamp(1.1rem,3vw,1.45rem);line-height:1.4;margin:0 0 .55rem}
+p{margin:.45rem 0 .65rem}
+.lead{font-size:clamp(1.05rem,2vw,1.27rem);color:var(--muted);max-inline-size:62ch}
+.support{background:var(--warm);border:1px solid #ead4c4;border-radius:1rem;padding:clamp(1rem,4vw,1.65rem)}
+.support p{margin-block-end:0}
+.article{padding-block:1.7rem 1.35rem}
+.article h2:not(:first-child){margin-block-start:1.65rem}
+ol{padding-inline-start:1.35rem}
+li+li{margin-block-start:.4rem}
+.privacy{color:var(--muted);border-inline-start:3px solid #d39271;padding-inline-start:.75rem;margin-block:1.4rem}
+.actions,.footer ul{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}
+.actions a{border:1px solid var(--accent);border-radius:.65rem;padding:.6rem .9rem;font-weight:690;text-decoration:none}
+.primary{background:var(--accent);color:#fff}
+.secondary{background:var(--card);color:var(--accent-dark)}
+.footer{margin-block:1.4rem 2.1rem;padding-block-start:1rem;border-block-start:1px solid var(--line)}
+.footer ul{list-style:none;padding:0;margin:0;gap:.35rem .9rem;color:var(--muted);font-size:.9rem}
+.footer li{margin:0}
+:lang(ar) h1,:lang(ar) .eyebrow{letter-spacing:normal}
