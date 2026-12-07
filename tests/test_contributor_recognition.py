@@ -4,12 +4,14 @@ import sys
 import tempfile
 import unittest
 from html import escape
+from urllib.parse import parse_qs, urlsplit
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "scripts"))
 
 from build_discovery import build_discovery
+from build_contribute import COPY, IDEA_FORM, LANGS, render
 from contributor_credits import load_public_credits
 
 
@@ -67,9 +69,35 @@ class RecognitionTests(unittest.TestCase):
             self.assertIn(f'<html lang="{lang}" dir="{wanted_direction}"',rank)
             self.assertIn('class="recognition-empty"',rank)
             self.assertIn(f'href="../../contribute/{lang}/"',rank)
-            self.assertIn('issues/new?template=a4-content-suggestion.md',rank)
+            self.assertIn(f'issues/new?template=a4-content-suggestion-{lang}.md',rank)
             self.assertIn('<meta name="robots" content="noindex">',rank)
             self.assertNotIn("<table",rank)
+
+    def test_localized_intake_templates(self):
+        templates = REPO / ".github/ISSUE_TEMPLATE"
+        self.assertTrue((templates / "a4-content-suggestion.md").is_file())
+        expected_account = {
+            "en": "sign in to GitHub", "zh": "登录 GitHub", "fr": "connectez-vous à GitHub",
+            "es": "inicia sesión en GitHub", "sw": "ingia kwenye GitHub",
+            "pt": "entre na sua conta do GitHub", "ar": "سجّل الدخول إلى GitHub",
+        }
+        for lang, (tag, _) in LANGS.items():
+            with self.subTest(lang=lang):
+                source = render(lang, COPY[lang])
+                form_url = IDEA_FORM.format(lang=lang)
+                url = urlsplit(form_url)
+                self.assertEqual((url.scheme, url.netloc, url.path),
+                                 ("https", "github.com", "/Linghui/awesome-A4/issues/new"))
+                self.assertIn(f'href="{form_url}"', source)
+                self.assertIn(expected_account[lang], source)
+                self.assertIn(f'<html lang="{tag}" dir="{"rtl" if lang == "ar" else "ltr"}">', source)
+                draft = templates / parse_qs(url.query)["template"][0]
+                raw = draft.read_text(encoding="utf-8")
+                self.assertIn('title: "[A4 idea] "', raw)
+                self.assertTrue(raw.startswith("---\nname: "))
+                self.assertEqual(sum(x.startswith("- **") for x in raw.splitlines()), 6)
+                self.assertIn("GitHub", raw)
+                self.assertIn("PDF", raw)
 
     def test_register_rejects_false_and_unapproved_fields(self):
         for record in ({"display_name":"Example","consent":False},
