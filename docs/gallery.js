@@ -1,8 +1,16 @@
 (() => {
 'use strict';
-const catalog = window.AWESOME_A4_DATA;
+const shardMarker=document.getElementById('gallery-shard-map');
+let manifest=null;
+if(shardMarker) {
+  try {
+    const map=JSON.parse(shardMarker.textContent);
+    if(map.schema===1 && map.locales && typeof map.locales==='object' && !Array.isArray(map.locales)) manifest=map;
+  } catch { /* leave the static links available */ }
+}
+let catalog=shardMarker ? null : window.AWESOME_A4_DATA;
 const locales = window.A4_LOCALES;
-const discovery = window.A4_DISCOVERY;
+let discovery=shardMarker ? null : window.A4_DISCOVERY;
 const $ = id => document.getElementById(id);
 const gallery = $('gallery'), search = $('search'), selector = $('locale'), sort = $('sort');
 const cfg = typeof window.A4_LIKES_API === 'string' ? window.A4_LIKES_API.trim().replace(/\/$/, '') : '';
@@ -14,19 +22,21 @@ const storage = {
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
 const configured = Object.keys(locales.chrome);
-const items = Array.isArray(catalog?.items) ? catalog.items : [];
-const categories = Array.isArray(catalog?.categories) ? catalog.categories : [];
-const editionKeys = [...new Set(items.flatMap(item => Object.keys(item.editions || {})))];
-const choices = [...new Set([...configured,...Object.keys(catalog?.languages || {}),...editionKeys])].filter(code => code !== 'universal' || editionKeys.includes(code));
+let items=Array.isArray(catalog?.items) ? catalog.items : [];
+let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
+const editionKeys=[...new Set(items.flatMap(item=>Object.keys(item.editions||{})))];
+const choices=manifest
+  ? [...Object.keys(manifest.locales),...(manifest.universal?['universal']:[])]
+  : [...new Set([...configured,...Object.keys(catalog?.languages||{}),...editionKeys])].filter(code=>code!=='universal'||editionKeys.includes(code));
 const canonical = x => choices.find(c => c.toLowerCase() === x?.toLowerCase());
 const matched = str => str && (canonical(str) || canonical(base(str)));
 const start = matched(new URL(location.href).searchParams.get('lang')) || matched(storage.get(localeKey)) || matched(storage.get(localeKey + '.ui')) || navigator.languages.map(matched).find(Boolean) || 'en';
-let lang = start, lastLang = start === 'universal' ? matched(storage.get(localeKey + '.ui')) || 'en' : start;
+let lang = start, lastLang = start === 'universal' ? (matched(storage.get(localeKey + '.ui'))?.replace(/^universal$/,'en') || 'en') : start;
 const ui = () => lang === 'universal' ? lastLang : lang;
 const local = () => base(ui());
 const strings = () => locales.chrome[ui()] || locales.chrome[local()] || locales.chrome.en;
 const t = k => strings()[k];
-const recognition = () => discovery?.recognition?.[local()] || discovery?.recognition?.en;
+const recognition = () => manifest?.locales?.[local()]?.rank || discovery?.recognition?.[local()] || discovery?.recognition?.en;
 const num = n => new Intl.NumberFormat(ui()).format(n);
 const plural = (n,s,p) => num(n) + ' ' + t(n === 1 ? s : p);
 const native = (code, configuredName) => {
@@ -37,12 +47,12 @@ const native = (code, configuredName) => {
 const categoryText = id => locales.categories[local()]?.[id] || categories.find(c=>c.id===id)?.['name_'+local()] || '';
 let category = 'all', order = 'latest', likesState = likesURL ? 'loading' : 'offline', errorMessage = '', loadSequence = 0;
 let counts = Object.create(null);
-const itemIds = new Set(items.map(x=>x.id)), busy = new Set();
+let itemIds=new Set(items.map(x=>x.id)); const busy = new Set();
 let timer = 0;
 let localLikes;
 try {
   const saved = JSON.parse(storage.get(likesKey) || '[]');
-  localLikes = new Set(Array.isArray(saved) ? saved.filter(id => itemIds.has(id)) : []);
+  localLikes = new Set(Array.isArray(saved) ? saved.filter(id => typeof id === 'string' && (shardMarker || itemIds.has(id))) : []);
 } catch { localLikes = new Set(); }
 function makeVoter() {
   const prior = storage.get(voterKey);
@@ -224,13 +234,13 @@ function msgChrome() {
   search.placeholder = t('searchLabel');
   selector.setAttribute('aria-label',t('language'));
   sort.setAttribute('aria-label', t('sortLabel'));
-  const directory = discovery?.directories?.[local()];
+  const directory = manifest?.locales?.[local()]?.directory || discovery?.directories?.[local()];
   for (const plain of [$('plain-catalogue'), $('plain-catalogue-hero')]) {
-    if (plain && directory) { plain.href = directory; plain.textContent = discovery.strings[local()][1]; }
+    if (plain && directory) { plain.href = directory; plain.textContent = manifest?.locales?.[local()]?.plain || discovery?.strings?.[local()]?.[1] || plain.textContent; }
   }
   $('categories').setAttribute('aria-label',t('categories'));
   selector.replaceChildren(...choices.map(code=> {
-    const o=new Option(native(code,catalog?.languages?.[code]?.native),code,code===lang,code===lang);
+    const o=new Option(native(code,manifest?.locales?.[code]?.native || catalog?.languages?.[code]?.native),code,code===lang,code===lang);
     o.lang = code === 'universal' ? ui() : code;
     o.dir='auto';
     return o;
@@ -261,12 +271,14 @@ function chooseList() {
 }
 function paintStatus() {
   const status=$('likes-status');
+  if (loading) return;
   const selectedHasEditions=lang==='universal'||items.some(item=>item.editions?.[lang]||item.editions?.[base(lang)]);
   const msg=errorMessage ? t(errorMessage) : likesState === 'offline' ? t('unavailable') : (!selectedHasEditions && items.length ? t('limited') : '');
   status.textContent=msg;
   status.hidden=!msg;
 }
 function paint() {
+  if (loading) return;
   const ranking = $('recognition-link'), rank = recognition();
   if (ranking && rank) {
     ranking.href=rank.path;
@@ -283,7 +295,7 @@ function paint() {
     if(!href) return;
     card.querySelector('.card-category').textContent=categoryText(item.category);
     const heading=card.querySelector('.card-title'), work=discovery?.works?.[item.id]?.[local()];
-    if (work) {
+    if (typeof work==='string' && /^works\/[a-zA-Z0-9_-]+\/[a-z]+\/$/.test(work)) {
       const a=document.createElement('a'); a.href=work; a.textContent=title; heading.append(a);
     } else heading.textContent=title;
     const contributor=item.contributor_credit;
@@ -344,19 +356,19 @@ function paint() {
 }
 async function loadLikes(options={}) {
   if (!likesURL) { paintStatus(); return; }
-  if (busy.size) return;
+  if (busy.size || !catalog || loading) return;
   const seq=++loadSequence;
   try {
     const response=await fetch(likesURL,{credentials:'omit',cache:'no-store',signal:AbortSignal.timeout(6500)});
     if(!response.ok) throw new Error('likes unavailable');
     const data=await response.json();
     if(!data.counts||typeof data.counts!=='object'||Array.isArray(data.counts)) throw new Error('invalid counts');
-    if(seq!==loadSequence||busy.size) return;
+    if(seq!==loadSequence||busy.size||loading) return;
     counts=Object.fromEntries(Object.entries(data.counts).filter(([id,n])=>itemIds.has(id)&&Number.isSafeInteger(n)&&n>=0));
     likesState='ready';
     if(options.clean) errorMessage='';
   } catch {
-    if(seq!==loadSequence||busy.size) return;
+    if(seq!==loadSequence||busy.size||loading) return;
     likesState='offline';
   }
   paint();
@@ -381,13 +393,87 @@ async function setLike(id) {
   } catch { errorMessage='tryAgain'; }
   finally { busy.delete(id); paint(); }
 }
-selector.addEventListener('change',()=>{
-  lang=selector.value;
+const loaded=new Map();
+const pendingShards=new Map();
+let currentLoad=0, loading=false;
+const retry=$('gallery-retry');
+function project(a) {
+  if(a.schema!==1||a.locale!==local()||a.universal!==(lang==='universal')||!Array.isArray(a.categories)||!Array.isArray(a.items)) throw Error('gallery shard mismatch');
+  items=a.items.map(x=>{
+    const {lang:ed,pdf,preview,pdf_kb,title,summary,instructions,work,...meta}=x;
+    return {...meta,localized:{[local()]:{title,summary,instructions}},editions:{[ed]:{pdf,pdf_kb,preview}}};
+  });
+  categories=a.categories.map(([id,name])=>({id,['name_'+local()]:name}));
+  itemIds=new Set(items.map(x=>x.id));
+  const works=Object.fromEntries(a.items.filter(x=>x.work).map(x=>[x.id,{[local()]:x.work}]));
+  discovery={works};
+  catalog={items,categories};
+}
+function fetchShard(key,fromRetry) {
+  const abort=typeof AbortController==='function' ? new AbortController() : null;
+  let timer;
+  const deadline=new Promise((_,reject)=>{
+    timer=setTimeout(()=>{ abort?.abort(); reject(Error('gallery request timed out')); },10000);
+  });
+  const request=fetch('gallery-data-v1/'+key+'.json',{
+    cache:fromRetry?'reload':'default',signal:abort?.signal
+  }).then(r=>{
+    if(!r.ok) throw Error('missing locale');
+    return r.json();
+  });
+  return Promise.race([request,deadline]).finally(()=>clearTimeout(timer));
+}
+async function switchLanguage(candidate,{fromRetry=false}={}) {
+  const seq=++currentLoad;
+  ++loadSequence;
+  lang=candidate;
   if(lang!=='universal') lastLang=lang;
-  storage.put(localeKey,lang); storage.put(localeKey+'.ui',lastLang);
-  const url=new URL(location.href); url.searchParams.set('lang',lang); history.replaceState(null,'',url);
-  category='all'; search.value=''; msgChrome(); buildCats(); paint();
+  catalog=null; discovery=null; items=[]; categories=[]; itemIds=new Set();
+  retry.hidden=true;
+  const busyControls=[search,sort];
+  busyControls.forEach(c=>c.disabled=true);
+  loading=true; category='all'; search.value='';
+  gallery.replaceChildren(); $('result-count').textContent=''; $('categories').replaceChildren();
+  $('empty').hidden=true; $('likes-status').hidden=true;
+  gallery.setAttribute('aria-busy','true'); msgChrome();
+  // Existing non-JS links and while-loading fallback remain direct static links.
+  const rank=recognition(), ranking=$('recognition-link');
+  if(rank) { ranking.href=rank.path; ranking.textContent=rank.label; }
+  const locale=local(), key=locale+(lang==='universal'?'-universal':'');
+  try {
+    if (!loaded.has(key)) {
+      if(!pendingShards.has(key)) {
+        if(!manifest || !Object.hasOwn(manifest.locales,locale) || !/^[a-z]+(?:-universal)?$/.test(key)) throw Error('missing locale');
+        pendingShards.set(key,fetchShard(key,fromRetry).finally(()=>pendingShards.delete(key)));
+      }
+      const bundle=await pendingShards.get(key);
+      if(seq!==currentLoad)return;
+      project(bundle);
+      loaded.set(key,bundle);
+    } else project(loaded.get(key));
+    loading=false; busyControls.forEach(c=>c.disabled=false);
+    msgChrome(); buildCats(); paint();
+    if(fromRetry && document.activeElement===document.body) search.focus();
+    loadLikes();
+  } catch {
+    if(seq!==currentLoad)return;
+    loaded.delete(key);
+    catalog=null; discovery=null; items=[]; categories=[]; itemIds=new Set();
+    loading=false; paint(); retry.hidden=false;
+    if(fromRetry && document.activeElement===document.body) retry.focus();
+  }
+}
+selector.addEventListener('change',()=>{
+  const chosen=selector.value;
+  if(chosen!=='universal') lastLang=chosen;
+  storage.put(localeKey,chosen); storage.put(localeKey+'.ui',lastLang);
+  const url=new URL(location.href); url.searchParams.set('lang',chosen); history.replaceState(history.state,'',url);
+  if(shardMarker) switchLanguage(chosen);
+  else {
+    lang=chosen; category='all'; search.value=''; msgChrome(); buildCats(); paint();
+  }
 });
+retry?.addEventListener('click',()=>switchLanguage(lang,{fromRetry:true}));
 sort.addEventListener('change',()=>{order=sort.value; paint();});
 search.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(paint,120);});
 $('categories').addEventListener('click', e => {
@@ -410,5 +496,6 @@ window.addEventListener('storage',e=>{
     loadLikes();
   }
 });
-msgChrome(); buildCats(); paint(); loadLikes();
+if(shardMarker) switchLanguage(lang);
+else { msgChrome(); buildCats(); paint(); loadLikes(); }
 })();

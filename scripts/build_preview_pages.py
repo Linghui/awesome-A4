@@ -55,6 +55,36 @@ def build(task):
                 page.unlink()
     return len(results), sum(results), max(results)
 
+def stage_pages_gallery(repo):
+    # Only called for the existing Pages _site full build. Treat the optional
+    # gallery projection as a transaction so neither a failed validation nor
+    # a local second invocation can overwrite an independent staged file.
+    from check_gallery_v1 import check
+    from stage_gallery_v1 import stage
+
+    outputs = [repo / name for name in
+               ("gallery-data-v1", "gallery-player-v1.js", "gallery-chrome-v1.js")]
+    for output in outputs:
+        if output.exists() or output.is_symlink():
+            raise ValueError(f"Refusing to overwrite gallery output: {output.name}")
+    index = repo / "index.html"
+    eager_home = index.read_bytes()
+    try:
+        stage(repo)
+        manifest = check(repo)
+    except Exception:
+        for output in outputs:
+            if output.is_dir() and not output.is_symlink():
+                shutil.rmtree(output)
+            else:
+                output.unlink(missing_ok=True)
+        if index.read_bytes() != eager_home:
+            index.write_bytes(eager_home)
+        raise
+    print(f"Gallery v1 readback: {manifest['works']} works, "
+          f"{len(manifest['generated_files'])} staged locale shards.")
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("site", type=Path)
@@ -97,6 +127,10 @@ def main():
     if not pages:
         raise RuntimeError("No full-page previews generated")
     print(f"HD previews: {pages} pages, {len(work)-len(errors)}/{len(work)} editions; {size:,} bytes total, largest {largest:,} bytes.")
+    # The trusted Pages workflow already calls this exact full-build CLI.
+    # Do not modify the home page for a one-slug test or other preview copy.
+    if not args.slug and args.site.name == "_site":
+        stage_pages_gallery(repo)
     print(f"Uncompressed staged site: {sum(p.stat().st_size for p in repo.rglob('*') if p.is_file()):,} bytes.")
 if __name__ == "__main__":
     main()
