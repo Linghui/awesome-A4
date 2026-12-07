@@ -1,0 +1,20 @@
+.page-tool-group{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:.45rem;max-inline-size:100%;min-inline-size:0;margin-inline-start:auto}
+.page-tool{position:relative;min-inline-size:0;text-align:start}
+.page-tool>summary,.page-profile{display:inline-flex;align-items:center;gap:.4rem;min-block-size:44px;padding:.36rem .68rem;border:1px solid var(--line,#ddd5cc);border-radius:.65rem;background:var(--card,#fff);color:var(--ink,#242220);font-size:.86rem;font-weight:680;line-height:1.3;text-decoration:none;cursor:pointer}
+.page-tool>summary{list-style:none}
+.page-tool>summary::-webkit-details-marker{display:none}
+.page-tool>summary::after{content:"";border:solid currentColor;border-width:0 1.5px 1.5px 0;padding:2.3px;transform:rotate(45deg);margin-block-start:-3px}
+.page-tool[open]>summary,.page-tool>summary:hover,.page-profile:hover{background:var(--warm,#fae6d7)}
+.page-tool>summary svg{inline-size:1.05em;block-size:1.05em;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.page-tool-panel{position:absolute;z-index:10;inset-inline-end:0;inset-block-start:calc(100% + .35rem);min-inline-size:min(10.8rem,calc(100vw - 2.5rem));max-inline-size:calc(100vw - 2rem);padding:.35rem;border:1px solid var(--line,#ddd5cc);border-radius:.75rem;background:var(--card,#fff);box-shadow:0 10px 24px #39241122}
+.page-tool-panel>a,.page-tool-panel>button,.page-current{display:flex;align-items:center;inline-size:100%;min-block-size:39px;padding:.45rem .55rem;border:0;border-radius:.35rem;color:var(--ink,#242220);background:transparent;font:inherit;font-size:.91rem;text-align:start;text-decoration:none}
+.page-tool-panel>a:hover,.page-tool-panel>button:hover,.page-current{background:var(--warm,#fae6d7)}
+.page-current{font-weight:750}
+.page-tool-panel button{cursor:pointer}
+.page-tool-panel button[hidden]{display:none}
+.page-tool :focus-visible,.page-profile:focus-visible{outline:2px solid var(--ink,#242220);outline-offset:2px}
+[data-share-status]:empty{display:none}
+[data-share-status]{display:block;font-size:.77rem;padding:.25rem .55rem;white-space:normal}
+.page-manual-link{inline-size:100%;font:inherit;font-size:.77rem;direction:ltr}
+.discovery-bar{flex-wrap:wrap}
+@media(max-width:420px){.page-tool-group{gap:.35rem}.page-tool>summary,.page-profile{font-size:.81rem;padding-inline:.5rem}.page-tool-panel>a,.page-tool-panel>button,.page-current{min-block-size:43px}}

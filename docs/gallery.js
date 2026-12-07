@@ -202,6 +202,18 @@ function msgChrome() {
     pilot.querySelector('span').textContent=pilotLabels[ui()];
   }
   document.querySelectorAll('[data-msg]').forEach(el => { el.textContent = t(el.dataset.msg); });
+  const share = $('home-share');
+  if (share) {
+    // Publish only the selected locale, not filter state, referrers or tracking parameters.
+    const publicURL = new URL('https://linghui.github.io/awesome-A4/');
+    publicURL.searchParams.set('lang', lang);
+    share.dataset.shareUrl = publicURL.href;
+    share.dataset.shareTitle = document.title;
+    const copy = share.querySelector('[data-copy-link]');
+    copy.dataset.copied = t('shareCopied');
+    copy.dataset.copyLabel = t('shareCopy');
+    window.A4PageShare?.refresh(share);
+  }
   search.placeholder = t('searchLabel');
   selector.setAttribute('aria-label',t('language'));
   sort.setAttribute('aria-label', t('sortLabel'));
