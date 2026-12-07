@@ -1,0 +1,2 @@
+# Sources and rights
+General number-cover inspiration: [Museum of Dufferin — Shut the Box](https://www.dufferinmuseum.com/wp-content/uploads/Shut-the-Box.pdf), which uses physical dice. This is an original card-based learning variant with its own components, draw distribution, turn examples, and layout. No museum artwork, text, scans or endorsement. Own rule wording, design and translations are CC0 1.0.
