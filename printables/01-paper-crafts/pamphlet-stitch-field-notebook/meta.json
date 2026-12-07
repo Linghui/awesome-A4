@@ -1,0 +1,75 @@
+{
+  "id": "pamphlet-stitch-field-notebook",
+  "category": "01-paper-crafts",
+  "title_en": "Stitched field notebook",
+  "title_zh": "线装野外笔记本",
+  "summary_en": "One landscape A4 sheet folds into a four-page A5 notebook; stitch the fold with three holes.",
+  "summary_zh": "一张横向 A4 折成四页 A5 小本，沿折线打三个孔缝起来。",
+  "instructions_en": "Print double-sided (flip on short edge) at 100% · fold in half · pierce three holes on the fold · stitch with needle and thread",
+  "instructions_zh": "100% 双面打印（短边翻转）· 对折 · 在折线上打三个孔 · 用针线缝合",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "landscape",
+  "print_mode": "double-sided",
+  "tools_needed": [
+    "scissors",
+    "needle",
+    "thread",
+    "awl"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "notebook",
+    "field-notes",
+    "bookbinding",
+    "pamphlet-stitch",
+    "paper-craft"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Stitched field notebook",
+      "summary": "One landscape A4 sheet folds into a four-page A5 notebook; stitch the fold with three holes.",
+      "instructions": "Print double-sided (flip on short edge) at 100% · fold in half · pierce three holes on the fold · stitch with needle and thread"
+    },
+    "zh": {
+      "title": "线装野外笔记本",
+      "summary": "一张横向 A4 折成四页 A5 小本，沿折线打三个孔缝起来。",
+      "instructions": "100% 双面打印（短边翻转）· 对折 · 在折线上打三个孔 · 用针线缝合"
+    },
+    "fr": {
+      "title": "Carnet de terrain cousu",
+      "summary": "Une feuille A4 paysage se plie en un carnet A5 de quatre pages ; cous la pliure avec trois trous.",
+      "instructions": "Imprimez en recto-verso (retour sur le petit côté) à 100 % · pliez en deux · percez trois trous sur la pliure · cousez avec aiguille et fil"
+    },
+    "es": {
+      "title": "Cuaderno de campo cosido",
+      "summary": "Una hoja A4 horizontal se pliega en un cuaderno A5 de cuatro páginas; cose el pliegue con tres agujeros.",
+      "instructions": "Imprime a doble cara (volteo por el lado corto) al 100 % · dobla por la mitad · haz tres agujeros en el pliegue · cose con aguja e hilo"
+    },
+    "sw": {
+      "title": "Daftari ya uwandani iliyoshonwa",
+      "summary": "Karatasi moja ya A4 mlalo hukunjwa kuwa daftari la A5 la kurasa nne; shona mkunjo kwa mashimo matatu.",
+      "instructions": "Chapisha pande mbili (pindua kwa upande mfupi) kwa 100% · kunja katikati · toboa mashimo matatu kwenye mkunjo · shona kwa sindano na uzi"
+    },
+    "pt": {
+      "title": "Caderno de campo costurado",
+      "summary": "Uma folha A4 horizontal dobra-se num caderno A5 de quatro páginas; costure a dobra com três furos.",
+      "instructions": "Imprima frente e verso (virar no lado curto) a 100% · dobre ao meio · fure três pontos na dobra · costure com agulha e linha"
+    },
+    "ar": {
+      "title": "دفتر ميداني مخيط",
+      "summary": "ورقة A4 أفقية واحدة تُطوى إلى دفتر A5 من أربع صفحات؛ خِط الطيّة بثلاثة ثقوب.",
+      "instructions": "اطبع على الوجهين (اقلب على الجانب القصير) بنسبة 100% · اطوِ من المنتصف · اثقب ثلاثة ثقوب على الطيّة · خِط بإبرة وخيط"
+    }
+  }
+}
