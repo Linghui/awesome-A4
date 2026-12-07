@@ -1,10 +1,1 @@
-{
-  "work_id": "push-two-paper-crates-onto-the-marks",
-  "concept": "solve-a-grid-push-puzzle-with-two-crates-and-a-moving-marker",
-  "description": "Two original square-grid boards, reusable cut-out crates and player marker. Push one at a time, do not pull. Two verified ten-move solutions and replay goal. Unlike a static maze, obstacles move only with the player.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"push-two-paper-crates-onto-the-marks","concept":"solve-a-grid-push-puzzle-with-two-crates-and-a-moving-marker","description":"Two original square-grid boards, reusable cut-out crates and player marker. Push one at a time, do not pull. Two verified ten-move solutions and replay goal. Unlike a static maze, obstacles move only with the player.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["d1399b669b4d31784ad5e261c42cd6587679d2d9b807702515a559569000d818"]}
