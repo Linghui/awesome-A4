@@ -34,6 +34,8 @@ except ImportError:
     PdfReader = None
     PdfWriter = None
 from build_discovery import build_discovery
+from build_contribute import build as build_contributor_pages
+from contributor_credits import FIELD as PUBLIC_CREDIT_FIELD, load_public_credits
 from check_language_parity import check_language_parity
 from check_content_intake import check_content_intake
 from readme_i18n import README_FILES, generate_readme_for_lang
@@ -550,6 +552,8 @@ def build_item(
         languages_list = meta.get("languages", ["universal"])
 
     entry = dict(meta)
+    # Never accept a public contributor byline directly from submitted metadata.
+    entry.pop(PUBLIC_CREDIT_FIELD, None)
     entry["path"] = rel_path
     entry["languages"] = languages_list
     entry["default_edition"] = default_lang
@@ -587,6 +591,13 @@ def main() -> None:
             entry = build_item(item_dir, chrome, swift_bin, tmp_dir, should_render)
             catalog_items.append(entry)
 
+        public_credits = load_public_credits(ROOT)
+        if public_credits.keys() - {item["id"] for item in catalog_items}:
+            raise ValueError("Public-credit register contains an unknown work ID")
+        for item in catalog_items:
+            if item["id"] in public_credits:
+                item[PUBLIC_CREDIT_FIELD] = public_credits[item["id"]]
+
         check_language_parity(ROOT, catalog_items)
 
         catalog_items.sort(key=lambda x: (cat_order.get(x["category"], 999), x["id"]))
@@ -607,6 +618,7 @@ def main() -> None:
             f"window.AWESOME_A4_DATA={compact_json};\n", encoding="utf-8"
         )
 
+        build_contributor_pages(DOCS_DIR / "contribute")
         build_discovery(ROOT, catalog_payload)
 
         for code, fname, _ in README_FILES:
