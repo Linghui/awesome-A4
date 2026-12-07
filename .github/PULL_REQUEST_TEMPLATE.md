@@ -13,3 +13,4 @@
 - [ ] **Ink-Saving B&W**: Prints cleanly on a basic black-and-white printer without heavy ink fills.
 - [ ] **Low-Bandwidth & Offline**: No external URLs, no `<script>` tags, no large raster images; PDF stays lightweight.
 - [ ] **Accurate Metadata**: `meta.json` includes clear English & Chinese titles/summaries and print instructions.
+- [ ] **Small Source-Only PR (`≤ 120,000` diff chars/bytes)**: Keeps PR focused (1–2 printables max) and excludes generated `catalog.json`, `docs/data.js`, `README*.md`, and `editions/**` to stay well under the 150,000-char review ceiling.

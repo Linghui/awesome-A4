@@ -1,0 +1,12 @@
+# Mark auto-generated build artifacts so GitHub & review tools collapse/ignore them in PR diffs
+catalog.json linguist-generated=true
+docs/catalog.json linguist-generated=true
+docs/data.js linguist-generated=true
+docs/discovery-data.js linguist-generated=true
+docs/sitemap.xml linguist-generated=true
+README.md linguist-generated=true
+README.*.md linguist-generated=true
+printables/*/*/editions/** linguist-generated=true
+*.pdf binary
+*.png binary
+*.webp binary

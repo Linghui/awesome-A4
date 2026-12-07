@@ -52,11 +52,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python3 scripts/cloud_ai_creator.py
 
-      - name: Build & validate generated A4 PDFs
+      - name: Build & validate generated A4 PDFs (without committing generated bloat to PR)
         if: steps.check_key.outputs.enabled == 'true'
-        run: python3 scripts/build.py
+        run: python3 scripts/build.py --incremental
 
-      - name: Create Pull Request with new printable
+      - name: Create small source-only Pull Request (< 120k diff chars)
         if: steps.check_key.outputs.enabled == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -69,11 +69,13 @@ jobs:
           git config user.name "awesome-A4 Cloud AI"
           git config user.email "actions@users.noreply.github.com"
           git checkout -b "$BRANCH"
-          git add printables BACKLOG.md catalog.json README.md docs/catalog.json docs/data.js
-          git commit -m "feat(ai-cloud): add new 5-language A4 printable from backlog"
+          git checkout -- catalog.json README*.md docs/catalog.json docs/data.js 2>/dev/null || true
+          git add BACKLOG.md
+          git add 'printables/*/*/meta.json' 'printables/*/*/source.html' 'printables/*/*/render.py' 'printables/*/*/translations/*.json' 2>/dev/null || true
+          git commit -m "feat(ai-cloud): add new multilingual A4 printable source from backlog"
           git push -u origin "$BRANCH"
           gh pr create \
-            --title "feat(cloud): new 5-language A4 printable from backlog" \
-            --body "Automatically created and A4-verified in GitHub Actions cloud (EN, FR, SW, ES, ZH)." \
+            --title "feat(cloud): new multilingual A4 printable from backlog" \
+            --body "Automatically created and A4-verified in GitHub Actions cloud. Source-only PR kept under 120,000 diff chars for clean review." \
             --base main \
             --head "$BRANCH"

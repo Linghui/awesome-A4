@@ -1,0 +1,15 @@
+# Keep Sourcery PR reviews focused on hand-authored source code and safely under the 150,000-character diff limit.
+ignore:
+  - catalog.json
+  - docs/catalog.json
+  - docs/data.js
+  - docs/discovery-data.js
+  - docs/sitemap.xml
+  - docs/works/**
+  - docs/browse/**
+  - README.md
+  - README.*.md
+  - printables/*/*/editions/**
+  - printables/*/*/printable.pdf
+  - printables/*/*/preview.png
+  - printables/*/*/preview.webp
