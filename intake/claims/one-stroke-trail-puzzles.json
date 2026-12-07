@@ -1,10 +1,1 @@
-{
-  "work_id": "one-stroke-trail-puzzles",
-  "concept": "trace-edges-once-and-test-degree-parity",
-  "description": "Solve original small route puzzles where each segment must be used exactly once.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"one-stroke-trail-puzzles","concept":"trace-edges-once-and-test-degree-parity","description":"Solve original small route puzzles where each segment must be used exactly once.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["a53e95cb8d5346a05cd453dd86d49c21514106746e3271d5d3a8763b5fb315ca"]}
