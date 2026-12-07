@@ -1,0 +1,4 @@
+# Sources
+- Federazione Italiana Gioco Scopa, [tournament regulations](https://www.ilfalo.it/Torneo2018/Regolamento-Tornei-Figs.pdf#page=2), and [Pagat traditional game rules](https://www.pagat.com/fishing/scopa.html): traditional deal and arithmetic-capture mechanisms. This is not the traditional full-deck or scoring rules and no branding, artwork, text, stakes, or betting features are reused.
+- Author-owned short adaptation, deck art, instructions and worked example are CC0 1.0.
+- Full verification model: starting table 1,2,4,1; first hands 4,3,2 / 2,2,1; second hands 3,3,1 / 3,4,4. Play from front of each hand, first hand A begins, leaving 3 and 1 for B as last capturer. A collects 4, B collects 12 with one sweep. Before shipping, verify every rank occurs four times and there are only two three-card deals per player.
