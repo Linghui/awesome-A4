@@ -1,0 +1,3 @@
+# Sources
+- Maarten P. D. Schadd et al., [Best Play in Fanorona Leads to Draw](https://project.dke.maastrichtuniversity.nl/games/files/articles/Fanorona.pdf#page=4), and [Maastricht University overview](https://project.dke.maastrichtuniversity.nl/games/games_fanorona.htm): the traditional Malagasy game, small board, and approach and withdrawal mechanisms.
+- Original AwesomeA4 teaching adaptation, diagrams and localized text: CC0 1.0. Source facts only; no source text or illustration is reproduced. The six-marker setup, single-step turns and 24-turn limit are classroom rules, not a claim about the full traditional rules.
