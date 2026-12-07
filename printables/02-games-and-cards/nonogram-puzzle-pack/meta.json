@@ -1,0 +1,72 @@
+{
+  "id": "nonogram-puzzle-pack",
+  "category": "02-games-and-cards",
+  "title_en": "Nonogram picture puzzles",
+  "title_zh": "数织图画谜题",
+  "summary_en": "Six logic puzzles: shade the squares that match the row and column clues to reveal a hidden picture.",
+  "summary_zh": "六道逻辑题：按行和列的数字涂格子，隐藏的图案就会出现。",
+  "instructions_en": "Two A4 pages, one side · pencil · page 1 has four 5 × 5 puzzles, page 2 two 8 × 8 puzzles and the answers",
+  "instructions_zh": "A4 两页 · 单面 · 铅笔 · 第 1 页四道 5 × 5，第 2 页两道 8 × 8 和答案",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "nonogram",
+    "logic-puzzle",
+    "picture-puzzle",
+    "pencil",
+    "offline"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Nonogram picture puzzles",
+      "summary": "Six logic puzzles: shade the squares that match the row and column clues to reveal a hidden picture.",
+      "instructions": "Two A4 pages, one side · pencil · page 1 has four 5 × 5 puzzles, page 2 two 8 × 8 puzzles and the answers"
+    },
+    "zh": {
+      "title": "数织图画谜题",
+      "summary": "六道逻辑题：按行和列的数字涂格子，隐藏的图案就会出现。",
+      "instructions": "A4 两页 · 单面 · 铅笔 · 第 1 页四道 5 × 5，第 2 页两道 8 × 8 和答案"
+    },
+    "fr": {
+      "title": "Nonograms : images logiques",
+      "summary": "Six puzzles de logique : noircis les cases indiquées par les nombres des lignes et des colonnes pour faire apparaître un dessin.",
+      "instructions": "Deux pages A4, recto · crayon · page 1 : quatre grilles 5 × 5 ; page 2 : deux grilles 8 × 8 et le corrigé"
+    },
+    "es": {
+      "title": "Nonogramas: imágenes lógicas",
+      "summary": "Seis puzzles de lógica: pinta las casillas que indican los números de filas y columnas para revelar un dibujo.",
+      "instructions": "Dos páginas A4, una cara · lápiz · la página 1 tiene cuatro 5 × 5; la 2, dos 8 × 8 y las soluciones"
+    },
+    "sw": {
+      "title": "Mafumbo ya picha: nonogram",
+      "summary": "Mafumbo sita ya mantiki: paka rangi visanduku vinavyoonyeshwa na namba za safu na mistari ili picha iliyofichwa ionekane.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · penseli · ukurasa wa 1 una 5 × 5 nne; wa 2 una 8 × 8 mbili na majibu"
+    },
+    "pt": {
+      "title": "Nonogramas: imagens lógicas",
+      "summary": "Seis quebra-cabeças de lógica: pinte as células indicadas pelos números das linhas e colunas para revelar um desenho.",
+      "instructions": "Duas páginas A4, um lado · lápis · a página 1 tem quatro 5 × 5; a 2, dois 8 × 8 e as respostas"
+    },
+    "ar": {
+      "title": "ألغاز الصور: نونوغرام",
+      "summary": "ستة ألغاز منطقية: لوّن المربّعات التي تدلّ عليها أرقام الصفوف والأعمدة لتظهر صورة مخفية.",
+      "instructions": "صفحتان A4، وجه واحد · قلم رصاص · الصفحة 1 فيها أربعة ألغاز 5 × 5، والصفحة 2 لغزان 8 × 8 مع الإجابات"
+    }
+  }
+}
