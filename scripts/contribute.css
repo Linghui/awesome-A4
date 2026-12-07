@@ -34,3 +34,7 @@
 @media(max-width:720px) { .program .program-grid { grid-template-columns:minmax(0,1fr); } }
 @media(max-width:540px) { .program .program-art { display:none; } .program .program-hero { min-block-size:0; } .program-home { display:none; } }
 .program-lang::after { inset-block-start:50%; }
+/* Full localized labels, including French, must fit on narrow viewports. */
+@media(max-width:540px) {
+  .program-toprow { flex-wrap:wrap; gap:.45rem .65rem; padding-block:.45rem; }
+}

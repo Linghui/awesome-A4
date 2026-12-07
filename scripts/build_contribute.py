@@ -8,7 +8,7 @@ from pathlib import Path
 from contributor_recognition import WORDS as RANK_WORDS
 
 ORIGIN = "https://linghui.github.io/awesome-A4/"
-ISSUES = "https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md"
+IDEA_FORM = "https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion-{lang}.md"
 BASE = Path(__file__).resolve().parent
 COPY = json.loads((BASE / "contribute_copy.json").read_text(encoding="utf-8"))
 LANGS = {
@@ -17,7 +17,7 @@ LANGS = {
     "ar": ("ar", "العربية"),
 }
 HOME = dict(zip(LANGS, ("Home", "首页", "Accueil", "Inicio", "Mwanzo", "Início", "الرئيسية")))
-EDITION = "program-gallery-1"
+EDITION = "program-gallery-2"
 RANK_LEAD = dict(zip(LANGS, (
     "Rankings use verified PDF downloads, not clicks.",
     "只看经核验的 PDF 下载，不把点击当下载。",
@@ -68,7 +68,7 @@ def gallery_shell(lang, route, title, description, main, noindex=False):
 <link rel="stylesheet" href="../../contribute/contribute.css?v={EDITION}">
 </head>
 <body>
-<header class="topbar"><div class="shell toprow">
+<header class="topbar"><div class="shell toprow program-toprow">
   <a class="brand" href="{home}" aria-label="awesome-A4"><span class="brandmark" aria-hidden="true">A4</span><span>awesome<span class="brand-dash">-</span>A4</span></a>
   <div class="top-actions">
     <a class="quiet program-home" href="{home}">{h(HOME[lang])}</a>
@@ -114,7 +114,7 @@ def render(lang, copy):
 </div>
 <section class="card program-card program-end" aria-labelledby="privacy">
   <h2 id="privacy">{c["privacy_title"]}</h2><p>{c["privacy"]}</p>
-  <div class="hero-actions"><a class="primary" href="{ISSUES}">{c["cta"]}</a><a class="secondary" href="../../browse/{lang}/">{c["browse"]}</a></div>
+  <div class="hero-actions"><a class="primary" href="{IDEA_FORM.format(lang=lang)}">{c["cta"]}</a><a class="secondary" href="../../browse/{lang}/">{c["browse"]}</a></div>
 </section>"""
     return gallery_shell(lang, "contribute", copy["eyebrow"], copy["lead"], main)
 
@@ -127,8 +127,9 @@ def write_ranking(docs, lang):
 <section class="recognition-empty" aria-labelledby="rank-status"><div class="card program-card">
   <p class="eyebrow program-kicker">{h(c["reward_title"])}</p>
   <h2 id="rank-status">{h(status)}</h2><p>{h(explanation)}</p>
+  <p>{h(c["privacy"])}</p>
   <div class="hero-actions"><a class="primary" href="../../contribute/{lang}/">{h(policy)}</a>
-    <a class="secondary" href="{ISSUES}">{h(submit)}</a></div>
+    <a class="secondary" href="{IDEA_FORM.format(lang=lang)}">{h(submit)}</a></div>
 </div></section>"""
     out = docs / "recognition" / lang / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
