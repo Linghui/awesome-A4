@@ -1,0 +1,2 @@
+# Source and licence
+The traditional simultaneous card-allocation game Goofspiel is credited to Merrill Flood. [Kendall and Cheng, *Repeated Goofspiel: A Game of Pure Strategy*](https://www.graham-kendall.com/papers/dk2013.pdf) provides scholarly factual background, not copied prose, diagrams or a redistributable deck. This original print implementation uses a five-round public schedule, a no-points tie, a reverse-order replay, and independently written text and diagrams. Original expression and artwork are CC0-1.0.
