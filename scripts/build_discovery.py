@@ -6,6 +6,7 @@ from html import escape
 from page_tools import page_tools
 from contributor_credits import load_public_credits
 from contributor_recognition import WORDS as RECOGNITION
+from build_contribute import write_ranking
 from pathlib import Path
 from urllib.parse import quote
 from xml.etree import ElementTree as ET
@@ -173,20 +174,8 @@ def build_discovery(root, catalog):
         write_page(docs,lang,path,w[8],locales["chrome"][lang]["intro"],body,dirs,up)
         urls.append(ORIGIN+path)
     rankings={lang:f"recognition/{lang}/" for lang in RECOGNITION}
-    for lang,path in rankings.items():
-        _,title,status,explanation,policy,submit=RECOGNITION[lang]
-        up="../../"
-        tools=page_tools(rankings,lang,up,ORIGIN+path,title)
-        form=REPO+"issues/new?template=a4-content-suggestion.md"
-        body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a>{tools}</header>
-<h1>{h(title)}</h1>
-<section class="recognition-empty" aria-labelledby="rank-status"><h2 id="rank-status">{h(status)}</h2>
-<p>{h(explanation)}</p>
-<div class="discovery-actions">
-<a class="primary" href="{up}contribute/{lang}/">{h(policy)}</a>
-<a class="quiet" href="{h(form)}">{h(submit)}</a>
-</div></section>"""
-        write_page(docs,lang,path,title,explanation,body,rankings,up,recognition=True)
+    for lang in rankings:
+        write_ranking(docs, lang)
     manifest={"works":works,"directories":dirs,"strings":{lang:w[:2] for lang,w in WORDS.items()},
               "recognition":{lang:{"path":path,"label":RECOGNITION[lang][1],"byline":RECOGNITION[lang][0]}
                              for lang,path in rankings.items()}}
