@@ -62,6 +62,8 @@ def document(lang, path, title, desc, body, links, up, image=None, structured=No
     ld = ('<script type="application/ld+json">'+
           json.dumps(structured,ensure_ascii=False).replace("<",r"\u003c")+"</script>") if structured else ""
     script = f'<script src="{up}discovery-share.js" defer></script>' if structured else ""
+    if structured:
+        script += f'\n<script src="{up}a4-analytics.js?v=1" defer></script>'
     return f"""<!doctype html>
 <html lang="{h(lang)}" dir="{direction}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
