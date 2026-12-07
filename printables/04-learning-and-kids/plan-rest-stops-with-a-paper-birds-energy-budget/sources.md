@@ -1,0 +1,4 @@
+# Sources and scope
+
+- [USGS, Using automated radio telemetry to quantify activity patterns of songbirds during stopover](https://www.usgs.gov/publications/using-automated-radio-telemetry-quantify-activity-patterns-songbirds-during-stopover) and [USGS research on birds at the Gulf of Mexico](https://pubs.usgs.gov/publication/70222375) document how rest and feeding at stopovers can support migration. Routes and energy constraints vary among species and individuals.
+- An original hypothetical route game, not a live map or species fact sheet. Costs and energy units are invented, with full restoration at both paper stopover sites. Each choice checks the invented energy units per leg, not only the number of links. No observation trip, animal feeding, handling, habitat visit or real-world decision requested.
