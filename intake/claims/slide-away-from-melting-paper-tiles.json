@@ -1,0 +1,14 @@
+{
+  "work_id": "slide-away-from-melting-paper-tiles",
+  "owner": "awesome-A4 editorial team (Jarvis)",
+  "status": "claimed",
+  "concept": "symmetric-shrinking-board-move-remove-departed-tile-symbol-hop",
+  "description": "Two-person family match on a shrinking 4x4 board; move to an empty adjacent tile or an empty matching symbol, then remove the departed tile. Reset and alternate who starts. Simplified flat original artwork and original wording based on Jonathan C. Dietrich’s public-domain rules.",
+  "source_ids": [
+    "piecepack:jonathan-c-dietrich:penguin-game:1.0"
+  ],
+  "item_urls": [
+    "https://www.ludism.org/piecepack/org/rules/PenguinGame.pdf"
+  ],
+  "fingerprints": []
+}
