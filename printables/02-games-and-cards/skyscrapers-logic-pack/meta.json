@@ -1,0 +1,72 @@
+{
+  "id": "skyscrapers-logic-pack",
+  "category": "02-games-and-cards",
+  "title_en": "Skyscrapers logic puzzles",
+  "title_zh": "摩天楼逻辑谜题",
+  "summary_en": "Four Latin-square puzzles with a skyline view: fill the grid so every clue is true.",
+  "summary_zh": "四道拉丁方谜题：按四周的可见数填满网格，让每条线索都成立。",
+  "instructions_en": "Two A4 pages, one side · pencil · page 1 has the puzzles, page 2 the answers, a design grid and a solving guide",
+  "instructions_zh": "A4 两页 · 单面 · 铅笔 · 第 1 页是谜题，第 2 页是答案、设计格和解法",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "skyscrapers",
+    "logic-puzzle",
+    "latin-square",
+    "pencil",
+    "offline"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Skyscrapers logic puzzles",
+      "summary": "Four Latin-square puzzles with a skyline view: fill the grid so every clue is true.",
+      "instructions": "Two A4 pages, one side · pencil · page 1 has the puzzles, page 2 the answers, a design grid and a solving guide"
+    },
+    "zh": {
+      "title": "摩天楼逻辑谜题",
+      "summary": "四道拉丁方谜题：按四周的可见数填满网格，让每条线索都成立。",
+      "instructions": "A4 两页 · 单面 · 铅笔 · 第 1 页是谜题，第 2 页是答案、设计格和解法"
+    },
+    "fr": {
+      "title": "Puzzles Gratte-ciel",
+      "summary": "Quatre grilles latines avec vue sur la skyline : remplis la grille pour que chaque indice soit vrai.",
+      "instructions": "Deux pages A4, recto · crayon · page 1 : les grilles ; page 2 : le corrigé, une grille à créer et un guide"
+    },
+    "es": {
+      "title": "Puzles Rascacielos",
+      "summary": "Cuatro cuadrículas latinas con vistas al horizonte: rellena la cuadrícula para que todas las pistas sean ciertas.",
+      "instructions": "Dos páginas A4, una cara · lápiz · la página 1 tiene los puzles; la 2, las soluciones, una cuadrícula para crear y una guía"
+    },
+    "sw": {
+      "title": "Mafumbo ya Skyscrapers",
+      "summary": "Gridi nne za Kilatini zenye mtazamo wa jiji: jaza gridi ili kila kidokezo kiwe kweli.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · penseli · ukurasa wa 1 una mafumbo; wa 2 una majibu, gridi ya kubuni na mwongozo"
+    },
+    "pt": {
+      "title": "Quebra-cabeças Arranha-céus",
+      "summary": "Quatro grades latinas com vista da cidade: preencha a grade para que todas as pistas sejam verdadeiras.",
+      "instructions": "Duas páginas A4, um lado · lápis · a página 1 tem os quebra-cabeças; a 2, as respostas, uma grade para criar e um guia"
+    },
+    "ar": {
+      "title": "ألغاز ناطحات السحاب",
+      "summary": "أربع شبكات لاتينية بإطلالة على الأفق: املأ الشبكة حتى تصحّ كل الأدلّة.",
+      "instructions": "صفحتان A4، وجه واحد · قلم رصاص · الصفحة 1 فيها الألغاز، والصفحة 2 الإجابات وشبكة للتصميم ودليل حلّ"
+    }
+  }
+}
