@@ -1,0 +1,72 @@
+{
+  "id": "fraction-decimal-percent-match",
+  "category": "04-learning-and-kids",
+  "license": "CC0-1.0",
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors"
+  ],
+  "ink_friendly": true,
+  "created_at": "2026-12-07",
+  "tags": [
+    "fractions",
+    "decimals",
+    "percentages",
+    "matching",
+    "cut-out-cards"
+  ],
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "i18n": {
+    "en": {
+      "title": "Fraction, decimal, percent: match three ways",
+      "summary": "24 cut-out cards: match each fraction with the decimal and the percent that name the same amount.",
+      "instructions": "Print 2 A4 pages, one side · cut out the 24 cards on page 1 · page 2 is the answer key"
+    },
+    "zh": {
+      "title": "分数、小数、百分数：三张配对",
+      "summary": "24 张可剪卡片：把分数、小数和百分数配成 8 组。",
+      "instructions": "A4 两页 · 单面 · 剪下第 1 页的 24 张卡片 · 第 2 页是答案"
+    },
+    "fr": {
+      "title": "Fraction, décimal, pourcentage : associe les trois",
+      "summary": "24 cartes à découper : associe chaque fraction au décimal et au pourcentage qui désignent la même quantité.",
+      "instructions": "Imprime 2 pages A4, recto · découpe les 24 cartes de la page 1 · la page 2 est le corrigé"
+    },
+    "es": {
+      "title": "Fracción, decimal, porcentaje: une las tres",
+      "summary": "24 tarjetas recortables: une cada fracción con el decimal y el porcentaje que nombran la misma cantidad.",
+      "instructions": "Imprime 2 páginas A4, una cara · recorta las 24 tarjetas de la página 1 · la página 2 es la solución"
+    },
+    "sw": {
+      "title": "Sehemu, desimali, asilimia: oanisha njia tatu",
+      "summary": "Kadi 24 za kukata: oanisha kila sehemu na desimali na asilimia zinazotaja kiasi kilekile.",
+      "instructions": "Chapisha kurasa 2 za A4, upande mmoja · kata kadi 24 za ukurasa wa 1 · ukurasa wa 2 ni majibu"
+    },
+    "pt": {
+      "title": "Fração, decimal, porcentagem: ligue as três",
+      "summary": "24 cartões para recortar: ligue cada fração ao decimal e à porcentagem que nomeiam a mesma quantidade.",
+      "instructions": "Imprima 2 páginas A4, um lado · recorte os 24 cartões da página 1 · a página 2 é o gabarito"
+    },
+    "ar": {
+      "title": "الكسر والعشري والنسبة المئوية: طابق ثلاث طرق",
+      "summary": "24 بطاقة للقصّ: طابق كل كسر مع العدد العشري والنسبة المئوية اللذين يعبّران عن المقدار نفسه.",
+      "instructions": "اطبع صفحتين A4، وجه واحد · اقصص البطاقات الـ24 في الصفحة 1 · الصفحة 2 هي مفتاح الإجابة"
+    }
+  },
+  "title_en": "Fraction, decimal, percent: match three ways",
+  "summary_en": "24 cut-out cards: match each fraction with the decimal and the percent that name the same amount.",
+  "instructions_en": "Print 2 A4 pages, one side · cut out the 24 cards on page 1 · page 2 is the answer key",
+  "title_zh": "分数、小数、百分数：三张配对",
+  "summary_zh": "24 张可剪卡片：把分数、小数和百分数配成 8 组。",
+  "instructions_zh": "A4 两页 · 单面 · 剪下第 1 页的 24 张卡片 · 第 2 页是答案"
+}
