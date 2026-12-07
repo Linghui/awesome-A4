@@ -1,0 +1,1 @@
+Original CC0 1.0 activity, vector symbols, and seven localizations by the AwesomeA4 editorial team. The library circle is fictional. The printed signs give choices, not a test, vote, timing rule or diagnosis. No information about participants is collected. The group leader can invite; the participant can choose to speak, point, think or pass. Passing does not require explanation.
