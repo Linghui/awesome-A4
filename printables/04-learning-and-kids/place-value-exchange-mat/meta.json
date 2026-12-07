@@ -1,0 +1,73 @@
+{
+  "id": "place-value-exchange-mat",
+  "category": "04-learning-and-kids",
+  "license": "CC0-1.0",
+  "pages": 3,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil",
+    "scissors"
+  ],
+  "ink_friendly": true,
+  "created_at": "2026-12-07",
+  "tags": [
+    "place-value",
+    "base-ten",
+    "number-sense",
+    "digit-cards",
+    "exchange"
+  ],
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "i18n": {
+    "en": {
+      "title": "Place value: build it, exchange it",
+      "summary": "A reusable thousands-to-ones mat with cut-out digit cards and two pages of place-value practice.",
+      "instructions": "Three A4 pages, one side · pencil · page 1 is the mat, page 2 the digit cards, page 3 the practice and answers"
+    },
+    "zh": {
+      "title": "位值：摆一摆，换一换",
+      "summary": "一张可反复使用的千位到个位位值垫，配可剪数字卡和两页位值练习。",
+      "instructions": "A4 三页 · 单面 · 铅笔 · 第 1 页是位值垫，第 2 页是数字卡，第 3 页是练习和答案"
+    },
+    "fr": {
+      "title": "Valeur de position : construis et échange",
+      "summary": "Un support réutilisable de mille aux unités, avec des cartes-chiffres à découper et deux pages d'exercices.",
+      "instructions": "Trois pages A4, recto · crayon · page 1 le support, page 2 les cartes, page 3 les exercices et le corrigé"
+    },
+    "es": {
+      "title": "Valor posicional: constrúyelo e intercambia",
+      "summary": "Una base reutilizable de millares a unidades, con tarjetas de dígitos recortables y dos páginas de práctica.",
+      "instructions": "Tres páginas A4, una cara · lápiz · la página 1 es la base, la 2 las tarjetas y la 3 la práctica con respuestas"
+    },
+    "sw": {
+      "title": "Thamani ya nafasi: ijenge na ubadilishe",
+      "summary": "Ubao unaoweza kutumika tena kutoka maelfu hadi moja, pamoja na kadi za tarakimu za kukata na kurasa mbili za mazoezi.",
+      "instructions": "Kurasa tatu za A4, upande mmoja · penseli · ukurasa wa 1 ni ubao, wa 2 ni kadi, wa 3 ni mazoezi na majibu"
+    },
+    "pt": {
+      "title": "Valor posicional: monte e troque",
+      "summary": "Uma base reutilizável de milhares a unidades, com cartões de algarismos para recortar e duas páginas de prática.",
+      "instructions": "Três páginas A4, um lado · lápis · a página 1 é a base, a 2 os cartões e a 3 a prática com respostas"
+    },
+    "ar": {
+      "title": "القيمة المكانية: ابنِها وبدّلها",
+      "summary": "لوحة قابلة لإعادة الاستخدام من الآلاف إلى الآحاد، مع بطاقات أرقام للقصّ وصفحتين من التمارين.",
+      "instructions": "ثلاث صفحات A4، وجه واحد · قلم رصاص · الصفحة 1 اللوحة، والصفحة 2 البطاقات، والصفحة 3 التمارين والإجابات"
+    }
+  },
+  "title_en": "Place value: build it, exchange it",
+  "summary_en": "A reusable thousands-to-ones mat with cut-out digit cards and two pages of place-value practice.",
+  "instructions_en": "Three A4 pages, one side · pencil · page 1 is the mat, page 2 the digit cards, page 3 the practice and answers",
+  "title_zh": "位值：摆一摆，换一换",
+  "summary_zh": "一张可反复使用的千位到个位位值垫，配可剪数字卡和两页位值练习。",
+  "instructions_zh": "A4 三页 · 单面 · 铅笔 · 第 1 页是位值垫，第 2 页是数字卡，第 3 页是练习和答案"
+}
