@@ -1,10 +1,1 @@
-{
-  "work_id": "cover-six-tiles-with-two-draws",
-  "concept": "choose-new-number-subsets-to-cover-totals-from-two-small-random-draws",
-  "description": "Reusable A4 with six cover tiles and two three-card draw decks. Add the two draws, remove a still-open subset of exact sum, repeat or stop when no choice. Family arithmetic game that uses choices and changing availability, not a static addition exercise.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"cover-six-tiles-with-two-draws","concept":"choose-new-number-subsets-to-cover-totals-from-two-small-random-draws","description":"Reusable A4 with six cover tiles and two three-card draw decks. Add the two draws, remove a still-open subset of exact sum, repeat or stop when no choice. Family arithmetic game that uses choices and changing availability, not a static addition exercise.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["b62e4ed0dc0f1446a1e900c6f518adafb7ace9fbcc235a395f8d0c10452725cc"]}

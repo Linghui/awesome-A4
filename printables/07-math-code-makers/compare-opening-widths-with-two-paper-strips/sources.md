@@ -1,0 +1,2 @@
+# Sources and rights
+Historical context for transferring an inside span: Thomas E. French and Carl L. Svensen, *Mechanical Drawing for High Schools* (1919), reproduced by [USF ClipArt ETC, Reading the Inside Caliper](https://etc.usf.edu/clipart/44300/44382/44382_cal_in_read.htm). This activity uses two flat paper strips, not a real caliper; no source text or images were reused. Original diagrams, examples, and language editions are CC0 1.0.
