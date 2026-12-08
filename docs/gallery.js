@@ -308,8 +308,6 @@ function paint() {
   }
   const focused=document.activeElement?.closest('button.like')?.dataset.id;
   const focusedPreview=document.activeElement?.closest('button.preview-trigger')?.dataset.previewId;
-  const editorialNote=$('editorial-note');
-  if(editorialNote) editorialNote.hidden=order!=='editorial';
   const visible=chooseList();
   const fragment=document.createDocumentFragment();
   visible.forEach(item=>{
@@ -318,13 +316,6 @@ function paint() {
     const dl=card.querySelector('.download'), href=printablePath(ed.pdf);
     if(!href) return;
     card.querySelector('.card-category').textContent=categoryText(item.category);
-    const pick=card.querySelector('.editorial-pick');
-    if(pick && order==='editorial') {
-      const badge=pick.querySelector('.editorial-score-label');
-      badge.textContent=t('editorialScore').replace('{score}',num(editorialWeight(item)));
-      pick.classList.toggle('is-featured',Object.hasOwn(editorPicks,item.id));
-      pick.hidden=false;
-    }
     const heading=card.querySelector('.card-title'), work=discovery?.works?.[item.id]?.[local()];
     if (typeof work==='string' && /^works\/[a-zA-Z0-9_-]+\/[a-z]+\/$/.test(work)) {
       const a=document.createElement('a'); a.href=work; a.textContent=title; heading.append(a);
