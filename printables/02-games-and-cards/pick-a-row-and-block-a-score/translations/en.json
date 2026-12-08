@@ -6,7 +6,7 @@
   "The scorer wants a high total; the blocker wants it low. Point to your choice before the other person chooses. Each turn uses only rows and columns not yet taken.",
   "Round 1: The scorer picks a row. The blocker picks a column. Take the number where they meet.",
   "Round 2: The blocker picks a column first. The scorer picks a row. Take their number. Round 3: Take the only number left.",
-  "After each number, cross out or cover its whole row and column. Add the three numbers. Clear the board, swap roles and play again. The higher of your two totals as scorer wins; equal totals tie.",
+  "After each number, cross out or cover its whole row and column. Add the three numbers. Clear the board, swap roles and play again. Compare the totals each player earned as scorer. The higher total wins; equal totals tie.",
   "A sample round",
   "B and 1 give 3; then 3 and A give 2. C and 2 remain: 9. Your total is 14.",
   "Challenge and answer",

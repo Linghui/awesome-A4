@@ -1,0 +1,5 @@
+# Sources and verification
+
+- [Barker and Korf, Solving Dots-And-Boxes](https://ojs.aaai.org/index.php/AAAI/article/download/8144/8002#page=3), abstract two-box handout tactic. Standard game concept and tactics only; original teaching diagrams, original strips and scoring exercise, independent wording. Credited here and dedicated under CC0 1.0 for the independently contributed material.
+- This is a one-position, no-writing walkthrough, not another blank Dots & Boxes game sheet. The site's 4-in-1 pack teaches basic play, not the handout or comparing the two continuations.
+- Model: a box scores when its two adjacent vertical edges are marked, since the two horizontals are prefilled. Closing a box (or two) keeps the turn; scoring no box passes it. With only A0 preset, minimax over remaining nine edges gives 6:2 under best play. After A1, A2 followed by A3 and forced opening of B gives 3:5; A3 immediately after A1 hands off two at A2 and gives 6:2 if both then maximize. This is only the illustrated position, not a general guarantee. Digitally tested, not physical play-tested.
