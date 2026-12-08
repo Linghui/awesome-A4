@@ -1,0 +1,3 @@
+# Sources and rights
+The World Puzzle Federation example rule describes taller towers hiding shorter towers: https://worldpuzzle.org/wp-content/uploads/2026/10/WPC2026_IB_Final.pdf#page=64 . No example grid, layout or wording was reproduced. Our one-row adaptation, worked example, vectors, two new clues and text are CC0 1.0.
+Checked all 24 possible permutations for A and B; each with its given slot and two end counts has exactly one solution. In the separate illustrated example 2,1,4,3, the left view reads 2 then 4, the right view reads 3 then 4. The no-tools oral replay invites the pair to ask whether its new clues produce multiple answers rather than assuming uniqueness.

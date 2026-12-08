@@ -1,0 +1,5 @@
+# Sources and reuse
+
+The [English Heritage Helmsley Castle teachers’ kit, page 82](https://www.english-heritage.org.uk/siteassets/home/learn/teaching-resources/learning-resources-sections/helmsley-castle-teachers-kit_2025.pdf#page=82) is the factual reference for the traditional placement, line-of-three capture, protected mills, and finish conditions. No source text, package, board image, photo, or graphic is included. Title names the traditional game; no conclusion is drawn about its exact historical origin. All diagrams, worked example, explanations and translations are original, CC0 1.0. The short edition expressly disallows flying and adds a forty-slide cap, not a claim about universal rules.
+
+Single black-and-white A4 sheet for two people, plus nine scrap paper pieces marked with rings and nine with crosses. Keep the print and pieces for later games; a scrap can be used to count turns. Choose a starter and switch players next game. No color is required. Model asserts all dots, edges and mills, capture exceptions, legal/illegal moves and finish precedence. No physical playtest or native-speaker check claimed.

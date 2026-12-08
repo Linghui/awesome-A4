@@ -1,0 +1,5 @@
+# Sources and reuse
+
+The Science Museum Group's collection record [Soroban Japanese abacus, 2001](https://collection.sciencemuseumgroup.org.uk/objects/co8001107/soroban-japanese-abacus-2001) verifies the modern one-above/four-below construction and bead values. The [Smithsonian Japanese abacus collection](https://www.si.edu/spotlight/the-abacus-the-numeral-frame-and-counters/the-japanese-abacus) distinguishes modern examples from older instruments. Neither source's photograph, text, worksheet or artwork was reproduced. The diagrams, example numbers, instructions and multilingual copy here are independently authored and CC0 1.0.
+
+One monochrome A4 side for an adult and a child or two learners. No abacus, detached counters or cutting needed. Point and explain using the whole sheet repeatedly, or draw on a scrap. This is a place value reading game, not a physical bead-operation course. Its code asserts the shown values and the replay example; paper play and native-speaker review have not been represented as done.
