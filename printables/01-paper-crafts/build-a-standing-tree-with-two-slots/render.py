@@ -9,7 +9,7 @@ def pieces():
   z.append(f'<g transform="translate({88*i} 2)"><path d="{outline}" fill="#fff" stroke="#151515" stroke-width=".6"/>')
   if i==0:z.append('<path d="M42 2v44" stroke="#222" stroke-width=".72"/>')
   else:z.append('<path d="M42 90V46" stroke="#222" stroke-width=".72"/>')
-  z.append(f'<circle cx="42" cy="46" r="1.25" fill="white" stroke="#222" stroke-width=".5"/><text x="25" y="35" font-size="6.5">{l}</text></g>')
+  z.append(f'<circle cx="42" cy="46" r="1.25" fill="none" stroke="#222" stroke-width=".5"/><text x="25" y="35" font-size="6.5">{l}</text></g>')
  return ''.join(z)+'</svg>'
 def top_view():
  return '<svg class="joint" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 69" dir="ltr"><path d="M65 36h102M116 7v57" stroke="#222" stroke-width="2.4"/><path d="M116 27h9v9" fill="none" stroke="#666" stroke-width="1.2"/><text x="177" y="41" font-size="14">A</text><text x="125" y="14" font-size="14">B</text></svg>'
