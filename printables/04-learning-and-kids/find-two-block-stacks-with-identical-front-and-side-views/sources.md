@@ -1,0 +1,2 @@
+# Source and reuse
+Original puzzle, writing and diagram under CC0 1.0. Two near-to-far row height arrays A=[[2,1],[0,1]] and B=[[2,1],[1,0]] each sum to four cubes. Their column maxima in left-to-right order are both [2,1] and their row maxima in near-to-far order are both [2,1]. Occupancy differs only in the far row and therefore an overhead view disambiguates. This demonstrates ambiguity even when total count and two orthographic silhouettes are known. It is a discrete example, not a claim that three views always suffice for every 3D object.

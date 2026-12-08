@@ -1,10 +1,1 @@
-{
-  "work_id": "find-why-this-paper-map-needs-four-patterns",
-  "concept": "find-why-this-paper-map-needs-four-patterns",
-  "description": "Assign four removable monochrome pattern cards to four regions that all share an edge with every other region; compare against an easier diagram and prove three cannot suffice. Corners alone do not count.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"find-why-this-paper-map-needs-four-patterns","concept":"find-why-this-paper-map-needs-four-patterns","description":"Assign four removable monochrome pattern cards to four regions that all share an edge with every other region; compare against an easier diagram and prove three cannot suffice. Corners alone do not count.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["b71002b02ff1318830975376d59421f007ea8d4c35a11257bf98f8e837695e07"]}

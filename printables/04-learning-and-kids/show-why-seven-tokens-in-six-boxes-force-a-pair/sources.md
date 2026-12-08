@@ -1,0 +1,2 @@
+# Source and reuse
+Original illustrations, prose and use of the standard pigeonhole principle; all authored parts dedicated CC0 1.0. No external pictures or exact wording used. With six boxes and at most one counter per box, at most six counters are placed. With at most two each, at most twelve are placed. Thus seven counters force at least two in a box and thirteen force at least three. This is not a probability exercise. The optional extension is oral and does not require thirteen cutouts. No field test asserted.

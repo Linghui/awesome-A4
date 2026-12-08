@@ -1,10 +1,1 @@
-{
-  "work_id": "trace-a-two-choice-key-for-four-paper-leaves",
-  "concept": "trace-a-two-choice-key-for-four-paper-leaves",
-  "description": "Follow two observable yes-or-no branches to sort four original leaf pictures into A–D, plus one genuinely indeterminate item with a missing edge cue. Paper shapes only, not species identification.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"trace-a-two-choice-key-for-four-paper-leaves","concept":"trace-a-two-choice-key-for-four-paper-leaves","description":"Follow two observable yes-or-no branches to sort four original leaf pictures into A–D, plus one genuinely indeterminate item with a missing edge cue. Paper shapes only, not species identification.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["c9e9a1918801ab29827c917c65d71b4e7e459cc8105349aa9f0b0adb0fda84a6"]}
