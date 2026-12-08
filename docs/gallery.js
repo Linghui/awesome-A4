@@ -45,7 +45,7 @@ const native = (code, configuredName) => {
   catch { return configuredName || code; }
 };
 const categoryText = id => locales.categories[local()]?.[id] || categories.find(c=>c.id===id)?.['name_'+local()] || '';
-let category = 'all', order = 'latest', likesState = likesURL ? 'loading' : 'offline', errorMessage = '', loadSequence = 0;
+let category = 'all', order = 'editorial', likesState = likesURL ? 'loading' : 'offline', errorMessage = '', loadSequence = 0;
 let counts = Object.create(null);
 let itemIds=new Set(items.map(x=>x.id)); const busy = new Set();
 let timer = 0;
@@ -245,7 +245,7 @@ function msgChrome() {
     o.dir='auto';
     return o;
   }));
-  sort.replaceChildren(new Option(t('latest'),'latest',order==='latest',order==='latest'),new Option(t('popular'),'popular',order==='popular',order==='popular'));
+  sort.replaceChildren(...['editorial','latest','popular'].map(value=>new Option(t(value),value,order===value,order===value)));
 }
 const fold = s => String(s || '').toLocaleLowerCase(ui()).normalize('NFD').replace(/\p{M}/gu,'');
 function buildCats() {
@@ -255,6 +255,27 @@ function buildCats() {
     const b=document.createElement('button'); b.type='button'; b.dataset.category=id; b.textContent=label; b.setAttribute('aria-pressed',String(id===category)); return b;
   }));
 }
+// Editorial starting weights affect discovery only. Never add them to user likes.
+const editorPicks = Object.freeze({
+  'family-paper-symbol-bingo': 320,
+  'draw-what-i-describe-family-cards': 312,
+  'family-story-twist-relay': 302,
+  'visual-turn-taking-cards-for-a-group': 292,
+  'family-silent-action-cards': 282,
+  'find-evidence-in-a-short-story': 270,
+  'family-spot-four-scene-differences': 258,
+  'match-domino-cards-at-the-open-ends': 247,
+  'connect-opposite-sides-on-a-pocket-hex-board': 232,
+  'sweep-the-table-with-sixteen-number-cards': 220,
+  'family-secret-message-symbol-key': 212
+});
+const categoryWeights = Object.freeze({
+  '02-games-and-cards': 96, '04-learning-and-kids': 84, '01-paper-crafts': 72
+});
+const editorialWeight = item => Object.hasOwn(editorPicks,item.id) ? editorPicks[item.id] :
+  (Object.hasOwn(categoryWeights,item.category) ? categoryWeights[item.category] : 55) +
+  (item.pages === 1 ? 36 : item.pages === 2 ? 16 : 0);
+const newer = (a,b) => (b.created_at||'').localeCompare(a.created_at||'') || items.indexOf(b)-items.indexOf(a);
 function chooseList() {
   const query = fold(search.value).trim().split(/\s+/).filter(Boolean);
   return items.filter(item=> {
@@ -262,11 +283,12 @@ function chooseList() {
     const pool = fold(itemText(item).join(' ')+' '+categoryText(item.category));
     return query.every(n=>pool.includes(n));
   }).sort((a,b)=>{
+    if(order==='editorial') return editorialWeight(b)-editorialWeight(a) || newer(a,b);
     if(order==='popular'&&likesState==='ready') {
       const countDiff = (counts[b.id] || 0) - (counts[a.id] || 0);
       if(countDiff) return countDiff;
     }
-    return (b.created_at||'').localeCompare(a.created_at||'') || items.indexOf(b)-items.indexOf(a);
+    return newer(a,b);
   });
 }
 function paintStatus() {
@@ -286,6 +308,8 @@ function paint() {
   }
   const focused=document.activeElement?.closest('button.like')?.dataset.id;
   const focusedPreview=document.activeElement?.closest('button.preview-trigger')?.dataset.previewId;
+  const editorialNote=$('editorial-note');
+  if(editorialNote) editorialNote.hidden=order!=='editorial';
   const visible=chooseList();
   const fragment=document.createDocumentFragment();
   visible.forEach(item=>{
@@ -294,6 +318,11 @@ function paint() {
     const dl=card.querySelector('.download'), href=printablePath(ed.pdf);
     if(!href) return;
     card.querySelector('.card-category').textContent=categoryText(item.category);
+    const pick=card.querySelector('.editorial-pick');
+    if(pick && order==='editorial' && Object.hasOwn(editorPicks,item.id)) {
+      pick.textContent=t('editorialBadge');
+      pick.hidden=false;
+    }
     const heading=card.querySelector('.card-title'), work=discovery?.works?.[item.id]?.[local()];
     if (typeof work==='string' && /^works\/[a-zA-Z0-9_-]+\/[a-z]+\/$/.test(work)) {
       const a=document.createElement('a'); a.href=work; a.textContent=title; heading.append(a);
