@@ -1,0 +1,10 @@
+{
+  "work_id": "bridge-the-islands-to-match-their-numbers",
+  "concept": "bridge-the-islands-to-match-their-numbers",
+  "description": "Build a connected island graph using nearest horizontal or vertical bridge pairs and degree clues; one original unique seven-island layout, cover keys, replay by coaching another solver.",
+  "owner": "awesome-A4 editorial team (Jarvis)",
+  "status": "claimed",
+  "source_ids": [],
+  "item_urls": [],
+  "fingerprints": []
+}

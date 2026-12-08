@@ -1,0 +1,10 @@
+{
+  "work_id": "estimate-ground-cover-with-twenty-marked-points",
+  "concept": "estimate-ground-cover-with-twenty-marked-points",
+  "description": "Use a fictional overhead patch of ground with twenty predefined markers to estimate plant cover. Count point hits, then compare two estimates; not a land survey or species estimate.",
+  "owner": "awesome-A4 editorial team (Jarvis)",
+  "status": "claimed",
+  "source_ids": [],
+  "item_urls": [],
+  "fingerprints": []
+}
