@@ -111,3 +111,6 @@ html:has(.image-preview[open]) { overflow:hidden; }
 @media(max-width:540px){.home-social{margin-block-end:1.45rem}}
 
 .card-meta{display:flex;align-items:center;flex-wrap:wrap;gap:.25rem .48rem;margin-block-end:.4rem}.card-meta .card-category{margin:0}
+
+/* One heart, with a plainly attributed editorial share. */
+.card-foot{flex-wrap:wrap}.like{min-inline-size:0;max-inline-size:100%;align-items:center;gap:.45rem}.like>svg{flex:none}.like-values{display:flex;flex-direction:column;align-items:start;min-inline-size:0;line-height:1.08}.like-count{font-variant-numeric:tabular-nums}.like-breakdown{margin-block-start:.2rem;font-size:.685rem;font-weight:620;line-height:1.18;text-align:start;overflow-wrap:anywhere}

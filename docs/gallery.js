@@ -255,26 +255,37 @@ function buildCats() {
     const b=document.createElement('button'); b.type='button'; b.dataset.category=id; b.textContent=label; b.setAttribute('aria-pressed',String(id===category)); return b;
   }));
 }
-// Editorial starting weights affect discovery only. Never add them to user likes.
-const editorPicks = Object.freeze({
-  'family-paper-symbol-bingo': 320,
-  'draw-what-i-describe-family-cards': 312,
-  'family-story-twist-relay': 302,
-  'visual-turn-taking-cards-for-a-group': 292,
-  'family-silent-action-cards': 282,
-  'find-evidence-in-a-short-story': 270,
-  'family-spot-four-scene-differences': 258,
-  'match-domino-cards-at-the-open-ends': 247,
-  'connect-opposite-sides-on-a-pocket-hex-board': 232,
-  'sweep-the-table-with-sixteen-number-cards': 220,
-  'family-secret-message-symbol-key': 212
+// Editorial recommendations are published site values, not votes. IDs give
+// existing and newly added works a stable 11–19 editorial starting value.
+function editorialLikes(item) {
+  let hash = 2166136261;
+  for (let i=0; i<item.id.length; i++) hash = Math.imul(hash ^ item.id.charCodeAt(i), 16777619);
+  const baseline = 11 + (hash >>> 0) % 9;
+  const category = Object.hasOwn(editorialUseBonuses, item.category) ? editorialUseBonuses[item.category] : 0;
+  const pick = Object.hasOwn(editorialPickBonuses, item.id) ? editorialPickBonuses[item.id] : 0;
+  // Short playable or teachable formats are easy to print and use in groups.
+  const lightweight = category ? (item.pages === 1 ? 3 : item.pages === 2 ? 1 : 0) : 0;
+  return baseline + category + lightweight + pick;
+}
+const editorialUseBonuses = Object.freeze({
+  '02-games-and-cards': 5, '04-learning-and-kids': 4, '01-paper-crafts': 2
 });
-const categoryWeights = Object.freeze({
-  '02-games-and-cards': 96, '04-learning-and-kids': 84, '01-paper-crafts': 72
+// Explicit bonuses for editor-curated family and classroom activities.
+// These reflect use cases, not audience activity or inferred engagement.
+const editorialPickBonuses = Object.freeze({
+  'family-paper-symbol-bingo': 18,
+  'draw-what-i-describe-family-cards': 18,
+  'family-story-twist-relay': 17,
+  'visual-turn-taking-cards-for-a-group': 16,
+  'family-silent-action-cards': 15,
+  'find-evidence-in-a-short-story': 14,
+  'family-spot-four-scene-differences': 13,
+  'match-domino-cards-at-the-open-ends': 12,
+  'connect-opposite-sides-on-a-pocket-hex-board': 11,
+  'sweep-the-table-with-sixteen-number-cards': 10,
+  'family-secret-message-symbol-key': 10
 });
-const editorialWeight = item => Object.hasOwn(editorPicks,item.id) ? editorPicks[item.id] :
-  (Object.hasOwn(categoryWeights,item.category) ? categoryWeights[item.category] : 55) +
-  (item.pages === 1 ? 36 : item.pages === 2 ? 16 : 0);
+const interpolateCount = (key,count) => t(key).replace('{n}', num(count));
 const newer = (a,b) => (b.created_at||'').localeCompare(a.created_at||'') || items.indexOf(b)-items.indexOf(a);
 function chooseList() {
   const query = fold(search.value).trim().split(/\s+/).filter(Boolean);
@@ -283,7 +294,7 @@ function chooseList() {
     const pool = fold(itemText(item).join(' ')+' '+categoryText(item.category));
     return query.every(n=>pool.includes(n));
   }).sort((a,b)=>{
-    if(order==='editorial') return editorialWeight(b)-editorialWeight(a) || newer(a,b);
+    if(order==='editorial') return editorialLikes(b)-editorialLikes(a) || newer(a,b);
     if(order==='popular'&&likesState==='ready') {
       const countDiff = (counts[b.id] || 0) - (counts[a.id] || 0);
       if(countDiff) return countDiff;
@@ -359,9 +370,14 @@ function paint() {
     btn.dataset.id=item.id; btn.dataset.title=title;
     btn.setAttribute('aria-pressed', String(liked));
     btn.setAttribute('aria-disabled', String(!ready || busy.has(item.id)));
-    btn.setAttribute('aria-label',(liked?t('unlike'):t('like'))+': '+title+(ready?' · '+num(counts[item.id]||0):''));
-    btn.title=ready?(liked?t('unlike'):t('like')):t(likesState==='loading'?'loadingLikes':'unavailable');
-    btn.querySelector('span').textContent=ready?num(counts[item.id]||0):'–';
+    const editors = editorialLikes(item), votes = counts[item.id] || 0;
+    const editorSummary = interpolateCount('editorLikeCount', editors);
+    const voteSummary = ready ? interpolateCount('userLikeCount', votes) : t(likesState==='loading'?'loadingLikes':'unavailable');
+    const likeDetails = editorSummary + ' · ' + voteSummary;
+    btn.setAttribute('aria-label',(liked?t('unlike'):t('like'))+': '+title+' · '+likeDetails);
+    btn.title=likeDetails;
+    btn.querySelector('.like-count').textContent=num(ready ? BigInt(editors)+BigInt(votes) : editors);
+    btn.querySelector('.like-breakdown').textContent=ready ? interpolateCount('includesEditorLikes', editors) : t('editorLikesOnly');
     fragment.append(card);
   });
   gallery.replaceChildren(fragment);
