@@ -1,0 +1,73 @@
+{
+  "id": "coordinate-mystery-picture",
+  "category": "04-learning-and-kids",
+  "license": "CC0-1.0",
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil",
+    "ruler (optional)"
+  ],
+  "ink_friendly": true,
+  "created_at": "2026-12-07",
+  "tags": [
+    "coordinates",
+    "four-quadrants",
+    "plotting",
+    "mystery-picture",
+    "geometry"
+  ],
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "i18n": {
+    "en": {
+      "title": "Mystery picture: plot the points",
+      "summary": "Plot 29 ordered pairs, join each part in order, and a hidden picture appears.",
+      "instructions": "Two A4 pages, one side · pencil, ruler optional · page 2 is the answer key"
+    },
+    "zh": {
+      "title": "坐标寻宝：连点成画",
+      "summary": "在四象限坐标纸上描出 29 个点，按顺序连线，隐藏的图案就会出现。",
+      "instructions": "A4 两页 · 单面 · 铅笔，直尺可选 · 第 2 页是答案"
+    },
+    "fr": {
+      "title": "Image mystère : place les points",
+      "summary": "Place 29 couples de coordonnées, relie chaque partie dans l'ordre et une image cachée apparaît.",
+      "instructions": "Deux pages A4, recto · crayon, règle facultative · la page 2 est le corrigé"
+    },
+    "es": {
+      "title": "Imagen misteriosa: dibuja los puntos",
+      "summary": "Ubica 29 pares ordenados, une cada parte en orden y aparecerá un dibujo oculto.",
+      "instructions": "Dos páginas A4, una cara · lápiz, regla opcional · la página 2 es la clave"
+    },
+    "sw": {
+      "title": "Picha ya siri: chora pointi",
+      "summary": "Weka jozi 29 za nambari, unganisha kila sehemu kwa mpangilio, na picha iliyofichwa itaonekana.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · penseli, rula si lazima · ukurasa wa 2 ni majibu"
+    },
+    "pt": {
+      "title": "Imagem misteriosa: marque os pontos",
+      "summary": "Marque 29 pares ordenados, ligue cada parte na ordem e um desenho escondido aparece.",
+      "instructions": "Duas páginas A4, um lado · lápis, régua opcional · a página 2 é o gabarito"
+    },
+    "ar": {
+      "title": "صورة مجهولة: ارسم النقاط",
+      "summary": "حدّد 29 زوجاً مرتّباً، وصِل كل جزء بالترتيب، فتظهر صورة مخفية.",
+      "instructions": "صفحتان بحجم A4، وجه واحد · قلم رصاص، والمِسطرة اختيارية · الصفحة 2 هي مفتاح الإجابة"
+    }
+  },
+  "title_en": "Mystery picture: plot the points",
+  "summary_en": "Plot 29 ordered pairs, join each part in order, and a hidden picture appears.",
+  "instructions_en": "Two A4 pages, one side · pencil, ruler optional · page 2 is the answer key",
+  "title_zh": "坐标寻宝：连点成画",
+  "summary_zh": "在四象限坐标纸上描出 29 个点，按顺序连线，隐藏的图案就会出现。",
+  "instructions_zh": "A4 两页 · 单面 · 铅笔，直尺可选 · 第 2 页是答案"
+}

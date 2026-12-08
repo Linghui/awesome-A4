@@ -1,0 +1,73 @@
+{
+  "id": "geometry-geoboard-cards",
+  "category": "07-math-code-makers",
+  "license": "CC0-1.0",
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil",
+    "ruler"
+  ],
+  "ink_friendly": true,
+  "created_at": "2026-12-07",
+  "tags": [
+    "area",
+    "perimeter",
+    "dot-grid",
+    "pick-theorem",
+    "geometry"
+  ],
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "i18n": {
+    "en": {
+      "title": "Dot paper: area and perimeter",
+      "summary": "A 1 cm dot grid for drawing polygons, plus Pick's theorem for checking area.",
+      "instructions": "One A4 sheet, one side · pencil and ruler · the dots are exactly 1 cm apart at 100% print size"
+    },
+    "zh": {
+      "title": "点阵纸：面积与周长",
+      "summary": "一张 1 厘米点阵纸，画多边形，再用皮克定理核对面积。",
+      "instructions": "A4 一张 · 单面 · 铅笔和直尺 · 按 100% 打印时点距正好 1 厘米"
+    },
+    "fr": {
+      "title": "Papier pointé : aire et périmètre",
+      "summary": "Une grille de points espacés de 1 cm pour dessiner des polygones, puis le théorème de Pick pour vérifier l'aire.",
+      "instructions": "Une feuille A4, recto · crayon et règle · les points sont espacés de 1 cm à l'impression à 100 %"
+    },
+    "es": {
+      "title": "Papel punteado: área y perímetro",
+      "summary": "Una cuadrícula de puntos separados 1 cm para dibujar polígonos y comprobar el área con el teorema de Pick.",
+      "instructions": "Una hoja A4, una cara · lápiz y regla · los puntos están a 1 cm exactos al imprimir al 100 %"
+    },
+    "sw": {
+      "title": "Karatasi ya nukta: eneo na mzingo",
+      "summary": "Gridi ya nukta zenye umbali wa sm 1 kwa kuchora poligoni, pamoja na nadharia ya Pick ya kukagua eneo.",
+      "instructions": "Karatasi moja ya A4, upande mmoja · penseli na rula · nukta ziko sm 1 mbali kwa uchapishaji wa 100%"
+    },
+    "pt": {
+      "title": "Papel pontilhado: área e perímetro",
+      "summary": "Uma malha de pontos espaçados 1 cm para desenhar polígonos e conferir a área com o teorema de Pick.",
+      "instructions": "Uma folha A4, um lado · lápis e régua · os pontos ficam a 1 cm exatos na impressão em 100%"
+    },
+    "ar": {
+      "title": "ورق منقّط: المساحة والمحيط",
+      "summary": "شبكة نقاط متباعدة 1 سم لرسم المضلّعات، مع مبرهنة بيك للتحقّق من المساحة.",
+      "instructions": "ورقة A4 واحدة، وجه واحد · قلم رصاص ومِسطرة · النقاط متباعدة 1 سم تماماً عند الطباعة بنسبة 100%"
+    }
+  },
+  "title_en": "Dot paper: area and perimeter",
+  "summary_en": "A 1 cm dot grid for drawing polygons, plus Pick's theorem for checking area.",
+  "instructions_en": "One A4 sheet, one side · pencil and ruler · the dots are exactly 1 cm apart at 100% print size",
+  "title_zh": "点阵纸：面积与周长",
+  "summary_zh": "一张 1 厘米点阵纸，画多边形，再用皮克定理核对面积。",
+  "instructions_zh": "A4 一张 · 单面 · 铅笔和直尺 · 按 100% 打印时点距正好 1 厘米"
+}
