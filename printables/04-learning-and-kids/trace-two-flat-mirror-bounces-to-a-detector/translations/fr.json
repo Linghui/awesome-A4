@@ -1,0 +1,8 @@
+[
+  "Suis un rayon après deux miroirs",
+  "La flèche lance un rayon imaginaire. Les deux gros traits obliques sont des miroirs plans à 45° par rapport à la grille. Les pointillés guident ton doigt.",
+  "Suis la grille en ligne droite jusqu’au miroir. Passe de l’horizontale à la verticale, ou inversement. Le nouveau trajet reste du même côté du miroir que le trajet d’arrivée.",
+  "Quel détecteur le rayon atteint-il, P ou Q ? Et si le miroir du haut avait la même inclinaison que celui du bas ? Reste sur le dessin ; ne fais pas l’essai avec un laser.",
+  "Réponse : dans le dessin, le rayon va à droite, monte, puis va à gauche vers P. Si les miroirs ont la même inclinaison, il va à droite, monte, puis va à droite vers Q. Les angles sont égaux quand on les mesure depuis une droite perpendiculaire au miroir.",
+  "Pour rejouer, une personne choisit l’inclinaison d’un miroir et l’autre suit le trajet au doigt."
+]

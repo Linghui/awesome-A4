@@ -1,0 +1,10 @@
+[
+  "Monte le total caché ou dis « Vérifie »",
+  "Découpez les deux séries. Deux personnes. Chacune prend une série 1, 2, 3. Choisis secrètement une de tes cartes et cache-la sous du papier plié. Garde les deux autres cachées aussi.",
+  "La première personne annonce un minimum de 3 à 6 pour la somme des deux cartes choisies. L’autre dit « Vérifie » ou annonce un minimum plus élevé, sans dépasser 6. Continuez à tour de rôle. À 6, seule la vérification est possible.",
+  "À « Vérifie », retournez seulement les deux cartes choisies. Si la somme atteint ou dépasse le dernier minimum, la personne qui l’a annoncé gagne. Sinon, celle qui a demandé de vérifier gagne. Aucun enjeu d’argent.",
+  "Première série",
+  "Deuxième série",
+  "Exemple : le dernier minimum est 5. Avec 2 et 3, l’annonce gagne ; avec 2 et 1, la vérification gagne.",
+  "Choisissez de nouvelles cartes et changez qui commence. Sans ciseaux, écrivez 1, 2 et 3 en deux exemplaires sur des bouts de papier."
+]

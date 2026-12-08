@@ -1,0 +1,10 @@
+[
+  "Raise the hidden total or say Check",
+  "Cut out both sets. Two players. Each takes one set of 1, 2 and 3. Each secretly chooses one of those cards and hides it under folded scrap paper. Keep the other two cards hidden, too.",
+  "The first player names a claim from 3 to 6: the two chosen cards add up to at least that much. The other player can say Check or name a higher claim, up to 6. Keep alternating. At 6, checking is the only option.",
+  "When someone says Check, turn up only both chosen cards. If the sum is at least the last claim, the person who made it wins. Otherwise the checker wins. No stakes; just reset the cards.",
+  "First set",
+  "Second set",
+  "Example: the last claim is 5. If the cards are 2 and 3, the claimant wins. If they are 2 and 1, the checker wins.",
+  "Play again by choosing new cards and switching who makes the first claim. No scissors? Write 1, 2 and 3 twice on scrap pieces."
+]
