@@ -27,7 +27,7 @@ def grid(ix,givens,symbols):
   if k in givens:q.append(f'<text x="{x+6}" y="{y+8.1}" text-anchor="middle" font-size="6.5">{givens[k]}</text>')
  for a,b,s in symbols:
   assert b==a+1 and a//4==b//4
-  q.append(f'<text x="{25.5+17*(a%4)}" y="{25+17*(a//4)}" text-anchor="middle" font-size="5.5" font-weight="600">{"&lt;" if s else "&gt;"}</text>')
+  q.append(f'<text x="{25.5+17*(a%4)}" y="{25+17*(a//4)}" text-anchor="middle" text-anchor="middle" font-size="5.5" font-weight="600">{"&lt;" if s else "&gt;"}</text>')
  return ''.join(q)+'</svg>'
 picture='<div class="grids">'+''.join(grid(i,g,s) for i,(g,s,k) in zip(('1','2'),cases))+'</div>'
 css='''@page{size:A4;margin:15mm}body{margin:0;font:12pt/1.34 "Noto Sans",sans-serif;color:#171717}h1{font-size:23pt;line-height:1.08;margin:0 0 3mm}p{margin:3mm 0}.grids{display:flex;direction:ltr;gap:4mm;justify-content:center}.grids svg{width:72mm;display:block}.answer{border-top:1px dashed #777;padding-top:3mm}.numbers{font-weight:600;white-space:nowrap}html[lang=ar] body{font-family:"Noto Sans Arabic",sans-serif}html[lang=zh-Hans] body{font-family:"Noto Sans CJK SC",sans-serif}html[lang=zh-Hans] h1{font-weight:400}'''
