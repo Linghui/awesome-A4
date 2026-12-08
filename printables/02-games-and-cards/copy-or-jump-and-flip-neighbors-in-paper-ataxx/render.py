@@ -15,6 +15,8 @@ def move(board,src,dst):
  return b
 one=move(start,(0,0),(1,1));two=move(one,(4,0),(2,0))
 assert len(one)==5 and one[(0,0)]=='o' and (4,0) not in two and two[(1,1)]=='s' and two[(0,0)]=='o'
+three=move(two,(0,0),(2,1))
+assert (0,0) not in three and three[(1,1)]==three[(2,0)]==three[(2,1)]=="o"
 assert sum(dist((2,2),p)==1 for p in product(range(5),repeat=2))==8 and sum(dist((2,2),p)==2 for p in product(range(5),repeat=2))==16
 def art():
  def txt(x,y,s,sz=4.6):return f'<text x="{x}" y="{y}" font-size="{sz}" text-anchor="middle" dominant-baseline="middle">{s}</text>'
