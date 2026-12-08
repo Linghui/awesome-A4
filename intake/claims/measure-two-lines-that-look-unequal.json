@@ -1,10 +1,1 @@
-{
-  "work_id": "measure-two-lines-that-look-unequal",
-  "concept": "Measure two lines that look unequal",
-  "description": "Müller-Lyer look and verify with original vectors plus a cut-out comparison strip, printed shafts of exactly the same length despite fins. Report appearance as subjective, equal length digital geometry, no copied figure.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"measure-two-lines-that-look-unequal","concept":"Measure two lines that look unequal","description":"Müller-Lyer look and verify with original vectors plus a cut-out comparison strip, printed shafts of exactly the same length despite fins. Report appearance as subjective, equal length digital geometry, no copied figure.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["eda20e311a3443fd0e92501a81dccb286e05b98271e8e402efeaf4bf4a46ac86"]}
