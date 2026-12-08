@@ -1,0 +1,4 @@
+# Source and reuse
+Henry Ernest Dudeney, [The Canterbury Puzzles and Other Curious Problems](https://www.gutenberg.org/cache/epub/27635/pg27635-images.html), discusses the game of Kayles. This independent tabletop edition uses original drawings, layout and explanations, dedicated CC0 1.0. No historical art or rule wording copied.
+
+Both starts use fixed occupied slots and the last legal move wins. Enumerated both seven- and eight-pin move trees; removing the center in the seven setup or the central pair in the eight setup leaves mirror positions. Every legal opposite move can be mirrored after those starts since the center is clear and neither player shifts counters into gaps. Removing the center is not the only winning opening from seven slots. No real throwing actions or field test.

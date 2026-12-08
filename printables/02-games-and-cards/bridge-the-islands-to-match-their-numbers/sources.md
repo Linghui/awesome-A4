@@ -1,0 +1,4 @@
+# Source and reuse
+[Nikoli's Hashiwokakero rules](https://www.nikoli.co.jp/ja/puzzles/hashiwokakero/) document adjacent horizontal or vertical islands, fixed degree, single connectivity, maximum two bridges, and no crossings. This is an independently constructed original diagram, clues, proof and wording; CC0 1.0 applies only to our original material, not Nikoli's. No third-party diagrams, branding, or exercise reproduced.
+
+The one produced solution uses AE=1, BC=1, BD=1, CF=0, DE=1, EG=1 and FG=2. An exhaustive enumeration with each of the seven eligible pairs assigned zero, one or two bridges verified that exactly one degree-correct, non-crossing, fully connected graph exists. In particular C–F conflicts with D–E; using C–F would make B–D double and isolate B–D from the full graph. The answer is repeated at reduced scale so the same sheet can be reused with the key covered. A pencil is optional.
