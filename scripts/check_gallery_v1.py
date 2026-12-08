@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 import hashlib
 import json
+import re
 from stage_gallery_v1 import LANGS, ITEM_KEYS, FIELDS, assignment
 
 
@@ -36,7 +37,13 @@ def check(site):
     page = RootPage((site / "index.html").read_text(encoding="utf-8"))
     manifest = json.loads(page.manifest)
     assert manifest["schema"] == 1 and set(manifest["locales"]) == set(LANGS)
-    assert {"gallery-player-v1.js", "gallery-chrome-v1.js", "page-share.js", "a4-analytics.js?v=1"} <= set(page.scripts)
+    assert {"page-share.js", "a4-analytics.js?v=1"} <= set(page.scripts)
+    for name in ("gallery-player-v1.js", "gallery-chrome-v1.js"):
+        matching = [src for src in page.scripts if src.partition("?")[0] == name]
+        assert len(matching) == 1, f"Expected exactly one staged gallery script: {name}"
+        assert re.fullmatch(rf"{re.escape(name)}(?:\?v=[A-Za-z0-9._-]+)?", matching[0]), (
+            f"Invalid cache version on staged gallery script: {name}"
+        )
     assert not any(s.split("?")[0] in ("data.js", "discovery-data.js", "gallery-locales.js", "gallery.js") for s in page.scripts)
     assert (site / "gallery-player-v1.js").read_bytes() == (site / "gallery.js").read_bytes()
     assert not assignment(site / "gallery-chrome-v1.js", "A4_LOCALES")["items"]
