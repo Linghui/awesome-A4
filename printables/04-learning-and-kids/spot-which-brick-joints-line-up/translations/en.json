@@ -1,0 +1,9 @@
+[
+  "Which brick joints line up?",
+  "A joint is the line between two bricks. Look only at the joints that run up and down inside each wall, not the outside edges.",
+  "Cover the answer. At the top of each wall, find an upright joint. Trace straight down without turning. How many joints let you go all the way through the four rows?",
+  "A · First wall",
+  "B · Second wall",
+  "Answer: A has three uninterrupted paths. B has none: every other row shifts by half a brick. A joint lands over the middle of a brick in the next row.",
+  "Play again: one person points to a joint, the other finds where it stops. Look for these patterns on a wall you can view safely. This sheet compares patterns, not wall strength."
+]

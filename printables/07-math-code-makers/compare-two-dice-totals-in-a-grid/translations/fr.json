@@ -1,0 +1,9 @@
+[
+  "Deux dés : quelle somme est la plus probable ?",
+  "Fais un pronostic : avec deux dés équilibrés à six faces lancés indépendamment, quelle somme est la plus probable, 7 ou 2 ? Ou sont-elles aussi probables ?",
+  "Le premier dé donne la ligne ; le second donne la colonne. La case indique la somme. Faire 1 puis 6 et faire 6 puis 1 sont deux résultats distincts.",
+  "Premier dé à gauche · second dé en haut",
+  "Cache la réponse. Montre chaque 7, puis chaque 2. Combien y en a-t-il ?",
+  "Réponse : les 36 cases sont équiprobables. Six donnent 7, une seule donne 2. Les chances sont de 6 sur 36 et de 1 sur 36.",
+  "Compare 6 et 8 : chacun apparaît cinq fois. Proposez une autre comparaison à tour de rôle. Montrez les cases sans écrire pour réutiliser la feuille."
+]

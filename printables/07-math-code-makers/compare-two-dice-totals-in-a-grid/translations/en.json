@@ -1,0 +1,9 @@
+[
+  "Two dice: which total is more likely?",
+  "Predict first: with two fair six-sided dice rolled independently, is a total of 7 or 2 more likely? Or are they equally likely?",
+  "Choose a row for the first die and a column for the second. The square shows their sum. For example, 1 then 6 and 6 then 1 are two different results.",
+  "First die down the side · second die across the top",
+  "Point to every 7 and every 2. Count each type. Cover the answer before you start.",
+  "Check: All 36 squares are equally likely. There are six ways to make 7, but just one way to make 2. The chances are 6 in 36 and 1 in 36, respectively.",
+  "Play again with 6 and 8. Both have five squares. Take turns posing a new comparison; point rather than write to reuse the sheet."
+]
