@@ -1,0 +1,3 @@
+# Sources and rights
+
+Factual reference for perpendicular tear and bend observations: [Cornell University Library, Preservation and Conservation Tutorial: Paper](https://chinapreservationtutorial.library.cornell.edu/content/paper/). [University of Utah, Opening Artists’ Books: Grain Direction](https://oab.lib.utah.edu/artist_book_term/grain-direction/) discusses easier folding on the same axis. No sources’ artwork or wording reproduced. Original sheet CC0 1.0. Actual grain and the clarity of results depend on the paper. This sheet is a comparative observation, not a paper conservation or repair procedure. No physical or native review was performed.
