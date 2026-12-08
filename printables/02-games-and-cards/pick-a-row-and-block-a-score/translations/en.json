@@ -1,0 +1,14 @@
+[
+  "Pick a row, block a score",
+  "A two-player strategy game where one chooses a row and the other a column.",
+  "Ages 8+ · 2 players · about 5–8 min · pencil and eraser or scrap markers",
+  "Two roles",
+  "The scorer wants a high total; the blocker wants it low. Point to your choice before the other person chooses. Each turn uses only rows and columns not yet taken.",
+  "Round 1: The scorer picks a row. The blocker picks a column. Take the number where they meet.",
+  "Round 2: The blocker picks a column first. The scorer picks a row. Take their number. Round 3: Take the only number left.",
+  "After each number, cross out or cover its whole row and column. Add the three numbers. Clear the board, swap roles and play again. The higher of your two totals as scorer wins; equal totals tie.",
+  "A sample round",
+  "B and 1 give 3; then 3 and A give 2. C and 2 remain: 9. Your total is 14.",
+  "Challenge and answer",
+  "On this board, B is the strongest first row when both players choose well: B guarantees 14. A guarantees 12; C guarantees 13."
+]

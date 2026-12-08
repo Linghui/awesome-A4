@@ -1,0 +1,14 @@
+[
+  "Escolha uma linha, bloqueie a pontuação",
+  "Jogo de estratégia para duas pessoas: uma escolhe a linha, outra escolhe a coluna.",
+  "A partir de 8 anos · 2 pessoas · cerca de 5–8 min · lápis e borracha ou marcadores de papel",
+  "Dois papéis",
+  "Uma pessoa tenta somar o máximo; a outra tenta limitar o total. Mostrem suas escolhas em ordem. Escolham apenas linhas e colunas ainda livres.",
+  "Rodada 1: quem soma escolhe uma linha. Quem bloqueia escolhe uma coluna. Anotem o número no cruzamento.",
+  "Rodada 2: quem bloqueia escolhe primeiro uma coluna; quem soma escolhe uma linha. Anotem esse número. Rodada 3: anotem o único número que restar.",
+  "Após cada número, risquem ou cubram toda a linha e a coluna dele. Somem os três números. Limpem o tabuleiro, invertam os papéis e joguem de novo. Vence quem obtiver a maior pontuação no papel de quem soma. Totais iguais dão empate.",
+  "Exemplo de partida",
+  "B e 1 dão 3; depois 3 e A dão 2. Sobram C e 2: 9. Total: 14.",
+  "Desafio e resposta",
+  "Se as duas pessoas jogarem bem, B é a melhor primeira linha: garante 14. A garante 12; C garante 13."
+]

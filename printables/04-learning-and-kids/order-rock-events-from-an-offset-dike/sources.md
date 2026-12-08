@@ -1,0 +1,5 @@
+# Put four rock events in order
+
+Geological principles only: [NPS Cross-cutting Relationships](https://home.nps.gov/articles/geologic-principles-cross-cutting-relationships.htm), [NPS Superposition and Original Horizontality](https://www.nps.gov/articles/geologic-principles-superposition-and-original-horizontality.htm), and [USGS Powell Expedition—Geologic Time](https://www.usgs.gov/news/powell-expedition-geologic-time-then-and-now). Original teaching diagram, labels and narration under CC0 1.0. No agency images, wording, or art reproduced.
+
+A and B are two initially horizontal sedimentary layers with A below B. A dike C crosses their planar contact in the original geometry. The renderer clips the two sides along D and translates the right side down 13 SVG units, offsetting the dike and the contact together; dark D designates the fault. The first three age constraints and C preceding D leave a unique order, not a calendar age. Repeat orally from this invented cross-section; no sampling, cutting, climbing or other equipment. Digital verification only.

@@ -1,0 +1,14 @@
+[
+  "Elige una fila, bloquea la puntuación",
+  "Juego de estrategia para dos: una persona elige la fila y la otra la columna.",
+  "Desde 8 años · 2 personas · 5–8 min aprox. · lápiz y goma o marcas de papel",
+  "Dos papeles",
+  "Quien suma busca un total alto; quien bloquea, uno bajo. Señalen su elección por turnos. Solo valen las filas y las columnas que aún no se han usado.",
+  "Ronda 1: quien suma elige una fila. Quien bloquea elige una columna. Anoten el número del cruce.",
+  "Ronda 2: quien bloquea elige primero una columna; quien suma, después una fila. Anoten el cruce. Ronda 3: anoten el único número que queda.",
+  "Tras cada número, tachen o tapen toda su fila y su columna. Sumen los tres números. Limpien el tablero, cambien los papeles y jueguen de nuevo. Gana quien obtiene más puntos al sumar; si igualan, hay empate.",
+  "Una partida de ejemplo",
+  "B y 1 dan 3; luego 3 y A dan 2. Quedan C y 2: 9. Total: 14.",
+  "Reto y respuesta",
+  "Si ambas personas eligen bien, B es la mejor primera fila: garantiza 14. A garantiza 12; C, 13."
+]
