@@ -1,0 +1,74 @@
+{
+  "id": "the-necklace-pocket-zine",
+  "category": "03-public-domain-books",
+  "title_en": "The Necklace — 1-Sheet 8-Page Pocket Book",
+  "title_zh": "项链——一纸八页公版口袋书",
+  "summary_en": "Maupassant's public-domain story retold in six short chapters. Print one landscape A4 sheet, cut one slit, fold, and read an 8-page pocket book in seven languages.",
+  "summary_zh": "莫泊桑的公版故事，用六个短章重新讲述。横向打印一张 A4，剪一刀、折一折，就得到一本七语种的 8 页口袋书。",
+  "instructions_en": "Print 1 landscape A4 sheet single-sided at 100%, follow the fold guide on the back cover, and cut only the centre slit.",
+  "instructions_zh": "横向 100% 实际大小单面打印 1 页 A4，按封底图示折叠，只在中央实线处剪一刀。",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "landscape",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors"
+  ],
+  "ink_friendly": true,
+  "license": "Public Domain / CC0-1.0",
+  "tags": [
+    "zine",
+    "public-domain",
+    "maupassant",
+    "reading",
+    "teens",
+    "multilingual",
+    "low-data"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "The Necklace",
+      "summary": "Retold in clear language. One sheet, eight pages, a story about a borrowed shine.",
+      "instructions": "Print 1 landscape A4 sheet single-sided at 100%, follow the fold guide on the back cover, and cut only the centre slit."
+    },
+    "zh": {
+      "title": "项链",
+      "summary": "用简单清楚的语言重写的经典故事。一张纸，八页小书，一个关于借来的光鲜的故事。",
+      "instructions": "横向 100% 实际大小单面打印 1 页 A4，按封底图示折叠，只在中央实线处剪一刀。"
+    },
+    "fr": {
+      "title": "La Parure",
+      "summary": "Une version simple. Une feuille, huit pages, une histoire d’éclat emprunté.",
+      "instructions": "Imprimez 1 feuille A4 paysage au recto à 100 %, suivez le guide de pliage au dos et coupez seulement la fente centrale."
+    },
+    "es": {
+      "title": "El collar",
+      "summary": "Versión sencilla. Una hoja, ocho páginas, una historia sobre un brillo prestado.",
+      "instructions": "Imprime 1 hoja A4 horizontal a 100 %, por una cara; sigue la guía de la contraportada y corta solo la ranura central."
+    },
+    "sw": {
+      "title": "Mkufu",
+      "summary": "Toleo rahisi. Karatasi moja, kurasa nane, hadithi ya mng’ao ulioazimwa.",
+      "instructions": "Chapisha karatasi moja ya A4 mlalo kwa 100%, upande mmoja; fuata mwongozo wa kukunja nyuma na ukate mpasuko wa katikati pekee."
+    },
+    "pt": {
+      "title": "O Colar",
+      "summary": "Versão simples. Uma folha, oito páginas, uma história sobre um brilho emprestado.",
+      "instructions": "Imprima 1 folha A4 horizontal a 100%, em um só lado; siga o guia da contracapa e corte apenas a fenda central."
+    },
+    "ar": {
+      "title": "العقد",
+      "summary": "نسخة مبسطة. ورقة واحدة، ثماني صفحات، وحكاية عن بريق مستعار.",
+      "instructions": "اطبع ورقة A4 أفقية واحدة على وجه واحد بالحجم الفعلي 100%، واتبع دليل الطي على الغلاف الخلفي، واقصص الشق الأوسط فقط."
+    }
+  }
+}
