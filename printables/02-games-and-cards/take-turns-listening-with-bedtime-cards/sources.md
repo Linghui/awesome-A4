@@ -1,0 +1,5 @@
+# Sources and reuse
+
+The broad activity was inspired by the parent-child conversation segment in [Liu Xuan’s Douyin video](https://www.douyin.com/video/7688951478236597538). The source is a reference, not a license or endorsement. No proprietary prompt, deck, logo, illustration, video screenshot, audio, or publisher layout was copied. The 48 questions, six-theme organization, rules, and visual layout are original and licensed CC0 1.0.
+
+One deck of six independent black-and-white A4 pages. A child and adult can point to a card on any printed sheet or cut the eight cards apart. Print only the sections wanted. The grown-up shares their own answer first; child can also pass; listeners do not score, correct or push for an answer. In a group, use the lighter sections unless everyone freely wants a deeper question; do not request identifying or private details or collect anyone’s answers. This is an optional game, not therapy or an outcome claim. New real-life answers and turns keep the same print usable; no writing on the cards is required. No paper session or native-speaker validation claimed.

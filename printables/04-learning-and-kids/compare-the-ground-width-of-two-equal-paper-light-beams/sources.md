@@ -1,0 +1,5 @@
+# Sources and reuse
+
+NASA Earth Observatory, [Climate and Earth’s Energy Budget](https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/), describes how equal incoming sunlight spreads over a larger area at lower angles. No original figure, text, photographed object or code was reproduced. Our beam cross-section diagrams, ground grid, prompts and translations are independent creations released CC0 1.0.
+
+The original mathematical model uses parallel rays and a fixed 20-unit width measured perpendicular to the rays. A beam at 90 degrees to the floor covers 20 units; at 30 degrees it covers 40. Equal strip depth in the unshown direction is assumed. Both are set to equal total light; no atmospheric path, reflection, real temperature or full cause of seasons is modeled. The rule is verified directly by render.py. Point to answers, compare ticks aloud, then swap who asks; the same printed paper can be reused. No light source, cutting, viewing the sun, or physical trial.
