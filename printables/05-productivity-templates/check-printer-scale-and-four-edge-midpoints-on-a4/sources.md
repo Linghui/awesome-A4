@@ -1,0 +1,4 @@
+# Sources and license
+
+- [Adobe Acrobat Help, Adjust page size for printing PDFs](https://helpx.adobe.com/acrobat/desktop/print-documents/set-up-and-print-pdfs/page-size.html) distinguishes Actual Size from Fit and explains that clipping can still happen at actual size. Use the equivalent driver setting rather than relying on a particular viewer name.
+- All diagrams, tracks, line positions, wording and translations are original and dedicated to [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Marks are nominal PDF lengths and positions, not a certified measuring instrument or a guarantee of printer behavior. The page is portrait A4 and samples only edge midpoints; print one actual production page as a check. Reuse the test report beside the shared printer until its settings or hardware change.
