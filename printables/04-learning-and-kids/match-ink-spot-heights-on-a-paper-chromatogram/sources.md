@@ -1,0 +1,3 @@
+# Sources and reuse
+
+Royal Society of Chemistry, Paper chromatography supporting resources, https://edu.rsc.org/download?ac=531296#page=15: background concept that spots travel differing distances and can be compared under identical conditions. Comparison here is evidence only, not chemical proof. All copy, model data, and original monochrome diagram are CC0 1.0. No apparatus, solvents, experiments or external materials are needed or described. Two readers point along equal heights and swap roles, then change the imaginary unknown outcome without changing or remarking the paper. About 5 minutes estimated, no physical test claimed.
