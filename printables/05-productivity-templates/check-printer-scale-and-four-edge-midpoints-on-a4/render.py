@@ -9,7 +9,7 @@ def sheet():
     def line(a,b):p.append(f'<path d="M{a[0]} {a[1]}L{b[0]} {b[1]}" stroke="#111" stroke-width=".32"/>')
     def label(x,y,s):p.append(f'<text x="{x}" y="{y}" font-size="3.4" text-anchor="middle">{s}</text>')
     for i,d in enumerate(dist):
-        x=81+i*12;y=149+i*12
+        x=W/2+(i-2)*12;y=H/2+(i-2)*12
         line((x-4,d),(x+4,d));label(x,22,d)
         line((x-4,H-d),(x+4,H-d));label(x,H-20,d)
         line((d,y-4),(d,y+4));label(22,y+.9,d)
