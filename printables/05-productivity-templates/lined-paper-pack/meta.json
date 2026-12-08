@@ -1,0 +1,72 @@
+{
+  "id": "lined-paper-pack",
+  "category": "05-productivity-templates",
+  "title_en": "Lined paper: 7 mm",
+  "title_zh": "横线纸：7 毫米",
+  "summary_en": "Two clean ruled sheets: one with a margin and header, one full width.",
+  "summary_zh": "两张干净的横线纸：一张带页边线和标题区，一张通栏。",
+  "instructions_en": "Print at 100% on A4 · 7 mm line spacing · page 1 has a margin",
+  "instructions_zh": "A4 按 100% 打印 · 行距 7 毫米 · 第 1 页带页边线",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "lined-paper",
+    "ruled",
+    "writing",
+    "school",
+    "printable"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Lined paper: 7 mm",
+      "summary": "Two clean ruled sheets: one with a margin and header, one full width.",
+      "instructions": "Print at 100% on A4 · 7 mm line spacing · page 1 has a margin"
+    },
+    "zh": {
+      "title": "横线纸：7 毫米",
+      "summary": "两张干净的横线纸：一张带页边线和标题区，一张通栏。",
+      "instructions": "A4 按 100% 打印 · 行距 7 毫米 · 第 1 页带页边线"
+    },
+    "fr": {
+      "title": "Papier ligné : 7 mm",
+      "summary": "Deux feuilles lignées nettes : une avec marge et en-tête, une pleine largeur.",
+      "instructions": "Imprimez à 100 % sur A4 · interligne de 7 mm · la page 1 a une marge"
+    },
+    "es": {
+      "title": "Papel rayado: 7 mm",
+      "summary": "Dos hojas rayadas limpias: una con margen y encabezado, otra a todo el ancho.",
+      "instructions": "Imprime al 100 % en A4 · interlineado de 7 mm · la página 1 tiene margen"
+    },
+    "sw": {
+      "title": "Karatasi ya mistari: mm 7",
+      "summary": "Karatasi mbili safi za mistari: moja yenye ukingo na kichwa, nyingine upana kamili.",
+      "instructions": "Chapisha kwa 100% kwenye A4 · nafasi ya mistari mm 7 · ukurasa wa 1 una ukingo"
+    },
+    "pt": {
+      "title": "Papel pautado: 7 mm",
+      "summary": "Duas folhas pautadas limpas: uma com margem e cabeçalho, outra em largura total.",
+      "instructions": "Imprima a 100% em A4 · espaçamento de 7 mm · a página 1 tem margem"
+    },
+    "ar": {
+      "title": "ورق مسطّر: 7 مم",
+      "summary": "ورقتان مسطّرتان نظيفتان: واحدة بهامش ومساحة عنوان، وأخرى بعرض كامل.",
+      "instructions": "اطبع بنسبة 100% على A4 · تباعد الأسطر 7 مم · الصفحة 1 فيها هامش"
+    }
+  }
+}
