@@ -1,0 +1,73 @@
+{
+  "id": "visual-proof-cards",
+  "category": "07-math-code-makers",
+  "title_en": "Visual proof cards",
+  "title_zh": "看得见的证明卡",
+  "summary_en": "Five identities you can see: cut, count and check the algebra with areas.",
+  "summary_zh": "五个能用面积看出来的等式：剪一剪、数一数，再核对代数。",
+  "instructions_en": "One A4 page · colour pencils optional · read the picture, then the formula",
+  "instructions_zh": "A4 一页 · 可用彩笔 · 先看图，再看公式",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 1,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "proof",
+    "algebra",
+    "area",
+    "visual",
+    "math",
+    "poster"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "Visual proof cards",
+      "summary": "Five identities you can see: cut, count and check the algebra with areas.",
+      "instructions": "One A4 page · colour pencils optional · read the picture, then the formula"
+    },
+    "zh": {
+      "title": "看得见的证明卡",
+      "summary": "五个能用面积看出来的等式：剪一剪、数一数，再核对代数。",
+      "instructions": "A4 一页 · 可用彩笔 · 先看图，再看公式"
+    },
+    "fr": {
+      "title": "Cartes de preuve visuelle",
+      "summary": "Cinq identités qui se voient : coupe, compte et vérifie l’algèbre par les aires.",
+      "instructions": "Une page A4 · crayons de couleur facultatifs · lis l’image, puis la formule"
+    },
+    "es": {
+      "title": "Tarjetas de prueba visual",
+      "summary": "Cinco identidades que se ven: recorta, cuenta y comprueba el álgebra con áreas.",
+      "instructions": "Una página A4 · lápices de colores opcionales · mira el dibujo y luego la fórmula"
+    },
+    "sw": {
+      "title": "Kadi za uthibitisho wa kuonekana",
+      "summary": "Vitambulisho vitano vinavyoonekana: kata, hesabu, kisha hakiki aljebra kwa maeneo.",
+      "instructions": "Ukurasa mmoja wa A4 · kalamu za rangi si lazima · tazama picha, kisha fomula"
+    },
+    "pt": {
+      "title": "Cartões de prova visual",
+      "summary": "Cinco identidades que se veem: corte, conte e confirme a álgebra com áreas.",
+      "instructions": "Uma página A4 · lápis de cor opcionais · veja a figura e depois a fórmula"
+    },
+    "ar": {
+      "title": "بطاقات برهان مرئي",
+      "summary": "خمس متطابقات تراها بالعين: اقصص، عُدّ، ثم تحقّق من الجبر بالمساحات.",
+      "instructions": "صفحة A4 واحدة · أقلام ملوّنة اختيارية · انظر إلى الصورة ثم إلى الصيغة"
+    }
+  }
+}
