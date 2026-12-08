@@ -58,6 +58,7 @@
       <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.2"/><path d="m15.3 15.3 4.2 4.2"/></svg><span class="sr" data-msg="searchLabel">Search the collection</span><input type="search" id="search" autocomplete="off" placeholder="Search the collection"></label>
       <label class="picker sort"><span class="sr" data-msg="sortLabel">Sort</span><select id="sort"></select></label>
     </div>
+    <p id="editorial-note" class="editorial-note" data-msg="editorialNote" hidden></p>
     <nav class="categories" id="categories" aria-label="Categories"></nav>
     <p id="likes-status" role="status" class="status" hidden></p>
     <div id="gallery" class="gallery" aria-busy="true"></div>
@@ -80,7 +81,7 @@
 <template id="card-template">
   <article class="card">
     <div class="preview"><img loading="lazy" decoding="async" alt="" width="480" height="390"><span class="page-tag"></span><button type="button" class="preview-trigger" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M8 10.5h5m-2.5-2.5v5m4.3 1.8 4.5 4.5"/></svg></button></div>
-    <div class="card-main"><div class="card-category"></div><h3 class="card-title"></h3><p class="card-summary"></p><details class="print-help" hidden><summary></summary><p></p></details></div>
+    <div class="card-main"><div class="card-meta"><span class="card-category"></span><span class="editorial-pick" hidden></span></div><h3 class="card-title"></h3><p class="card-summary"></p><details class="print-help" hidden><summary></summary><p></p></details></div>
     <footer class="card-foot"><a class="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span></span></a><button class="like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 5.7a4.6 4.6 0 0 0-6.5 0L12 7.5l-2-1.8a4.6 4.6 0 1 0-6.5 6.5l2 2L12 21l6.5-6.8 2-2a4.6 4.6 0 0 0 0-6.5Z"/></svg><span class="like-count"></span></button></footer>
   </article>
 </template>

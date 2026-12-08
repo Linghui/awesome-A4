@@ -1,6 +1,9 @@
 window.A4_LOCALES = {
   "chrome": {
     "en": {
+      "editorial": "Editor’s picks",
+      "editorialBadge": "Editor’s pick",
+      "editorialNote": "We highlight easy-to-print activities you can use again. Likes are counted separately.",
       "followOnX": "Follow on X",
       "sharePage": "Share page",
       "shareEmail": "Email",
@@ -53,6 +56,9 @@ window.A4_LOCALES = {
       "printHelp": "Print tips"
     },
     "zh": {
+      "editorial": "编辑推荐",
+      "editorialBadge": "编辑推荐",
+      "editorialNote": "优先推荐好打印、能反复玩的作品。点赞单独统计。",
       "followOnX": "在 X 关注我们",
       "sharePage": "分享页面",
       "shareEmail": "电子邮件",
@@ -105,6 +111,9 @@ window.A4_LOCALES = {
       "printHelp": "打印提示"
     },
     "fr": {
+      "editorial": "Sélection de l’équipe",
+      "editorialBadge": "Sélection de l’équipe",
+      "editorialNote": "Nous mettons en avant des activités faciles à imprimer et à réutiliser. Les mentions J’aime sont comptées séparément.",
       "followOnX": "Suivez-nous sur X",
       "sharePage": "Partager la page",
       "shareEmail": "E-mail",
@@ -157,6 +166,9 @@ window.A4_LOCALES = {
       "printHelp": "Conseils d’impression"
     },
     "sw": {
+      "editorial": "Mapendekezo ya wahariri",
+      "editorialBadge": "Pendekezo la wahariri",
+      "editorialNote": "Tunatanguliza shughuli zilizo rahisi kuchapisha na kutumia tena. Alama za kupenda zinahesabiwa kando.",
       "followOnX": "Tufuate kwenye X",
       "sharePage": "Shiriki ukurasa",
       "shareEmail": "Barua pepe",
@@ -209,6 +221,9 @@ window.A4_LOCALES = {
       "printHelp": "Vidokezo vya kuchapisha"
     },
     "es": {
+      "editorial": "Selección editorial",
+      "editorialBadge": "Selección editorial",
+      "editorialNote": "Destacamos actividades fáciles de imprimir y reutilizar. Los «Me gusta» se cuentan por separado.",
       "followOnX": "Síguenos en X",
       "sharePage": "Compartir página",
       "shareEmail": "Correo electrónico",
@@ -261,6 +276,9 @@ window.A4_LOCALES = {
       "printHelp": "Consejos para imprimir"
     },
     "pt": {
+      "editorial": "Seleção editorial",
+      "editorialBadge": "Seleção editorial",
+      "editorialNote": "Destacamos atividades fáceis de imprimir e reutilizar. As curtidas são contadas separadamente.",
       "followOnX": "Siga a gente no X",
       "sharePage": "Compartilhar página",
       "shareEmail": "E-mail",
@@ -313,6 +331,9 @@ window.A4_LOCALES = {
       "printHelp": "Dicas de impressão"
     },
     "ar": {
+      "editorial": "اختيارات التحرير",
+      "editorialBadge": "اختيار المحرّرين",
+      "editorialNote": "نعرض أولًا أنشطة سهلة الطباعة ويمكن استخدامها مرارًا. يُحسب الإعجاب على حدة.",
       "followOnX": "تابعونا على X",
       "sharePage": "مشاركة الصفحة",
       "shareEmail": "البريد الإلكتروني",
