@@ -28,7 +28,25 @@ COVER_SVG = """
 """
 
 
+
+def verify():
+    seen = set()
+    for source in sorted((HERE / "translations").glob("*.json")):
+        spec = json.loads(source.read_text(encoding="utf-8"))
+        seen.add(source.stem)
+        nums = sorted(int(page["num"]) for page in spec["pages"])
+        assert nums == [2, 3, 4, 5, 6, 7], (source.stem, nums)
+        assert len(spec.get("fold_labels", [])) == 6, source.stem
+        assert spec.get("cover_title", "").strip(), source.stem
+        assert spec.get("cover_subtitle", "").strip(), source.stem
+        for page in spec["pages"]:
+            assert page.get("title", "").strip(), (source.stem, page.get("num"))
+            assert "<p>" in page.get("body_html", ""), (source.stem, page.get("num"))
+    assert seen == {"en", "zh", "fr", "es", "sw", "pt", "ar"}, seen
+
+
 def main() -> None:
+    verify()
     for source in sorted((HERE / "translations").glob("*.json")):
         spec = json.loads(source.read_text(encoding="utf-8"))
         spec["cover_svg"] = COVER_SVG
