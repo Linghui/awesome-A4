@@ -1,0 +1,8 @@
+[
+  "Sigue el rayo tras dos espejos",
+  "La flecha inicia un rayo imaginario. Las dos rayas gruesas inclinadas son espejos planos a 45° de la cuadrícula. Las líneas punteadas solo guían tu dedo.",
+  "Sigue recto por la cuadrícula hasta un espejo. Cambia de horizontal a vertical o al revés. El nuevo recorrido queda del mismo lado del espejo que el de llegada.",
+  "¿A qué detector llega, P o Q? Predice de nuevo si el espejo de arriba se inclina igual que el de abajo. Usa solo el dibujo; no lo pruebes con láseres.",
+  "Respuesta: con el dibujo original va a la derecha, arriba e izquierda hasta P. Con los dos espejos inclinados igual, va a la derecha, arriba y derecha hasta Q. Los ángulos son iguales si se miden desde una línea perpendicular al espejo.",
+  "Para repetir, una persona indica la inclinación de un espejo y otra sigue el camino sin escribir."
+]

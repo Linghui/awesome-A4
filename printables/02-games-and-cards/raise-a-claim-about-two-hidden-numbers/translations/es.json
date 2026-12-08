@@ -1,0 +1,10 @@
+[
+  "Sube el total oculto o di «Comprueba»",
+  "Recorten los dos juegos. Dos personas. Cada una toma un juego de 1, 2 y 3. Elige una carta en secreto y tápala con papel doblado. Mantén también ocultas las otras dos.",
+  "La primera persona propone un mínimo del 3 al 6 para la suma de las dos cartas elegidas. La otra dice «Comprueba» o sube el mínimo hasta 6. Sigan por turnos. Al llegar a 6 solo queda comprobar.",
+  "Al oír «Comprueba», revelen solo las dos cartas elegidas. Si suman al menos el último mínimo, gana quien lo propuso. Si no, gana quien pidió comprobar. No hay apuestas.",
+  "Primer juego de cartas",
+  "Segundo juego de cartas",
+  "Ejemplo: si el último mínimo es 5, quien lo propuso gana con cartas 2 y 3. Si salen 2 y 1, gana quien pidió comprobar.",
+  "Vuelvan a elegir cartas y cambien quién empieza. Sin tijeras, escriban 1, 2 y 3 en dos juegos de papelitos."
+]
