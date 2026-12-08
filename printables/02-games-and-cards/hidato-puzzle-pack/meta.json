@@ -1,0 +1,72 @@
+{
+  "id": "hidato-puzzle-pack",
+  "category": "02-games-and-cards",
+  "title_en": "Hidato puzzle pack",
+  "title_zh": "Hidato 数字路径",
+  "summary_en": "Fill each grid with consecutive numbers so that 1 to N touch, sideways or diagonally, and every cell is used once.",
+  "summary_zh": "把连续数字填进格子，让 1 到 N 相邻（横竖或斜角都行），每个格子只用一次。",
+  "instructions_en": "Two A4 pages, one side · pencil · page 1 has four puzzles, page 2 the answers",
+  "instructions_zh": "A4 两页 · 单面 · 铅笔 · 第 1 页四题，第 2 页答案",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "hidato",
+    "logic",
+    "numbers",
+    "puzzle",
+    "consecutive"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "Hidato puzzle pack",
+      "summary": "Fill each grid with consecutive numbers so that 1 to N touch, sideways or diagonally, and every cell is used once.",
+      "instructions": "Two A4 pages, one side · pencil · page 1 has four puzzles, page 2 the answers"
+    },
+    "zh": {
+      "title": "Hidato 数字路径",
+      "summary": "把连续数字填进格子，让 1 到 N 相邻（横竖或斜角都行），每个格子只用一次。",
+      "instructions": "A4 两页 · 单面 · 铅笔 · 第 1 页四题，第 2 页答案"
+    },
+    "fr": {
+      "title": "Casse-têtes Hidato",
+      "summary": "Remplis chaque grille avec des nombres consécutifs : de 1 à N, ils se touchent horizontalement, verticalement ou en diagonale, et chaque case sert une fois.",
+      "instructions": "Deux pages A4, recto · crayon · page 1 : quatre grilles ; page 2 : les solutions"
+    },
+    "es": {
+      "title": "Puzles Hidato",
+      "summary": "Rellena cada cuadrícula con números consecutivos: del 1 al N deben tocarse en horizontal, vertical o diagonal, y cada casilla se usa una vez.",
+      "instructions": "Dos páginas A4, una cara · lápiz · la página 1 tiene cuatro puzles; la 2, las soluciones"
+    },
+    "sw": {
+      "title": "Mafumbo ya Hidato",
+      "summary": "Jaza kila gridi kwa namba mfululizo: 1 hadi N zigusane kwa ubavu, juu-chini au kwa pembe, na kila kisanduku kitumike mara moja.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · penseli · ukurasa wa 1 una mafumbo manne; wa 2 una majibu"
+    },
+    "pt": {
+      "title": "Quebra-cabeças Hidato",
+      "summary": "Preencha cada grelha com números consecutivos: de 1 a N devem tocar-se na horizontal, vertical ou diagonal, e cada casa é usada uma vez.",
+      "instructions": "Duas páginas A4, um lado · lápis · a página 1 tem quatro quebra-cabeças; a 2, as respostas"
+    },
+    "ar": {
+      "title": "ألغاز هيداتو",
+      "summary": "املأ كل شبكة بأرقام متتالية: من 1 إلى N، تتلامس أفقياً أو عمودياً أو قطرياً، ويُستخدم كل مربّع مرة واحدة.",
+      "instructions": "صفحتان A4، وجه واحد · قلم رصاص · الصفحة 1 فيها أربعة ألغاز، والصفحة 2 الإجابات"
+    }
+  }
+}
