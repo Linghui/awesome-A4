@@ -1,0 +1,74 @@
+{
+  "id": "one-point-perspective-lab",
+  "category": "08-art-and-mindfulness",
+  "title_en": "One-point perspective room",
+  "title_zh": "一点透视房间",
+  "summary_en": "Draw a room that looks deep: one vanishing point, verticals that stay vertical, and lines that meet at the horizon.",
+  "summary_zh": "画出有纵深感房间：一个消失点，竖线保持竖直，深度线都汇到地平线上。",
+  "instructions_en": "Two A4 pages, one side · pencil and ruler · page 1 is the guided drawing, page 2 is practice",
+  "instructions_zh": "A4 两页 · 单面 · 铅笔和直尺 · 第 1 页跟着画，第 2 页练习",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil",
+    "ruler"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "perspective",
+    "drawing",
+    "geometry",
+    "art",
+    "room",
+    "vanishing-point"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "One-point perspective room",
+      "summary": "Draw a room that looks deep: one vanishing point, verticals that stay vertical, and lines that meet at the horizon.",
+      "instructions": "Two A4 pages, one side · pencil and ruler · page 1 is the guided drawing, page 2 is practice"
+    },
+    "zh": {
+      "title": "一点透视房间",
+      "summary": "画出有纵深感房间：一个消失点，竖线保持竖直，深度线都汇到地平线上。",
+      "instructions": "A4 两页 · 单面 · 铅笔和直尺 · 第 1 页跟着画，第 2 页练习"
+    },
+    "fr": {
+      "title": "Une pièce en perspective à un point",
+      "summary": "Dessine une pièce qui donne de la profondeur : un point de fuite, des verticales qui restent verticales et des lignes qui se rejoignent à l’horizon.",
+      "instructions": "Deux pages A4, recto · crayon et règle · page 1 : le dessin guidé ; page 2 : l’entraînement"
+    },
+    "es": {
+      "title": "Una habitación en perspectiva de un punto",
+      "summary": "Dibuja una habitación con profundidad: un punto de fuga, verticales que siguen verticales y líneas que se encuentran en el horizonte.",
+      "instructions": "Dos páginas A4, una cara · lápiz y regla · la página 1 es el dibujo guiado; la 2, la práctica"
+    },
+    "sw": {
+      "title": "Chumba cha mtazamo wa nukta moja",
+      "summary": "Chora chumba kinachoonekana kirefu: nukta moja ya kutoweka, mistari wima inayobaki wima, na mistari inayokutana kwenye upeo wa macho.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · penseli na rula · ukurasa wa 1 ni mchoro wa mwongozo; wa 2 ni mazoezi"
+    },
+    "pt": {
+      "title": "Uma sala em perspetiva de um ponto",
+      "summary": "Desenhe uma sala com profundidade: um ponto de fuga, verticais que ficam verticais e linhas que se encontram no horizonte.",
+      "instructions": "Duas páginas A4, um lado · lápis e régua · a página 1 é o desenho guiado; a 2, a prática"
+    },
+    "ar": {
+      "title": "غرفة بمنظور نقطة واحدة",
+      "summary": "ارسم غرفة تبدو عميقة: نقطة تلاشٍ واحدة، وخطوط رأسية تبقى رأسية، وخطوط تلتقي عند الأفق.",
+      "instructions": "صفحتان A4، وجه واحد · قلم رصاص ومسطرة · الصفحة 1 رسم موجّه، والصفحة 2 تدريب"
+    }
+  }
+}
