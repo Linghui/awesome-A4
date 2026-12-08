@@ -1,0 +1,72 @@
+{
+  "id": "graph-paper-pack",
+  "category": "07-math-code-makers",
+  "title_en": "Graph paper: 5 mm and 1 mm",
+  "title_zh": "方格纸：5 毫米与 1 毫米",
+  "summary_en": "Two precise square grids with a 100 mm check bar, for maths, science and design.",
+  "summary_zh": "两张精确方格纸，各带 100 毫米校准条，适合数学、科学和设计。",
+  "instructions_en": "Print at 100% on A4 · check the 100 mm bar with a ruler · page 1 is 5 mm, page 2 is 1 mm",
+  "instructions_zh": "A4 按 100% 打印 · 先用尺子量 100 毫米校准条 · 第 1 页 5 毫米，第 2 页 1 毫米",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "ruler (to check)"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "graph-paper",
+    "grid",
+    "math",
+    "science",
+    "calibration"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "Graph paper: 5 mm and 1 mm",
+      "summary": "Two precise square grids with a 100 mm check bar, for maths, science and design.",
+      "instructions": "Print at 100% on A4 · check the 100 mm bar with a ruler · page 1 is 5 mm, page 2 is 1 mm"
+    },
+    "zh": {
+      "title": "方格纸：5 毫米与 1 毫米",
+      "summary": "两张精确方格纸，各带 100 毫米校准条，适合数学、科学和设计。",
+      "instructions": "A4 按 100% 打印 · 先用尺子量 100 毫米校准条 · 第 1 页 5 毫米，第 2 页 1 毫米"
+    },
+    "fr": {
+      "title": "Papier quadrillé : 5 mm et 1 mm",
+      "summary": "Deux grilles carrées précises avec une barre de contrôle de 100 mm, pour les maths, les sciences et le design.",
+      "instructions": "Imprimez à 100 % sur A4 · vérifiez la barre de 100 mm avec une règle · page 1 : 5 mm ; page 2 : 1 mm"
+    },
+    "es": {
+      "title": "Papel cuadriculado: 5 mm y 1 mm",
+      "summary": "Dos cuadrículas precisas con una barra de control de 100 mm para matemáticas, ciencias y diseño.",
+      "instructions": "Imprime al 100 % en A4 · comprueba la barra de 100 mm con una regla · página 1: 5 mm; página 2: 1 mm"
+    },
+    "sw": {
+      "title": "Karatasi ya mistari: 5 mm na 1 mm",
+      "summary": "Gridi mbili za mraba zenye usahihi na kipimo cha mm 100 kwa hesabu, sayansi na ubunifu.",
+      "instructions": "Chapisha kwa 100% kwenye A4 · kagua kipimo cha mm 100 kwa rula · ukurasa wa 1 ni 5 mm, wa 2 ni 1 mm"
+    },
+    "pt": {
+      "title": "Papel quadriculado: 5 mm e 1 mm",
+      "summary": "Duas grades precisas com uma barra de conferência de 100 mm para matemática, ciências e design.",
+      "instructions": "Imprima a 100% em A4 · confira a barra de 100 mm com uma régua · página 1: 5 mm; página 2: 1 mm"
+    },
+    "ar": {
+      "title": "ورق مربّعات: 5 مم و1 مم",
+      "summary": "شبكتان مربّعتان دقيقتان مع شريط تحقّق بطول 100 مم للرياضيات والعلوم والتصميم.",
+      "instructions": "اطبع بنسبة 100% على A4 · تحقّق من شريط 100 مم بالمِسطرة · الصفحة 1 بمربّعات 5 مم، والصفحة 2 بمربّعات 1 مم"
+    }
+  }
+}
