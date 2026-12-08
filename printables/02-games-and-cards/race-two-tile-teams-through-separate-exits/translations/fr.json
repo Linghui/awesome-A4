@@ -1,0 +1,7 @@
+[
+  "Deux trajets, un croisement",
+  "Deux personnes. Découpez quatre pièces ou utilisez deux bouts de papier marqués d’un rond et deux marqués d’un carré. Placez-les sur les marques en pointillés correspondantes. Les ronds commencent.",
+  "À ton tour, déplace une de tes pièces d’une case vers une case libre. Les ronds vont à droite, en haut ou en bas. Les carrés vont en haut, à gauche ou à droite. Pas de diagonale ni de recul. Si tu ne peux ni avancer ni sortir, passe.",
+  "Ne sors que par ta flèche : depuis D2 vers la droite pour les ronds, depuis C1 vers le haut pour les carrés. Atteindre la case et sortir prennent deux tours distincts. Un rond peut passer de A2 à B2 libre, mais ne peut pas revenir à gauche.",
+  "Le premier à sortir ses deux pièces gagne. Après douze manches (un tour chacun), sinon, gagne qui en a sorti le plus ; à égalité, match nul. Marquez la manche avec un bout de papier sur la bande. Rejouez en échangeant les rôles."
+]

@@ -1,0 +1,8 @@
+[
+  "Cuenta puntos para hallar el área",
+  "La distancia entre dos puntos vecinos de una fila o columna es una unidad. Las figuras son cerradas, con vértices en puntos, sin agujeros y sin lados que se crucen.",
+  "Cuenta los puntos estrictamente interiores (I) y los del borde (B). Incluye los vértices una vez en B. La regla de Pick da el área en unidades cuadradas:",
+  "Tapa la respuesta. ¿Qué figura tiene mayor área? ¿O tienen la misma área? Señala cada punto interior y luego recorre el borde contando cada punto una sola vez.",
+  "Respuesta: la figura 1 tiene 2 puntos interiores y 10 de borde: área 6. La figura 2 tiene 3 interiores y 8 de borde: también da 6.",
+  "Para repetir, señala tres puntos no alineados e imagina un triángulo. Cuenta en voz alta. Si la base es horizontal, comprueba con base por altura dividida entre dos."
+]

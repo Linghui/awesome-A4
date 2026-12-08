@@ -1,0 +1,9 @@
+[
+  "Find a whole hour everyone can meet",
+  "Each column starts a 30-minute slot. ○ means free for the whole slot; × means not free. Use the same day and local clock.",
+  "Find two neighboring columns with circles in all three rows. Start at the first slot. End 30 minutes after the start of the second.",
+  "Example: three people, one day",
+  "Check: all three can meet from 10:30 to 11:30. If C is also free in the 11:30 slot, 11:00 to 12:00 works too.",
+  "Try with your own times",
+  "Choose a day and write eight consecutive half-hour start times. Ask each person for their row. Use A/B/C, not names. Mark in pencil or use movable scraps. If no two adjacent slots work, choose another time window."
+]

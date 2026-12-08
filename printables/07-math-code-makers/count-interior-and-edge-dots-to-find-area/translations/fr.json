@@ -1,0 +1,8 @@
+[
+  "Compte les points pour trouver l’aire",
+  "L’écart entre deux points voisins d’une ligne ou d’une colonne vaut une unité. Les figures sont fermées, sans trou ni côtés croisés, avec leurs sommets sur des points.",
+  "Compte les points strictement intérieurs (I) et ceux du bord (B). Chaque sommet compte une fois dans B. La formule de Pick donne l’aire en unités carrées :",
+  "Cache la réponse. Quelle figure a la plus grande aire ? Ou ont-elles la même aire ? Montre les points intérieurs, puis suis le bord en comptant chaque point une fois.",
+  "Réponse : 1 a 2 points intérieurs et 10 sur le bord, soit une aire de 6. 2 en a 3 à l’intérieur et 8 sur le bord, soit aussi 6.",
+  "Pour rejouer, montre trois points non alignés et imagine leur triangle. Compte à voix haute. Si la base est horizontale, vérifie avec la base multipliée par la hauteur, divisée par deux."
+]

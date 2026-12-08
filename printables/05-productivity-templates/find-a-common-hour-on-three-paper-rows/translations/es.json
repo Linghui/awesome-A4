@@ -1,0 +1,9 @@
+[
+  "Encuentra una hora libre para todos",
+  "Cada columna empieza un bloque de 30 minutos. ○ significa libre durante todo el bloque; × significa no disponible. Usen el mismo día y la misma hora local.",
+  "Busca dos columnas seguidas con círculos en las tres filas. Empieza al comienzo del primer bloque y termina 30 minutos después del inicio del segundo.",
+  "Ejemplo: tres personas, un mismo día",
+  "Respuesta: pueden reunirse de 10:30 a 11:30. Si C también tiene libre el bloque de las 11:30, pueden reunirse de 11:00 a 12:00.",
+  "Prueba con tus propios horarios",
+  "Elige un día y anota ocho horas de inicio consecutivas, separadas por 30 minutos. Cada persona indica su fila. Usa A/B/C, no nombres. Marca con lápiz o papelitos. Si no hay dos bloques seguidos, cambia el intervalo."
+]

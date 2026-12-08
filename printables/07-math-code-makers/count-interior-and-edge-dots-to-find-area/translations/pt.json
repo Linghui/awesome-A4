@@ -1,0 +1,8 @@
+[
+  "Conte os pontos para achar a área",
+  "O espaço entre dois pontos vizinhos de uma linha ou coluna vale uma unidade. As figuras são fechadas, sem furos nem lados cruzados, com vértices nos pontos.",
+  "Conte os pontos estritamente de dentro (I) e os da borda (B). Conte cada vértice uma vez em B. A regra de Pick dá a área em unidades quadradas:",
+  "Cubra a resposta. Qual figura tem mais área? Ou as áreas são iguais? Aponte cada ponto interno, depois siga a borda contando cada ponto uma vez.",
+  "Resposta: 1 tem 2 pontos internos e 10 na borda, então a área é 6. 2 tem 3 internos e 8 na borda, então a área também é 6.",
+  "Para repetir, aponte três pontos não alinhados e imagine o triângulo. Conte em voz alta. Se a base estiver na horizontal, confira multiplicando a base pela altura e dividindo por dois."
+]

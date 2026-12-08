@@ -1,0 +1,7 @@
+[
+  "¿Qué vista del jardín tiene más variedad?",
+  "Por turnos, miren desde A o B. Sigan la flecha por el centro. Pasen por alto la primera fila que encuentren.",
+  "En la siguiente fila miren solo las tres casillas centrales. En cada una de las tres filas restantes, miren las cinco. Cuenten cuántas formas distintas hay en cada fila: una forma repetida cuenta una sola vez y los huecos no cuentan. Sumen los cuatro resultados.",
+  "Ejemplo desde A: en la segunda fila, las tres casillas centrales tienen dos círculos, pero solo un tipo de forma.",
+  "Respuesta: A obtiene 1 + 3 + 2 + 2 = 8. B obtiene 2 + 3 + 1 + 3 = 9. B tiene más. Usen la misma regla desde el centro del lado izquierdo o del derecho."
+]
