@@ -1,0 +1,3 @@
+# Sources and reuse
+
+UNICEF editorial guidance on privacy and avoiding risk to children, https://www.unicef.org/eca/media/ethical-guidelines (principles only, not reproduced). The four fictional examples and sample reasoning are original under CC0 1.0. A one-page rehearsal for a pair of adult volunteers or older youth supervised by a facilitator; no actual names, signatures, addresses, images or attendance collected. Example B is deliberately an adult demonstration with a nonidentifying aggregate; corroboration is not proof of any individual attendance. Local organisation safeguarding rules still apply. Point or read aloud, swap turns and invent another example without marking or reprinting. About 5 minutes estimated, not observed.
