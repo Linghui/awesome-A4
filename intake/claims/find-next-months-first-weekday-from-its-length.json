@@ -1,0 +1,10 @@
+{
+  "work_id": "find-next-months-first-weekday-from-its-length",
+  "concept": "find-next-months-first-weekday-from-its-length",
+  "description": "Reusable short calendar workshop: walk a seven-position weekday cycle from a fictional starting date and compare 28-, 30-, and 31-day months. No reliance on actual year or local month naming.",
+  "owner": "awesome-A4 editorial team (Jarvis)",
+  "status": "claimed",
+  "source_ids": [],
+  "item_urls": [],
+  "fingerprints": []
+}
