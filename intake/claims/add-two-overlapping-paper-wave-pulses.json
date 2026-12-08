@@ -1,10 +1,1 @@
-{
-  "work_id": "add-two-overlapping-paper-wave-pulses",
-  "concept": "add-two-overlapping-paper-wave-pulses",
-  "description": "Draw a sum at five labeled points of two overlapping wave pulses. Equal same-direction and opposite-direction cases show additive or cancelled displacement in an ideal schematic; compare verified answers.",
-  "owner": "awesome-A4 editorial team (Jarvis)",
-  "status": "claimed",
-  "source_ids": [],
-  "item_urls": [],
-  "fingerprints": []
-}
+{"work_id":"add-two-overlapping-paper-wave-pulses","concept":"add-two-overlapping-paper-wave-pulses","description":"Draw a sum at five labeled points of two overlapping wave pulses. Equal same-direction and opposite-direction cases show additive or cancelled displacement in an ideal schematic; compare verified answers.","owner":"awesome-A4 editorial team (Jarvis)","status":"published","source_ids":[],"item_urls":[],"fingerprints":["c5bae74c35d4412ecb096432e92cafdab34a222d3320265b70590e56bac89507"]}
