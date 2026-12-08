@@ -1,0 +1,72 @@
+{
+  "id": "domino-tiling-puzzles",
+  "category": "02-games-and-cards",
+  "title_en": "Domino tiling puzzles",
+  "title_zh": "多米诺铺砖谜题",
+  "summary_en": "Cover each shape with 1 × 2 dominoes, without gaps or overlaps.",
+  "summary_zh": "用 1 × 2 多米诺骨牌铺满每个图形，不留缝、不重叠。",
+  "instructions_en": "Two A4 pages, one side · pencil · page 1 has six puzzles, page 2 the answers",
+  "instructions_zh": "A4 两页 · 单面 · 铅笔 · 第 1 页六道题，第 2 页答案",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "pencil"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "domino",
+    "tiling",
+    "puzzle",
+    "polyomino",
+    "math"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "Domino tiling puzzles",
+      "summary": "Cover each shape with 1 × 2 dominoes, without gaps or overlaps.",
+      "instructions": "Two A4 pages, one side · pencil · page 1 has six puzzles, page 2 the answers"
+    },
+    "zh": {
+      "title": "多米诺铺砖谜题",
+      "summary": "用 1 × 2 多米诺骨牌铺满每个图形，不留缝、不重叠。",
+      "instructions": "A4 两页 · 单面 · 铅笔 · 第 1 页六道题，第 2 页答案"
+    },
+    "fr": {
+      "title": "Puzzles de pavage par dominos",
+      "summary": "Couvre chaque forme avec des dominos 1 × 2, sans trou ni chevauchement.",
+      "instructions": "Deux pages A4, recto · crayon · page 1 : six puzzles ; page 2 : le corrigé"
+    },
+    "es": {
+      "title": "Puzles de embaldosado con dominós",
+      "summary": "Cubre cada figura con dominós de 1 × 2, sin huecos ni solapes.",
+      "instructions": "Dos páginas A4, una cara · lápiz · la página 1 tiene seis puzles; la 2, las soluciones"
+    },
+    "sw": {
+      "title": "Mafumbo ya kufunika kwa domino",
+      "summary": "Funika kila umbo kwa domino za 1 × 2, bila nafasi wala mwingiliano.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · penseli · ukurasa wa 1 una mafumbo sita; wa 2 una majibu"
+    },
+    "pt": {
+      "title": "Quebra-cabeças de pavimentação com dominós",
+      "summary": "Cubra cada figura com dominós 1 × 2, sem falhas nem sobreposições.",
+      "instructions": "Duas páginas A4, um lado · lápis · a página 1 tem seis quebra-cabeças; a 2, as respostas"
+    },
+    "ar": {
+      "title": "ألغاز تغطية بالدومينو",
+      "summary": "غطِّ كل شكل بقطع دومينو 1 × 2، بلا فراغات ولا تراكب.",
+      "instructions": "صفحتان A4، وجه واحد · قلم رصاص · الصفحة 1 فيها ستة ألغاز، والصفحة 2 الإجابات"
+    }
+  }
+}
