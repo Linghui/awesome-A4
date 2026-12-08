@@ -1,0 +1,9 @@
+[
+  "Trouvez une heure libre pour tout le monde",
+  "Chaque colonne commence un créneau de 30 minutes. ○ veut dire libre tout le créneau ; × veut dire indisponible. Utilisez le même jour et la même heure locale.",
+  "Trouve deux colonnes voisines avec des ronds dans les trois lignes. Commence au premier créneau et termine 30 minutes après le début du second.",
+  "Exemple : trois personnes, le même jour",
+  "Réponse : de 10:30 à 11:30. Si C est aussi disponible au créneau de 11:30, de 11:00 à 12:00 convient également.",
+  "Essayez avec vos horaires",
+  "Choisissez un jour et inscrivez huit heures de début espacées de 30 minutes. Chaque personne indique sa ligne. Utilisez A/B/C, sans noms. Marquez au crayon ou avec des bouts de papier. Sans deux créneaux voisins, essayez une autre plage."
+]

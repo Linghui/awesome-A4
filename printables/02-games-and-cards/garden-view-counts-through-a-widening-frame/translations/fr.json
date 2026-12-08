@@ -1,0 +1,7 @@
+[
+  "Quelle vue du jardin est la plus variée ?",
+  "À tour de rôle, regardez depuis A ou B dans le sens de la flèche, en suivant le milieu. Ignorez la première rangée rencontrée.",
+  "À la deuxième rangée, regardez seulement les trois cases du milieu. Pour chacune des trois dernières, regardez les cinq cases. Comptez les formes différentes de chaque rangée : une forme répétée compte une fois ; une case vide ne compte pas. Additionnez les quatre résultats.",
+  "Exemple depuis A : dans les trois cases centrales de la deuxième rangée, deux ronds ne font qu’un type de forme.",
+  "Réponse : A marque 1 + 3 + 2 + 2 = 8. B marque 2 + 3 + 1 + 3 = 9. B en voit plus. Rejouez avec la même règle depuis le milieu du bord gauche ou droit."
+]

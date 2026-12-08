@@ -1,0 +1,8 @@
+[
+  "Count dots to find the area",
+  "One unit is the gap between neighboring dots in a row or column. These are closed shapes with corners on the dots, no holes and no crossing edges.",
+  "Count the dots strictly inside (I) and those on the edge (B). Include corner dots once each in B. Pick’s rule gives the area in square units:",
+  "Cover the answer. Which shape has more area? Or are they equal? Point to each inside dot first, then trace the edges and count each edge dot once.",
+  "Check: Shape 1 has I = 2 and B = 10, so its area is 6. Shape 2 has I = 3 and B = 8, so its area is also 6.",
+  "To play again, point to three non-collinear dots and imagine a new triangle. Count it aloud, then check with base times height divided by two when the base is horizontal."
+]

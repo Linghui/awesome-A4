@@ -1,0 +1,9 @@
+[
+  "Encontre uma hora livre para todos",
+  "Cada coluna inicia um intervalo de 30 minutos. ○ significa livre durante todo o intervalo; × significa indisponível. Usem o mesmo dia e o mesmo horário local.",
+  "Encontre duas colunas vizinhas com círculos nas três linhas. Comece no primeiro intervalo e termine 30 minutos depois do começo do segundo.",
+  "Exemplo: três pessoas, um mesmo dia",
+  "Resposta: podem se encontrar das 10:30 às 11:30. Se C também estiver livre no intervalo das 11:30, das 11:00 às 12:00 também serve.",
+  "Experimentem com os seus horários",
+  "Escolham um dia e escrevam oito horários de início consecutivos, a cada 30 minutos. Cada pessoa informa a sua linha. Usem A/B/C, não nomes. Marquem a lápis ou com pedacinhos de papel. Sem dois intervalos vizinhos, tentem outra faixa."
+]

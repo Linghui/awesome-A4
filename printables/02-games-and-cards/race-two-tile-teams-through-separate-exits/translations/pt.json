@@ -1,0 +1,7 @@
+[
+  "Duas rotas, um cruzamento",
+  "Duas pessoas. Recortem quatro peças ou usem dois papéis com círculos e dois com quadrados. Ponham cada peça no contorno pontilhado correspondente. Os círculos começam.",
+  "Na sua vez, mova uma peça sua uma casa para uma casa vazia. Círculos vão para a direita, para cima ou para baixo. Quadrados vão para cima, para a esquerda ou para a direita. Não ande na diagonal nem para trás. Se não puder mover nem sair, passe.",
+  "Saia apenas pela sua seta: círculos saem de D2 para a direita; quadrados, de C1 para cima. Chegar à casa e sair dela são turnos separados. Um círculo em A2 pode ir a B2 se estiver livre, mas não pode voltar para a esquerda.",
+  "Quem tirar suas duas peças primeiro ganha. Se ninguém conseguir em doze rodadas (um turno de cada lado), ganha quem tirou mais; números iguais empatam. Marquem a rodada com um papel na faixa. Reponham as peças e troquem de lado."
+]

@@ -1,0 +1,7 @@
+[
+  "Qual vista do jardim tem mais variedade?",
+  "Em turnos, olhem de A ou B. Sigam a seta pelo meio do tabuleiro. Pule a primeira fileira a partir desse lado.",
+  "Na fileira seguinte, olhem só as três casas do meio. Nas três últimas, olhem as cinco casas de cada uma. Contem as formas diferentes por fileira: formas repetidas na mesma fileira contam uma só vez e casas vazias não contam. Somem os quatro resultados.",
+  "Exemplo de A: nas três casas do meio da segunda fileira há dois círculos, mas apenas um tipo de forma.",
+  "Resposta: A faz 1 + 3 + 2 + 2 = 8. B faz 2 + 3 + 1 + 3 = 9. B tem mais. Usem a mesma regra a partir do meio da borda esquerda ou direita."
+]

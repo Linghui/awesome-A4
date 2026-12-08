@@ -1,0 +1,7 @@
+[
+  "Which garden view has more variety?",
+  "Take turns pointing from A or B. Look straight down the center column in the arrow's direction. Skip the row you enter first.",
+  "On the next row, look at only the middle three squares. On each of the last three rows, look at all five. Count how many different shapes you see in each row: repeated shapes in the same row count once; empty squares do not count. Add the four counts.",
+  "Example from A: in the second row from A, the middle three squares hold one kind of shape, even though there are two circles.",
+  "Check: A scores 1 + 3 + 2 + 2 = 8. B scores 2 + 3 + 1 + 3 = 9. B has more. Try again from the middle of the left or right edge, using the same viewing rule."
+]
