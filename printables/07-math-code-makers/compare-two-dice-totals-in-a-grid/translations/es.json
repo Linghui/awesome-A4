@@ -1,0 +1,9 @@
+[
+  "Dos dados: ¿qué suma es más probable?",
+  "Predice: al lanzar dos dados justos de seis caras de forma independiente, ¿es más probable sumar 7 o 2, o son igual de probables?",
+  "El primer dado indica la fila; el segundo, la columna. La casilla muestra la suma. Sacar 1 y luego 6 no es lo mismo que sacar 6 y luego 1.",
+  "Primer dado a la izquierda · segundo dado arriba",
+  "Tapa la respuesta. Señala y cuenta todos los 7 y luego todos los 2.",
+  "Respuesta: las 36 casillas son igual de probables. Seis dan 7 y solo una da 2. Las probabilidades son 6 de 36 y 1 de 36.",
+  "Compara 6 y 8: ambos aparecen cinco veces. Tú y tu pareja pueden turnarse para proponer comparaciones. Señalen en lugar de escribir para volver a usar la hoja."
+]

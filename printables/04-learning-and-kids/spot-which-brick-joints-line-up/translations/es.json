@@ -1,0 +1,9 @@
+[
+  "¿Qué juntas de ladrillos se alinean?",
+  "Una junta es la línea entre dos ladrillos. Mira solo las juntas verticales del interior de cada muro, sin contar los bordes de fuera.",
+  "Tapa la respuesta. Busca una junta vertical arriba de cada muro. Síguela recto hacia abajo sin girar. ¿Cuántas juntas atraviesan las cuatro filas?",
+  "A · Primer muro",
+  "B · Segundo muro",
+  "Respuesta: A tiene tres caminos rectos sin cortes. B no tiene ninguno: las filas alternas se desplazan medio ladrillo y cada junta queda sobre el centro de un ladrillo de la fila siguiente.",
+  "Para repetir: una persona señala una junta y la otra indica dónde se corta. Busca estos dibujos en un muro que puedas observar con seguridad. La hoja compara patrones, no resistencia."
+]

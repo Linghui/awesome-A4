@@ -1,0 +1,9 @@
+[
+  "Quais juntas dos tijolos ficam alinhadas?",
+  "A junta é a linha entre dois tijolos. Observe só as juntas verticais no interior de cada parede, não as bordas de fora.",
+  "Cubra a resposta. Ache uma junta vertical no topo de cada parede. Siga em linha reta para baixo, sem virar. Quantas juntas atravessam as quatro fileiras?",
+  "A · Primeira parede",
+  "B · Segunda parede",
+  "Resposta: A tem três caminhos verticais contínuos. B não tem nenhum: fileiras alternadas se deslocam meio tijolo. Uma junta fica sobre o meio de um tijolo da fileira seguinte.",
+  "Repitam: uma pessoa aponta uma junta e a outra mostra onde ela termina. Procurem esses padrões numa parede que possam olhar com segurança. A folha compara padrões, não a resistência das paredes."
+]

@@ -1,0 +1,12 @@
+[
+  "Propose deux, pose une pièce",
+  "Une feuille A4 · Deux personnes · Ciseaux ou deux sortes de jetons",
+  "Découpe quatre pièces à point et quatre pièces rayées. Place-les toutes face visible à côté de la grille vide. Choisissez qui commence.",
+  "À ton tour :",
+  "Propose deux pièces inutilisées. L’autre personne en choisit une, que tu poses dans une case libre. Remets l’autre pièce en réserve et passe la main. Tu peux proposer deux pièces identiques. S’il n’en reste qu’une, pose-la directement.",
+  "Pour gagner :",
+  "En posant une pièce, aligne trois points ou trois pièces rayées, à l’horizontale, à la verticale ou en diagonale. Les pièces n’appartiennent à personne. Tu peux finir une ligne entamée par l’autre. Si la réserve est vide sans ligne, c’est un match nul.",
+  "Exemple :",
+  "Une rangée a deux points et une case libre. S’il reste deux pièces à point, propose-les : avec l’une ou l’autre, tu peux compléter la rangée et gagner.",
+  "Pour rejouer, retirez les pièces et changez de premier joueur. Sans découpe, prenez quatre petits objets de chacun de deux types ; convenez de ce que chaque type représente."
+]

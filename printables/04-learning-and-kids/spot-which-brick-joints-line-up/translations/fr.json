@@ -1,0 +1,9 @@
+[
+  "Quels joints de briques s’alignent ?",
+  "Un joint est la ligne entre deux briques. Regarde seulement les joints verticaux à l’intérieur des murs, pas les bords extérieurs.",
+  "Cache la réponse. Pars d’un joint vertical en haut de chaque mur. Suis-le droit vers le bas, sans tourner. Combien de joints traversent les quatre rangées ?",
+  "A · Premier mur",
+  "B · Deuxième mur",
+  "Réponse : A a trois chemins verticaux continus. B n’en a aucun : une rangée sur deux est décalée d’une demi-brique. Le joint tombe au milieu d’une brique de la rangée suivante.",
+  "Rejouez : une personne montre un joint et l’autre indique où il s’arrête. Cherchez ces motifs sur un mur observable en sécurité. La fiche compare les motifs, pas la résistance des murs."
+]

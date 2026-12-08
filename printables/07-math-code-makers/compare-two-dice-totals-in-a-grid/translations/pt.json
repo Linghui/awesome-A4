@@ -1,0 +1,9 @@
+[
+  "Dois dados: qual soma é mais provável?",
+  "Dê um palpite: ao lançar dois dados equilibrados de seis faces de forma independente, a soma 7 ou 2 é mais provável? Ou tanto faz?",
+  "Use a linha para o primeiro dado e a coluna para o segundo. A casa mostra a soma. Tirar 1 e depois 6 é diferente de tirar 6 e depois 1.",
+  "Primeiro dado à esquerda · segundo dado no topo",
+  "Cubra a resposta. Aponte e conte todos os 7 e depois todos os 2.",
+  "Resposta: as 36 casas têm a mesma chance. Seis dão 7 e só uma dá 2. As chances são 6 em 36 e 1 em 36, respectivamente.",
+  "Compare 6 e 8: cada um aparece cinco vezes. Revezem-se propondo pares de somas. Apontem em vez de escrever para reutilizar a folha."
+]
