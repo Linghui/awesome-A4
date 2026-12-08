@@ -1,0 +1,72 @@
+{
+  "id": "year-planner-2027",
+  "category": "05-productivity-templates",
+  "title_en": "2027 year planner",
+  "title_zh": "2027 年历计划表",
+  "summary_en": "Twelve verified 2027 calendars on one page, plus a monthly focus page for goals and notes.",
+  "summary_zh": "一页放十二个月的真实 2027 年历，第二页是每月重点与目标。",
+  "instructions_en": "Two A4 pages, one side · print at 100% · page 1 is the year, page 2 the monthly focus",
+  "instructions_zh": "A4 两页 · 单面 · 按 100% 打印 · 第 1 页是年历，第 2 页是每月重点",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "double-sided (optional)",
+  "tools_needed": [
+    "pen"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "calendar",
+    "2027",
+    "planner",
+    "year",
+    "productivity"
+  ],
+  "created_at": "2026-12-07",
+  "i18n": {
+    "en": {
+      "title": "2027 year planner",
+      "summary": "Twelve verified 2027 calendars on one page, plus a monthly focus page for goals and notes.",
+      "instructions": "Two A4 pages, one side · print at 100% · page 1 is the year, page 2 the monthly focus"
+    },
+    "zh": {
+      "title": "2027 年历计划表",
+      "summary": "一页放十二个月的真实 2027 年历，第二页是每月重点与目标。",
+      "instructions": "A4 两页 · 单面 · 按 100% 打印 · 第 1 页是年历，第 2 页是每月重点"
+    },
+    "fr": {
+      "title": "Planificateur 2027",
+      "summary": "Douze calendriers 2027 vérifiés sur une page, plus une page de focus mensuel pour les objectifs et les notes.",
+      "instructions": "Deux pages A4, recto · imprimez à 100 % · page 1 : l'année ; page 2 : le focus mensuel"
+    },
+    "es": {
+      "title": "Planificador 2027",
+      "summary": "Doce calendarios 2027 verificados en una página y una página de enfoque mensual para objetivos y notas.",
+      "instructions": "Dos páginas A4, una cara · imprime al 100 % · página 1: el año; página 2: el enfoque mensual"
+    },
+    "sw": {
+      "title": "Mpango wa mwaka 2027",
+      "summary": "Kalenda kumi na mbili za 2027 zilizothibitishwa kwenye ukurasa mmoja, pamoja na ukurasa wa malengo ya kila mwezi.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · chapisha kwa 100% · ukurasa wa 1 ni mwaka, wa 2 ni malengo ya kila mwezi"
+    },
+    "pt": {
+      "title": "Planejador 2027",
+      "summary": "Doze calendários 2027 verificados numa página, mais uma página de foco mensal para metas e notas.",
+      "instructions": "Duas páginas A4, um lado · imprima a 100% · página 1: o ano; página 2: o foco mensal"
+    },
+    "ar": {
+      "title": "مخطّط سنة 2027",
+      "summary": "اثنا عشر تقويماً موثّقاً لسنة 2027 في صفحة واحدة، مع صفحة أهداف شهرية.",
+      "instructions": "صفحتان A4، وجه واحد · اطبع بنسبة 100% · الصفحة 1 السنة، والصفحة 2 الأهداف الشهرية"
+    }
+  }
+}
