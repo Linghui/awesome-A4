@@ -1,0 +1,74 @@
+{
+  "id": "color-wheel-mixing-lab",
+  "category": "08-art-and-mindfulness",
+  "title_en": "Color wheel and mixing lab",
+  "title_zh": "色轮与调色实验",
+  "summary_en": "Paint a 12-hue wheel, mix the three secondaries, and test tints, shades and three color schemes.",
+  "summary_zh": "涂一个 12 色色轮，调出三种间色，再试浅色、深色和三种配色方案。",
+  "instructions_en": "Two A4 pages, one side · red, yellow and blue paint or pencils · page 1 is the wheel, page 2 the mixing lab",
+  "instructions_zh": "A4 两页 · 单面 · 红、黄、蓝颜料或彩铅 · 第 1 页色轮，第 2 页调色",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "paint",
+    "brush"
+  ],
+  "ink_friendly": false,
+  "license": "CC0-1.0",
+  "tags": [
+    "color",
+    "color-wheel",
+    "mixing",
+    "art",
+    "painting",
+    "theory"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "Color wheel and mixing lab",
+      "summary": "Paint a 12-hue wheel, mix the three secondaries, and test tints, shades and three color schemes.",
+      "instructions": "Two A4 pages, one side · red, yellow and blue paint or pencils · page 1 is the wheel, page 2 the mixing lab"
+    },
+    "zh": {
+      "title": "色轮与调色实验",
+      "summary": "涂一个 12 色色轮，调出三种间色，再试浅色、深色和三种配色方案。",
+      "instructions": "A4 两页 · 单面 · 红、黄、蓝颜料或彩铅 · 第 1 页色轮，第 2 页调色"
+    },
+    "fr": {
+      "title": "Roue chromatique et mélanges",
+      "summary": "Peins une roue de 12 teintes, mélange les trois secondaires et teste les tons clairs, foncés et trois harmonies.",
+      "instructions": "Deux pages A4, recto · peinture ou crayons rouge, jaune et bleu · page 1 : la roue ; page 2 : les mélanges"
+    },
+    "es": {
+      "title": "Rueda de color y laboratorio de mezclas",
+      "summary": "Pinta una rueda de 12 tonos, mezcla los tres secundarios y prueba tonos claros, oscuros y tres esquemas.",
+      "instructions": "Dos páginas A4, una cara · pintura o lápices rojo, amarillo y azul · página 1: la rueda; página 2: las mezclas"
+    },
+    "sw": {
+      "title": "Gurudumu la rangi na maabara ya kuchanganya",
+      "summary": "Paka rangi gurudumu la rangi 12, changanya rangi za pili tatu, na jaribu rangi nyepesi, nzito na mipango mitatu.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · rangi au penseli nyekundu, njano na bluu · ukurasa wa 1 ni gurudumu; wa 2 ni maabara"
+    },
+    "pt": {
+      "title": "Roda de cores e laboratório de misturas",
+      "summary": "Pinte uma roda de 12 cores, misture os três secundários e teste tons claros, escuros e três esquemas.",
+      "instructions": "Duas páginas A4, um lado · tinta ou lápis vermelho, amarelo e azul · página 1: a roda; página 2: as misturas"
+    },
+    "ar": {
+      "title": "عجلة الألوان ومختبر المزج",
+      "summary": "لوّن عجلة من 12 لوناً، امزج الألوان الثانوية الثلاثة، وجرّب الدرجات الفاتحة والغامقة وثلاثة أنظمة لونية.",
+      "instructions": "صفحتان A4، وجه واحد · ألوان أو أقلام حمراء وصفراء وزرقاء · الصفحة 1 العجلة، والصفحة 2 المزج"
+    }
+  }
+}
