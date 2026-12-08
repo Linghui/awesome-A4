@@ -2,8 +2,6 @@ window.A4_LOCALES = {
   "chrome": {
     "en": {
       "editorial": "Editor’s picks",
-      "editorialScore": "Editor score {score} pts",
-      "editorialNote": "👍 shows the editors’ recommendation score, not user votes. The heart counts real likes.",
       "followOnX": "Follow on X",
       "sharePage": "Share page",
       "shareEmail": "Email",
@@ -56,9 +54,7 @@ window.A4_LOCALES = {
       "printHelp": "Print tips"
     },
     "zh": {
-      "editorial": "编辑推荐",
-      "editorialScore": "编辑推荐 {score} 分",
-      "editorialNote": "👍 是编辑推荐分，不是用户投票。爱心只统计真实点赞。",
+      "editorial": "推荐",
       "followOnX": "在 X 关注我们",
       "sharePage": "分享页面",
       "shareEmail": "电子邮件",
@@ -112,8 +108,6 @@ window.A4_LOCALES = {
     },
     "fr": {
       "editorial": "Sélection de l’équipe",
-      "editorialScore": "Score éditorial : {score} pts",
-      "editorialNote": "👍 indique le score de l’équipe, pas les votes du public. Le cœur compte les vrais J’aime.",
       "followOnX": "Suivez-nous sur X",
       "sharePage": "Partager la page",
       "shareEmail": "E-mail",
@@ -167,8 +161,6 @@ window.A4_LOCALES = {
     },
     "sw": {
       "editorial": "Mapendekezo ya wahariri",
-      "editorialScore": "Alama za wahariri: {score}",
-      "editorialNote": "👍 inaonyesha alama za wahariri, si kura za watumiaji. Moyo unaonyesha idadi halisi ya vipendwa.",
       "followOnX": "Tufuate kwenye X",
       "sharePage": "Shiriki ukurasa",
       "shareEmail": "Barua pepe",
@@ -222,8 +214,6 @@ window.A4_LOCALES = {
     },
     "es": {
       "editorial": "Selección editorial",
-      "editorialScore": "Puntuación editorial: {score} pts",
-      "editorialNote": "👍 indica la puntuación editorial, no los votos de usuarios. El corazón cuenta los Me gusta reales.",
       "followOnX": "Síguenos en X",
       "sharePage": "Compartir página",
       "shareEmail": "Correo electrónico",
@@ -277,8 +267,6 @@ window.A4_LOCALES = {
     },
     "pt": {
       "editorial": "Seleção editorial",
-      "editorialScore": "Nota editorial: {score} pontos",
-      "editorialNote": "👍 indica a nota editorial, não os votos dos usuários. O coração conta as curtidas reais.",
       "followOnX": "Siga a gente no X",
       "sharePage": "Compartilhar página",
       "shareEmail": "E-mail",
@@ -332,8 +320,6 @@ window.A4_LOCALES = {
     },
     "ar": {
       "editorial": "اختيارات التحرير",
-      "editorialScore": "تقييم المحرّرين: {score} نقطة",
-      "editorialNote": "👍 يعرض تقييم المحرّرين لا أصوات المستخدمين. يظهر القلب عدد الإعجابات الفعلية.",
       "followOnX": "تابعونا على X",
       "sharePage": "مشاركة الصفحة",
       "shareEmail": "البريد الإلكتروني",
