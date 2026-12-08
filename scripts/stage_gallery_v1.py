@@ -125,6 +125,20 @@ def replace_one(source, before, after):
     return source.replace(before, after, 1)
 
 
+def replace_gallery_script(source, filename, alias):
+    # Keep the version in the staged URL so a browser cannot reuse a stale alias.
+    tag = re.compile(
+        rf'<script defer src="{re.escape(filename)}(?P<version>\?v=[A-Za-z0-9._-]+)?"></script>'
+    )
+    if len(tag.findall(source)) != 1:
+        raise ValueError(f"Expected exactly one source script tag: {filename}")
+    return tag.sub(
+        lambda match: f'<script defer src="{alias}{match["version"] or ""}"></script>',
+        source,
+        count=1,
+    )
+
+
 def stage(site):
     site = site.resolve()
     family = site / "gallery-data-v1"
@@ -158,10 +172,8 @@ def stage(site):
     home = replace_one(home, '<script defer src="data.js"></script>',
                        f'<script id="gallery-shard-map" type="application/json">{manifest}</script>')
     home = replace_one(home, '<script defer src="discovery-data.js"></script>\n', '')
-    home = replace_one(home, '<script defer src="gallery-locales.js?v=page-social-1"></script>',
-                       '<script defer src="gallery-chrome-v1.js"></script>')
-    home = replace_one(home, '<script defer src="gallery.js?v=recognition-1"></script>',
-                       '<script defer src="gallery-player-v1.js"></script>')
+    home = replace_gallery_script(home, "gallery-locales.js", chrome.name)
+    home = replace_gallery_script(home, "gallery.js", alias.name)
     home = replace_one(home, 'id="empty" class="empty" hidden',
                        'id="empty" class="empty" aria-live="polite" hidden')
     home = replace_one(home, '>Clear filters</button></div>',
