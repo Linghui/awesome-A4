@@ -54,10 +54,10 @@ svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="251mm" height="44mm" viewBo
 
 def panel(t,slugs,w=100,h=55):
     tri_groups=stacks(t)
-    xs=[x+y/2 for z in t.values() for x,y in z];ys=[-y*sqrt(3)/2 for z in t.values() for x,y in z]
+    xs=[x+y/2 for z in t.values() for x,y in z];ys=[y*sqrt(3)/2 for z in t.values() for x,y in z]
     xmin,xmax=min(xs),max(xs);ymin,ymax=min(ys),max(ys)
     unit=min((w-10)/(xmax-xmin),(h-11)/(ymax-ymin))
-    xy=lambda a,b:(5+unit*(a+b/2-xmin),5.5+unit*(-b*sqrt(3)/2-ymin))
+    xy=lambda a,b:(5+unit*(a+b/2-xmin),5.5+unit*(b*sqrt(3)/2-ymin))
     parts=[]
     for g in tri_groups:
         z=t[g[0]]
