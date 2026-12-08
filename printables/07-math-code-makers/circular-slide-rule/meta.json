@@ -1,0 +1,74 @@
+{
+  "id": "circular-slide-rule",
+  "category": "07-math-code-makers",
+  "title_en": "Circular slide rule",
+  "title_zh": "圆形计算尺",
+  "summary_en": "Cut two logarithmic disks, pin them at the centre, and multiply or divide by turning one against the other.",
+  "summary_zh": "剪下两个对数圆盘，在圆心穿针固定，转动内盘就能做乘除法。",
+  "instructions_en": "Two A4 pages, one side · print page 1 on card stock · scissors, pin, optional paper clip",
+  "instructions_zh": "A4 两页 · 单面 · 第 1 页用卡纸打印 · 剪刀、图钉、可选回形针",
+  "languages": [
+    "en",
+    "zh",
+    "fr",
+    "es",
+    "sw",
+    "pt",
+    "ar"
+  ],
+  "pages": 2,
+  "orientation": "portrait",
+  "print_mode": "single-sided",
+  "tools_needed": [
+    "scissors",
+    "pin"
+  ],
+  "ink_friendly": true,
+  "license": "CC0-1.0",
+  "tags": [
+    "slide-rule",
+    "logarithm",
+    "multiplication",
+    "math",
+    "paper-tool",
+    "stem"
+  ],
+  "created_at": "2026-12-08",
+  "i18n": {
+    "en": {
+      "title": "Circular slide rule",
+      "summary": "Cut two logarithmic disks, pin them at the centre, and multiply or divide by turning one against the other.",
+      "instructions": "Two A4 pages, one side · print page 1 on card stock · scissors, pin, optional paper clip"
+    },
+    "zh": {
+      "title": "圆形计算尺",
+      "summary": "剪下两个对数圆盘，在圆心穿针固定，转动内盘就能做乘除法。",
+      "instructions": "A4 两页 · 单面 · 第 1 页用卡纸打印 · 剪刀、图钉、可选回形针"
+    },
+    "fr": {
+      "title": "Règle à calcul circulaire",
+      "summary": "Découpe deux disques logarithmiques, fixe-les au centre et multiplie ou divise en tournant l’un contre l’autre.",
+      "instructions": "Deux pages A4, recto · imprime la page 1 sur du carton · ciseaux, épingle, trombone facultatif"
+    },
+    "es": {
+      "title": "Regla de cálculo circular",
+      "summary": "Recorta dos discos logarítmicos, únelos con un alfiler y multiplica o divide girando uno contra el otro.",
+      "instructions": "Dos páginas A4, una cara · imprime la página 1 en cartulina · tijeras, alfiler, clip opcional"
+    },
+    "sw": {
+      "title": "Rula ya hesabu ya mviringo",
+      "summary": "Kata diski mbili za logarithimu, zifunge katikati kwa pini, kisha zidisha au gawanya kwa kuzungusha moja dhidi ya nyingine.",
+      "instructions": "Kurasa mbili za A4, upande mmoja · chapisha ukurasa wa 1 kwenye kadibodi · mkasi, pini, klipu ya karatasi hiari"
+    },
+    "pt": {
+      "title": "Régua de cálculo circular",
+      "summary": "Recorte dois discos logarítmicos, prenda-os no centro e multiplique ou divida girando um contra o outro.",
+      "instructions": "Duas páginas A4, um lado · imprima a página 1 em cartão · tesoura, alfinete, clipe opcional"
+    },
+    "ar": {
+      "title": "مسطرة حساب دائرية",
+      "summary": "اقصص قرصين لوغاريتميين، ثبّتهما من المركز بدبوس، ثم اضرب أو اقسم بتدوير أحدهما مقابل الآخر.",
+      "instructions": "صفحتان A4، وجه واحد · اطبع الصفحة 1 على ورق مقوّى · مقص، دبوس، مشبك ورق اختياري"
+    }
+  }
+}
