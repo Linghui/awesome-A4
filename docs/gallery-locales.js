@@ -2,8 +2,8 @@ window.A4_LOCALES = {
   "chrome": {
     "en": {
       "editorial": "Editor’s picks",
-      "editorialBadge": "Editor’s pick",
-      "editorialNote": "We highlight easy-to-print activities you can use again. Likes are counted separately.",
+      "editorialScore": "Editor score {score} pts",
+      "editorialNote": "👍 shows the editors’ recommendation score, not user votes. The heart counts real likes.",
       "followOnX": "Follow on X",
       "sharePage": "Share page",
       "shareEmail": "Email",
@@ -57,8 +57,8 @@ window.A4_LOCALES = {
     },
     "zh": {
       "editorial": "编辑推荐",
-      "editorialBadge": "编辑推荐",
-      "editorialNote": "优先推荐好打印、能反复玩的作品。点赞单独统计。",
+      "editorialScore": "编辑推荐 {score} 分",
+      "editorialNote": "👍 是编辑推荐分，不是用户投票。爱心只统计真实点赞。",
       "followOnX": "在 X 关注我们",
       "sharePage": "分享页面",
       "shareEmail": "电子邮件",
@@ -112,8 +112,8 @@ window.A4_LOCALES = {
     },
     "fr": {
       "editorial": "Sélection de l’équipe",
-      "editorialBadge": "Sélection de l’équipe",
-      "editorialNote": "Nous mettons en avant des activités faciles à imprimer et à réutiliser. Les mentions J’aime sont comptées séparément.",
+      "editorialScore": "Score éditorial : {score} pts",
+      "editorialNote": "👍 indique le score de l’équipe, pas les votes du public. Le cœur compte les vrais J’aime.",
       "followOnX": "Suivez-nous sur X",
       "sharePage": "Partager la page",
       "shareEmail": "E-mail",
@@ -167,8 +167,8 @@ window.A4_LOCALES = {
     },
     "sw": {
       "editorial": "Mapendekezo ya wahariri",
-      "editorialBadge": "Pendekezo la wahariri",
-      "editorialNote": "Tunatanguliza shughuli zilizo rahisi kuchapisha na kutumia tena. Alama za kupenda zinahesabiwa kando.",
+      "editorialScore": "Alama za wahariri: {score}",
+      "editorialNote": "👍 inaonyesha alama za wahariri, si kura za watumiaji. Moyo unaonyesha idadi halisi ya vipendwa.",
       "followOnX": "Tufuate kwenye X",
       "sharePage": "Shiriki ukurasa",
       "shareEmail": "Barua pepe",
@@ -222,8 +222,8 @@ window.A4_LOCALES = {
     },
     "es": {
       "editorial": "Selección editorial",
-      "editorialBadge": "Selección editorial",
-      "editorialNote": "Destacamos actividades fáciles de imprimir y reutilizar. Los «Me gusta» se cuentan por separado.",
+      "editorialScore": "Puntuación editorial: {score} pts",
+      "editorialNote": "👍 indica la puntuación editorial, no los votos de usuarios. El corazón cuenta los Me gusta reales.",
       "followOnX": "Síguenos en X",
       "sharePage": "Compartir página",
       "shareEmail": "Correo electrónico",
@@ -277,8 +277,8 @@ window.A4_LOCALES = {
     },
     "pt": {
       "editorial": "Seleção editorial",
-      "editorialBadge": "Seleção editorial",
-      "editorialNote": "Destacamos atividades fáceis de imprimir e reutilizar. As curtidas são contadas separadamente.",
+      "editorialScore": "Nota editorial: {score} pontos",
+      "editorialNote": "👍 indica a nota editorial, não os votos dos usuários. O coração conta as curtidas reais.",
       "followOnX": "Siga a gente no X",
       "sharePage": "Compartilhar página",
       "shareEmail": "E-mail",
@@ -332,8 +332,8 @@ window.A4_LOCALES = {
     },
     "ar": {
       "editorial": "اختيارات التحرير",
-      "editorialBadge": "اختيار المحرّرين",
-      "editorialNote": "نعرض أولًا أنشطة سهلة الطباعة ويمكن استخدامها مرارًا. يُحسب الإعجاب على حدة.",
+      "editorialScore": "تقييم المحرّرين: {score} نقطة",
+      "editorialNote": "👍 يعرض تقييم المحرّرين لا أصوات المستخدمين. يظهر القلب عدد الإعجابات الفعلية.",
       "followOnX": "تابعونا على X",
       "sharePage": "مشاركة الصفحة",
       "shareEmail": "البريد الإلكتروني",

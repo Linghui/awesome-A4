@@ -319,8 +319,10 @@ function paint() {
     if(!href) return;
     card.querySelector('.card-category').textContent=categoryText(item.category);
     const pick=card.querySelector('.editorial-pick');
-    if(pick && order==='editorial' && Object.hasOwn(editorPicks,item.id)) {
-      pick.textContent=t('editorialBadge');
+    if(pick && order==='editorial') {
+      const badge=pick.querySelector('.editorial-score-label');
+      badge.textContent=t('editorialScore').replace('{score}',num(editorialWeight(item)));
+      pick.classList.toggle('is-featured',Object.hasOwn(editorPicks,item.id));
       pick.hidden=false;
     }
     const heading=card.querySelector('.card-title'), work=discovery?.works?.[item.id]?.[local()];
