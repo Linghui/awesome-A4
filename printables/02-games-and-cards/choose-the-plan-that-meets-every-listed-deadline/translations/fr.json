@@ -1,0 +1,17 @@
+[
+  "Plus rapide en moyenne, ou toujours à l’heure ?",
+  "Choisis un plan pour ranger les livres avant le club de lecture.",
+  "Dès 9 ans · 1 ou 2 personnes · environ 5 minutes · montre et compte, sans matériel.",
+  "Deux plans, trois journées possibles",
+  "Le tableau présente trois journées fictives, de même poids. La lecture commence dans 7 minutes. Pour convenir chaque jour du tableau, un plan ne doit dépasser 7 minutes dans aucune colonne.",
+  "Plan",
+  "Jour 1",
+  "Jour 2",
+  "Jour 3",
+  "Deux questions différentes",
+  "Quel plan est le plus court en moyenne ? Lequel respecte la limite de 7 minutes pour les trois jours du tableau ?",
+  "Réponses",
+  "A dure 5 minutes en moyenne (15 divisé par 3). B dure 6 minutes en moyenne. Mais A prend 11 minutes le troisième jour. Seul B respecte la limite chaque jour du tableau.",
+  "Rejoue",
+  "Fixe la limite à 5 minutes. Un plan convient-il maintenant pour les trois jours ? Non. À tour de rôle, proposez une nouvelle limite à vérifier."
+]
