@@ -1,0 +1,14 @@
+[
+  "Pesa tres bolsas de dos en dos",
+  "No peses ninguna bolsa sola. ¿Puedes saber la masa de cada una?",
+  "Desde 8 años · reto numérico para dos · unos 6 minutos · sin balanza real",
+  "Tres lecturas imaginarias",
+  "Cada dibujo muestra la masa total de dos bolsas en una balanza imaginaria. A, B y C son las mismas bolsas en cada caso. Todas las lecturas usan la misma unidad.",
+  "Calcula las tres masas",
+  "Lee los tres totales. ¿Cuánto tiene de masa cada bolsa A, B y C por separado? Pista: si sumas las tres lecturas, ¿cuántas veces cuentas cada bolsa?",
+  "Quita una pista",
+  "Si tapas la lectura de B + C, ¿las dos primeras bastan para conocer la masa exacta de cada bolsa? Prueba dos grupos distintos de masas positivas.",
+  "Respuestas",
+  "La suma es 42 y cada bolsa cuenta dos veces. Las tres juntas tienen masa 21. Resta 16 para obtener A = 5, 14 para B = 7 y 12 para C = 9.",
+  "Con solo las dos primeras pistas, (A, B, C) puede ser (4, 8, 10) o (6, 6, 8). Para volver a jugar, elige tres nuevas masas en secreto y di a otra persona solo las sumas de las parejas."
+]

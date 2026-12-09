@@ -1,0 +1,14 @@
+[
+  "Choisis une ligne, bloque les points",
+  "Un jeu de stratégie à deux : l’un choisit une ligne et l’autre une colonne.",
+  "Dès 8 ans · 2 personnes · environ 5 à 8 min · crayon et gomme ou bouts de papier",
+  "Deux rôles",
+  "La personne qui marque veut le total le plus haut ; celle qui bloque, le plus bas. Montrez votre choix à tour de rôle. Choisissez seulement des lignes et des colonnes encore libres.",
+  "Tour 1 : la personne qui marque choisit une ligne, puis celle qui bloque choisit une colonne. Notez le nombre au croisement.",
+  "Tour 2 : la personne qui bloque choisit la colonne d’abord ; l’autre choisit la ligne. Notez le nombre. Tour 3 : notez le seul nombre restant.",
+  "Après chaque nombre, barrez ou cachez sa ligne et sa colonne. Additionnez les trois nombres. Libérez la grille, inversez les rôles et rejouez. Le plus haut total obtenu en marquant l’emporte. Deux totaux égaux donnent un match nul.",
+  "Exemple de partie",
+  "B et 1 donnent 3 ; puis 3 et A donnent 2. Il reste C et 2 : 9. Total : 14.",
+  "Défi et réponse",
+  "Si les deux jouent au mieux, B est la meilleure première ligne : elle garantit 14. A garantit 12 ; C garantit 13."
+]

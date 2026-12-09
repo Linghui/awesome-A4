@@ -1,0 +1,14 @@
+[
+  "Pèse trois sacs deux par deux",
+  "Sans peser un sac seul, peux-tu trouver la masse de chacun ?",
+  "Dès 8 ans · défi numérique à deux · environ 6 minutes · sans vraie balance",
+  "Trois valeurs imaginaires",
+  "Chaque dessin indique la masse totale des deux sacs sur une balance imaginaire. A, B et C désignent toujours les mêmes sacs. Toutes les valeurs ont la même unité.",
+  "Trouve les trois masses",
+  "Lis les trois totaux. Quelles sont les masses de A, B et C séparément ? Indice : si tu additionnes les trois valeurs, combien de fois comptes-tu chaque sac ?",
+  "Cache un indice",
+  "Sans la valeur de B + C, les deux premières valeurs donnent-elles exactement la masse de chaque sac ? Essaie deux ensembles différents de masses positives.",
+  "Réponses",
+  "La somme vaut 42 et compte chaque sac deux fois. Les trois sacs ont donc une masse totale de 21. Retire 16 pour obtenir A = 5, 14 pour obtenir B = 7, puis 12 pour obtenir C = 9.",
+  "Avec les deux premiers indices seuls, (A, B, C) peut valoir (4, 8, 10) ou (6, 6, 8). Pour rejouer, choisis en secret trois nouvelles masses et donne seulement les totaux des paires à ton partenaire."
+]
