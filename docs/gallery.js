@@ -377,7 +377,6 @@ function paint() {
     btn.setAttribute('aria-label',(liked?t('unlike'):t('like'))+': '+title+' · '+likeDetails);
     btn.title=likeDetails;
     btn.querySelector('.like-count').textContent=num(ready ? BigInt(editors)+BigInt(votes) : editors);
-    btn.querySelector('.like-breakdown').textContent=ready ? interpolateCount('includesEditorLikes', editors) : t('editorLikesOnly');
     fragment.append(card);
   });
   gallery.replaceChildren(fragment);
