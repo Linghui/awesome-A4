@@ -1,0 +1,1 @@
+Original CC0-1.0 arithmetic sets, physical layout, rules and extensions. No external figures or text. Exhaustive check of first board swaps: A=11/11, B=9/13, C=14/8. Second: A=14/10, B=12/12, C=13/11. A player can point at a column and read the hypothetical reversed order without requiring markers.

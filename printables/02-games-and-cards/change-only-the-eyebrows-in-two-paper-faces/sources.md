@@ -1,0 +1,1 @@
+Original CC0-1.0 line drawings, scenario directions, and typography. No published image, private data, or empirical claim about interpreting a real person's feelings. This is a narrative illustration prompt: participants can select different drawings for the same fictional scene and explain a possible reading. No materials required; scrap paper is optional only for the extension.
