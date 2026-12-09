@@ -1,0 +1,15 @@
+[
+  "¿Hacia dónde se mueve la persona?",
+  "Dos movimientos se combinan en una cinta móvil imaginaria.",
+  "Desde 8 años · unos 5 minutos · señala o usa un papelito como ficha",
+  "Usa la escala del suelo",
+  "Empieza en 0 cada vez. En un intervalo corto, la cinta te lleva dos casillas a la derecha. Suma lo que caminas sobre la cinta en ese mismo tiempo. Contarlo en dos pasos solo facilita el cálculo: los movimientos pasan a la vez.",
+  "Prueba tres casos",
+  "A. Camina tres casillas a la derecha sobre la cinta. ¿Dónde quedas en la escala del suelo?",
+  "B. Camina tres casillas a la izquierda sobre la cinta. ¿Dónde quedas?",
+  "C. Camina dos casillas a la izquierda sobre la cinta. ¿Te mueves respecto al suelo?",
+  "Respuestas",
+  "A termina cinco casillas a la derecha del principio. B termina una a la izquierda. C queda en 0: te mueves respecto a la cinta, pero no respecto al suelo.",
+  "Úsalo otra vez",
+  "Cambien quién elige los números. Prueben una cinta que va una casilla a la izquierda y una persona que camina dos a la derecha. Resultado: una casilla a la derecha. Es un modelo en papel, no una invitación a caminar en contra de una cinta real."
+]
