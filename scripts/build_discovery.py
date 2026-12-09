@@ -188,9 +188,14 @@ def build_discovery(root, catalog):
         path = f"contribute/{lang}/"
         if (docs / path / "index.html").is_file():
             urls.append(ORIGIN + path)
-    for extra in ("start-here/en/", "partners/en/"):
+    for extra in ("start-here/en/", "partners/en/", "language-pilots/"):
         if (docs / extra / "index.html").is_file():
             urls.append(ORIGIN + extra)
+    for idx in sorted((docs / "language-pilots").glob("*/index.html")):
+        rel = f"language-pilots/{idx.parent.name}/"
+        urls.append(ORIGIN + rel)
+        for asset in sorted((idx.parent / "assets").glob("*.html")):
+            urls.append(ORIGIN + rel + "assets/" + asset.stem + ".html")
     ns="http://www.sitemaps.org/schemas/sitemap/0.9"; ET.register_namespace("",ns)
     tag=lambda s:"{"+ns+"}"+s
     xml=ET.Element(tag("urlset"))

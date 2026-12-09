@@ -4,7 +4,7 @@
   if (location.origin!=="https://linghui.github.io" || !location.pathname.startsWith(root) ||
       navigator.globalPrivacyControl || navigator.doNotTrack==="1" || window.doNotTrack==="1") return;
   const endpoint="https://awesome-a4-stats.ahui0204.chatgpt.site/api/event";
-  const langs=new Set(["zh","en","fr","sw","es","ar","pt"]);
+  const langs=new Set(["zh","en","fr","sw","es","ar","pt","ne","ha","am","bn","ur"]);
   const clean=s=>{
     const l=String(s||"").toLowerCase().split("-")[0];
     return langs.has(l)?l:"unknown";
