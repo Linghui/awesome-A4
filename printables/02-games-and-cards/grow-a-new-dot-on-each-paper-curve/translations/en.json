@@ -1,0 +1,16 @@
+[
+  "Grow a new dot on every curve",
+  "Sprouts: an offline drawing game for two.",
+  "Ages 8+ · about 5 minutes a round · use a pencil.",
+  "Take turns",
+  "Draw one curve between two dots, or loop back to the same dot. The curve must not cross or touch itself, another curve, or an extra dot. Meeting at its endpoint dots is fine.",
+  "Count the ends",
+  "At most three line ends may meet at each dot. A loop uses two ends at its starting dot. Put one new dot on your curve between its endpoints; it already has two ends. If you cannot move, your partner wins.",
+  "First move on the two-dot board",
+  "Join the two old dots. The square shows the new dot: it already has two ends, one on each side.",
+  "Play and replay",
+  "Play inside one frame. Start with one dot, then try two. Swap who starts. To keep this sheet clean, copy the starting dots onto scrap.",
+  "One dot",
+  "Two dots",
+  "Rules after John Conway and Michael Paterson’s Sprouts, 1967."
+]

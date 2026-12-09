@@ -1,0 +1,16 @@
+[
+  "Haz crecer un punto en cada curva",
+  "Sprouts: un juego de dibujo para dos, sin conexión.",
+  "Desde 8 años · unos 5 minutos por ronda · usa un lápiz.",
+  "Jueguen por turnos",
+  "Traza una curva entre dos puntos, o sal de un punto y vuelve al mismo. La curva no debe cruzarse ni tocarse a sí misma, ni tocar otra curva u otro punto. Sí puede unirse en los puntos de sus extremos.",
+  "Cuenta los extremos",
+  "En cada punto pueden llegar como máximo tres extremos de línea. Una vuelta al mismo punto usa dos extremos allí. Agrega un punto a tu curva entre sus extremos: ya tiene dos extremos de línea. Si no puedes jugar, gana tu pareja.",
+  "Primera jugada con dos puntos",
+  "Une los dos puntos iniciales. El cuadrado muestra el nuevo punto: ya tiene dos extremos de línea, uno a cada lado.",
+  "Juega otra vez",
+  "Juega dentro de un solo recuadro. Prueba con un punto y después con dos. Cambien quién comienza. Para conservar esta hoja, copia los puntos iniciales en papel usado.",
+  "Un punto",
+  "Dos puntos",
+  "Reglas basadas en Sprouts, de John Conway y Michael Paterson, 1967."
+]
