@@ -1,0 +1,4 @@
+# Sources and verification
+
+- [Nestorgames, Amazons historical rules](https://nestorgames.com/rulebooks/AMAZONS_EN.pdf#page=1), credit Walter Zamkauskas. Abstract move and block mechanics only. This small original example uses stationary scrap-paper blockers rather than projectiles. Our mini-board, setup, worked opener, translations and wording are CC0 1.0; no publisher artwork/text copied. 
+- Grid A1–E5, start A1/E5. Worked opening A1→C3 over B2, then close C1 via C2. E5→E3 over E4, close D3 horizontally, leaving C3 occupied. A1 is an alternative close from C3 through B2, and is empty after moving. Both actions require straight line of clear cells including destination. A legal slide guarantees a legal closure (the vacated starting square remains visible on the reverse line), 23 moves maximum including both players. Contrast published melting-tile game: no forced departure removal, no single-step or same-shape jump, no cuts.
