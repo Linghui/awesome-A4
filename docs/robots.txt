@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://linghui.github.io/awesome-A4/sitemap.xml

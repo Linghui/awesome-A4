@@ -188,6 +188,9 @@ def build_discovery(root, catalog):
         path = f"contribute/{lang}/"
         if (docs / path / "index.html").is_file():
             urls.append(ORIGIN + path)
+    for extra in ("start-here/en/", "partners/en/"):
+        if (docs / extra / "index.html").is_file():
+            urls.append(ORIGIN + extra)
     ns="http://www.sitemaps.org/schemas/sitemap/0.9"; ET.register_namespace("",ns)
     tag=lambda s:"{"+ns+"}"+s
     xml=ET.Element(tag("urlset"))
