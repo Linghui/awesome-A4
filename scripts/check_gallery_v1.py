@@ -6,6 +6,7 @@ import hashlib
 import json
 import re
 from stage_gallery_v1 import LANGS, ITEM_KEYS, FIELDS, assignment
+from stage_partial_gallery_locales import PARTIAL, pilot_items
 
 
 class RootPage(HTMLParser):
@@ -36,7 +37,10 @@ class RootPage(HTMLParser):
 def check(site):
     page = RootPage((site / "index.html").read_text(encoding="utf-8"))
     manifest = json.loads(page.manifest)
-    assert manifest["schema"] == 1 and set(manifest["locales"]) == set(LANGS)
+    manifest_codes = set(manifest["locales"])
+    partial = (manifest_codes & set(PARTIAL))
+    assert manifest["schema"] == 1 and manifest_codes == set(LANGS) | partial
+    assert not partial or partial == set(PARTIAL)
     assert {"page-share.js", "a4-analytics.js?v=1"} <= set(page.scripts)
     for name in ("gallery-player-v1.js", "gallery-chrome-v1.js"):
         matching = [src for src in page.scripts if src.partition("?")[0] == name]
@@ -54,6 +58,7 @@ def check(site):
     assert manifest["universal"] == has_universal
     expected_paths = {lang + suffix + ".json" for lang in LANGS
                       for suffix in (("", "-universal") if has_universal else ("",))}
+    expected_paths |= {lang + ".json" for lang in partial}
     assert {p.name for p in (site / "gallery-data-v1").iterdir()} == expected_paths
     allowable = set(ITEM_KEYS + FIELDS + ("pdf", "preview", "lang", "pdf_kb", "work"))
     pins = {}
@@ -80,6 +85,33 @@ def check(site):
                 assert row.get("work") == discovery["works"].get(item["id"], {}).get(locale)
                 assert (site / row["pdf"]).is_file() and (site / row["preview"]).is_file()
             pins[file.name] = {"items": len(editions), "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw)}
+    originals = {a["id"]: a for a in catalog["items"]}
+    for locale in partial:
+        nav = manifest["locales"][locale]
+        assert nav["partial"] is True and nav["directory"] == f"language-pilots/{locale}/"
+        file = site / "gallery-data-v1" / (locale + ".json")
+        raw = file.read_bytes()
+        blob = json.loads(raw)
+        assert (blob["schema"], blob["locale"], blob["universal"]) == (1, locale, False)
+        legacy = pilot_items(site, locale)
+        assert [row["id"] for row in blob["items"]] == [row["id"] for row in legacy]
+        for row, old in zip(blob["items"], legacy):
+            slug = row["id"]
+            category = originals[slug]["category"]
+            n = originals[slug]["pages"]
+            assert row["lang"] == locale and row["category"] == category and row["pages"] == n
+            assert row["title"] == old["h2"] and row["summary"] == old["p"]
+            assert row["pdf"] == f"language-pilots/{locale}/assets/{slug}.pdf"
+            prefix = f"language-gallery/{locale}/{slug}/"
+            assert row["preview"] == prefix + "thumb.webp"
+            assert row["preview_pages"] == [prefix + f"page-{i:02}.webp" for i in range(1, n+1)]
+            with (site/row["pdf"]).open("rb") as f:
+                assert f.read(5) == b"%PDF-"
+            for path in [row["preview"]] + row["preview_pages"]:
+                with (site/path).open("rb") as f:
+                    h = f.read(12)
+                assert h[:4] == b"RIFF" and h[8:] == b"WEBP"
+        pins[file.name] = {"items": len(legacy), "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw)}
     return {"schema": 1, "works": len(catalog["items"]), "generated_files": pins}
 
 

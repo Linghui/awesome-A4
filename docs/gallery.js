@@ -21,12 +21,13 @@ const storage = {
 };
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const configured = Object.keys(locales.chrome);
+const pilotCodes = new Set(['ne','ha','am','bn','ur']);
+const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
 const editionKeys=[...new Set(items.flatMap(item=>Object.keys(item.editions||{})))];
 const choices=manifest
-  ? [...Object.keys(manifest.locales),...(manifest.universal?['universal']:[])]
+  ? [...Object.keys(manifest.locales).filter(code=>Object.hasOwn(locales.chrome,code)&&(!pilotCodes.has(code)||manifest.locales[code]?.partial===true)),...(manifest.universal?['universal']:[])]
   : [...new Set([...configured,...Object.keys(catalog?.languages||{}),...editionKeys])].filter(code=>code!=='universal'||editionKeys.includes(code));
 const canonical = x => choices.find(c => c.toLowerCase() === x?.toLowerCase());
 const matched = str => str && (canonical(str) || canonical(base(str)));
@@ -34,10 +35,15 @@ const start = matched(new URL(location.href).searchParams.get('lang')) || matche
 let lang = start, lastLang = start === 'universal' ? (matched(storage.get(localeKey + '.ui'))?.replace(/^universal$/,'en') || 'en') : start;
 const ui = () => lang === 'universal' ? lastLang : lang;
 const local = () => base(ui());
+const partial = () => lang!=='universal' && pilotCodes.has(local()) && manifest?.locales?.[local()]?.partial===true;
 const strings = () => locales.chrome[ui()] || locales.chrome[local()] || locales.chrome.en;
 const t = k => strings()[k];
 const recognition = () => manifest?.locales?.[local()]?.rank || discovery?.recognition?.[local()] || discovery?.recognition?.en;
-const num = n => new Intl.NumberFormat(ui()).format(n);
+let numberLocale='', numberFormat;
+const num = n => {
+  if (numberLocale!==ui()) { numberLocale=ui(); numberFormat=new Intl.NumberFormat(numberLocale); }
+  return numberFormat.format(n);
+};
 const plural = (n,s,p) => num(n) + ' ' + t(n === 1 ? s : p);
 const native = (code, configuredName) => {
   if (code==='universal') return t('universal');
@@ -46,7 +52,7 @@ const native = (code, configuredName) => {
 };
 const categoryText = id => locales.categories[local()]?.[id] || categories.find(c=>c.id===id)?.['name_'+local()] || '';
 let category = 'all', order = 'editorial', likesState = likesURL ? 'loading' : 'offline', errorMessage = '', loadSequence = 0;
-let counts = Object.create(null);
+let counts = Object.create(null), voteRevision = 0;
 let itemIds=new Set(items.map(x=>x.id)); const busy = new Set();
 let timer = 0;
 let localLikes;
@@ -64,7 +70,7 @@ function makeVoter() {
 const voter = makeVoter();
 function edition(item) {
   const eds = item.editions || {};
-  return lang === 'universal' ? eds.universal : (eds[lang] || eds[base(lang)] || eds.universal);
+  return lang === 'universal' ? eds.universal : partial() ? eds[local()] : (eds[lang] || eds[base(lang)] || eds.universal);
 }
 function itemText(item) {
   const code = local(), full = ui(), legacy = locales.items[code]?.[item.id];
@@ -78,6 +84,19 @@ function printablePath(path) {
   if (typeof path !== 'string' || !path.startsWith('printables/')) return null;
   const full = new URL(path, location.href);
   return full.origin === location.origin && full.pathname.startsWith(new URL('./printables/',location.href).pathname) ? full.href : null;
+}
+// Pilot assets are existing same-origin files. Match exact paths for the selected
+// locale and item rather than permitting arbitrary URLs from a shard.
+function pilotAsset(item, path, kind, page=1) {
+  const code=local(), id=item?.id;
+  if (!partial() || typeof id!=='string' || !/^[a-z0-9][a-z0-9-]{0,109}$/.test(id)) return null;
+  const root='language-gallery/'+code+'/'+id+'/';
+  const expected=kind==='pdf' ? 'language-pilots/'+code+'/assets/'+id+'.pdf' :
+    kind==='thumb' ? root+'thumb.webp' : root+'page-'+String(page).padStart(2,'0')+'.webp';
+  return path===expected ? new URL(expected,location.href).href : null;
+}
+function asset(item, path, kind) {
+  return partial() ? pilotAsset(item,path,kind) : printablePath(path);
 }
 const previewDialog=$('image-preview'), previewBody=$('image-preview-body');
 const previewPages=$('image-preview-pages'), previewClose=$('image-preview-close');
@@ -96,10 +115,13 @@ function openPreview(id) {
   if (typeof previewDialog?.showModal!=='function' || !previewPages || previewDialog.open) return;
   const item=items.find(x=>x.id===id);
   if (!item) return;
-  const ed=edition(item), thumb=printablePath(ed?.preview), href=printablePath(ed?.pdf);
-  if (!href || !new URL(href).pathname.endsWith('/printable.pdf')) return;
+  const ed=edition(item), thumb=asset(item,ed?.preview,'thumb'), href=asset(item,ed?.pdf,'pdf');
+  const pilot=partial();
+  if (!href || (!pilot && !new URL(href).pathname.endsWith('/printable.pdf'))) return;
   const [title]=itemText(item), pages=Number(item.pages);
   if (!Number.isSafeInteger(pages) || pages<1 || pages>1000) return;
+  if (pilot && (!Array.isArray(ed.previewPages) || ed.previewPages.length!==pages
+      || !ed.previewPages.every((p,i)=>pilotAsset(item,p,'page',i+1)))) return;
   $('image-preview-title').textContent=title;
   previewCount.textContent=t('hdPreview')+' · '+plural(pages,'page','pages');
   previewDownload.href=href;
@@ -159,7 +181,8 @@ function openPreview(id) {
         if (number===1 && previewBody.scrollHeight<=previewBody.clientHeight) load.observe?.();
       },{once:true});
       sheet.append(img);
-      img.src=new URL('preview-pages/'+String(number).padStart(2,'0')+'.webp',href).href;
+      img.src=pilot ? pilotAsset(item,ed.previewPages[number-1],'page',number) :
+        new URL('preview-pages/'+String(number).padStart(2,'0')+'.webp',href).href;
     };
     loaders.set(fig,startPage);
   }
@@ -204,19 +227,22 @@ previewDialog?.addEventListener('close',()=>{
 function msgChrome() {
   document.documentElement.lang = ui();
   document.documentElement.dir = ['ar','fa','he','ur','ps','dv','ku','yi'].includes(local()) ? 'rtl' : 'ltr';
-  const siteTitles={en:'Free Low-Ink A4 Printables in Seven Languages',zh:'七语免费 A4 黑白打印作品',fr:'Imprimables A4 gratuits et sobres en encre',es:'Imprimibles A4 gratuitos de bajo consumo de tinta',sw:'Vifaa vya bure vya A4 vinavyotumia wino kidogo',pt:'Materiais A4 gratuitos e econômicos para imprimir',ar:'أنشطة A4 مجانية للطباعة بقليل من الحبر'};
-  document.title = 'AwesomeA4 · ' + (siteTitles[ui()]||siteTitles.en);
+  const siteTitles={en:'Free Low-Ink A4 Printables',zh:'免费 A4 黑白打印作品',fr:'Imprimables A4 gratuits et sobres en encre',es:'Imprimibles A4 gratuitos de bajo consumo de tinta',sw:'Vifaa vya bure vya A4 vinavyotumia wino kidogo',pt:'Materiais A4 gratuitos e econômicos para imprimir',ar:'أنشطة A4 مجانية للطباعة بقليل من الحبر'};
+  document.title = 'AwesomeA4 · ' + (strings().siteTitle||siteTitles[ui()]||siteTitles.en);
   const pilot = $('community-print-link');
   const pilotLabels={en:'Apply for the volunteer printing pilot',zh:'社区志愿打印试点申请',fr:'Candidater au projet pilote d’impression',es:'Solicitar participar en el piloto de impresión',sw:'Omba kushiriki katika jaribio la uchapishaji',pt:'Inscreva-se no projeto-piloto de impressão',ar:'التقدّم للمشاركة في مبادرة الطباعة التجريبية'};
-  if (pilot && Object.hasOwn(pilotLabels,ui())) {
-    pilot.href='community-print/'+ui()+'/';
-    pilot.querySelector('span').textContent=pilotLabels[ui()];
+  if (pilot) {
+    const localized=Object.hasOwn(pilotLabels,ui());
+    pilot.href='community-print/'+(localized?ui():'en')+'/';
+    pilot.hreflang=localized?ui():'en';
+    pilot.querySelector('span').textContent=localized?pilotLabels[ui()]:t('volunteerEnglish');
   }
   const contributorLabels={en:'Contributor programme',zh:'贡献者计划',fr:'Programme de contribution',es:'Programa de colaboración',sw:'Mpango wa wachangiaji',pt:'Programa de colaboração',ar:'برنامج المساهمين'};
   document.querySelectorAll('[data-contributor-cta]').forEach(el => {
     const l=Object.hasOwn(contributorLabels,ui())?ui():'en';
     el.href='contribute/'+l+'/';
-    el.textContent=contributorLabels[l];
+    el.hreflang=l;
+    el.textContent=partial()?t('contributorEnglish'):contributorLabels[l];
   });
   document.querySelectorAll('[data-msg]').forEach(el => { el.textContent = t(el.dataset.msg); });
   const share = $('home-share');
@@ -236,18 +262,28 @@ function msgChrome() {
   sort.setAttribute('aria-label', t('sortLabel'));
   const directory = manifest?.locales?.[local()]?.directory || discovery?.directories?.[local()];
   for (const plain of [$('plain-catalogue'), $('plain-catalogue-hero')]) {
-    if (plain && directory) { plain.href = directory; plain.textContent = manifest?.locales?.[local()]?.plain || discovery?.strings?.[local()]?.[1] || plain.textContent; }
+    if (plain) {
+      // Do not link to last-selected locale’s text catalogue on an untranslated target.
+      plain.hidden=partial()&&!directory;
+      if (directory) { plain.href=directory; plain.textContent=manifest?.locales?.[local()]?.plain || discovery?.strings?.[local()]?.[1] || plain.textContent; }
+    }
   }
   $('categories').setAttribute('aria-label',t('categories'));
   selector.replaceChildren(...choices.map(code=> {
-    const o=new Option(native(code,manifest?.locales?.[code]?.native || catalog?.languages?.[code]?.native),code,code===lang,code===lang);
+    const declared=manifest?.locales?.[code]?.native;
+    const o=new Option((pilotCodes.has(code)&&declared)||native(code,declared || catalog?.languages?.[code]?.native),code,code===lang,code===lang);
     o.lang = code === 'universal' ? ui() : code;
     o.dir='auto';
     return o;
   }));
   sort.replaceChildren(...['editorial','latest','popular'].map(value=>new Option(t(value),value,order===value,order===value)));
 }
-const fold = s => String(s || '').toLocaleLowerCase(ui()).normalize('NFD').replace(/\p{M}/gu,'');
+const fold = s => {
+  const value = String(s || '').toLocaleLowerCase(ui());
+  // Vowel signs and other marks are part of the spelling in these scripts.
+  if (local() === 'ne' || local() === 'bn' || local() === 'am' || local() === 'ur') return value.normalize('NFC');
+  return value.normalize('NFD').replace(/\p{M}/gu,'');
+};
 function buildCats() {
   const active = new Set(items.filter(edition).map(i=>i.category));
   const nav = $('categories');
@@ -286,15 +322,19 @@ const editorialPickBonuses = Object.freeze({
   'family-secret-message-symbol-key': 10
 });
 const interpolateCount = (key,count) => t(key).replace('{n}', num(count));
-const newer = (a,b) => (b.created_at||'').localeCompare(a.created_at||'') || items.indexOf(b)-items.indexOf(a);
 function chooseList() {
+  const positions=new Map(items.map((item,i)=>[item,i]));
+  const newer=(a,b)=>(b.created_at||'').localeCompare(a.created_at||'') || positions.get(b)-positions.get(a);
+  const scores=order==='editorial' ? new Map(items.map(item=>[item,editorialScore(item)])) : null;
   const query = fold(search.value).trim().split(/\s+/).filter(Boolean);
   return items.filter(item=> {
-    if (!edition(item) || (category!=='all' && item.category!==category)) return false;
+    const ed=edition(item);
+    if (!ed || (category!=='all' && item.category!==category) || !asset(item,ed.pdf,'pdf')) return false;
+    if (!query.length) return true;
     const pool = fold(itemText(item).join(' ')+' '+categoryText(item.category));
     return query.every(n=>pool.includes(n));
   }).sort((a,b)=>{
-    if(order==='editorial') return editorialScore(b)-editorialScore(a) || newer(a,b);
+    if(order==='editorial') return scores.get(b)-scores.get(a) || newer(a,b);
     if(order==='popular'&&likesState==='ready') {
       const countDiff = (counts[b.id] || 0) - (counts[a.id] || 0);
       if(countDiff) return countDiff;
@@ -310,62 +350,40 @@ function paintStatus() {
   status.textContent=msg;
   status.hidden=!msg;
 }
-function paint() {
-  if (loading) return;
-  const ranking = $('recognition-link'), rank = recognition();
-  if (ranking && rank) {
-    ranking.href=rank.path;
-    ranking.textContent=rank.label;
-  }
-  const focused=document.activeElement?.closest('button.like')?.dataset.id;
-  const focusedPreview=document.activeElement?.closest('button.preview-trigger')?.dataset.previewId;
-  const visible=chooseList();
-  const fragment=document.createDocumentFragment();
-  visible.forEach(item=>{
-    const ed=edition(item), [title,summary,instructions]=itemText(item);
-    const card=$('card-template').content.firstElementChild.cloneNode(true);
-    const dl=card.querySelector('.download'), href=printablePath(ed.pdf);
-    if(!href) return;
-    card.querySelector('.card-category').textContent=categoryText(item.category);
-    const heading=card.querySelector('.card-title'), work=discovery?.works?.[item.id]?.[local()];
-    if (typeof work==='string' && /^works\/[a-zA-Z0-9_-]+\/[a-z]+\/$/.test(work)) {
-      const a=document.createElement('a'); a.href=work; a.textContent=title; heading.append(a);
-    } else heading.textContent=title;
-    const contributor=item.contributor_credit;
-    if (typeof contributor==='string' && contributor) {
-      const credit=document.createElement('p');
-      credit.className='work-contributor';
-      const prefix=document.createElement('span'), name=document.createElement('bdi');
-      prefix.textContent=recognition()?.byline || 'Contributor';
-      name.dir='auto';
-      name.textContent=contributor;
-      credit.append(prefix, ' ', name);
-      heading.after(credit);
-    }
-    const detail=card.querySelector('.card-summary');
-    detail.textContent=summary; detail.hidden=!summary;
-    const help=card.querySelector('.print-help');
-    help.hidden=!instructions;
-    help.querySelector('summary').textContent=t('printHelp');
-    help.querySelector('p').textContent=instructions;
-    const img=card.querySelector('img');
-    const universal = ed === item.editions.universal;
-    const imgSrc = printablePath(ed.preview);
-    const preview=img.parentElement;
-    const trigger=preview.querySelector('.preview-trigger');
-    const hideImage=()=>{img.hidden=true; preview.classList.add('no-image');};
-    if (trigger && previewPages && typeof previewDialog?.showModal==='function') {
-      trigger.hidden=false;
-      trigger.dataset.previewId=item.id;
-      trigger.setAttribute('aria-label',t('enlargePreview')+': '+title);
-      trigger.title=t('enlargePreview');
-    }
-    if(imgSrc) { img.addEventListener('error',hideImage,{once:true}); img.src=imgSrc; } else hideImage();
-    if(universal && !imgSrc) { preview.classList.add('universal-preview'); if(['05-productivity-templates','07-math-code-makers','08-art-and-mindfulness'].includes(item.category)) preview.dataset.visual=item.category.slice(0,2); }
-    card.querySelector('.page-tag').textContent=(universal ? t('universal')+' · ' : '')+plural(item.pages||1,'page','pages');
-    dl.href=href; dl.download=''; dl.querySelector('span').textContent=t('download')+(ed.pdf_kb>0?' · '+num(Math.max(1,Math.round(ed.pdf_kb)))+' KiB':'');
-    dl.setAttribute('aria-label',t('download')+': '+title);
-    const btn=card.querySelector('.like');
+const PAGE_SIZE=16;
+const moreButton=$('gallery-more'), pagingStatus=$('gallery-progress');
+const pagingLabels=Object.freeze({
+  en:['Load more','Showing {shown} of {total}'], zh:['加载更多','已显示 {shown} / {total} 件'],
+  es:['Cargar más','{shown} de {total} actividades visibles'], fr:['Charger plus','{shown} activités affichées sur {total}'],
+  sw:['Pakia zaidi','Inaonyesha {shown} kati ya {total}'], pt:['Carregar mais','Exibindo {shown} de {total}'],
+  ar:['عرض المزيد','عرض {shown} من أصل {total}'], ne:['थप देखाउनुहोस्','{total} मध्ये {shown} देखाइएका छन्'],
+  ha:['Nuna ƙari','Ana nuna {shown} cikin {total}'], am:['ተጨማሪ አሳይ','ከ{total} ውስጥ {shown} ታይተዋል'],
+  bn:['আরও দেখুন','{total}টির মধ্যে {shown}টি দেখানো হচ্ছে'], ur:['مزید دکھائیں','{total} میں سے {shown} دکھائے جا رہے ہیں']
+});
+let pageView=null, pageList=[], pageShown=0;
+const moreObserver=typeof IntersectionObserver==='function' && moreButton
+  ? new IntersectionObserver(entries=>{
+      if (entries.some(entry=>entry.isIntersecting) && document.activeElement!==moreButton) appendPage();
+    },{rootMargin:'200px 0px'}) : null;
+function resetPages() {
+  moreObserver?.disconnect();
+  moreObserver?.takeRecords();
+  if (moreButton) moreButton.hidden=true;
+  if (pagingStatus) pagingStatus.textContent='';
+  pageView=null; pageList=[]; pageShown=0;
+}
+function syncPager(announce) {
+  if (!moreButton) return;
+  const [more,status]=pagingLabels[local()] || pagingLabels.en;
+  moreButton.textContent=more;
+  moreButton.hidden=pageShown>=pageList.length;
+  if (announce && pagingStatus) pagingStatus.textContent=status
+    .replace('{shown}',num(pageShown)).replace('{total}',num(pageList.length));
+  moreObserver?.disconnect();
+  moreObserver?.takeRecords();
+  if(!moreButton.hidden) moreObserver?.observe(moreButton);
+}
+function renderLike(btn,item,title) {
     const liked=localLikes.has(item.id), ready=likesState==='ready';
     btn.dataset.id=item.id; btn.dataset.title=title;
     btn.setAttribute('aria-pressed', String(liked));
@@ -382,12 +400,125 @@ function paint() {
     count.textContent = showingUserLikes ? (ready ? num(votes) : '') : scoreSummary;
     btn.setAttribute('aria-label',(liked?t('unlike'):t('like'))+': '+title+' · '+likeDetails);
     btn.title=likeDetails;
+}
+function renderCard(item) {
+    const ed=edition(item), [title,summary,instructions]=itemText(item);
+    const card=$('card-template').content.firstElementChild.cloneNode(true);
+    const dl=card.querySelector('.download'), href=asset(item,ed.pdf,'pdf');
+
+    card.querySelector('.card-category').textContent=categoryText(item.category);
+    const heading=card.querySelector('.card-title'), work=discovery?.works?.[item.id]?.[local()];
+    if (typeof work==='string' && /^works\/[a-zA-Z0-9_-]+\/[a-z]+\/$/.test(work)) {
+      const a=document.createElement('a'); a.href=work; a.textContent=title; heading.append(a);
+    } else heading.textContent=title;
+    const contributor=item.contributor_credit;
+    if (typeof contributor==='string' && contributor) {
+      const credit=document.createElement('p');
+      credit.className='work-contributor';
+      const prefix=document.createElement('span'), name=document.createElement('bdi');
+      prefix.textContent=recognition()?.byline || (partial()?t('contributorByline'):'Contributor');
+      name.dir='auto';
+      name.textContent=contributor;
+      credit.append(prefix, ' ', name);
+      heading.after(credit);
+    }
+    const detail=card.querySelector('.card-summary');
+    detail.textContent=summary; detail.hidden=!summary;
+    const help=card.querySelector('.print-help');
+    help.hidden=!instructions;
+    help.querySelector('summary').textContent=t('printHelp');
+    help.querySelector('p').textContent=instructions;
+    const img=card.querySelector('img');
+    const universal = ed === item.editions.universal;
+    const imgSrc = asset(item,ed.preview,'thumb');
+    const preview=img.parentElement;
+    const trigger=preview.querySelector('.preview-trigger');
+    const hideImage=()=>{img.hidden=true; preview.classList.add('no-image');};
+    if (trigger && previewPages && (!partial() || ed.previewPages?.length) && typeof previewDialog?.showModal==='function') {
+      trigger.hidden=false;
+      trigger.dataset.previewId=item.id;
+      trigger.setAttribute('aria-label',t('enlargePreview')+': '+title);
+      trigger.title=t('enlargePreview');
+    }
+    if(imgSrc) { img.addEventListener('error',hideImage,{once:true}); img.src=imgSrc; } else hideImage();
+    if(universal && !imgSrc) { preview.classList.add('universal-preview'); if(['05-productivity-templates','07-math-code-makers','08-art-and-mindfulness'].includes(item.category)) preview.dataset.visual=item.category.slice(0,2); }
+    card.querySelector('.page-tag').textContent=(universal ? t('universal')+' · ' : '')+plural(item.pages||1,'page','pages');
+    dl.href=href; dl.download=''; dl.querySelector('span').textContent=t('download')+(ed.pdf_kb>0?' · '+num(Math.max(1,Math.round(ed.pdf_kb)))+' KiB':'');
+    dl.setAttribute('aria-label',t('download')+': '+title);
+
+    const btn=card.querySelector('.like');
+    renderLike(btn,item,title);
+    card.dataset.workId=item.id;
+    return card;
+}
+function appendPage({keyboard=false,announce=true}={}) {
+  if (loading || pageShown>=pageList.length) return;
+  const end=Math.min(pageShown+PAGE_SIZE,pageList.length);
+  const fragment=document.createDocumentFragment();
+  let first;
+  for(let i=pageShown;i<end;i++) {
+    const card=renderCard(pageList[i]);
+    first ||= card;
     fragment.append(card);
-  });
-  gallery.replaceChildren(fragment);
-  if(focused) [...gallery.querySelectorAll('.like')].find(b=>b.dataset.id===focused)?.focus({preventScroll:true});
-  if(focusedPreview) [...gallery.querySelectorAll('.preview-trigger')].find(b=>b.dataset.previewId===focusedPreview&&!b.hidden)?.focus({preventScroll:true});
-  const total=gallery.children.length;
+  }
+  const focusWasMore=moreButton && document.activeElement===moreButton;
+  gallery.append(fragment);
+  pageShown=end;
+  syncPager(announce);
+  if(first && (keyboard || (focusWasMore && moreButton.hidden))) {
+    first.tabIndex=-1;
+    first.focus();
+  }
+}
+moreButton?.addEventListener('click',e=>appendPage({keyboard:e.detail===0}));
+function paint() {
+  if (loading) return;
+  const ranking = $('recognition-link'), rank = recognition();
+  if (ranking) ranking.parentElement.hidden=partial()&&!rank;
+  if (ranking && rank) {
+    ranking.href=rank.path;
+    ranking.textContent=rank.label;
+  }
+
+  const focus=document.activeElement;
+  const focused=focus?.closest('button.like')?.dataset.id;
+  const focusedPreview=focus?.closest('button.preview-trigger')?.dataset.previewId;
+  const view=[lang, category, order, search.value, items];
+  const changed=!pageView || view.some((value,i)=>value!==pageView[i]);
+  const revision=order==='popular' ? voteRevision : 0;
+  if(changed) {
+    resetPages();
+    pageView=[...view,revision];
+    pageList=chooseList();
+    gallery.replaceChildren();
+    appendPage({announce:false});
+    if(!pageShown) syncPager(false);
+  } else if(revision!==pageView[5]) {
+    const old=pageList;
+    pageList=chooseList();
+    pageView[5]=revision;
+    // A vote may reorder "popular"; keep the number of revealed works.
+    if(pageList.slice(0,pageShown).some((item,i)=>item!==old[i])) {
+      const frag=document.createDocumentFragment();
+      for(const item of pageList.slice(0,pageShown)) frag.append(renderCard(item));
+      gallery.replaceChildren(frag);
+    }
+  }
+  if(!changed) {
+    for(let i=0;i<pageShown;i++) {
+      const btn=gallery.children[i]?.querySelector('button.like');
+      if(btn) renderLike(btn,pageList[i],btn.dataset.title);
+    }
+  }
+  if(focused && !focus.isConnected) [...gallery.querySelectorAll('.like')].find(b=>b.dataset.id===focused)?.focus({preventScroll:true});
+  if(focusedPreview && !focus.isConnected) [...gallery.querySelectorAll('.preview-trigger')].find(b=>b.dataset.previewId===focusedPreview&&!b.hidden)?.focus({preventScroll:true});
+  const coverage=$('locale-coverage');
+  if (coverage) {
+    coverage.hidden=!partial()||!catalog;
+    coverage.textContent=coverage.hidden?'':interpolateCount('partialCoverage',items.length);
+  }
+
+  const total=pageList.length;
   gallery.setAttribute('aria-busy','false');
   $('result-count').textContent=catalog?plural(total,'result','results'):'';
   $('empty').hidden=total>0;
@@ -407,11 +538,11 @@ async function loadLikes(options={}) {
     if(!data.counts||typeof data.counts!=='object'||Array.isArray(data.counts)) throw new Error('invalid counts');
     if(seq!==loadSequence||busy.size||loading) return;
     counts=Object.fromEntries(Object.entries(data.counts).filter(([id,n])=>itemIds.has(id)&&Number.isSafeInteger(n)&&n>=0));
-    likesState='ready';
+    likesState='ready'; voteRevision++;
     if(options.clean) errorMessage='';
   } catch {
     if(seq!==loadSequence||busy.size||loading) return;
-    likesState='offline';
+    likesState='offline'; voteRevision++;
   }
   paint();
 }
@@ -429,7 +560,7 @@ async function setLike(id) {
     if(!response.ok) throw new Error('vote not saved');
     const data=await response.json();
     if(data.id!==id||typeof data.liked!=='boolean'||!Number.isSafeInteger(data.count)||data.count<0) throw new Error('invalid vote result');
-    counts[id]=data.count;
+    counts[id]=data.count; voteRevision++;
     if(data.liked) localLikes.add(id); else localLikes.delete(id);
     storage.put(likesKey,JSON.stringify([...localLikes]));
   } catch { errorMessage='tryAgain'; }
@@ -441,13 +572,21 @@ let currentLoad=0, loading=false;
 const retry=$('gallery-retry');
 function project(a) {
   if(a.schema!==1||a.locale!==local()||a.universal!==(lang==='universal')||!Array.isArray(a.categories)||!Array.isArray(a.items)) throw Error('gallery shard mismatch');
-  items=a.items.map(x=>{
-    const {lang:ed,pdf,preview,pdf_kb,title,summary,instructions,work,...meta}=x;
-    return {...meta,localized:{[local()]:{title,summary,instructions}},editions:{[ed]:{pdf,pdf_kb,preview}}};
+  const seen=new Set();
+  const valid=a.items.filter(x=>{
+    if (!partial()) return true;
+    if (x?.lang!==local() || typeof x.title!=='string' || !x.title.trim() ||
+        !pilotAsset(x,x.pdf,'pdf') || seen.has(x.id)) return false;
+    seen.add(x.id);
+    return true;
+  });
+  items=valid.map(x=>{
+    const {lang:ed,pdf,preview,pdf_kb,title,summary,instructions,work,preview_pages:previewPages,...meta}=x;
+    return {...meta,localized:{[local()]:{title,summary,instructions}},editions:{[ed]:{pdf,pdf_kb,preview,previewPages}}};
   });
   categories=a.categories.map(([id,name])=>({id,['name_'+local()]:name}));
   itemIds=new Set(items.map(x=>x.id));
-  const works=Object.fromEntries(a.items.filter(x=>x.work).map(x=>[x.id,{[local()]:x.work}]));
+  const works=Object.fromEntries(valid.filter(x=>x.work&&(!partial()||x.work==='works/'+x.id+'/'+local()+'/')).map(x=>[x.id,{[local()]:x.work}]));
   discovery={works};
   catalog={items,categories};
 }
@@ -475,11 +614,13 @@ async function switchLanguage(candidate,{fromRetry=false}={}) {
   const busyControls=[search,sort];
   busyControls.forEach(c=>c.disabled=true);
   loading=true; category='all'; search.value='';
-  gallery.replaceChildren(); $('result-count').textContent=''; $('categories').replaceChildren();
+  resetPages(); gallery.replaceChildren(); $('result-count').textContent=''; $('categories').replaceChildren();
   $('empty').hidden=true; $('likes-status').hidden=true;
+  if ($('locale-coverage')) $('locale-coverage').hidden=true;
   gallery.setAttribute('aria-busy','true'); msgChrome();
   // Existing non-JS links and while-loading fallback remain direct static links.
   const rank=recognition(), ranking=$('recognition-link');
+  ranking.parentElement.hidden=partial()&&!rank;
   if(rank) { ranking.href=rank.path; ranking.textContent=rank.label; }
   const locale=local(), key=locale+(lang==='universal'?'-universal':'');
   try {

@@ -27,6 +27,15 @@ WORDS = {
     "pt": ["Ver detalhes","Catálogo simples","Compartilhar","Link copiado","Copie este link","Configurações de impressão","Fonte","Licença","Materiais A4 gratuitos para imprimir","Ver a galeria","PDF universal","Prévia do PDF","Retrato","Paisagem","Um lado","Frente e verso"],
     "ar": ["تفاصيل العمل","الفهرس المبسّط","مشاركة","تم نسخ الرابط","انسخ هذا الرابط","إعدادات الطباعة","المصدر","الترخيص","مواد مجانية للطباعة بحجم A4","تصفّح المعرض","ملف PDF عام","معاينة ملف PDF","عمودي","أفقي","وجه واحد","الوجهان"],
 }
+READING_CIRCLE_LABEL = {
+    "en": "Print a reading circle",
+    "zh": "儿童共读：从一张纸开始",
+    "fr": "Imprimer une activité de lecture en groupe",
+    "es": "Imprimir una actividad de lectura en grupo",
+    "sw": "Chapisha shughuli ya kusoma pamoja",
+    "pt": "Imprima uma atividade de leitura em grupo",
+    "ar": "اطبع نشاطًا للقراءة الجماعية",
+}
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,95}$", re.I)
 RTL = {"ar", "fa", "he", "ur"}
 
@@ -163,14 +172,24 @@ def build_discovery(root, catalog):
                         "encoding":{"@type":"MediaObject","contentUrl":ORIGIN+v["pdf"],"encodingFormat":"application/pdf"}}
             write_page(docs,lang,v["path"],v["title"],v["desc"],body,paths,up,image=v["image"],structured=structured)
             urls.append(exact)
+    reading_circle = {
+        lang: f"reading-circle/{lang}/"
+        for lang in WORDS
+        if (docs / "reading-circle" / lang / "index.html").is_file()
+    }
+    urls.extend(ORIGIN + path for path in reading_circle.values())
     dirs={lang:f"browse/{lang}/" for lang in WORDS if records[lang]}
     for lang,path in dirs.items():
         w=WORDS[lang]; ui=locales["chrome"][lang]; up="../../"; entries="".join(
             f'<li><a href="{up}{h(v["path"])}">{h(v["title"])}</a> · <a href="{up}{h(v["pdf"])}" download>{h(ui["download"])} · <bdi>{h(v["size"])}</bdi></a><p>{h(v["desc"])}</p></li>'
             for v in records[lang])
         tools = page_tools(dirs,lang,up,ORIGIN+path,w[8])
+        reading_link = (
+            f'<p><a href="{up}{h(reading_circle[lang])}">{h(READING_CIRCLE_LABEL[lang])}</a></p>'
+            if lang in reading_circle else ""
+        )
         body=f"""<header class="discovery-bar"><a class="brand" href="{up}?lang={lang}">awesome-A4</a><a class="quiet" href="{up}?lang={lang}">{h(w[9])}</a>{tools}</header>
-<h1>{h(w[8])}</h1><ul class="discovery-list">{entries}</ul>"""
+<h1>{h(w[8])}</h1>{reading_link}<ul class="discovery-list">{entries}</ul>"""
         write_page(docs,lang,path,w[8],locales["chrome"][lang]["intro"],body,dirs,up, directory_analytics=True)
         urls.append(ORIGIN+path)
     rankings={lang:f"recognition/{lang}/" for lang in RECOGNITION}

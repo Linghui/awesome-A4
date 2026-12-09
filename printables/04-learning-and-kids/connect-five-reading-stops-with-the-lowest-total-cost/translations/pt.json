@@ -1,0 +1,13 @@
+[
+  "Ligue cinco pontos de leitura gastando menos",
+  "Escolha quatro caminhos para ligar os cinco pontos pelo menor custo total.",
+  "A partir de 9 anos · 1–2 pessoas · cerca de 9 minutos · sem ferramentas",
+  "A, B, C, D e E são pontos de leitura imaginários. Cada caminho pode ser percorrido nos dois sentidos. Escolha exatamente quatro para chegar a qualquer ponto a partir de qualquer outro, trocando de caminho se precisar. Some o custo de cada caminho escolhido uma só vez.",
+  "Comece testando os quatro caminhos mais baratos. Qual ponto fica isolado? Depois, ache a combinação de menor custo que liga os cinco. Cubra a resposta até tentar.",
+  "Caminhos possíveis",
+  "Caminho",
+  "Custo",
+  "Confira e jogue de novo",
+  "Os quatro mais baratos custam 14, mas E fica isolado. O menor custo para ligar todos é 17: AB + BC + CD + DE. Deixe AC de fora, pois A e C já estão ligados por B.",
+  "Jogue de novo: imagine que CD está fechado. A melhor combinação passa a ser AB + BC + BD + DE, por 18. Feche outro caminho de mentirinha e tente de novo sem riscar a folha."
+]
