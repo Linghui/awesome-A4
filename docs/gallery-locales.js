@@ -1,10 +1,14 @@
 window.A4_LOCALES = {
   "chrome": {
     "en": {
+      "languagePreview": "Preview 3 pilot languages",
+      "languagePreviewScope": "Limited previews: the full collection is still available in the main language menu.",
+      "languagePreviewCount": "6 printable PDFs",
       "editorial": "Editor’s picks",
       "includesEditorLikes": "{n} from editors",
       "editorLikesOnly": "From editors",
       "editorLikeCount": "{n} editor likes",
+      "cardScore": "Score {n}",
       "userLikeCount": "{n} user likes",
       "followOnX": "Follow on X",
       "sharePage": "Share page",
@@ -58,10 +62,14 @@ window.A4_LOCALES = {
       "printHelp": "Print tips"
     },
     "zh": {
+      "languagePreview": "浏览 3 种试点语言",
+      "languagePreviewScope": "下方仅提供试点内容。完整目录请使用主语言菜单。",
+      "languagePreviewCount": "6 份可打印 PDF",
       "editorial": "推荐",
       "includesEditorLikes": "含 {n} 编辑推荐",
       "editorLikesOnly": "编辑推荐",
       "editorLikeCount": "{n} 个编辑推荐赞",
+      "cardScore": "热度 {n}",
       "userLikeCount": "{n} 个用户点赞",
       "followOnX": "在 X 关注我们",
       "sharePage": "分享页面",
@@ -115,10 +123,14 @@ window.A4_LOCALES = {
       "printHelp": "打印提示"
     },
     "fr": {
+      "languagePreview": "Découvrir 3 langues en test",
+      "languagePreviewScope": "Ces aperçus sont limités. La collection complète reste dans le menu principal des langues.",
+      "languagePreviewCount": "6 PDF à imprimer",
       "editorial": "Sélection de l’équipe",
       "includesEditorLikes": "dont {n} de la rédaction",
       "editorLikesOnly": "De la rédaction",
       "editorLikeCount": "{n} coups de cœur de la rédaction",
+      "cardScore": "Indice {n}",
       "userLikeCount": "{n} mentions J’aime du public",
       "followOnX": "Suivez-nous sur X",
       "sharePage": "Partager la page",
@@ -172,10 +184,14 @@ window.A4_LOCALES = {
       "printHelp": "Conseils d’impression"
     },
     "sw": {
+      "languagePreview": "Tazama lugha 3 za majaribio",
+      "languagePreviewScope": "Hii ni sampuli ndogo. Mkusanyiko mzima unapatikana kwenye menyu kuu ya lugha.",
+      "languagePreviewCount": "PDF 6 za kuchapisha",
       "editorial": "Mapendekezo ya wahariri",
       "includesEditorLikes": "{n} za wahariri",
       "editorLikesOnly": "Za wahariri",
       "editorLikeCount": "Alama {n} za wahariri",
+      "cardScore": "Alama {n}",
       "userLikeCount": "Alama {n} za watumiaji",
       "followOnX": "Tufuate kwenye X",
       "sharePage": "Shiriki ukurasa",
@@ -229,10 +245,14 @@ window.A4_LOCALES = {
       "printHelp": "Vidokezo vya kuchapisha"
     },
     "es": {
+      "languagePreview": "Explora 3 idiomas piloto",
+      "languagePreviewScope": "Son muestras limitadas. La colección completa sigue en el menú principal de idiomas.",
+      "languagePreviewCount": "6 PDF para imprimir",
       "editorial": "Selección editorial",
       "includesEditorLikes": "{n} del equipo editorial",
       "editorLikesOnly": "Del equipo editorial",
       "editorLikeCount": "{n} Me gusta del equipo editorial",
+      "cardScore": "Puntos {n}",
       "userLikeCount": "{n} Me gusta del público",
       "followOnX": "Síguenos en X",
       "sharePage": "Compartir página",
@@ -286,10 +306,14 @@ window.A4_LOCALES = {
       "printHelp": "Consejos para imprimir"
     },
     "pt": {
+      "languagePreview": "Veja 3 idiomas em teste",
+      "languagePreviewScope": "Estas amostras são limitadas. O acervo completo continua no menu principal de idiomas.",
+      "languagePreviewCount": "6 PDFs para imprimir",
       "editorial": "Seleção editorial",
       "includesEditorLikes": "{n} da equipe editorial",
       "editorLikesOnly": "Da equipe editorial",
       "editorLikeCount": "{n} curtidas da equipe editorial",
+      "cardScore": "Pontos {n}",
       "userLikeCount": "{n} curtidas de usuários",
       "followOnX": "Siga a gente no X",
       "sharePage": "Compartilhar página",
@@ -343,10 +367,14 @@ window.A4_LOCALES = {
       "printHelp": "Dicas de impressão"
     },
     "ar": {
+      "languagePreview": "اطّلع على 3 لغات تجريبية",
+      "languagePreviewScope": "هذه نماذج محدودة. المجموعة الكاملة متاحة في قائمة اللغات الرئيسية.",
+      "languagePreviewCount": "6 ملفات PDF للطباعة",
       "editorial": "اختيارات التحرير",
       "includesEditorLikes": "منها {n} من المحررين",
       "editorLikesOnly": "من المحررين",
       "editorLikeCount": "{n} من إعجابات المحررين",
+      "cardScore": "الرواج {n}",
       "userLikeCount": "{n} من إعجابات المستخدمين",
       "followOnX": "تابعونا على X",
       "sharePage": "مشاركة الصفحة",

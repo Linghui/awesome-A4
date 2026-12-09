@@ -11,15 +11,15 @@
 <meta property="og:title" content="awesome-A4 · Share knowledge and joy, one sheet at a time">
 <meta property="og:description" content="Free A4 games, paper crafts and learning activities in seven languages. Preview before downloading, print in black and white, and share them offline.">
 <meta property="og:url" content="https://linghui.github.io/awesome-A4/">
-<link rel="stylesheet" href="gallery.css?v=editor-likes-1">
+<link rel="stylesheet" href="gallery.css?v=language-previews-1">
 <link rel="stylesheet" href="discovery.css">
 <link rel="stylesheet" href="page-tools.css">
 <link rel="stylesheet" href="contributor-recognition.css">
 <script defer src="data.js"></script>
-<script defer src="gallery-locales.js?v=editor-likes-1"></script>
+<script defer src="gallery-locales.js?v=card-score-1"></script>
 <script defer src="likes-config.js"></script>
 <script defer src="discovery-data.js"></script>
-<script defer src="gallery.js?v=editor-likes-1"></script>
+<script defer src="gallery.js?v=card-score-1"></script>
 <script defer src="page-share.js"></script>
 <script defer src="a4-analytics.js?v=1"></script>
 </head>
@@ -28,7 +28,21 @@
 <header class="topbar"><div class="shell toprow">
   <a class="brand" href="./" aria-label="awesome-A4"><span class="brandmark" aria-hidden="true">A4</span><span>awesome<span class="brand-dash">-</span>A4</span></a>
   <div class="top-actions"><a class="quiet repo" href="https://github.com/Linghui/awesome-A4">GitHub</a><label class="picker"><span class="globe" aria-hidden="true">◎</span><span class="sr" data-msg="language">Language</span><select id="locale" aria-label="Language"><option value="en">English</option></select></label></div>
-</div></header>
+</div>
+  <div class="shell language-preview-shell">
+    <details class="language-preview" id="language-previews">
+      <summary><span data-msg="languagePreview">Preview 3 pilot languages</span></summary>
+      <div class="language-preview-panel" id="language-preview-links" tabindex="-1">
+        <p data-msg="languagePreviewScope">Limited previews: the full collection is still available in the main language menu.</p>
+        <ul>
+          <li><a href="language-pilots/ne/"><bdi lang="ne">नेपाली</bdi> <span data-msg="languagePreviewCount">6 printable PDFs</span></a></li>
+          <li><a href="language-pilots/ha/"><bdi lang="ha-Latn">Hausa</bdi> <span data-msg="languagePreviewCount">6 printable PDFs</span></a></li>
+          <li><a href="language-pilots/am/"><bdi lang="am">አማርኛ</bdi> <span data-msg="languagePreviewCount">6 printable PDFs</span></a></li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</header>
 <main class="shell">
   <section class="hero">
     <div class="hero-copy"><p class="eyebrow" data-msg="eyebrow">THE A4 PRINT LIBRARY</p><h1 data-msg="headline">Share knowledge and joy, one sheet at a time.</h1><p class="intro" data-msg="intro">Turn what we know, make and enjoy into free A4 printables. Once printed, they can be passed from hand to hand with no power or internet.</p><div class="hero-actions"><a class="primary" href="#collection" data-msg="explore">Explore the collection</a><a class="secondary" data-contributor-cta href="contribute/en/">Contributor programme</a><a class="quiet" id="plain-catalogue-hero" href="browse/en/">Plain catalogue</a></div><p class="pilot-cta"><a class="primary pilot-apply" id="community-print-link" href="community-print/en/"><span>Apply for the volunteer printing pilot</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></p></div>
@@ -76,12 +90,12 @@
     </noscript>
   </section>
 </main>
-<footer class="shell footer"><a class="brand footer-brand" href="./"><span class="brandmark" aria-hidden="true">A4</span><span>awesome-A4</span></a><p data-msg="footer">Free to print and share. Content CC0 · Code MIT.</p><a id="plain-catalogue" href="browse/en/">Plain catalogue</a><a href="language-pilots/ne/" lang="ne">नेपाली · परीक्षण</a><a href="language-pilots/ha/" lang="ha-Latn">Hausa · gwaji</a><a href="language-pilots/am/" lang="am">አማርኛ · ሙከራ</a><a data-contributor-cta href="contribute/en/">Contributor programme</a></footer>
+<footer class="shell footer"><a class="brand footer-brand" href="./"><span class="brandmark" aria-hidden="true">A4</span><span>awesome-A4</span></a><p data-msg="footer">Free to print and share. Content CC0 · Code MIT.</p><a id="plain-catalogue" href="browse/en/">Plain catalogue</a><a href="#language-preview-links" data-msg="languagePreview">Preview 3 pilot languages</a><a data-contributor-cta href="contribute/en/">Contributor programme</a></footer>
 <template id="card-template">
   <article class="card">
     <div class="preview"><img loading="lazy" decoding="async" alt="" width="480" height="390"><span class="page-tag"></span><button type="button" class="preview-trigger" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M8 10.5h5m-2.5-2.5v5m4.3 1.8 4.5 4.5"/></svg></button></div>
     <div class="card-main"><div class="card-meta"><span class="card-category"></span></div><h3 class="card-title"></h3><p class="card-summary"></p><details class="print-help" hidden><summary></summary><p></p></details></div>
-    <footer class="card-foot"><a class="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span></span></a><button class="like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 5.7a4.6 4.6 0 0 0-6.5 0L12 7.5l-2-1.8a4.6 4.6 0 1 0-6.5 6.5l2 2L12 21l6.5-6.8 2-2a4.6 4.6 0 0 0 0-6.5Z"/></svg><span class="like-values" aria-hidden="true"><bdi class="like-count"></bdi><span class="like-breakdown"></span></span></button></footer>
+    <footer class="card-foot"><a class="download"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span></span></a><button class="like" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 5.7a4.6 4.6 0 0 0-6.5 0L12 7.5l-2-1.8a4.6 4.6 0 1 0-6.5 6.5l2 2L12 21l6.5-6.8 2-2a4.6 4.6 0 0 0 0-6.5Z"/></svg><bdi class="like-count" aria-hidden="true"></bdi></button></footer>
   </article>
 </template>
 <dialog id="image-preview" class="image-preview" aria-labelledby="image-preview-title">
