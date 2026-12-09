@@ -63,7 +63,7 @@ def stage_pages_gallery(repo):
     from stage_gallery_v1 import stage
 
     outputs = [repo / name for name in
-               ("gallery-data-v1", "gallery-player-v1.js", "gallery-chrome-v1.js")]
+               ("gallery-data-v1", "gallery-player-v1.js", "gallery-chrome-v1.js", "language-gallery")]
     for output in outputs:
         if output.exists() or output.is_symlink():
             raise ValueError(f"Refusing to overwrite gallery output: {output.name}")

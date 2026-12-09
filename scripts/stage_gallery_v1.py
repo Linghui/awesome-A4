@@ -8,6 +8,7 @@ import argparse
 import gzip
 import json
 import re
+from stage_partial_gallery_locales import PARTIAL, project_partial
 
 LANGS = ("en", "zh", "fr", "es", "sw", "pt", "ar")
 FIELDS = ("title", "summary", "instructions")
@@ -150,7 +151,9 @@ def stage(site):
     catalog = json.loads((site / "catalog.json").read_text(encoding="utf-8"))
     discovery = assignment(site / "discovery-data.js", "A4_DISCOVERY")
     ui = assignment(site / "gallery-locales.js", "A4_LOCALES")
-    if set(ui["chrome"]) != set(LANGS):
+    found=set(ui["chrome"])
+    enabled=tuple(PARTIAL) if found == set(LANGS) | set(PARTIAL) else ()
+    if found != set(LANGS) | set(enabled):
         raise ValueError("Gallery shard language set and chrome don't match")
     universal = any("universal" in item["editions"] for item in catalog["items"])
     nav = {}
@@ -164,6 +167,10 @@ def stage(site):
         nav[locale] = dict(native=catalog["languages"][locale]["native"],
                            directory=directory, plain=discovery["strings"][locale][1],
                            rank={key: rank[key] for key in ("path", "label", "byline")})
+    for locale in enabled:
+        native, plain, retry, _ = PARTIAL[locale]
+        nav[locale] = dict(native=native, directory=f"language-pilots/{locale}/", plain=plain, partial=True)
+        ui["chrome"][locale]["retryGallery"] = retry
     manifest = compact(dict(schema=1, locales=nav, universal=universal)).replace("<", r"\u003c")
     if len(manifest.encode("utf-8")) > 8 * 1024:
         raise ValueError("Inline route manifest exceeds 8 KiB")
@@ -188,6 +195,10 @@ def stage(site):
             write_budgeted(family / (name + ".json"),
                            compact(projection(site, catalog, discovery, ui, locale, name != locale)))
         ui["chrome"][locale]["retryGallery"] = RETRY[locale]
+    if enabled and (site / "language-gallery").exists():
+        raise ValueError("Refusing to overwrite language preview output")
+    for locale in enabled:
+        write_budgeted(family / (locale + ".json"), compact(project_partial(site, catalog, ui, locale)))
     write_budgeted(chrome, f'window.A4_LOCALES={compact(dict(chrome=ui["chrome"], items={}, categories=ui["categories"]))};\n')
     write_budgeted(alias, (site / "gallery.js").read_text(encoding="utf-8"))
     index.write_text(home, encoding="utf-8")
