@@ -1,0 +1,3 @@
+# Sources and rights
+Carnegie Mellon University, Introduction to Mechanisms, Chapter 5, parallelogram linkage: https://www.cs.cmu.edu/~rapidproto/mechanisms/chpt5.html . Only the general physical/geometric fact was used; original offsets, diagrams and bilingual source design are CC0 1.0, with no borrowed image.
+The three non-crossed poses use fixed pins (39,58) and (99,58); each top pin is the corresponding base pin plus the same radius-32 rotated vector. Verified equal side lengths, equal upper pin y positions and different locations in poses A, B and C. C omits the upper bar in the picture only, not as an actual change to the mechanism. A paper reading activity, not a construction or load-bearing instruction.
