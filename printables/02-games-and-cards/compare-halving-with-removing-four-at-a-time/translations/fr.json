@@ -1,0 +1,13 @@
+[
+  "Enlever la moitié peut-il laisser plus ?",
+  "Suivez les deux piles et trouvez quand la plus petite passe devant.",
+  "Dès 8 ans · 1–2 personnes · environ 6 minutes · aucun outil",
+  "Partez de 16 dans chaque pile. À chaque tour, la première règle laisse la moitié de la quantité présente. La seconde retire quatre éléments ; s’il en reste moins de quatre, retirez-les tous.",
+  "Cachez les réponses. Dites combien il reste dans chaque pile après les tours 1, 2, 3 et 4. À quel tour la première règle laisse-t-elle plus pour la première fois ?",
+  "Tour",
+  "Garder la moitié",
+  "Retirer quatre",
+  "Vérifiez vos réponses",
+  "Après chaque tour, la première règle laisse 8, 4, 2, 1 ; la seconde laisse 12, 8, 4, 0. L’ordre s’inverse pour la première fois au tour 4 : 1 est plus grand que 0.",
+  "Rejouez : partez de 8 et arrêtez après trois tours. Au tour 1, il reste 4 des deux côtés. Au tour 2, la moitié laisse plus pour la première fois : 2 au lieu de 0."
+]

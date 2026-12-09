@@ -1,0 +1,13 @@
+[
+  "Tirar a metade pode deixar mais?",
+  "Acompanhe dois montes e veja em que rodada o menor passa na frente.",
+  "A partir de 8 anos · 1–2 pessoas · cerca de 6 minutos · sem ferramentas",
+  "Comece com 16 em cada monte. Em cada rodada, a primeira regra deixa metade do que havia. A segunda tira quatro do que havia, ou tudo se sobrarem menos de quatro.",
+  "Cubra as respostas. Diga o que sobra em cada monte ao fim das rodadas 1, 2, 3 e 4. Em qual rodada a primeira regra deixa mais pela primeira vez?",
+  "Rodada",
+  "Deixar a metade",
+  "Tirar quatro",
+  "Confira o resultado",
+  "A primeira regra deixa 8, 4, 2, 1; a segunda deixa 12, 8, 4, 0. A primeira troca de posição acontece na rodada 4: 1 é maior que 0.",
+  "Jogue de novo: comece com 8 de cada lado e pare depois de três rodadas. Na primeira, empatam com 4. Deixar a metade deixa mais pela primeira vez na segunda rodada: 2 em vez de 0."
+]
