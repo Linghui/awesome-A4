@@ -1,0 +1,5 @@
+# When a sample sees only stripes
+
+Fact reference: Statistics Canada, Statistics: Power from Data!, Probability Sampling, systematic-sampling subsection, https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch13/prob/5214899-eng.htm . Sampling interval can coincide with periodic order; no external prose, artwork or example reproduced. Original board, translations and exercise CC0.
+
+Age 10+, household, library or classroom: learner uses one B&W sheet and no other tools. Point to four sampled cells, count the stripes, then compare to total and replay with different strides; cover the solution orally. Distinct from ground-cover fixed point-count estimation: here known full-board proportion is compared with two opposed samples caused by periodic ordering. No claim that systematic sampling is always biased or that modifying the interval guarantees accuracy. For uniformly randomized starts across columns the estimates average to 2/5 (not necessarily poor in expectation); the examples show unrepresentative individual samples. Walked all five starting phases with equal four-point sample sizes. No native or physical validation claimed.

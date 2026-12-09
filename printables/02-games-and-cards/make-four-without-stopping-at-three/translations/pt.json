@@ -1,0 +1,11 @@
+[
+  "Faça quatro sem parar no três",
+  "Neste tabuleiro inclinado, três em linha podem fazer você perder. Dá para ir direto a quatro?",
+  "A partir de 8 anos · 2 pessoas · cerca de 10 minutos · dois tipos de peças pequenas, ou lápis e rascunho",
+  "Escolham círculos ou cruzes e comecem no tabuleiro vazio. A cada vez, coloquem uma peça própria num ponto vazio. Uma vez colocada, a peça não se move. Não vale passar a vez.",
+  "Confira só as linhas retas e sem espaços de peças suas que passam pela nova peça. Siga uma das três direções desenhadas. Com quatro ou mais, vence na hora. Sem nenhuma linha de quatro ou mais, uma linha de exatamente três faz você perder na hora. Caso contrário, continuem. Se o tabuleiro encher sem nenhum desses resultados, empata.",
+  "Tabuleiro de jogo",
+  "Treino: vez dos círculos",
+  "Em C1, os círculos fazem quatro em linha. Em C3, fazem só três e perdem. Se o mesmo lance fizer uma linha que ganha e outra que perde, vale a vitória.",
+  "Joguem de novo: retirem as peças, troquem quem começa ou copiem o tabuleiro no rascunho."
+]

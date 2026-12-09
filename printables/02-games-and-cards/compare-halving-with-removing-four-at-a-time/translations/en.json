@@ -1,0 +1,13 @@
+[
+  "Does taking half leave more?",
+  "Keep two paper counters in sync and find when the smaller pile becomes the larger one.",
+  "Ages 8+ · 1–2 people · about 6 minutes · no tools",
+  "Start with 16 in each pile. On each round, the first rule leaves half of what was there. The second rule removes four from what was there, or all of it if fewer than four remain.",
+  "Cover the answers. For each rule, say the amount left after rounds 1, 2, 3 and 4. Which round first leaves more under the half rule?",
+  "Round",
+  "Halve the amount",
+  "Take away four",
+  "Check your results",
+  "After each round, the half rule leaves 8, 4, 2, 1; taking four leaves 12, 8, 4, 0. The first switch is round 4: 1 is more than 0.",
+  "Play again: start with 8 on both paths and stop after three rounds. They tie at 4 in round 1; the half rule first leaves more in round 2, with 2 instead of 0."
+]
