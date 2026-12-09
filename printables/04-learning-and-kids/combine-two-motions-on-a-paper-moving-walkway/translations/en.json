@@ -1,0 +1,15 @@
+[
+  "Which way does the walker move?",
+  "Two motions combine on a pretend moving walkway.",
+  "Ages 8+ · about 5 minutes · point or use a small scrap as a marker",
+  "Use the ground track",
+  "Start at 0 each time. In one beat the belt carries you two spaces to the right. Then add how far you walk on the belt during that same beat. Doing it in two steps is just a way to count: both motions happen together.",
+  "Try three cases",
+  "A. Walk three spaces right on the belt. Where do you end up on the ground track?",
+  "B. Walk three spaces left on the belt. Where do you end up?",
+  "C. Walk two spaces left on the belt. Do you move relative to the ground?",
+  "Answers",
+  "A ends 5 spaces right of the start. B ends one space left. C ends at 0: you move relative to the belt, but not relative to the ground.",
+  "Use it again",
+  "Swap who chooses the numbers. Try a belt that moves left by one space and a walker who moves right by two. Answer: one space right. This is a paper model, not a suggestion to walk against a real moving walkway."
+]

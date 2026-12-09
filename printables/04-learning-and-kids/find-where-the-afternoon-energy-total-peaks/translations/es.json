@@ -1,0 +1,14 @@
+[
+  "¿Cuándo es mayor la energía al final de un intervalo?",
+  "Compara el mayor aporte con la mayor cantidad almacenada al cierre de los intervalos de la tabla.",
+  "Desde 9 años · unos 8 minutos · responde en voz alta o en papel usado",
+  "Imagina un terreno que empieza con 10 unidades de energía almacenada a las 09:00. En cada intervalo suma lo que entra y resta lo que sale. Así obtienes la energía almacenada al final de ese intervalo.",
+  "¿En qué intervalo entra más energía? ¿Al final de cuál es mayor la cantidad almacenada de la tabla? ¿Por qué el valor de las 15:00 supera al de las 13:00?",
+  "Intervalo",
+  "Entra",
+  "Sale",
+  "Almacenada al final",
+  "Comprueba",
+  "Los valores finales son 12, 15, 16 y 14. La mayor entrada es 8 entre 11:00 y 13:00. El mayor valor final es 16 a las 15:00: en ese intervalo entran 6 y salen 5.",
+  "Prueba otra vez: cambia la entrada de 6 a 4 entre 13:00 y 15:00. El mayor valor final pasa a ser 15 a las 13:00. La tabla no muestra cambios dentro de un intervalo. Las unidades son ficticias, no temperaturas ni un pronóstico."
+]

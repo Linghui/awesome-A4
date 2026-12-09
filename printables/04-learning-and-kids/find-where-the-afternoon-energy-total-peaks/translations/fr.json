@@ -1,0 +1,14 @@
+[
+  "À quelle fin d’intervalle le stock est-il le plus élevé ?",
+  "Comparez le plus grand apport d’énergie et le plus grand stock indiqué en fin d’intervalle.",
+  "Dès 9 ans · environ 8 minutes · à l’oral ou sur un brouillon",
+  "Imaginez une parcelle de sol qui stocke 10 unités d’énergie à 09:00. À chaque intervalle, ajoutez l’énergie entrante et retirez l’énergie sortante. Vous obtenez la quantité stockée à la fin de cet intervalle.",
+  "À quel intervalle l’apport est-il le plus grand ? À quelle fin d’intervalle le stock indiqué est-il le plus élevé ? Pourquoi le stock de 15:00 dépasse-t-il celui de 13:00 ?",
+  "Intervalle",
+  "Énergie reçue",
+  "Énergie perdue",
+  "Stock en fin d’intervalle",
+  "Vérifiez",
+  "Les stocks de fin valent 12, 15, 16, puis 14. L’apport maximal est 8 entre 11:00 et 13:00. Le plus grand stock final est 16 à 15:00 : le sol reçoit 6 et perd 5 sur cet intervalle.",
+  "Autre essai : remplacez l’apport de 6 par 4 entre 13:00 et 15:00. Le plus grand stock final est alors 15 à 13:00. Le tableau ne montre pas les variations à l’intérieur d’un intervalle. Les unités sont fictives, ni des températures ni des prévisions."
+]

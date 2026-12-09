@@ -1,9 +1,10 @@
 window.A4_LOCALES = {
   "chrome": {
     "en": {
-      "languagePreview": "Preview 3 pilot languages",
+      "languagePreview": "Preview 4 pilot languages",
       "languagePreviewScope": "Limited previews: the full collection is still available in the main language menu.",
-      "languagePreviewCount": "6 printable PDFs",
+      "languagePreviewCount": "9 printable PDFs",
+      "languagePreviewCountBangla": "5 printable PDFs",
       "editorial": "Editor’s picks",
       "includesEditorLikes": "{n} from editors",
       "editorLikesOnly": "From editors",
@@ -62,9 +63,10 @@ window.A4_LOCALES = {
       "printHelp": "Print tips"
     },
     "zh": {
-      "languagePreview": "浏览 3 种试点语言",
+      "languagePreview": "浏览 4 种试点语言",
       "languagePreviewScope": "下方仅提供试点内容。完整目录请使用主语言菜单。",
-      "languagePreviewCount": "6 份可打印 PDF",
+      "languagePreviewCount": "9 份可打印 PDF",
+      "languagePreviewCountBangla": "5 份可打印 PDF",
       "editorial": "推荐",
       "includesEditorLikes": "含 {n} 编辑推荐",
       "editorLikesOnly": "编辑推荐",
@@ -123,9 +125,10 @@ window.A4_LOCALES = {
       "printHelp": "打印提示"
     },
     "fr": {
-      "languagePreview": "Découvrir 3 langues en test",
+      "languagePreview": "Découvrir 4 langues en test",
       "languagePreviewScope": "Ces aperçus sont limités. La collection complète reste dans le menu principal des langues.",
-      "languagePreviewCount": "6 PDF à imprimer",
+      "languagePreviewCount": "9 PDF à imprimer",
+      "languagePreviewCountBangla": "5 PDF à imprimer",
       "editorial": "Sélection de l’équipe",
       "includesEditorLikes": "dont {n} de la rédaction",
       "editorLikesOnly": "De la rédaction",
@@ -184,9 +187,10 @@ window.A4_LOCALES = {
       "printHelp": "Conseils d’impression"
     },
     "sw": {
-      "languagePreview": "Tazama lugha 3 za majaribio",
+      "languagePreview": "Tazama lugha 4 za majaribio",
       "languagePreviewScope": "Hii ni sampuli ndogo. Mkusanyiko mzima unapatikana kwenye menyu kuu ya lugha.",
-      "languagePreviewCount": "PDF 6 za kuchapisha",
+      "languagePreviewCount": "PDF 9 za kuchapisha",
+      "languagePreviewCountBangla": "PDF 5 za kuchapisha",
       "editorial": "Mapendekezo ya wahariri",
       "includesEditorLikes": "{n} za wahariri",
       "editorLikesOnly": "Za wahariri",
@@ -245,9 +249,10 @@ window.A4_LOCALES = {
       "printHelp": "Vidokezo vya kuchapisha"
     },
     "es": {
-      "languagePreview": "Explora 3 idiomas piloto",
+      "languagePreview": "Explora 4 idiomas piloto",
       "languagePreviewScope": "Son muestras limitadas. La colección completa sigue en el menú principal de idiomas.",
-      "languagePreviewCount": "6 PDF para imprimir",
+      "languagePreviewCount": "9 PDF para imprimir",
+      "languagePreviewCountBangla": "5 PDF para imprimir",
       "editorial": "Selección editorial",
       "includesEditorLikes": "{n} del equipo editorial",
       "editorLikesOnly": "Del equipo editorial",
@@ -306,9 +311,10 @@ window.A4_LOCALES = {
       "printHelp": "Consejos para imprimir"
     },
     "pt": {
-      "languagePreview": "Veja 3 idiomas em teste",
+      "languagePreview": "Veja 4 idiomas em teste",
       "languagePreviewScope": "Estas amostras são limitadas. O acervo completo continua no menu principal de idiomas.",
-      "languagePreviewCount": "6 PDFs para imprimir",
+      "languagePreviewCount": "9 PDFs para imprimir",
+      "languagePreviewCountBangla": "5 PDFs para imprimir",
       "editorial": "Seleção editorial",
       "includesEditorLikes": "{n} da equipe editorial",
       "editorLikesOnly": "Da equipe editorial",
@@ -367,9 +373,10 @@ window.A4_LOCALES = {
       "printHelp": "Dicas de impressão"
     },
     "ar": {
-      "languagePreview": "اطّلع على 3 لغات تجريبية",
+      "languagePreview": "اطّلع على 4 لغات تجريبية",
       "languagePreviewScope": "هذه نماذج محدودة. المجموعة الكاملة متاحة في قائمة اللغات الرئيسية.",
-      "languagePreviewCount": "6 ملفات PDF للطباعة",
+      "languagePreviewCount": "9 ملفات PDF للطباعة",
+      "languagePreviewCountBangla": "5 ملفات PDF للطباعة",
       "editorial": "اختيارات التحرير",
       "includesEditorLikes": "منها {n} من المحررين",
       "editorLikesOnly": "من المحررين",
