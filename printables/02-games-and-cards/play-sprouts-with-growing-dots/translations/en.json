@@ -1,0 +1,14 @@
+[
+  "Play Sprouts with growing dots",
+  "Every line grows a new dot in this two-player paper game.",
+  "Ages 8+ · two players · one pencil · use a fresh play area each round.",
+  "Start with the dots in one box. Take turns drawing a line between two dots or a loop from a dot to itself. Make the new line avoid all other dots and never touch or cross another line except at its two ends.",
+  "Each dot can have at most three line ends. A loop uses two ends at the same dot. Place one new dot on the middle of each new line, away from its ends. That new dot starts with two ends used.",
+  "The first player who cannot make a legal move loses.",
+  "One legal first move",
+  "The two starting dots use one end each. The new middle dot uses two.",
+  "First game — 2 dots",
+  "Change who starts — 2 dots",
+  "Challenge — 3 dots",
+  "Draw the starting dots on scrap paper to keep playing without reprinting."
+]

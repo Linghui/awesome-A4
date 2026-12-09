@@ -1,0 +1,5 @@
+# Three fruits, three votes
+
+Original fruit example interface, translations and printable layout CC0. Factual reference on cyclic pairwise majority and clear individual preferences: Univ. of Turin author repository https://iris.unito.it/retrieve/handle/2318/1843063/942426/Preferences_and_Judgements.pdf (Table 1). No source text, graphic or assets copied.
+
+Three readers (or a single reader counting all rows), ages 10+, one sheet and no supplies. In right-to-left Arabic the table also follows reading order; first column in reading order is the row number. A>B with rows 1 and 3; B>C with 1 and 2; C>A with 2 and 3. In replay ABC, BCA, ACB, A beats B and C by 2–1. The exercise compares three unchanged ranked ballots in three separate pairwise majority contests and does not claim this outcome under other voting rules. Distinct from published club-vote runoff (first-place plurality versus a single two-option runoff). Use the same sheet orally by changing one row or role. No native-language or physical validation claimed.
