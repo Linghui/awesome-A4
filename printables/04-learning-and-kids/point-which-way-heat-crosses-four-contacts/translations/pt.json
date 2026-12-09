@@ -1,0 +1,13 @@
+[
+  "Para onde vai o calor?",
+  "Aponte o sentido inicial da transferência de calor entre blocos ligados.",
+  "A partir de 9 anos · cerca de 7 minutos · só desenhos, sem aquecer nada",
+  "Observe os dois desenhos. Cada bloco começa na temperatura indicada. Neste modelo, só trocam calor os blocos unidos por uma linha curta. Não há ligação na diagonal.",
+  "Em cada um dos quatro contatos, aponte do bloco mais quente para o mais frio. Se as temperaturas forem iguais, diga « não há transferência líquida de calor ». Não tente prever a velocidade nem as temperaturas finais.",
+  "Caso 1",
+  "Caso 2",
+  "Confira depois de responder",
+  "Caso 1: B→A, C→A, B→D; não há transferência líquida entre C e D.",
+  "Caso 2: B→A, C→A, D→B; não há transferência líquida entre C e D.",
+  "Jogue de novo: no caso 2, imagine A também a 25 °C. Qual outro contato fica sem transferência líquida de calor? Resposta: A e B. Troquem os papéis e inventem outra temperatura inicial."
+]
