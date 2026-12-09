@@ -1,0 +1,13 @@
+[
+  "Connect five reading stops for less",
+  "Pick four paths on a paper map so all five stops are connected at the lowest total cost.",
+  "Ages 9+ · 1–2 people · about 9 minutes · no tools",
+  "A, B, C, D and E are imaginary reading stops. Every printed link can be travelled in either direction. Pick exactly four links so anyone can reach any stop, with changes along the way if needed. Add each chosen link’s cost once.",
+  "Try the four cheapest links first. Which stop is left out? Then find the least expensive set that connects all five. Cover the answer until you have tried it.",
+  "Possible links",
+  "Link",
+  "Cost",
+  "Check and try again",
+  "The four cheapest cost 14, but E is cut off. The lowest connected cost is 17: AB + BC + CD + DE. Skip AC once A and C are already joined through B.",
+  "Replay: pretend CD is closed. The new best set is AB + BC + BD + DE, for 18. Try closing a different link without marking the page."
+]

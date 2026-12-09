@@ -1,0 +1,14 @@
+[
+  "When is the end-of-interval energy highest?",
+  "Compare the largest energy input with the largest stored amount at the listed interval ends.",
+  "Ages 9+ · about 8 minutes · say the answers or use scrap paper",
+  "Imagine a patch of ground starting with 10 units of stored energy at 09:00. For each interval add the incoming units and subtract the outgoing units. The result is the new amount stored at the end of that interval.",
+  "Which interval has the largest input? At which listed interval end is the stored amount highest? Why is the total at 15:00 still higher than at 13:00?",
+  "Interval",
+  "Energy in",
+  "Energy out",
+  "Stored at end",
+  "Check",
+  "The end values are 12, 15, 16, 14. The largest input is 8 during 11:00–13:00. The largest listed end value is 16 at 15:00, because 6 comes in and 5 goes out from 13:00 to 15:00.",
+  "Try again: change the input in 13:00–15:00 from 6 to 4. The largest end value is now 15 at 13:00. The table cannot show changes within an interval. The units are fictional, not temperatures or a forecast."
+]

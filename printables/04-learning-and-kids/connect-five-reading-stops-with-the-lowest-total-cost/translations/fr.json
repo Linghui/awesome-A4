@@ -1,0 +1,13 @@
+[
+  "Reliez cinq points de lecture au moindre coût",
+  "Choisissez quatre chemins sur la carte pour relier les cinq points à moindre coût.",
+  "Dès 9 ans · 1–2 personnes · environ 9 minutes · aucun outil",
+  "A, B, C, D et E sont des points de lecture imaginaires. Chaque chemin tracé est utilisable dans les deux sens. Choisissez exactement quatre chemins pour rejoindre n’importe quel point depuis n’importe quel autre, avec des correspondances si nécessaire. Comptez une seule fois chaque chemin choisi.",
+  "Essayez d’abord les quatre chemins les moins chers. Quel point reste isolé ? Cherchez ensuite la combinaison la moins coûteuse qui relie les cinq. Cachez la réponse avant d’essayer.",
+  "Chemins possibles",
+  "Chemin",
+  "Coût",
+  "Vérifiez et rejouez",
+  "Les quatre chemins les moins chers coûtent 14, mais E reste isolé. Le coût minimal avec les cinq points reliés est 17 : AB + BC + CD + DE. Écartez AC puisque B relie déjà A à C.",
+  "Rejouez : imaginez le chemin CD fermé. Le meilleur choix devient AB + BC + BD + DE, pour 18. Fermez un autre chemin sans écrire sur la feuille."
+]

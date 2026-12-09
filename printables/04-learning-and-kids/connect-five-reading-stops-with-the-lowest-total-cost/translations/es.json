@@ -1,0 +1,13 @@
+[
+  "Conecta cinco puntos de lectura al menor coste",
+  "Elige cuatro caminos del mapa para conectar los cinco puntos con el menor coste total.",
+  "Desde 9 años · 1–2 personas · unos 9 minutos · sin herramientas",
+  "A, B, C, D y E son puntos de lectura imaginarios. Se puede recorrer cada tramo en ambos sentidos. Elige exactamente cuatro tramos para ir desde cualquier punto a cualquier otro, con cambios de tramo si hace falta. Suma una sola vez el coste de cada tramo elegido.",
+  "Prueba primero con los cuatro tramos más baratos. ¿Qué punto queda fuera? Busca luego la combinación conectada de menor coste. Tapa la solución hasta intentarlo.",
+  "Tramos posibles",
+  "Tramo",
+  "Coste",
+  "Comprueba y vuelve a jugar",
+  "Los cuatro más baratos cuestan 14, pero E queda aislado. El menor coste que conecta todo es 17: AB + BC + CD + DE. Descarta AC porque A y C ya se unen por B.",
+  "Otra ronda: imagina que CD está cerrado. La nueva solución es AB + BC + BD + DE; cuesta 18. Prueba a cerrar otro tramo sin marcar la hoja."
+]
