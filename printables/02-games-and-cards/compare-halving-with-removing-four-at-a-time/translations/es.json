@@ -1,0 +1,13 @@
+[
+  "¿Quitar la mitad puede dejar más?",
+  "Sigue los dos montones y descubre en qué ronda el menor se vuelve el mayor.",
+  "Desde 8 años · 1–2 personas · unos 6 minutos · sin herramientas",
+  "Empieza con 16 en cada montón. En cada ronda, la primera regla deja la mitad de lo que había. La segunda quita cuatro de lo que había, o todos si quedan menos de cuatro.",
+  "Tapa las respuestas. Di cuánto queda en cada montón tras las rondas 1, 2, 3 y 4. ¿En qué ronda deja más por primera vez la regla de la mitad?",
+  "Ronda",
+  "Dejar la mitad",
+  "Quitar cuatro",
+  "Comprueba el resultado",
+  "En cada ronda, la primera regla deja 8, 4, 2, 1; la segunda deja 12, 8, 4, 0. El primer cambio de orden ocurre en la ronda 4: 1 es mayor que 0.",
+  "Otra ronda: empieza con 8 en cada montón y para tras tres rondas. En la primera empatan con 4. En la segunda, dejar la mitad da por primera vez más: 2 en vez de 0."
+]

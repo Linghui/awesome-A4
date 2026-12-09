@@ -1,0 +1,13 @@
+[
+  "Which way does heat move?",
+  "Point to the initial direction of heat transfer between touching blocks.",
+  "Ages 9+ · about 7 minutes · drawing only, no heating",
+  "Look at the two drawings. Each block starts at the temperature shown. Only blocks joined by a short line can exchange heat in this model. Diagonal blocks are not joined.",
+  "At each of the four contacts, point from the warmer block to the cooler one. If the two temperatures match, say “no net transfer.” Do not predict how fast they change or their final temperatures.",
+  "Case 1",
+  "Case 2",
+  "Check after guessing",
+  "Case 1: B→A, C→A, B→D; no net transfer between C and D.",
+  "Case 2: B→A, C→A, D→B; no net transfer between C and D.",
+  "Play again: in Case 2, imagine A is also 25 °C. Which extra contact has no net transfer? Answer: A and B. Swap roles and invent another starting temperature."
+]
