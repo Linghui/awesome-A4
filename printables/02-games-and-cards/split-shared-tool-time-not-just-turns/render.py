@@ -28,4 +28,5 @@ for j in range(0,len(lines),18):
 assert set(i18n)==set(langs)
 obj=dict(id=d.name,category="02-games-and-cards",license="CC0-1.0",pages=1,orientation="portrait",print_mode="single-sided",ink_friendly=True,languages=langs,tags=["reusable","fair sharing","mental math"],created_at="2026-12-09",i18n=i18n)
 for loc,info in i18n.items():obj.update({k+'_'+loc:v for k,v in info.items()})
+obj['tools_needed']=[]
 (d/'meta.json').write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':'))+'\n')

@@ -21,4 +21,5 @@ for z in range(0,len(lines),12):
 assert set(i18n)==set(langs)
 m=dict(id=d.name,category='07-math-code-makers',license='CC0-1.0',pages=1,orientation='portrait',print_mode='single-sided',ink_friendly=True,languages=langs,tags=['reusable','arithmetic','error detection'],created_at='2026-12-09',i18n=i18n)
 for l,t in i18n.items():m.update({k+'_'+l:v for k,v in t.items()})
+m['tools_needed']=[]
 (d/'meta.json').write_text(json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n')
