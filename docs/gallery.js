@@ -21,7 +21,7 @@ const storage = {
 };
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const pilotCodes = new Set(['ne','ha','am','bn']);
+const pilotCodes = new Set(['ne','ha','am','bn','ur']);
 const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
@@ -277,7 +277,7 @@ function msgChrome() {
 const fold = s => {
   const value = String(s || '').toLocaleLowerCase(ui());
   // Vowel signs and other marks are part of the spelling in these scripts.
-  if (local() === 'ne' || local() === 'bn' || local() === 'am') return value.normalize('NFC');
+  if (local() === 'ne' || local() === 'bn' || local() === 'am' || local() === 'ur') return value.normalize('NFC');
   return value.normalize('NFD').replace(/\p{M}/gu,'');
 };
 function buildCats() {
