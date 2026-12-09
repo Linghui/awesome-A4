@@ -1,0 +1,1 @@
+Original CC0-1.0 exercise, card illustrations, wording and diagrams. The first group consists of two striped and three plain symbols. Only a striped addition gives half. The optional oral replay starts from three of each, and only one of each keeps half after two added cards. No outside art, domain claims, real data or cut-out requirement.
