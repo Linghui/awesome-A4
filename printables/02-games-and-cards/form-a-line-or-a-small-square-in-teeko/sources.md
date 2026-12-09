@@ -1,0 +1,5 @@
+# Teeko: make a line or a square
+
+Rules as abstract mechanics: John Scarne's Teeko, documented by the [first-hand computer analysis by Guy Steele, archived with Scott Huddleston's summary](https://pcarrier.com/teeko/archives/text/teeko-analysis-gls.foo.html). Standard 44-pattern variant only: adjacent straight line of four or adjacent 2 × 2 square, first place eight pieces in rotation, then single-step adjacent moves in eight directions without capture. Optional 20 sliding moves without a winner is a new short-session house rule, not a claim about standard Teeko's outcome. Original black-and-white boards, puzzle, rules wording and all translations CC0 1.0; no source assets or copyrighted book text reproduced.
+
+Worked position has four pieces per player and no existing win. Enumerating all 44 win patterns and all legal single diagonals/steps proves the unique immediate square at D4 to C3. Reset for future matches; use household markers or scraps, no manufacture or cutting needed. Digital check only, not physical/natively certified.
