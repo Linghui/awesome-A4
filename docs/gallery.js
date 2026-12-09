@@ -274,7 +274,12 @@ function msgChrome() {
   }));
   sort.replaceChildren(...['editorial','latest','popular'].map(value=>new Option(t(value),value,order===value,order===value)));
 }
-const fold = s => String(s || '').toLocaleLowerCase(ui()).normalize('NFD').replace(/\p{M}/gu,'');
+const fold = s => {
+  const value = String(s || '').toLocaleLowerCase(ui());
+  // Vowel signs and other marks are part of the spelling in these scripts.
+  if (local() === 'ne' || local() === 'bn' || local() === 'am') return value.normalize('NFC');
+  return value.normalize('NFD').replace(/\p{M}/gu,'');
+};
 function buildCats() {
   const active = new Set(items.filter(edition).map(i=>i.category));
   const nav = $('categories');
