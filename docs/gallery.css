@@ -128,3 +128,9 @@ html:has(.image-preview[open]) { overflow:hidden; }
 .language-preview-panel a{min-block-size:44px;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-inline:.35rem;text-decoration:none}
 .language-preview-panel a:hover{text-decoration:underline;color:var(--accent)}
 .language-preview-panel a span{font-size:.79rem;color:var(--muted);text-align:end}
+
+/* Append compact batches near the viewport, with a usable keyboard fallback. */
+.gallery-pagination { text-align:center; }
+#gallery-more { min-block-size:44px; margin-block:1.25rem 0; padding:.65rem 1.2rem; border:1px solid var(--line); border-radius:999px; background:var(--white); font-size:.9rem; font-weight:670; }
+#gallery-more:hover { border-color:var(--accent); color:var(--accent); }
+#gallery-more[hidden] { display:none; }
