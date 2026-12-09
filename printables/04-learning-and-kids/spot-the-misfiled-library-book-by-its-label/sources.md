@@ -1,0 +1,4 @@
+# Scope and provenance
+How to locate a physical library book using a shelf label: Eastern Michigan University Library, https://guides.emich.edu/help/shelves. Background only; the worksheet uses an invented simplified label (one of A/B/C plus two digits); no existing shelf markings, text or visuals copied and no Dewey or Library of Congress compatibility implied. Own worksheet art, wording and translations CC0.
+
+Ages 8+; library or classroom; point to or say the misplaced code then its new position using the same printed A4. Reuse by adding one orally supplied label and comparing only within that shelf. Full-catalog semantic search shelf mark, call number, alphabetical shelving, Dewey, shelf order and Chinese term found no overlap; exact claim absent, open batch scope separate. Layout and independent language review still needed.

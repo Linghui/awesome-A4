@@ -1,0 +1,3 @@
+# Same games, different winner
+
+Original worksheet and fictitious toy data CC0. No copied text or imagery, no real players/ratings, and no selected event/league rule claimed. The learning topic is weighted sums, not the previously published fixed-result difference between spinners with the same average, changing who wins a real vote, a pairwise cycle, or ranking physical force. Ages 9+, a library club or family can compare the twice-weighted speed versus teamwork totals, then replay by orally changing one score without reprinting. Both methods and the equal-weight tie tested exactly; no need to play the example activities or gather supplies; no native or physical approval claimed.
