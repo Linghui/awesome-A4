@@ -1,0 +1,15 @@
+[
+  "Trouvez le point qui a changé",
+  "Repérez un point modifié en vérifiant les lignes et les colonnes.",
+  "Dès 9 ans · 1–2 personnes · environ 8 minutes · aucun outil",
+  "Comptez seulement les points pleins. Dans la grille de référence, chaque ligne et chaque colonne en contient un nombre pair. Zéro est pair.",
+  "Cachez la référence. Dans chaque test, exactement un point a changé. Trouvez l’unique ligne et l’unique colonne qui contiennent un nombre impair de points pleins. Le point modifié se trouve à leur intersection.",
+  "Référence",
+  "Test 1",
+  "Test 2",
+  "Corrigé",
+  "Test 1 : ligne 2 et colonne C → C2. Test 2 : ligne 4 et colonne A → A4.",
+  "Un changement peut-il passer inaperçu ? Dans la dernière grille, A1, B1, A2 et B2 ont changé. Vérifiez : tous les totaux sont encore pairs. Cela ne prouve pas que le message est intact.",
+  "Quatre changements",
+  "Rejouez : sur un brouillon, partez de points vides et inversez ceux des quatre coins d’un rectangle pour garder les comptes pairs. Copiez la grille, modifiez un point de la copie, puis faites-le trouver à quelqu’un sans lui montrer l’original."
+]

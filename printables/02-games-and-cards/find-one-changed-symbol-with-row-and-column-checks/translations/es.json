@@ -1,0 +1,15 @@
+[
+  "Encuentra el punto que cambió",
+  "Revisa filas y columnas para hallar un solo cambio en un mensaje de papel.",
+  "Desde 9 años · 1–2 personas · unos 8 minutos · sin herramientas",
+  "Cuenta solo los puntos rellenos. En el tablero de referencia, todas las filas y columnas tienen un número par de puntos rellenos. Cero también es par.",
+  "Tapa el tablero de referencia. En cada prueba cambió exactamente un punto. Busca la única fila y la única columna con un número impar de puntos rellenos. El punto cambiado está en su cruce.",
+  "Referencia",
+  "Prueba 1",
+  "Prueba 2",
+  "Soluciones",
+  "Prueba 1: fila 2 y columna C → C2. Prueba 2: fila 4 y columna A → A4.",
+  "¿Se puede ocultar un cambio? En el último tablero cambiaron A1, B1, A2 y B2. Comprueba que todos los totales vuelven a ser pares. Eso no demuestra que el mensaje siga igual.",
+  "Cuatro cambios",
+  "Otra ronda: en papel usado, empieza con puntos vacíos y cambia los cuatro vértices de cualquier rectángulo para conservar los totales pares. Copia el tablero, cambia un punto de la copia y deja que otra persona lo encuentre sin ver el original."
+]

@@ -1,0 +1,1 @@
+Original AwesomeA4 activity, grid, wording and independent reflection examples, dedicated to the public domain under CC0 1.0. Coordinates are computed by reflecting across the two dashed lines between B/C and 2/3. The worksheet simulates a dot with no physical tool, and no external illustration or text is reproduced.

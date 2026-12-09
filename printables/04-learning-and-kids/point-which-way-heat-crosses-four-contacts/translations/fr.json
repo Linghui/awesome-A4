@@ -1,0 +1,13 @@
+[
+  "Dans quel sens passe la chaleur ?",
+  "Montrez le sens initial du transfert entre les blocs reliés.",
+  "Dès 9 ans · environ 7 minutes · dessin uniquement, sans chauffage",
+  "Observez les deux dessins. Chaque bloc part de la température indiquée. Dans ce modèle, seuls les blocs reliés par un trait court échangent de la chaleur. Pas de liaison en diagonale.",
+  "À chacun des quatre contacts, pointez du bloc le plus chaud vers le plus froid. Si les températures sont égales, dites « pas de transfert net ». N’estimez ni la vitesse du changement ni les températures finales.",
+  "Cas 1",
+  "Cas 2",
+  "Vérifiez après avoir répondu",
+  "Cas 1 : B→A, C→A, B→D ; pas de transfert net entre C et D.",
+  "Cas 2 : B→A, C→A, D→B ; pas de transfert net entre C et D.",
+  "Rejouez : dans le cas 2, imaginez A à 25 °C également. Quel autre contact n’a pas de transfert net ? Réponse : A et B. Inversez les rôles et proposez une autre température de départ."
+]

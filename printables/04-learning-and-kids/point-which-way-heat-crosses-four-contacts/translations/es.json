@@ -1,0 +1,13 @@
+[
+  "¿Hacia dónde pasa el calor?",
+  "Señala la dirección inicial de transferencia entre bloques unidos.",
+  "Desde 9 años · unos 7 minutos · solo dibujos, sin calentar nada",
+  "Mira los dos dibujos. Cada bloque empieza a la temperatura indicada. En este modelo solo intercambian calor los bloques unidos por una línea corta. No hay uniones en diagonal.",
+  "En cada uno de los cuatro contactos, señala del bloque más caliente al más frío. Si sus temperaturas son iguales, di «no hay transferencia neta». No calcules la rapidez ni la temperatura final.",
+  "Caso 1",
+  "Caso 2",
+  "Comprueba después de responder",
+  "Caso 1: B→A, C→A, B→D; no hay transferencia neta entre C y D.",
+  "Caso 2: B→A, C→A, D→B; no hay transferencia neta entre C y D.",
+  "Otra ronda: en el caso 2, imagina que A también está a 25 °C. ¿En qué otro contacto no hay transferencia neta? Respuesta: entre A y B. Cambien de papel e inventen otra temperatura inicial."
+]
