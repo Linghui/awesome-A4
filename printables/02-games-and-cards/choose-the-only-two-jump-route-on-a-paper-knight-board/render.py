@@ -12,12 +12,11 @@ icons={'A1':'●','D4':'★','B3':'×'}
 for row in range(1,6):
  board+=f'<tr><th>{row}</th>'+''.join(f'<td>{icons.get(f"{c}{row}","")}</td>' for c in 'ABCDE')+'</tr>'
 board+='</table>'
-for line in (p/'copy.txt').read_text().splitlines():
- l,*v=line.split('|');assert len(v)==10
+for l in ('en','zh','es','fr','sw','pt','ar'):
+ v=json.loads((p/'translations'/f'{l}.json').read_text());assert len(v)==10
  q=p/'editions'/l;q.mkdir(parents=True,exist_ok=True);di='rtl' if l=='ar' else 'ltr'
  def e(i):return re.sub(r'A1 → C2 → D4|[A-E][1-5]',lambda x:'<bdi dir="ltr">'+x.group()+'</bdi>',escape(v[i]))
  legend=' · '.join(f'<bdi>{c} {e(i)}</bdi>' for c,i in [('●',7),('★',8),('×',9)])
  (q/'source.html').write_text(f'<!doctype html><html lang="{l}" dir="{di}"><meta charset="utf-8"><title>{e(0)}</title><style>{css}</style><main><header><h1>{e(0)}</h1><p>{e(1)}</p><p>{e(2)}</p></header><p>{e(3)}</p><p><strong>{e(4)}</strong></p>{board}<aside>{legend}</aside><p class="solution">{e(5)}</p><p>{e(6)}</p><footer><bdi dir="ltr">AwesomeA4 · CC0 1.0</bdi></footer></main></html>\n')
- (p/'translations'/f'{l}.json').write_text(json.dumps(v,ensure_ascii=False,separators=(',',':'))+'\n')
  d=dict(title=v[0],summary=v[1],instructions=v[2]);m['languages'].append(l);m['i18n'][l]=d;m.update({k+'_'+l:x for k,x in d.items()})
 (p/'meta.json').write_text(json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n')

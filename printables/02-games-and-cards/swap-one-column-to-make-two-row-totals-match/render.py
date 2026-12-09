@@ -8,8 +8,8 @@ data=(((4,6,2),(3,3,4)),((4,6,5),(3,3,3)))
 for board,solution,target in zip(data,(0,1),(11,12)):
  results=[(sum(board[0])-board[0][i]+board[1][i],sum(board[1])-board[1][i]+board[0][i]) for i in range(3)]
  assert results[solution]==(target,target) and sum(a==b for a,b in results)==1
-for line in (p/'copy.txt').read_text().splitlines():
- l,*v=line.split('|');assert len(v)==13
+for l in ('en','zh','es','fr','sw','pt','ar'):
+ v=json.loads((p/'translations'/f'{l}.json').read_text());assert len(v)==13
  q=p/'editions'/l;q.mkdir(parents=True,exist_ok=True);di='rtl' if l=='ar' else 'ltr'
  def e(i):return re.sub(r'[ABC]|\b(?:11|12)\b',lambda x:'<bdi dir="ltr">'+x.group()+'</bdi>',escape(v[i])) if i in(10,12) else escape(v[i])
  cards=[]
@@ -17,6 +17,5 @@ for line in (p/'copy.txt').read_text().splitlines():
   rows=''.join(f'<tr><th scope="row"><bdi>{e(5+i)}</bdi></th>'+''.join(f'<td>{n}</td>' for n in row)+'</tr>' for i,row in enumerate(board))
   cards.append(f'<table><caption><bdi dir="{di}">{e(7+k)}</bdi></caption><thead><tr><th></th><th scope="col">A</th><th scope="col">B</th><th scope="col">C</th></tr></thead><tbody>{rows}</tbody></table>')
  (q/'source.html').write_text(f'<!doctype html><html lang="{l}" dir="{di}"><meta charset="utf-8"><title>{e(0)}</title><style>{css}</style><main><header><h1>{e(0)}</h1><p>{e(1)}</p><p>{e(2)}</p></header><section><h2>{e(3)}</h2><p>{e(4)}</p><div class="boards">{"".join(cards)}</div></section><section class="answer"><h2>{e(9)}</h2><p>{e(10)}</p></section><section><h2>{e(11)}</h2><p>{e(12)}</p></section><footer><bdi dir="ltr">AwesomeA4 · CC0 1.0</bdi></footer></main></html>\n')
- (p/'translations'/f'{l}.json').write_text(json.dumps(v,ensure_ascii=False,separators=(',',':'))+'\n')
  d=dict(title=v[0],summary=v[1],instructions=v[2]);m['languages'].append(l);m['i18n'][l]=d;m.update({k+'_'+l:x for k,x in d.items()})
 (p/'meta.json').write_text(json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n')

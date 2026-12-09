@@ -7,11 +7,10 @@ css='''@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;color:#17171
 def face(letter,brows):
  return f'<figure><svg viewBox="0 0 120 100" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#222" stroke-width="2.4" stroke-linecap="round"><ellipse cx="60" cy="50" rx="41" ry="41"/><path d="M48 68 Q60 70 72 68"/><path d="{brows}" stroke-width="3"/></g><circle cx="45" cy="53" r="3"/><circle cx="75" cy="53" r="3"/></svg><figcaption>{letter}</figcaption></figure>'
 pair=face('A','M34 43 Q44 31 54 38 M66 38 Q76 31 86 43')+face('B','M34 37 L54 44 M66 44 L86 37')
-for line in (p/'copy.txt').read_text().splitlines():
- l,*v=line.split('|');assert len(v)==9
+for l in ('en','zh','es','fr','sw','pt','ar'):
+ v=json.loads((p/'translations'/f'{l}.json').read_text());assert len(v)==9
  q=p/'editions'/l;q.mkdir(parents=True,exist_ok=True);di='rtl' if l=='ar' else 'ltr'
  def e(i):return re.sub(r'[AB]',lambda x:'<bdi dir="ltr">'+x.group()+'</bdi>',escape(v[i])) if i==4 else escape(v[i])
  (q/'source.html').write_text(f'<!doctype html><html lang="{l}" dir="{di}"><meta charset="utf-8"><title>{e(0)}</title><style>{css}</style><main><header><h1>{e(0)}</h1><p>{e(1)}</p><p>{e(2)}</p></header><section><h2>{e(3)}</h2><p>{e(4)}</p><div class="two">{pair}</div></section><section><h2>{e(5)}</h2><p>{e(6)}</p></section><section class="replay"><h2>{e(7)}</h2><p>{e(8)}</p></section><footer><bdi dir="ltr">AwesomeA4 · CC0 1.0</bdi></footer></main></html>\n')
- (p/'translations'/f'{l}.json').write_text(json.dumps(v,ensure_ascii=False,separators=(',',':'))+'\n')
  d=dict(title=v[0],summary=v[1],instructions=v[2]);m['languages'].append(l);m['i18n'][l]=d;m.update({k+'_'+l:x for k,x in d.items()})
 (p/'meta.json').write_text(json.dumps(m,ensure_ascii=False,separators=(',',':'))+'\n')
