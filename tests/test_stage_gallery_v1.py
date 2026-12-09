@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from stage_gallery_v1 import LANGS, stage
+from stage_gallery_v1 import LANGS, stage, assignment
 from check_gallery_v1 import check
 from build_preview_pages import stage_pages_gallery
 
@@ -19,6 +19,11 @@ class GalleryStageTest(unittest.TestCase):
         self.site = Path(self.tmp.name).resolve()
         for file in ("index.html", "gallery.js", "gallery-locales.js"):
             self.write(file, (ROOT / "docs" / file).read_text(encoding="utf-8"))
+        # This legacy fixture deliberately exercises the original seven-locale
+        # staging route, independent of the repository's configured pilot inputs.
+        ui = assignment(self.site / "gallery-locales.js", "A4_LOCALES")
+        ui["chrome"] = {name: ui["chrome"][name] for name in LANGS}
+        self.write("gallery-locales.js", "window.A4_LOCALES=" + json.dumps(ui) + ";")
         self.nav = {"works": {"ordinary": {}}, "directories": {}, "strings": {}, "recognition": {}}
         self.catalog = {"languages": {}, "items": [], "categories": [{"id": "games"}]}
         ordinary = dict(id="ordinary", category="games", pages=1, editions={},

@@ -21,12 +21,13 @@ const storage = {
 };
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const configured = Object.keys(locales.chrome);
+const pilotCodes = new Set(['ne','ha','am','bn']);
+const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
 const editionKeys=[...new Set(items.flatMap(item=>Object.keys(item.editions||{})))];
 const choices=manifest
-  ? [...Object.keys(manifest.locales),...(manifest.universal?['universal']:[])]
+  ? [...Object.keys(manifest.locales).filter(code=>Object.hasOwn(locales.chrome,code)&&(!pilotCodes.has(code)||manifest.locales[code]?.partial===true)),...(manifest.universal?['universal']:[])]
   : [...new Set([...configured,...Object.keys(catalog?.languages||{}),...editionKeys])].filter(code=>code!=='universal'||editionKeys.includes(code));
 const canonical = x => choices.find(c => c.toLowerCase() === x?.toLowerCase());
 const matched = str => str && (canonical(str) || canonical(base(str)));
@@ -34,6 +35,7 @@ const start = matched(new URL(location.href).searchParams.get('lang')) || matche
 let lang = start, lastLang = start === 'universal' ? (matched(storage.get(localeKey + '.ui'))?.replace(/^universal$/,'en') || 'en') : start;
 const ui = () => lang === 'universal' ? lastLang : lang;
 const local = () => base(ui());
+const partial = () => lang!=='universal' && pilotCodes.has(local()) && manifest?.locales?.[local()]?.partial===true;
 const strings = () => locales.chrome[ui()] || locales.chrome[local()] || locales.chrome.en;
 const t = k => strings()[k];
 const recognition = () => manifest?.locales?.[local()]?.rank || discovery?.recognition?.[local()] || discovery?.recognition?.en;
@@ -64,7 +66,7 @@ function makeVoter() {
 const voter = makeVoter();
 function edition(item) {
   const eds = item.editions || {};
-  return lang === 'universal' ? eds.universal : (eds[lang] || eds[base(lang)] || eds.universal);
+  return lang === 'universal' ? eds.universal : partial() ? eds[local()] : (eds[lang] || eds[base(lang)] || eds.universal);
 }
 function itemText(item) {
   const code = local(), full = ui(), legacy = locales.items[code]?.[item.id];
@@ -78,6 +80,19 @@ function printablePath(path) {
   if (typeof path !== 'string' || !path.startsWith('printables/')) return null;
   const full = new URL(path, location.href);
   return full.origin === location.origin && full.pathname.startsWith(new URL('./printables/',location.href).pathname) ? full.href : null;
+}
+// Pilot assets are existing same-origin files. Match exact paths for the selected
+// locale and item rather than permitting arbitrary URLs from a shard.
+function pilotAsset(item, path, kind, page=1) {
+  const code=local(), id=item?.id;
+  if (!partial() || typeof id!=='string' || !/^[a-z0-9][a-z0-9-]{0,109}$/.test(id)) return null;
+  const root='language-gallery/'+code+'/'+id+'/';
+  const expected=kind==='pdf' ? 'language-pilots/'+code+'/assets/'+id+'.pdf' :
+    kind==='thumb' ? root+'thumb.webp' : root+'page-'+String(page).padStart(2,'0')+'.webp';
+  return path===expected ? new URL(expected,location.href).href : null;
+}
+function asset(item, path, kind) {
+  return partial() ? pilotAsset(item,path,kind) : printablePath(path);
 }
 const previewDialog=$('image-preview'), previewBody=$('image-preview-body');
 const previewPages=$('image-preview-pages'), previewClose=$('image-preview-close');
@@ -96,10 +111,13 @@ function openPreview(id) {
   if (typeof previewDialog?.showModal!=='function' || !previewPages || previewDialog.open) return;
   const item=items.find(x=>x.id===id);
   if (!item) return;
-  const ed=edition(item), thumb=printablePath(ed?.preview), href=printablePath(ed?.pdf);
-  if (!href || !new URL(href).pathname.endsWith('/printable.pdf')) return;
+  const ed=edition(item), thumb=asset(item,ed?.preview,'thumb'), href=asset(item,ed?.pdf,'pdf');
+  const pilot=partial();
+  if (!href || (!pilot && !new URL(href).pathname.endsWith('/printable.pdf'))) return;
   const [title]=itemText(item), pages=Number(item.pages);
   if (!Number.isSafeInteger(pages) || pages<1 || pages>1000) return;
+  if (pilot && (!Array.isArray(ed.previewPages) || ed.previewPages.length!==pages
+      || !ed.previewPages.every((p,i)=>pilotAsset(item,p,'page',i+1)))) return;
   $('image-preview-title').textContent=title;
   previewCount.textContent=t('hdPreview')+' · '+plural(pages,'page','pages');
   previewDownload.href=href;
@@ -159,7 +177,8 @@ function openPreview(id) {
         if (number===1 && previewBody.scrollHeight<=previewBody.clientHeight) load.observe?.();
       },{once:true});
       sheet.append(img);
-      img.src=new URL('preview-pages/'+String(number).padStart(2,'0')+'.webp',href).href;
+      img.src=pilot ? pilotAsset(item,ed.previewPages[number-1],'page',number) :
+        new URL('preview-pages/'+String(number).padStart(2,'0')+'.webp',href).href;
     };
     loaders.set(fig,startPage);
   }
@@ -204,19 +223,22 @@ previewDialog?.addEventListener('close',()=>{
 function msgChrome() {
   document.documentElement.lang = ui();
   document.documentElement.dir = ['ar','fa','he','ur','ps','dv','ku','yi'].includes(local()) ? 'rtl' : 'ltr';
-  const siteTitles={en:'Free Low-Ink A4 Printables in Seven Languages',zh:'七语免费 A4 黑白打印作品',fr:'Imprimables A4 gratuits et sobres en encre',es:'Imprimibles A4 gratuitos de bajo consumo de tinta',sw:'Vifaa vya bure vya A4 vinavyotumia wino kidogo',pt:'Materiais A4 gratuitos e econômicos para imprimir',ar:'أنشطة A4 مجانية للطباعة بقليل من الحبر'};
-  document.title = 'AwesomeA4 · ' + (siteTitles[ui()]||siteTitles.en);
+  const siteTitles={en:'Free Low-Ink A4 Printables',zh:'免费 A4 黑白打印作品',fr:'Imprimables A4 gratuits et sobres en encre',es:'Imprimibles A4 gratuitos de bajo consumo de tinta',sw:'Vifaa vya bure vya A4 vinavyotumia wino kidogo',pt:'Materiais A4 gratuitos e econômicos para imprimir',ar:'أنشطة A4 مجانية للطباعة بقليل من الحبر'};
+  document.title = 'AwesomeA4 · ' + (strings().siteTitle||siteTitles[ui()]||siteTitles.en);
   const pilot = $('community-print-link');
   const pilotLabels={en:'Apply for the volunteer printing pilot',zh:'社区志愿打印试点申请',fr:'Candidater au projet pilote d’impression',es:'Solicitar participar en el piloto de impresión',sw:'Omba kushiriki katika jaribio la uchapishaji',pt:'Inscreva-se no projeto-piloto de impressão',ar:'التقدّم للمشاركة في مبادرة الطباعة التجريبية'};
-  if (pilot && Object.hasOwn(pilotLabels,ui())) {
-    pilot.href='community-print/'+ui()+'/';
-    pilot.querySelector('span').textContent=pilotLabels[ui()];
+  if (pilot) {
+    const localized=Object.hasOwn(pilotLabels,ui());
+    pilot.href='community-print/'+(localized?ui():'en')+'/';
+    pilot.hreflang=localized?ui():'en';
+    pilot.querySelector('span').textContent=localized?pilotLabels[ui()]:t('volunteerEnglish');
   }
   const contributorLabels={en:'Contributor programme',zh:'贡献者计划',fr:'Programme de contribution',es:'Programa de colaboración',sw:'Mpango wa wachangiaji',pt:'Programa de colaboração',ar:'برنامج المساهمين'};
   document.querySelectorAll('[data-contributor-cta]').forEach(el => {
     const l=Object.hasOwn(contributorLabels,ui())?ui():'en';
     el.href='contribute/'+l+'/';
-    el.textContent=contributorLabels[l];
+    el.hreflang=l;
+    el.textContent=partial()?t('contributorEnglish'):contributorLabels[l];
   });
   document.querySelectorAll('[data-msg]').forEach(el => { el.textContent = t(el.dataset.msg); });
   const share = $('home-share');
@@ -236,11 +258,16 @@ function msgChrome() {
   sort.setAttribute('aria-label', t('sortLabel'));
   const directory = manifest?.locales?.[local()]?.directory || discovery?.directories?.[local()];
   for (const plain of [$('plain-catalogue'), $('plain-catalogue-hero')]) {
-    if (plain && directory) { plain.href = directory; plain.textContent = manifest?.locales?.[local()]?.plain || discovery?.strings?.[local()]?.[1] || plain.textContent; }
+    if (plain) {
+      // Do not link to last-selected locale’s text catalogue on an untranslated target.
+      plain.hidden=partial()&&!directory;
+      if (directory) { plain.href=directory; plain.textContent=manifest?.locales?.[local()]?.plain || discovery?.strings?.[local()]?.[1] || plain.textContent; }
+    }
   }
   $('categories').setAttribute('aria-label',t('categories'));
   selector.replaceChildren(...choices.map(code=> {
-    const o=new Option(native(code,manifest?.locales?.[code]?.native || catalog?.languages?.[code]?.native),code,code===lang,code===lang);
+    const declared=manifest?.locales?.[code]?.native;
+    const o=new Option((pilotCodes.has(code)&&declared)||native(code,declared || catalog?.languages?.[code]?.native),code,code===lang,code===lang);
     o.lang = code === 'universal' ? ui() : code;
     o.dir='auto';
     return o;
@@ -313,6 +340,7 @@ function paintStatus() {
 function paint() {
   if (loading) return;
   const ranking = $('recognition-link'), rank = recognition();
+  if (ranking) ranking.parentElement.hidden=partial()&&!rank;
   if (ranking && rank) {
     ranking.href=rank.path;
     ranking.textContent=rank.label;
@@ -324,7 +352,7 @@ function paint() {
   visible.forEach(item=>{
     const ed=edition(item), [title,summary,instructions]=itemText(item);
     const card=$('card-template').content.firstElementChild.cloneNode(true);
-    const dl=card.querySelector('.download'), href=printablePath(ed.pdf);
+    const dl=card.querySelector('.download'), href=asset(item,ed.pdf,'pdf');
     if(!href) return;
     card.querySelector('.card-category').textContent=categoryText(item.category);
     const heading=card.querySelector('.card-title'), work=discovery?.works?.[item.id]?.[local()];
@@ -336,7 +364,7 @@ function paint() {
       const credit=document.createElement('p');
       credit.className='work-contributor';
       const prefix=document.createElement('span'), name=document.createElement('bdi');
-      prefix.textContent=recognition()?.byline || 'Contributor';
+      prefix.textContent=recognition()?.byline || (partial()?t('contributorByline'):'Contributor');
       name.dir='auto';
       name.textContent=contributor;
       credit.append(prefix, ' ', name);
@@ -350,11 +378,11 @@ function paint() {
     help.querySelector('p').textContent=instructions;
     const img=card.querySelector('img');
     const universal = ed === item.editions.universal;
-    const imgSrc = printablePath(ed.preview);
+    const imgSrc = asset(item,ed.preview,'thumb');
     const preview=img.parentElement;
     const trigger=preview.querySelector('.preview-trigger');
     const hideImage=()=>{img.hidden=true; preview.classList.add('no-image');};
-    if (trigger && previewPages && typeof previewDialog?.showModal==='function') {
+    if (trigger && previewPages && (!partial() || ed.previewPages?.length) && typeof previewDialog?.showModal==='function') {
       trigger.hidden=false;
       trigger.dataset.previewId=item.id;
       trigger.setAttribute('aria-label',t('enlargePreview')+': '+title);
@@ -387,6 +415,11 @@ function paint() {
   gallery.replaceChildren(fragment);
   if(focused) [...gallery.querySelectorAll('.like')].find(b=>b.dataset.id===focused)?.focus({preventScroll:true});
   if(focusedPreview) [...gallery.querySelectorAll('.preview-trigger')].find(b=>b.dataset.previewId===focusedPreview&&!b.hidden)?.focus({preventScroll:true});
+  const coverage=$('locale-coverage');
+  if (coverage) {
+    coverage.hidden=!partial()||!catalog;
+    coverage.textContent=coverage.hidden?'':interpolateCount('partialCoverage',items.length);
+  }
   const total=gallery.children.length;
   gallery.setAttribute('aria-busy','false');
   $('result-count').textContent=catalog?plural(total,'result','results'):'';
@@ -441,13 +474,21 @@ let currentLoad=0, loading=false;
 const retry=$('gallery-retry');
 function project(a) {
   if(a.schema!==1||a.locale!==local()||a.universal!==(lang==='universal')||!Array.isArray(a.categories)||!Array.isArray(a.items)) throw Error('gallery shard mismatch');
-  items=a.items.map(x=>{
-    const {lang:ed,pdf,preview,pdf_kb,title,summary,instructions,work,...meta}=x;
-    return {...meta,localized:{[local()]:{title,summary,instructions}},editions:{[ed]:{pdf,pdf_kb,preview}}};
+  const seen=new Set();
+  const valid=a.items.filter(x=>{
+    if (!partial()) return true;
+    if (x?.lang!==local() || typeof x.title!=='string' || !x.title.trim() ||
+        !pilotAsset(x,x.pdf,'pdf') || seen.has(x.id)) return false;
+    seen.add(x.id);
+    return true;
+  });
+  items=valid.map(x=>{
+    const {lang:ed,pdf,preview,pdf_kb,title,summary,instructions,work,preview_pages:previewPages,...meta}=x;
+    return {...meta,localized:{[local()]:{title,summary,instructions}},editions:{[ed]:{pdf,pdf_kb,preview,previewPages}}};
   });
   categories=a.categories.map(([id,name])=>({id,['name_'+local()]:name}));
   itemIds=new Set(items.map(x=>x.id));
-  const works=Object.fromEntries(a.items.filter(x=>x.work).map(x=>[x.id,{[local()]:x.work}]));
+  const works=Object.fromEntries(valid.filter(x=>x.work&&(!partial()||x.work==='works/'+x.id+'/'+local()+'/')).map(x=>[x.id,{[local()]:x.work}]));
   discovery={works};
   catalog={items,categories};
 }
@@ -477,9 +518,11 @@ async function switchLanguage(candidate,{fromRetry=false}={}) {
   loading=true; category='all'; search.value='';
   gallery.replaceChildren(); $('result-count').textContent=''; $('categories').replaceChildren();
   $('empty').hidden=true; $('likes-status').hidden=true;
+  if ($('locale-coverage')) $('locale-coverage').hidden=true;
   gallery.setAttribute('aria-busy','true'); msgChrome();
   // Existing non-JS links and while-loading fallback remain direct static links.
   const rank=recognition(), ranking=$('recognition-link');
+  ranking.parentElement.hidden=partial()&&!rank;
   if(rank) { ranking.href=rank.path; ranking.textContent=rank.label; }
   const locale=local(), key=locale+(lang==='universal'?'-universal':'');
   try {
