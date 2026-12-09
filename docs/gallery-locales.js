@@ -1,6 +1,9 @@
 window.A4_LOCALES = {
   "chrome": {
     "en": {
+      "languagePreview": "Preview 3 pilot languages",
+      "languagePreviewScope": "Limited previews: the full collection is still available in the main language menu.",
+      "languagePreviewCount": "3 printable PDFs",
       "editorial": "Editor’s picks",
       "includesEditorLikes": "{n} from editors",
       "editorLikesOnly": "From editors",
@@ -58,6 +61,9 @@ window.A4_LOCALES = {
       "printHelp": "Print tips"
     },
     "zh": {
+      "languagePreview": "浏览 3 种试点语言",
+      "languagePreviewScope": "下方仅提供试点内容。完整目录请使用主语言菜单。",
+      "languagePreviewCount": "3 份可打印 PDF",
       "editorial": "推荐",
       "includesEditorLikes": "含 {n} 编辑推荐",
       "editorLikesOnly": "编辑推荐",
@@ -115,6 +121,9 @@ window.A4_LOCALES = {
       "printHelp": "打印提示"
     },
     "fr": {
+      "languagePreview": "Découvrir 3 langues en test",
+      "languagePreviewScope": "Ces aperçus sont limités. La collection complète reste dans le menu principal des langues.",
+      "languagePreviewCount": "3 PDF à imprimer",
       "editorial": "Sélection de l’équipe",
       "includesEditorLikes": "dont {n} de la rédaction",
       "editorLikesOnly": "De la rédaction",
@@ -172,6 +181,9 @@ window.A4_LOCALES = {
       "printHelp": "Conseils d’impression"
     },
     "sw": {
+      "languagePreview": "Tazama lugha 3 za majaribio",
+      "languagePreviewScope": "Hii ni sampuli ndogo. Mkusanyiko mzima unapatikana kwenye menyu kuu ya lugha.",
+      "languagePreviewCount": "PDF 3 za kuchapisha",
       "editorial": "Mapendekezo ya wahariri",
       "includesEditorLikes": "{n} za wahariri",
       "editorLikesOnly": "Za wahariri",
@@ -229,6 +241,9 @@ window.A4_LOCALES = {
       "printHelp": "Vidokezo vya kuchapisha"
     },
     "es": {
+      "languagePreview": "Explora 3 idiomas piloto",
+      "languagePreviewScope": "Son muestras limitadas. La colección completa sigue en el menú principal de idiomas.",
+      "languagePreviewCount": "3 PDF para imprimir",
       "editorial": "Selección editorial",
       "includesEditorLikes": "{n} del equipo editorial",
       "editorLikesOnly": "Del equipo editorial",
@@ -286,6 +301,9 @@ window.A4_LOCALES = {
       "printHelp": "Consejos para imprimir"
     },
     "pt": {
+      "languagePreview": "Veja 3 idiomas em teste",
+      "languagePreviewScope": "Estas amostras são limitadas. O acervo completo continua no menu principal de idiomas.",
+      "languagePreviewCount": "3 PDFs para imprimir",
       "editorial": "Seleção editorial",
       "includesEditorLikes": "{n} da equipe editorial",
       "editorLikesOnly": "Da equipe editorial",
@@ -343,6 +361,9 @@ window.A4_LOCALES = {
       "printHelp": "Dicas de impressão"
     },
     "ar": {
+      "languagePreview": "اطّلع على 3 لغات تجريبية",
+      "languagePreviewScope": "هذه نماذج محدودة. المجموعة الكاملة متاحة في قائمة اللغات الرئيسية.",
+      "languagePreviewCount": "3 ملفات PDF للطباعة",
       "editorial": "اختيارات التحرير",
       "includesEditorLikes": "منها {n} من المحررين",
       "editorLikesOnly": "من المحررين",
