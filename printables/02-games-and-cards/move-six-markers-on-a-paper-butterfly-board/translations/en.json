@@ -9,6 +9,6 @@
   "Example",
   "On the first turn, the circle nearest the center on the middle line may step to the empty center.",
   "End and replay",
-  "If you have no move or no markers, your partner wins. If both finish 12 turns, the player with more markers left wins; equal counts tie. Swap wings next time.",
+  "At the start of your turn, you lose if you have no legal move or no markers. As soon as both players have finished 12 turns, stop without starting a new turn. More markers left wins; equal counts tie. Swap wings next time.",
   "Short adaptation inspired by Mozambique’s Gulugufe."
 ]

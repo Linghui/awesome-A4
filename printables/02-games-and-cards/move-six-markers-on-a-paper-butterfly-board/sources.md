@@ -1,2 +1,4 @@
 # Move six markers on a paper butterfly board
 CC0 1.0 original diagram, printable counters and copy. The idea of a butterfly-shaped board is inspired by the Mozambican game Gulugufe, discussed by Instituto Federal de São Paulo (https://sites.bra.ifsp.edu.br/ojs/index.php/semat/article/view/14). The board, six markers per player, optional single jumps and 12-turn limit are our own short adaptation, not a reproduction or claim of original rules. No source art or text was reused. Use twelve ordinary flat counters (six per recognizable team), or cut the twelve marked counters crudely along the dotted outlines. Use the same single sheet for later games; no hidden information or opacity requirement.
+
+Terminal order: on a turn that starts, check legal moves and remaining markers. Immediately after turn 12 for each player, count the markers and do not start a new turn. The count takes precedence at the cap, even if a hypothetical next turn would have no moves.

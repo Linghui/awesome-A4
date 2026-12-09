@@ -9,6 +9,6 @@
   "Exemple",
   "Au premier tour, le rond le plus proche du centre sur la ligne du milieu peut aller au centre libre.",
   "Fin et revanche",
-  "Sans pion ou sans coup possible, tu perds. Après 12 tours chacun, le plus de pions restants gagne ; à égalité, match nul. Échangez les ailes pour rejouer.",
+  "Au début de ton tour, tu perds si tu ne peux pas jouer ou n’as plus de pion. Dès que chacun a joué 12 tours, on s’arrête sans commencer un autre tour. Qui a le plus de pions gagne ; à égalité, match nul. Échangez les ailes.",
   "Adaptation courte inspirée du Gulugufe du Mozambique."
 ]
