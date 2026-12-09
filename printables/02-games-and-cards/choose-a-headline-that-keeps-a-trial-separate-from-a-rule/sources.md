@@ -1,0 +1,1 @@
+Original CC0-1.0 scenario, choices, translations and print layout. The class and its discussion are fictional. No external artwork, data, quotations, names or claims about actual schools. The explicitly dated trial in the story is the sole basis for the answer; repeat aloud with a different temporary decision without writing or printing again.
