@@ -1,0 +1,14 @@
+[
+  "O calor armazenado é maior ao meio-dia?",
+  "Compare a maior entrada de energia com a hora em que o solo guarda mais energia.",
+  "A partir de 9 anos · cerca de 8 minutos · responda em voz alta ou no rascunho",
+  "Imagine um pedaço de chão que começa com 10 unidades de energia armazenada às 09:00. Em cada intervalo, some o que entra e subtraia o que sai. O resultado é a energia armazenada ao final desse intervalo.",
+  "Em qual intervalo entra mais energia? A que horas a energia armazenada é maior? Por que ela continua aumentando entre 13:00 e 15:00?",
+  "Intervalo",
+  "Energia que entra",
+  "Energia que sai",
+  "Armazenada no fim",
+  "Confira",
+  "As quantidades armazenadas são 12, 15, 16 e 14. A maior entrada é 8 entre 11:00 e 13:00, mas a energia acumulada chega ao máximo de 16 às 15:00. Entre 13:00 e 15:00, entram 6 e saem 5, então sobra 1 a mais.",
+  "Outro teste: mude a entrada de 6 para 4 entre 13:00 e 15:00. A energia armazenada agora é máxima às 13:00. São unidades fictícias para mostrar uma ideia: não são temperaturas do ar nem previsão do tempo."
+]

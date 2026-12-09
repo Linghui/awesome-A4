@@ -1,0 +1,14 @@
+[
+  "Le sol stocke-t-il le plus d’énergie à midi ?",
+  "Comparez l’apport d’énergie maximal et l’heure où le sol en a stocké le plus.",
+  "Dès 9 ans · environ 8 minutes · à l’oral ou sur un brouillon",
+  "Imaginez une parcelle de sol qui stocke 10 unités d’énergie à 09:00. À chaque intervalle, ajoutez l’énergie entrante et retirez l’énergie sortante. Vous obtenez la quantité stockée à la fin de cet intervalle.",
+  "Quand l’apport est-il le plus grand ? À quelle heure le sol stocke-t-il le plus ? Pourquoi la quantité augmente-t-elle encore entre 13:00 et 15:00 ?",
+  "Intervalle",
+  "Énergie reçue",
+  "Énergie perdue",
+  "Stock en fin d’intervalle",
+  "Vérifiez",
+  "Le stock vaut 12, 15, 16, puis 14. L’apport le plus fort est 8 entre 11:00 et 13:00, mais le stock atteint son maximum de 16 à 15:00. Entre 13:00 et 15:00, il gagne 6 et perd 5, soit 1 de plus.",
+  "Autre essai : faites passer l’apport de 6 à 4 entre 13:00 et 15:00. Le maximum du stock arrive alors à 13:00. Ces unités fictives expliquent une idée : ce ne sont ni des températures de l’air ni des prévisions."
+]

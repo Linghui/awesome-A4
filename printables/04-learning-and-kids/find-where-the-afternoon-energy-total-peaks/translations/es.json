@@ -1,0 +1,14 @@
+[
+  "¿Se almacena más calor al mediodía?",
+  "Compara el mayor aporte de energía con la hora de máxima energía almacenada.",
+  "Desde 9 años · unos 8 minutos · responde en voz alta o en papel usado",
+  "Imagina un terreno que empieza con 10 unidades de energía almacenada a las 09:00. En cada intervalo suma lo que entra y resta lo que sale. Así obtienes la energía almacenada al final de ese intervalo.",
+  "¿En qué intervalo entra más energía? ¿A qué hora hay más energía almacenada? ¿Por qué sigue aumentando entre las 13:00 y las 15:00?",
+  "Intervalo",
+  "Entra",
+  "Sale",
+  "Almacenada al final",
+  "Comprueba",
+  "Las cantidades almacenadas son 12, 15, 16 y 14. La mayor entrada es 8 entre las 11:00 y las 13:00, pero el máximo almacenado es 16 a las 15:00. De 13:00 a 15:00 entran 6 y salen 5, así que se gana 1.",
+  "Otra prueba: cambia la entrada de 6 a 4 entre las 13:00 y las 15:00. Ahora el máximo almacenado es a las 13:00. Son unidades inventadas para mostrar una idea: no son temperaturas del aire ni un pronóstico."
+]
