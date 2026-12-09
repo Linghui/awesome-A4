@@ -257,7 +257,7 @@ function buildCats() {
 }
 // Editorial recommendations are published site values, not votes. IDs give
 // existing and newly added works a stable 11–19 editorial starting value.
-function editorialLikes(item) {
+function editorialScore(item) {
   let hash = 2166136261;
   for (let i=0; i<item.id.length; i++) hash = Math.imul(hash ^ item.id.charCodeAt(i), 16777619);
   const baseline = 11 + (hash >>> 0) % 9;
@@ -294,7 +294,7 @@ function chooseList() {
     const pool = fold(itemText(item).join(' ')+' '+categoryText(item.category));
     return query.every(n=>pool.includes(n));
   }).sort((a,b)=>{
-    if(order==='editorial') return editorialLikes(b)-editorialLikes(a) || newer(a,b);
+    if(order==='editorial') return editorialScore(b)-editorialScore(a) || newer(a,b);
     if(order==='popular'&&likesState==='ready') {
       const countDiff = (counts[b.id] || 0) - (counts[a.id] || 0);
       if(countDiff) return countDiff;
@@ -370,14 +370,18 @@ function paint() {
     btn.dataset.id=item.id; btn.dataset.title=title;
     btn.setAttribute('aria-pressed', String(liked));
     btn.setAttribute('aria-disabled', String(!ready || busy.has(item.id)));
-    const editors = editorialLikes(item), votes = counts[item.id] || 0;
+    const editors = editorialScore(item), votes = counts[item.id] || 0;
+    const showingUserLikes = order === 'popular';
+    const total = ready ? BigInt(editors) + BigInt(votes) : editors;
+    const scoreSummary = interpolateCount('cardScore', total);
     const editorSummary = interpolateCount('editorLikeCount', editors);
     const voteSummary = ready ? interpolateCount('userLikeCount', votes) : t(likesState==='loading'?'loadingLikes':'unavailable');
-    const likeDetails = editorSummary + ' · ' + voteSummary;
+    const likeDetails = showingUserLikes ? voteSummary : scoreSummary + ' · ' + editorSummary + ' · ' + voteSummary;
+    const count = btn.querySelector('.like-count');
+    count.hidden = showingUserLikes && !ready;
+    count.textContent = showingUserLikes ? (ready ? num(votes) : '') : scoreSummary;
     btn.setAttribute('aria-label',(liked?t('unlike'):t('like'))+': '+title+' · '+likeDetails);
     btn.title=likeDetails;
-    btn.querySelector('.like-count').textContent=num(ready ? BigInt(editors)+BigInt(votes) : editors);
-    btn.querySelector('.like-breakdown').textContent=ready ? interpolateCount('includesEditorLikes', editors) : t('editorLikesOnly');
     fragment.append(card);
   });
   gallery.replaceChildren(fragment);
