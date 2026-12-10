@@ -5,6 +5,7 @@
       navigator.globalPrivacyControl || navigator.doNotTrack==="1" || window.doNotTrack==="1") return;
   const endpoint="https://awesome-a4-stats.ahui0204.chatgpt.site/api/event";
   const langs=new Set(["zh","en","fr","sw","es","ar","pt"]);
+  const translatedPdf = /^\/awesome-A4\/language-pilots\/(?:ne|ha|am|bn|ur)\/assets\/[a-z0-9]+(?:-[a-z0-9]+)*\.pdf$/;
   const clean=s=>{
     const l=String(s||"").toLowerCase().split("-")[0];
     return langs.has(l)?l:"unknown";
@@ -31,7 +32,9 @@
     const link=e.target?.closest?.("a[href]");
     if(!link || link.getAttribute("aria-disabled")==="true")return;
     const target=new URL(link.href,location.href);
-    if(target.origin!==location.origin || !target.pathname.startsWith(root+"printables/") || !target.pathname.endsWith("/printable.pdf"))return;
+    if(target.origin!==location.origin)return;
+    if (translatedPdf.test(target.pathname)) { safe("download","unknown"); return; }
+    if(!target.pathname.startsWith(root+"printables/") || !target.pathname.endsWith("/printable.pdf"))return;
     safe("download",clean(target.pathname.match(/\/editions\/([a-z-]+)\/printable\.pdf$/i)?.[1] || current()));
   }
   document.addEventListener("click",download,true);
