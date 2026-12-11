@@ -2,7 +2,23 @@
 
 > 用一张纸，把知识和快乐分享给更多人。三档名单是候选，不是已上线语种或全球达标语种的最终统计。
 
-## 语言进度｜2026-12-09 08:25（北京时间）
+## 语言覆盖快照｜2026-12-11
+
+北京时间 12:30，匿名核对主站公开目录：**497 件独立作品、同一菜单可选 16 种语言**。现有七种完整目录的作品 ID 一致；以下九种仍未覆盖全库，合计 **125 份补充译本**。这里只统计各语种已上架的印件，不把翻译、英文回退或草稿算作新作品，也不代表已做母语审验或实物试印。
+
+| 同一首页语言菜单 | 已上架作品 / 全库 |
+| --- | ---: |
+| [尼泊尔语](https://linghui.github.io/awesome-A4/?lang=ne) | 21 / 497 |
+| [豪萨语（拉丁字母）](https://linghui.github.io/awesome-A4/?lang=ha) | 21 / 497 |
+| [阿姆哈拉语](https://linghui.github.io/awesome-A4/?lang=am) | 21 / 497 |
+| [孟加拉语](https://linghui.github.io/awesome-A4/?lang=bn) | 21 / 497 |
+| [乌尔都语](https://linghui.github.io/awesome-A4/?lang=ur) | 21 / 497 |
+| [泰米尔语](https://linghui.github.io/awesome-A4/?lang=ta) | 6 / 497 |
+| [泰卢固语](https://linghui.github.io/awesome-A4/?lang=te) | 6 / 497 |
+| [爪哇语（拉丁字母）](https://linghui.github.io/awesome-A4/?lang=jv) | 5 / 497 |
+| [马拉地语](https://linghui.github.io/awesome-A4/?lang=mr) | 3 / 497 |
+
+## 历史语言进度｜2026-12-09 08:25（北京时间）
 
 当时匿名核对的主目录为 **442 份作品 × 7 种完整语言 = 3,094 份 PDF**。此数字是有时间戳的快照；试点文件单独提供，不计入主目录语言或新增作品数。
 
