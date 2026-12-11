@@ -21,7 +21,7 @@ const storage = {
 };
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv']);
+const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr']);
 const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
@@ -360,7 +360,8 @@ const pagingLabels=Object.freeze({
   ha:['Nuna ƙari','Ana nuna {shown} cikin {total}'], am:['ተጨማሪ አሳይ','ከ{total} ውስጥ {shown} ታይተዋል'],
   bn:['আরও দেখুন','{total}টির মধ্যে {shown}টি দেখানো হচ্ছে'], ur:['مزید دکھائیں','{total} میں سے {shown} دکھائے جا رہے ہیں'],
   ta:['மேலும் காட்டு','{total} இல் {shown} காட்டப்படுகின்றன'], te:['మరిన్ని చూపించు','{total}లో {shown} చూపిస్తున్నాం'],
-  jv:['Tampilna liyane','{shown} saka {total} karya katon']
+  jv:['Tampilna liyane','{shown} saka {total} karya katon'],
+  mr:['आणखी दाखवा','{total} पैकी {shown} दाखवले आहेत']
 });
 let pageView=null, pageList=[], pageShown=0;
 const moreObserver=typeof IntersectionObserver==='function' && moreButton

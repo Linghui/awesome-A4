@@ -15,6 +15,7 @@ PARTIAL = {
     "ta": ("தமிழ்", "எளிய பட்டியல்", "தொகுப்பை மீண்டும் ஏற்று", "A4 · உண்மை அளவு · ஒரு பக்கம்"),
     "te": ("తెలుగు", "సరళమైన జాబితా", "సేకరణను మళ్లీ లోడ్ చేయి", "A4 · అసలు పరిమాణం · ఒక వైపు"),
     "jv": ("Basa Jawa (Latin)", "Dhaptar prasaja", "Coba muat koleksi manèh", "A4 · ukuran asli · sisih siji"),
+    "mr": ("मराठी", "साधी यादी", "संग्रह पुन्हा उघडा", "A4 · मूळ आकार · एक बाजू"),
 }
 SAFE_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 PDF_HREF = re.compile(r"assets/([a-z0-9-]+)\.pdf\Z")
