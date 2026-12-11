@@ -5,7 +5,7 @@
       navigator.globalPrivacyControl || navigator.doNotTrack==="1" || window.doNotTrack==="1") return;
   const endpoint="https://awesome-a4-stats.ahui0204.chatgpt.site/api/event";
   const langs=new Set(["zh","en","fr","sw","es","ar","pt"]);
-  const translatedPdf = /^\/awesome-A4\/language-pilots\/(?:ne|ha|am|bn|ur|ta|te|jv|mr)\/assets\/[a-z0-9]+(?:-[a-z0-9]+)*\.pdf$/;
+  const translatedPdf = /^\/awesome-A4\/language-pilots\/(?:ne|ha|am|bn|ur|ta|te|jv|mr|gu)\/assets\/[a-z0-9]+(?:-[a-z0-9]+)*\.pdf$/;
   const clean=s=>{
     const l=String(s||"").toLowerCase().split("-")[0];
     return langs.has(l)?l:"unknown";
