@@ -41,7 +41,13 @@ def check(site):
     partial = (manifest_codes & set(PARTIAL))
     assert manifest["schema"] == 1 and manifest_codes == set(LANGS) | partial
     assert not partial or partial == set(PARTIAL)
-    assert {"page-share.js", "a4-analytics.js?v=1"} <= set(page.scripts)
+    assert "page-share.js" in page.scripts
+    analytics = [src for src in page.scripts if src.partition("?")[0] == "a4-analytics.js"]
+    assert len(analytics) == 1, "Expected exactly one first-party analytics script"
+    assert re.fullmatch(r"a4-analytics\.js\?v=[1-9][0-9]*", analytics[0]), (
+        "Expected a numeric cache version on the first-party analytics script"
+    )
+    assert (site / "a4-analytics.js").is_file(), "Analytics script missing from the staged artifact"
     for name in ("gallery-player-v1.js", "gallery-chrome-v1.js"):
         matching = [src for src in page.scripts if src.partition("?")[0] == name]
         assert len(matching) == 1, f"Expected exactly one staged gallery script: {name}"
