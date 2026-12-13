@@ -72,9 +72,10 @@ html[lang="ur"] .hero .intro,html[lang="ur"] .card-summary { line-height:1.72 }
     <div id="gallery" class="gallery" aria-busy="true"></div>
     <div class="gallery-pagination"><button id="gallery-more" type="button" aria-controls="gallery" hidden>Load more</button><span id="gallery-progress" class="sr" role="status"></span></div>
     <div id="empty" class="empty" hidden><h3 id="empty-title" data-msg="emptyTitle">Nothing matches</h3><p id="empty-copy" data-msg="emptyCopy">Try another search or category.</p><button id="clear" type="button" data-msg="clear">Clear filters</button></div>
-    <noscript>
+    <details class="text-catalogue">
+      <summary>A4 PDFs · Text-only catalogue</summary>
       <p>Browse the text-only catalogue, find a free A4 activity, and download a printable PDF.</p>
-      <nav aria-label="Catalogue languages">
+      <nav aria-label="Text-only catalogue languages">
         <a href="browse/en/" hreflang="en" lang="en">English</a> ·
         <a href="browse/zh/" hreflang="zh" lang="zh">中文</a> ·
         <a href="browse/fr/" hreflang="fr" lang="fr">Français</a> ·
@@ -87,9 +88,15 @@ html[lang="ur"] .hero .intro,html[lang="ur"] .card-summary { line-height:1.72 }
         <a href="language-pilots/am/" hreflang="am" lang="am">አማርኛ</a> ·
         <a href="language-pilots/bn/" hreflang="bn" lang="bn">বাংলা</a> ·
         <a href="language-pilots/ur/" hreflang="ur" lang="ur" dir="rtl">اردو</a> ·
+        <a href="language-pilots/ta/" hreflang="ta" lang="ta">தமிழ்</a> ·
+        <a href="language-pilots/te/" hreflang="te" lang="te">తెలుగు</a> ·
+        <a href="language-pilots/jv/" hreflang="jv-Latn" lang="jv-Latn">Basa Jawa</a> ·
+        <a href="language-pilots/mr/" hreflang="mr" lang="mr">मराठी</a> ·
+        <a href="language-pilots/gu/" hreflang="gu" lang="gu">ગુજરાતી</a> ·
+        <a href="language-pilots/kn/" hreflang="kn" lang="kn">ಕನ್ನಡ</a> ·
         <a href="language-pilots/hi/" hreflang="hi" lang="hi">हिंदी</a>
       </nav>
-    </noscript>
+    </details>
   </section>
 </main>
 <footer class="shell footer"><a class="brand footer-brand" href="./"><span class="brandmark" aria-hidden="true">A4</span><span>awesome-A4</span></a><p data-msg="footer">Free to print and share. Content CC0 · Code MIT.</p><a id="plain-catalogue" href="browse/en/">Plain catalogue</a><a data-contributor-cta href="contribute/en/">Contributor programme</a></footer>
