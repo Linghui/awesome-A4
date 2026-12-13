@@ -21,7 +21,7 @@ const storage = {
 };
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn']);
+const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi']);
 const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
@@ -363,7 +363,8 @@ const pagingLabels=Object.freeze({
   jv:['Tampilna liyane','{shown} saka {total} karya katon'],
   mr:['आणखी दाखवा','{total} पैकी {shown} दाखवले आहेत'],
   gu:['વધુ બતાવો','{total}માંથી {shown} દેખાય છે'],
-  kn:['ಇನ್ನಷ್ಟು ತೋರಿಸಿ','{total}ರಲ್ಲಿ {shown} ತೋರಿಸಲಾಗಿದೆ']
+  kn:['ಇನ್ನಷ್ಟು ತೋರಿಸಿ','{total}ರಲ್ಲಿ {shown} ತೋರಿಸಲಾಗಿದೆ'],
+  hi:['और दिखाएँ','{total} में से {shown} दिख रहे हैं']
 });
 let pageView=null, pageList=[], pageShown=0;
 const moreObserver=typeof IntersectionObserver==='function' && moreButton
