@@ -21,7 +21,7 @@ const storage = {
 };
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as']);
+const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as','mai']);
 const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
@@ -225,7 +225,7 @@ previewDialog?.addEventListener('close',()=>{
   (button||search).focus({preventScroll:true});
 });
 function msgChrome() {
-  document.documentElement.lang = ui();
+  document.documentElement.lang = ui() === "mai" ? "mai-Deva" : ui();
   document.documentElement.dir = ['ar','fa','he','ur','ps','dv','ku','yi'].includes(local()) ? 'rtl' : 'ltr';
   const siteTitles={en:'Free Low-Ink A4 Printables',zh:'免费 A4 黑白打印作品',fr:'Imprimables A4 gratuits et sobres en encre',es:'Imprimibles A4 gratuitos de bajo consumo de tinta',sw:'Vifaa vya bure vya A4 vinavyotumia wino kidogo',pt:'Materiais A4 gratuitos e econômicos para imprimir',ar:'أنشطة A4 مجانية للطباعة بقليل من الحبر'};
   document.title = 'AwesomeA4 · ' + (strings().siteTitle||siteTitles[ui()]||siteTitles.en);
@@ -272,7 +272,7 @@ function msgChrome() {
   selector.replaceChildren(...choices.map(code=> {
     const declared=manifest?.locales?.[code]?.native;
     const o=new Option((pilotCodes.has(code)&&declared)||native(code,declared || catalog?.languages?.[code]?.native),code,code===lang,code===lang);
-    o.lang = code === 'universal' ? ui() : code;
+    o.lang = code === 'mai' ? 'mai-Deva' : code === 'universal' ? ui() : code;
     o.dir='auto';
     return o;
   }));

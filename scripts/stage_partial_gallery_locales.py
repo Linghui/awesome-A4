@@ -19,6 +19,7 @@ PARTIAL = {
     "gu": ("ગુજરાતી", "સરળ યાદી", "સંગ્રહ ફરી ખોલો", "A4 · મૂળ કદ · એક બાજુ"),
     "kn": ("ಕನ್ನಡ", "ಸರಳ ಪಟ್ಟಿ", "ಸಂಗ್ರಹ ಮತ್ತೆ ತೆರೆಯಿರಿ", "A4 · ಮೂಲ ಗಾತ್ರ · ಒಂದು ಬದಿ"),
     "as": ("অসমীয়া", "সৰল তালিকা", "তালিকাখন পুনৰ খোলক", "A4 · আচল জোখ · এপিঠি"),
+    "mai": ("मैथिली", "सरल सूची", "संग्रह फेर खोलू", "A4 · असली आकार · एक दिस"),
     "hi": ("हिंदी", "साधारण सूची", "संग्रह फिर से लोड करें", "A4 · मूल आकार · एक तरफ़"),
 }
 SAFE_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
@@ -74,7 +75,10 @@ class PilotIndex(HTMLParser):
 def pilot_items(site, locale):
     p = site / "language-pilots" / locale / "index.html"
     raw = p.read_text(encoding="utf-8")
-    if not re.search(rf'<html\b[^>]*\blang=["\']{locale}(?:-Latn)?["\']', raw, re.I):
+    # Keep the requested script attached to the language. A Hindi fallback or
+    # an unlabelled Tirhuta version must not count as this Devanagari edition.
+    language_tag = "mai-Deva" if locale == "mai" else re.escape(locale) + r"(?:-Latn)?"
+    if not re.search(rf'<html\b[^>]*\blang=["\']{language_tag}["\']', raw, re.I):
         raise ValueError(f"Wrong pilot landing language: {locale}")
     rows = PilotIndex(raw).rows
     ids = [a["id"] for a in rows]
