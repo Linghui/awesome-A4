@@ -21,7 +21,7 @@ const storage = {
 };
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi']);
+const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as']);
 const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
@@ -41,7 +41,7 @@ const t = k => strings()[k];
 const recognition = () => manifest?.locales?.[local()]?.rank || discovery?.recognition?.[local()] || discovery?.recognition?.en;
 let numberLocale='', numberFormat;
 const num = n => {
-  if (numberLocale!==ui()) { numberLocale=ui(); numberFormat=new Intl.NumberFormat(numberLocale); }
+  if (numberLocale!==ui()) { numberLocale=ui(); numberFormat=new Intl.NumberFormat(numberLocale, numberLocale==='as' ? {numberingSystem:'beng'} : undefined); }
   return numberFormat.format(n);
 };
 const plural = (n,s,p) => num(n) + ' ' + t(n === 1 ? s : p);
