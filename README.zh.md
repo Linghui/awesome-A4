@@ -6,9 +6,9 @@
 
 **免费、开源、7 语言全覆盖、极致省流量的 A4 可打印内容合集——用一张纸把知识与快乐带给全世界**
 
-![Titles](https://img.shields.io/badge/Titles-28-111111?style=flat-square) ![A4 PDFs](https://img.shields.io/badge/A4%20PDFs-172-2563eb?style=flat-square) ![Avg Size](https://img.shields.io/badge/Avg%20PDF-~96%20KB-059669?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-EN%20%C2%B7%20FR%20%C2%B7%20SW%20%C2%B7%20ES%20%C2%B7%20ZH%20%C2%B7%20PT%20%C2%B7%20AR-7c3aed?style=flat-square) ![License](https://img.shields.io/badge/Content-CC0%20Public%20Domain-16a34a?style=flat-square)
+[**浏览可打印活动**](https://linghui.github.io/awesome-A4/?lang=zh) · [**打开低流量目录**](https://linghui.github.io/awesome-A4/browse/zh/) · [用任意一种语言推荐活动](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md)
 
-[**🌐 全球多语言导览与搜索网站**](https://linghui.github.io/awesome-A4/) · [**⚡ 极简无图省流量目录**](https://linghui.github.io/awesome-A4/browse/zh/) · [📋 持续更新选题池](BACKLOG.md) · [🤝 PR 规范与参与共建](CONTRIBUTING.md)
+[📋 持续更新选题池](BACKLOG.md) · [🤝 PR 规范与参与共建](CONTRIBUTING.md)
 
 </div>
 
@@ -27,6 +27,8 @@
 ---
 
 ## 📚 8 大内容分类总览
+
+最新作品请看在线目录。这份 README 的表格只是快照，不是完整作品库。
 
 | # | 分类 | 套数 | PDF 数 | 收录方向 |
 | :-: | :--- | :-: | :-: | :--- |

@@ -308,6 +308,51 @@ def build_lang_switcher(current_lang: str) -> str:
     )
 
 
+README_FRONT_DOOR = {
+  "en": [
+    "The live catalogue is the current list. The tables in this README are a snapshot, not the full library.",
+    "Browse printable activities",
+    "Open the low-data catalogue",
+    "Suggest an activity in one language"
+  ],
+  "zh": [
+    "最新作品请看在线目录。这份 README 的表格只是快照，不是完整作品库。",
+    "浏览可打印活动",
+    "打开低流量目录",
+    "用任意一种语言推荐活动"
+  ],
+  "fr": [
+    "Le catalogue en ligne est à jour. Les tableaux de ce README donnent un aperçu, pas la liste complète.",
+    "Parcourir les activités à imprimer",
+    "Ouvrir le catalogue léger",
+    "Proposer une activité dans une seule langue"
+  ],
+  "sw": [
+    "Katalogi ya tovuti ndiyo orodha ya sasa. Majedwali ya README yanaonyesha sehemu ya maktaba, si maktaba yote.",
+    "Vinjari shughuli za kuchapisha",
+    "Fungua katalogi inayotumia data kidogo",
+    "Pendekeza shughuli kwa lugha moja"
+  ],
+  "es": [
+    "El catálogo en línea es la lista actual. Las tablas de este README son una muestra, no la biblioteca completa.",
+    "Explorar actividades para imprimir",
+    "Abrir el catálogo de bajo consumo de datos",
+    "Sugerir una actividad en un solo idioma"
+  ],
+  "pt": [
+    "O catálogo on-line é a lista atualizada. As tabelas deste README são um recorte, não a biblioteca completa.",
+    "Explorar atividades para imprimir",
+    "Abrir o catálogo que usa poucos dados",
+    "Sugerir uma atividade em um só idioma"
+  ],
+  "ar": [
+    "الفهرس على الموقع هو القائمة المحدّثة. جداول هذا الملف تعرض لمحة عن المكتبة وليست قائمة كاملة.",
+    "تصفّح الأنشطة القابلة للطباعة",
+    "افتح الفهرس قليل الاستهلاك للبيانات",
+    "اقترح نشاطًا بلغة واحدة"
+  ]
+}
+
 def generate_readme_for_lang(
     lang: str,
     categories: List[Dict],
@@ -320,11 +365,7 @@ def generate_readme_for_lang(
     for it in items:
         by_cat.setdefault(it["category"], []).append(it)
 
-    total_items = len(items)
-    total_pdfs = sum(len(i["editions"]) for i in items)
-    all_langs = sort_langs_fn(sorted({l for it in items for l in it["editions"].keys() if l != "universal"}))
-    avg_kb = round(sum(ed["pdf_kb"] for it in items for ed in it["editions"].values()) / max(total_pdfs, 1))
-
+    snapshot_note, web_link, plain_link, suggestion_link = README_FRONT_DOOR[lang]
     rtl_open = '<div dir="rtl">\n\n' if lang == "ar" else ""
     rtl_close = "\n</div>\n" if lang == "ar" else ""
     plain_url = f"https://linghui.github.io/awesome-A4/browse/{lang}/"
@@ -338,14 +379,10 @@ def generate_readme_for_lang(
         "",
         f"**{ui['tagline']}**",
         "",
-        f"![Titles](https://img.shields.io/badge/Titles-{total_items}-111111?style=flat-square) "
-        f"![A4 PDFs](https://img.shields.io/badge/A4%20PDFs-{total_pdfs}-2563eb?style=flat-square) "
-        f"![Avg Size](https://img.shields.io/badge/Avg%20PDF-~{avg_kb}%20KB-059669?style=flat-square) "
-        f"![Languages](https://img.shields.io/badge/Languages-{'%20%C2%B7%20'.join(l.upper() for l in all_langs)}-7c3aed?style=flat-square) "
-        f"![License](https://img.shields.io/badge/Content-CC0%20Public%20Domain-16a34a?style=flat-square)",
+        f"[**{web_link}**](https://linghui.github.io/awesome-A4/?lang={lang}) · "
+        f"[**{plain_link}**]({plain_url}) · "
+        f"[{suggestion_link}](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md)",
         "",
-        f"[**{ui['web_btn']}**](https://linghui.github.io/awesome-A4/) · "
-        f"[**{ui['plain_btn']}**]({plain_url}) · "
         f"[{ui['roadmap_btn']}](BACKLOG.md) · "
         f"[{ui['contrib_btn']}](CONTRIBUTING.md)",
         "",
@@ -362,6 +399,8 @@ def generate_readme_for_lang(
     lines.extend([
         "", "---", "",
         f"## {ui['cat_h']}",
+        "",
+        snapshot_note,
         "",
         f"| # | {ui['col_cat']} | {ui['col_titles']} | {ui['col_pdfs']} | {ui['col_desc']} |",
         "| :-: | :--- | :-: | :-: | :--- |",

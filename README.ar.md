@@ -6,9 +6,9 @@
 
 **محتوى A4 مجاني بـ 7 لغات ومضغوط الحجم للجميع على كوكب الأرض**
 
-![Titles](https://img.shields.io/badge/Titles-28-111111?style=flat-square) ![A4 PDFs](https://img.shields.io/badge/A4%20PDFs-172-2563eb?style=flat-square) ![Avg Size](https://img.shields.io/badge/Avg%20PDF-~96%20KB-059669?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-EN%20%C2%B7%20FR%20%C2%B7%20SW%20%C2%B7%20ES%20%C2%B7%20ZH%20%C2%B7%20PT%20%C2%B7%20AR-7c3aed?style=flat-square) ![License](https://img.shields.io/badge/Content-CC0%20Public%20Domain-16a34a?style=flat-square)
+[**تصفّح الأنشطة القابلة للطباعة**](https://linghui.github.io/awesome-A4/?lang=ar) · [**افتح الفهرس قليل الاستهلاك للبيانات**](https://linghui.github.io/awesome-A4/browse/ar/) · [اقترح نشاطًا بلغة واحدة](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md)
 
-[**🌐 موقع التصفح والبحث متعدد اللغات**](https://linghui.github.io/awesome-A4/) · [**⚡ الفهرس الخفيف لتوفير البيانات**](https://linghui.github.io/awesome-A4/browse/ar/) · [📋 خطة المحتوى](BACKLOG.md) · [🤝 قواعد المساهمة و PR](CONTRIBUTING.md)
+[📋 خطة المحتوى](BACKLOG.md) · [🤝 قواعد المساهمة و PR](CONTRIBUTING.md)
 
 </div>
 
@@ -29,6 +29,8 @@
 ---
 
 ## 📚 الفئات الثماني الرئيسية
+
+الفهرس على الموقع هو القائمة المحدّثة. جداول هذا الملف تعرض لمحة عن المكتبة وليست قائمة كاملة.
 
 | # | الفئة | العناوين | ملفات PDF | الوصف |
 | :-: | :--- | :-: | :-: | :--- |
