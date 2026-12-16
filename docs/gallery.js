@@ -235,7 +235,7 @@ function msgChrome() {
   const pilotLabels={en:'Apply for the volunteer printing pilot',zh:'社区志愿打印试点申请',fr:'Candidater au projet pilote d’impression',es:'Solicitar participar en el piloto de impresión',sw:'Omba kushiriki katika jaribio la uchapishaji',pt:'Inscreva-se no projeto-piloto de impressão',ar:'التقدّم للمشاركة في مبادرة الطباعة التجريبية'};
   if (pilot) {
     const localized=Object.hasOwn(pilotLabels,ui());
-    pilot.href='community-print/'+(localized?ui():'en')+'/';
+    pilot.href='community-print/'+(localized?ui():'en')+'/'+(!localized&&partial()?'?from='+encodeURIComponent(local()):'');
     pilot.hreflang=localized?ui():'en';
     pilot.querySelector('span').textContent=localized?pilotLabels[ui()]:t('volunteerEnglish');
   }
