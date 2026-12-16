@@ -23,7 +23,7 @@ const catalogueLabel=$('text-catalogue-label'), catalogueHelp=$('text-catalogue-
 const englishTextCatalogue=[catalogueLabel?.textContent,catalogueHelp?.textContent,catalogueLanguages?.getAttribute('aria-label')];
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as','mai','th']);
+const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as','mai','th','km']);
 const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
@@ -271,9 +271,10 @@ function msgChrome() {
     }
   }
   const thai=local()==='th';
-  if(catalogueLabel) catalogueLabel.textContent=thai?'PDF ขนาด A4 · รายการแบบประหยัดข้อมูล':englishTextCatalogue[0];
-  if(catalogueHelp) catalogueHelp.textContent=thai?'เลือกภาษาเพื่อดูสื่อ A4 ฟรีและดาวน์โหลด PDF สำหรับพิมพ์':englishTextCatalogue[1];
-  if(catalogueLanguages) catalogueLanguages.setAttribute('aria-label',thai?'ภาษาที่มีในรายการ':englishTextCatalogue[2]);
+  const khmerTextCatalogue=local()==='km' ? ["PDF ទំហំ A4 · បញ្ជីសន្សំទិន្នន័យ","ជ្រើសភាសា ដើម្បីរកឯកសារ A4 ឥតគិតថ្លៃ និងទាញយក PDF សម្រាប់បោះពុម្ព។","ភាសាដែលមានក្នុងបញ្ជី"] : null;
+  if(catalogueLabel) catalogueLabel.textContent=thai?'PDF ขนาด A4 · รายการแบบประหยัดข้อมูล':(khmerTextCatalogue ?? englishTextCatalogue)[0];
+  if(catalogueHelp) catalogueHelp.textContent=thai?'เลือกภาษาเพื่อดูสื่อ A4 ฟรีและดาวน์โหลด PDF สำหรับพิมพ์':(khmerTextCatalogue ?? englishTextCatalogue)[1];
+  if(catalogueLanguages) catalogueLanguages.setAttribute('aria-label',thai?'ภาษาที่มีในรายการ':(khmerTextCatalogue ?? englishTextCatalogue)[2]);
   $('categories').setAttribute('aria-label',t('categories'));
   selector.replaceChildren(...choices.map(code=> {
     const declared=manifest?.locales?.[code]?.native;
@@ -287,7 +288,7 @@ function msgChrome() {
 const fold = s => {
   const value = String(s || '').toLocaleLowerCase(ui());
   // Vowel signs and other marks are part of the spelling in these scripts.
-  if (local() === 'ne' || local() === 'bn' || local() === 'am' || local() === 'ur') return value.normalize('NFC');
+  if (local() === 'ne' || local() === 'bn' || local() === 'am' || local() === 'ur' || local() === 'km') return value.normalize('NFC');
   return value.normalize('NFD').replace(/\p{M}/gu,'');
 };
 function buildCats() {
