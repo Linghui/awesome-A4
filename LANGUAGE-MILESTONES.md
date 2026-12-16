@@ -2,7 +2,31 @@
 
 > 用一张纸，把知识和快乐分享给更多人。三档名单是候选，不是已上线语种或全球达标语种的最终统计。
 
-## 语言覆盖快照｜2026-12-11
+## 语言覆盖快照｜2026-12-16
+
+北京时间 20:00，匿名核对 24 种语言对应的公开目录：**497 件独立作品、7 种全量覆盖、17 种部分覆盖**。七种完整语言的作品 ID 一致，部分目录合计 **213 份补充译本**。只计该语言实际发布的印件，不将译本、英文回退或草稿计为新增作品。目录核对不等于每份印件已实物试印或母语审校。三个里程碑均未完成。
+
+| 同一首页语言菜单 | 已上架作品 / 全库 |
+| --- | ---: |
+| [尼泊尔语](https://linghui.github.io/awesome-A4/?lang=ne) | 25 / 497 |
+| [豪萨语（拉丁字母）](https://linghui.github.io/awesome-A4/?lang=ha) | 24 / 497 |
+| [阿姆哈拉语](https://linghui.github.io/awesome-A4/?lang=am) | 24 / 497 |
+| [孟加拉语](https://linghui.github.io/awesome-A4/?lang=bn) | 25 / 497 |
+| [乌尔都语](https://linghui.github.io/awesome-A4/?lang=ur) | 25 / 497 |
+| [泰米尔语](https://linghui.github.io/awesome-A4/?lang=ta) | 9 / 497 |
+| [泰卢固语](https://linghui.github.io/awesome-A4/?lang=te) | 9 / 497 |
+| [爪哇语（拉丁字母）](https://linghui.github.io/awesome-A4/?lang=jv) | 9 / 497 |
+| [马拉地语](https://linghui.github.io/awesome-A4/?lang=mr) | 8 / 497 |
+| [古吉拉特语](https://linghui.github.io/awesome-A4/?lang=gu) | 8 / 497 |
+| [卡纳达语](https://linghui.github.io/awesome-A4/?lang=kn) | 8 / 497 |
+| [阿萨姆语](https://linghui.github.io/awesome-A4/?lang=as) | 10 / 497 |
+| [迈蒂利语](https://linghui.github.io/awesome-A4/?lang=mai) | 9 / 497 |
+| [印地语](https://linghui.github.io/awesome-A4/?lang=hi) | 10 / 497 |
+| [泰语](https://linghui.github.io/awesome-A4/?lang=th) | 3 / 497 |
+| [高棉语](https://linghui.github.io/awesome-A4/?lang=km) | 4 / 497 |
+| [僧伽罗语](https://linghui.github.io/awesome-A4/?lang=si) | 3 / 497 |
+
+## 历史语言覆盖快照｜2026-12-11
 
 北京时间 12:30，匿名核对主站公开目录：**497 件独立作品、同一菜单可选 16 种语言**。现有七种完整目录的作品 ID 一致；以下九种仍未覆盖全库，合计 **125 份补充译本**。这里只统计各语种已上架的印件，不把翻译、英文回退或草稿算作新作品，也不代表已做母语审验或实物试印。
 
@@ -129,9 +153,9 @@
 | `tts` | tts | tts | 1,678.1 | 待证据复核 |
 | `fuv` | fuv | fuv | 1,586.2 | 待证据复核 |
 | `hne` | hne | hne | 1,550.0 | 待证据复核 |
-| `km` | 高棉语 | Khmer | 1,518.7 | 待证据复核 |
+| `km` | 高棉语 | Khmer | 1,518.7 | 已有柬埔寨 2019 年官方母语下界， [过 500 万门槛](LANGUAGE-ROADMAP.md)；仍为部分覆盖 |
 | `zu` | 祖鲁语 | Zulu | 1,496.9 | 待证据复核 |
-| `si` | 僧伽罗语 | Sinhala | 1,494.8 | 待证据复核 |
+| `si` | 僧伽罗语 | Sinhala | 1,494.8 | 已有斯里兰卡 2024 年自报会说人数下界， [过 500 万门槛](LANGUAGE-ROADMAP.md)；仍为部分覆盖 |
 | `kk` | 哈萨克语 | Kazakh | 1,469.4 | 多书写系统待核 |
 | `dcc` | dcc | dcc | 1,395.0 | 待证据复核 |
 | `sn` | 绍纳语 | Shona | 1,389.2 | 待证据复核 |
