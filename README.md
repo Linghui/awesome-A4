@@ -6,9 +6,9 @@
 
 **Free, Open-Source, Multilingual, Ultra-Lightweight A4 Printables for Everyone on Earth**
 
-![Titles](https://img.shields.io/badge/Titles-28-111111?style=flat-square) ![A4 PDFs](https://img.shields.io/badge/A4%20PDFs-172-2563eb?style=flat-square) ![Avg Size](https://img.shields.io/badge/Avg%20PDF-~96%20KB-059669?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-EN%20%C2%B7%20FR%20%C2%B7%20SW%20%C2%B7%20ES%20%C2%B7%20ZH%20%C2%B7%20PT%20%C2%B7%20AR-7c3aed?style=flat-square) ![License](https://img.shields.io/badge/Content-CC0%20Public%20Domain-16a34a?style=flat-square)
+[**Browse printable activities**](https://linghui.github.io/awesome-A4/?lang=en) · [**Open the low-data catalogue**](https://linghui.github.io/awesome-A4/browse/en/) · [Suggest an activity in one language](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md)
 
-[**🌐 Interactive Web Gallery & Search**](https://linghui.github.io/awesome-A4/) · [**⚡ Low-Data Plain Catalogue**](https://linghui.github.io/awesome-A4/browse/en/) · [📋 Content Backlog](BACKLOG.md) · [🤝 PR Rules & Contributing](CONTRIBUTING.md)
+[📋 Content Backlog](BACKLOG.md) · [🤝 PR Rules & Contributing](CONTRIBUTING.md)
 
 </div>
 
@@ -27,6 +27,8 @@ Share knowledge and joy, one A4 sheet at a time. A single printed sheet costs pe
 ---
 
 ## 📚 8 Core Categories
+
+The live catalogue is the current list. The tables in this README are a snapshot, not the full library.
 
 | # | Category | Titles | PDFs | Focus |
 | :-: | :--- | :-: | :-: | :--- |

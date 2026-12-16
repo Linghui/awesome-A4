@@ -6,9 +6,9 @@
 
 **Materiais A4 Gratuitos, em 7 Idiomas e Ultraleves para Todos no Planeta**
 
-![Titles](https://img.shields.io/badge/Titles-28-111111?style=flat-square) ![A4 PDFs](https://img.shields.io/badge/A4%20PDFs-172-2563eb?style=flat-square) ![Avg Size](https://img.shields.io/badge/Avg%20PDF-~96%20KB-059669?style=flat-square) ![Languages](https://img.shields.io/badge/Languages-EN%20%C2%B7%20FR%20%C2%B7%20SW%20%C2%B7%20ES%20%C2%B7%20ZH%20%C2%B7%20PT%20%C2%B7%20AR-7c3aed?style=flat-square) ![License](https://img.shields.io/badge/Content-CC0%20Public%20Domain-16a34a?style=flat-square)
+[**Explorar atividades para imprimir**](https://linghui.github.io/awesome-A4/?lang=pt) · [**Abrir o catálogo que usa poucos dados**](https://linghui.github.io/awesome-A4/browse/pt/) · [Sugerir uma atividade em um só idioma](https://github.com/Linghui/awesome-A4/issues/new?template=a4-content-suggestion.md)
 
-[**🌐 Galeria Web Multilíngue e Busca**](https://linghui.github.io/awesome-A4/) · [**⚡ Catálogo Leve (Economia de Dados)**](https://linghui.github.io/awesome-A4/browse/pt/) · [📋 Plano de Conteúdos](BACKLOG.md) · [🤝 Regras de PR e Contribuir](CONTRIBUTING.md)
+[📋 Plano de Conteúdos](BACKLOG.md) · [🤝 Regras de PR e Contribuir](CONTRIBUTING.md)
 
 </div>
 
@@ -27,6 +27,8 @@ Compartilhe conhecimento e alegria, uma folha A4 por vez. Uma folha impressa cus
 ---
 
 ## 📚 8 Categorias Principais
+
+O catálogo on-line é a lista atualizada. As tabelas deste README são um recorte, não a biblioteca completa.
 
 | # | Categoria | Títulos | PDFs | Conteúdo |
 | :-: | :--- | :-: | :-: | :--- |
