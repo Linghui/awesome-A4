@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 
 PARTIAL = {
+    "ml": ("മലയാളം", "ലളിത പട്ടിക", "ശേഖരം വീണ്ടും തുറക്കുക", "A4 · യഥാർഥ വലുപ്പം · ഒരു താൾ"),
     "or": ("ଓଡ଼ିଆ", "ସରଳ ତାଲିକା", "ସଂଗ୍ରହ ପୁଣି ଖୋଲନ୍ତୁ", "A4 · ପ୍ରକୃତ ଆକାର · ଗୋଟିଏ ପୃଷ୍ଠା"),
     "uk": ("Українська", "Текстовий каталог", "Завантажити добірку ще раз", "A4 · Фактичний розмір · Одна сторінка"),
     "vi": ("Tiếng Việt", "Danh mục ít tốn dữ liệu", "Tải lại bộ sưu tập", "A4 · Kích thước thật · Một trang"),
@@ -83,7 +84,7 @@ def pilot_items(site, locale):
     raw = p.read_text(encoding="utf-8")
     # Keep the requested script attached to the language. A Hindi fallback or
     # an unlabelled Tirhuta version must not count as this Devanagari edition.
-    language_tag = {"mai": "mai-Deva", "or": "or-Orya"}.get(locale, re.escape(locale) + r"(?:-Latn)?")
+    language_tag = {"mai": "mai-Deva", "or": "or-Orya", "ml": "ml-Mlym"}.get(locale, re.escape(locale) + r"(?:-Latn)?")
     if not re.search(rf'<html\b[^>]*\blang=["\']{language_tag}["\']', raw, re.I):
         raise ValueError(f"Wrong pilot landing language: {locale}")
     rows = PilotIndex(raw).rows

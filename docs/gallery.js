@@ -23,7 +23,7 @@ const catalogueLabel=$('text-catalogue-label'), catalogueHelp=$('text-catalogue-
 const englishTextCatalogue=[catalogueLabel?.textContent,catalogueHelp?.textContent,catalogueLanguages?.getAttribute('aria-label')];
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as','mai','th','km','si','vi','uk','or']);
+const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as','mai','th','km','si','vi','uk','or','ml']);
 const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
@@ -270,7 +270,7 @@ function msgChrome() {
       if (directory) { plain.href=directory; plain.textContent=manifest?.locales?.[local()]?.plain || discovery?.strings?.[local()]?.[1] || plain.textContent; }
     }
   }
-  const textCatalogue = ({"or":["A4 PDF · ସରଳ ତାଲିକା", "ମାଗଣା A4 ସାମଗ୍ରୀ ଖୋଜିବା ଓ ଅଳ୍ପ ଡାଟାରେ ଡାଉନଲୋଡ୍ କରିବା ପାଇଁ ଭାଷା ବାଛନ୍ତୁ।", "ସରଳ ତାଲିକାର ଭାଷାଗୁଡ଼ିକ"],"uk":["PDF A4 · Текстовий каталог","Виберіть мову, щоб знайти безкоштовні матеріали A4 та завантажити PDF для друку.","Мови каталогу"],"vi":["PDF A4 · Danh mục ít tốn dữ liệu","Chọn ngôn ngữ để tìm tài liệu A4 miễn phí và tải PDF để in.","Ngôn ngữ trong danh mục"],"th":["PDF ขนาด A4 · รายการแบบประหยัดข้อมูล","เลือกภาษาเพื่อดูสื่อ A4 ฟรีและดาวน์โหลด PDF สำหรับพิมพ์","ภาษาที่มีในรายการ"],"km":["PDF ទំហំ A4 · បញ្ជីសន្សំទិន្នន័យ","ជ្រើសភាសា ដើម្បីរកឯកសារ A4 ឥតគិតថ្លៃ និងទាញយក PDF សម្រាប់បោះពុម្ព។","ភាសាដែលមានក្នុងបញ្ជី"],"si":["A4 PDF · අඩු දත්ත ලැයිස්තුව","භාෂාවක් තෝරා නොමිලේ A4 ද්‍රව්‍ය බලන්න සහ මුද්‍රණයට PDF බාගන්න.","ලැයිස්තුවේ ඇති භාෂා"]})[local()] || englishTextCatalogue;
+  const textCatalogue = ({"ml":["A4 PDF · ലളിത പട്ടിക", "സൗജന്യ A4 താളുകൾ കണ്ടെത്താനും കുറഞ്ഞ ഡാറ്റയിൽ ഡൗൺലോഡ് ചെയ്യാനും ഭാഷ തിരഞ്ഞെടുക്കുക.", "ലളിത പട്ടികയുടെ ഭാഷകൾ"],"or":["A4 PDF · ସରଳ ତାଲିକା", "ମାଗଣା A4 ସାମଗ୍ରୀ ଖୋଜିବା ଓ ଅଳ୍ପ ଡାଟାରେ ଡାଉନଲୋଡ୍ କରିବା ପାଇଁ ଭାଷା ବାଛନ୍ତୁ।", "ସରଳ ତାଲିକାର ଭାଷାଗୁଡ଼ିକ"],"uk":["PDF A4 · Текстовий каталог","Виберіть мову, щоб знайти безкоштовні матеріали A4 та завантажити PDF для друку.","Мови каталогу"],"vi":["PDF A4 · Danh mục ít tốn dữ liệu","Chọn ngôn ngữ để tìm tài liệu A4 miễn phí và tải PDF để in.","Ngôn ngữ trong danh mục"],"th":["PDF ขนาด A4 · รายการแบบประหยัดข้อมูล","เลือกภาษาเพื่อดูสื่อ A4 ฟรีและดาวน์โหลด PDF สำหรับพิมพ์","ภาษาที่มีในรายการ"],"km":["PDF ទំហំ A4 · បញ្ជីសន្សំទិន្នន័យ","ជ្រើសភាសា ដើម្បីរកឯកសារ A4 ឥតគិតថ្លៃ និងទាញយក PDF សម្រាប់បោះពុម្ព។","ភាសាដែលមានក្នុងបញ្ជី"],"si":["A4 PDF · අඩු දත්ත ලැයිස්තුව","භාෂාවක් තෝරා නොමිලේ A4 ද්‍රව්‍ය බලන්න සහ මුද්‍රණයට PDF බාගන්න.","ලැයිස්තුවේ ඇති භාෂා"]})[local()] || englishTextCatalogue;
   if(catalogueLabel) catalogueLabel.textContent=textCatalogue[0];
   if(catalogueHelp) catalogueHelp.textContent=textCatalogue[1];
   if(catalogueLanguages) catalogueLanguages.setAttribute('aria-label',textCatalogue[2]);
@@ -287,7 +287,7 @@ function msgChrome() {
 const fold = s => {
   const value = String(s || '').toLocaleLowerCase(ui());
   // Vowel signs and other marks are part of the spelling in these scripts.
-  if (local() === 'ne' || local() === 'bn' || local() === 'am' || local() === 'ur' || local() === 'km' || local() === 'si' || local() === 'uk' || local() === 'or') return value.normalize('NFC');
+  if (local() === 'ne' || local() === 'bn' || local() === 'am' || local() === 'ur' || local() === 'km' || local() === 'si' || local() === 'uk' || local() === 'or' || local() === 'ml') return value.normalize('NFC');
   const folded=value.normalize('NFD').replace(/\p{M}/gu,'');
   return local() === 'vi' ? folded.replace(/[đĐ]/g,m=>m==='đ'?'d':'D') : folded;
 };
