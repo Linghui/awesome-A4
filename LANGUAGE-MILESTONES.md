@@ -73,6 +73,12 @@
 
 ## 里程碑 1：≥500 万
 
+### Kyrgyz census evidence
+
+吉尔吉斯斯坦 [2022 年人口普查 Book II、表 3.8](https://www.stat.gov.kg/media/publicationarchive/0f717d2d-5078-4e18-8b56-fb2a530462a2.pdf#page=118) 中，**5,360,056 人**同时属于吉尔吉斯族并填报本族语言为母语。这只是该国同一组别的母语人数下限，不含其他组别或第二语言使用者，不是全国或全球总数；但单凭这个下限已达第一阶段的 500 万门槛。
+
+先准备吉尔吉斯斯坦西里尔字母版 `ky-Cyrl-KG`；中国阿拉伯字母版 `ky-Arab-CN` 另行记录书写覆盖，不重复计作另一种语言。两种写法参见 [Unicode CLDR 49](https://unicode.org/cldr/charts/49/supplemental/likely_subtags.html)。目前没有可下载译版；下方保留原 CLDR 筛查行作参考，不用其中的代理指标判断真实母语人数。
+
 | 代码 | 中文（缺失时用英语） | English | CLDR 估计（万） | 项目状态 / 核验 |
 | --- | --- | --- | ---: | --- |
 | `en` | 英语 | English | 173,304.1 | 已上线；现有覆盖见上方日期 |
@@ -271,7 +277,7 @@
 | `sus` | 苏苏语 | Susu | 363.0 | 待证据复核 |
 | `bik` | 比科尔语 | Bikol | 354.8 | 待证据复核 |
 | `mfa` | mfa | mfa | 349.6 | 待证据复核 |
-| `ky` | 吉尔吉斯语 | Kyrgyz | 344.5 | 多书写系统待核 |
+| `ky` | 吉尔吉斯语 | Kyrgyz | 344.5 | 原筛查值；[普查已证实达到第一阶段](#kyrgyz-census-evidence) |
 | `war` | 瓦瑞语 | Waray | 343.5 | 待证据复核 |
 | `gon` | 冈德语 | Gondi | 338.2 | 待证据复核 |
 | `tt` | 鞑靼语 | Tatar | 338.0 | 待证据复核 |
