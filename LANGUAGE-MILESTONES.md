@@ -79,6 +79,12 @@
 
 先准备吉尔吉斯斯坦西里尔字母版 `ky-Cyrl-KG`；中国阿拉伯字母版 `ky-Arab-CN` 另行记录书写覆盖，不重复计作另一种语言。两种写法参见 [Unicode CLDR 49](https://unicode.org/cldr/charts/49/supplemental/likely_subtags.html)。目前没有可下载译版；下方保留原 CLDR 筛查行作参考，不用其中的代理指标判断真实母语人数。
 
+### Wolof census evidence
+
+塞内加尔国家统计和人口署 [2023 年普查最终报告，表 I-32](https://www.ansd.sn/sites/default/files/recensements/rapport/Chapitre-1_ETAT-STRUCTURE-POPULATION-Rapport-def-RGPH-5.pdf#page=58) 记录：**8,786,892 名**年满 3 岁的居民将沃洛夫语列为主要日常使用语言，占该年龄范围居民的 53.5%。这个塞内加尔境内人数下限已超过 500 万，不等于母语人数、全球总数或特定文字的读写人数。使用最终报告，不与初步报告或下方 CLDR 估计相加。
+
+先考虑塞内加尔拉丁字母版 `wo-Latn-SN`，参考[当地教育材料所载正字法](https://lpt.education.sn/sites/default/files/2021-03/Module%204.pdf#page=3)；[阿拉伯字母沃洛夫文（Wolofal）](https://www9.ugb.sn/revues-lsh/images/GELLHS02/13.GELL-HS2---NGUER-and-Al.pdf#page=9) 作为独立书写范围记录，不额外计作另一种语言。目前没有已上线译版。
+
 | 代码 | 中文（缺失时用英语） | English | CLDR 估计（万） | 项目状态 / 核验 |
 | --- | --- | --- | ---: | --- |
 | `en` | 英语 | English | 173,304.1 | 已上线；现有覆盖见上方日期 |
@@ -168,7 +174,7 @@
 | `ak` | 阿肯语 | Akan | 1,349.0 | 待证据复核 |
 | `sv` | 瑞典语 | Swedish | 1,333.8 | 待证据复核 |
 | `cs` | 捷克语 | Czech | 1,323.6 | 待证据复核 |
-| `wo` | 沃洛夫语 | Wolof | 1,320.3 | 待证据复核 |
+| `wo` | 沃洛夫语 | Wolof | 1,320.3 | 原筛查值；[普查已证实达到第一阶段](#wolof-census-evidence) |
 | `hu` | 匈牙利语 | Hungarian | 1,231.3 | 待证据复核 |
 | `el` | 希腊语 | Greek | 1,224.9 | 待证据复核 |
 | `ku` | 库尔德语 | Kurdish | 1,207.6 | 书写系统与区域覆盖待核 |
