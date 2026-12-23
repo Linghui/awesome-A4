@@ -71,7 +71,7 @@ def document(lang, path, title, desc, body, links, up, image=None, structured=No
     credit_styles = f'<link rel="stylesheet" href="{up}contributor-recognition.css">' if (structured or recognition) else ""
     index_policy = '<meta name="robots" content="noindex">' if recognition else ""
     if structured or directory_analytics:
-        script += f'\n<script src="{up}a4-analytics.js?v=1" defer></script>'
+        script += f'\n<script src="{up}a4-analytics.js?v=11" defer></script>'
     return f"""<!doctype html>
 <html lang="{h(lang)}" dir="{direction}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
