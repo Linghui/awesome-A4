@@ -44,7 +44,7 @@ function mock(locationHref, locale, privacy={}) {
   return {events, fire};
 }
 
-const aggregate = [{kind:'download', lang:'unknown'}];
+const detailed=(lang,work)=>[{kind:"download",lang,work}];
 let count = 0;
 for (const locale of locales) {
   const page = 'language-pilots/' + locale + '/';
@@ -53,20 +53,24 @@ for (const locale of locales) {
   assert.ok(links.length, 'No PDF targets for ' + locale);
   for (const href of links) {
     // Static fallback, unified gallery card, and unified gallery preview share this target.
-    assert.deepEqual(mock(home + page).fire(href), aggregate, page + href);
-    assert.deepEqual(mock(home, locale).fire(page + href), aggregate, page + href);
+    const id=href.slice('assets/'.length,-'.pdf'.length);
+    assert.deepEqual(mock(home + page).fire(href), detailed(locale,id), page + href);
+    assert.deepEqual(mock(home, locale).fire(page + href), detailed(locale,id), page + href);
     count++;
   }
 }
 const first = 'language-pilots/ta/assets/family-paper-symbol-bingo.pdf';
 const m = mock(home, 'ta');
-assert.deepEqual(m.fire(first,'auxclick',1),aggregate);
+assert.deepEqual(m.fire(first,'auxclick',1),detailed('ta','family-paper-symbol-bingo'));
 assert.deepEqual(m.fire(first,'auxclick',2),[]);
 assert.deepEqual(m.fire(first,'click',0,true),[]);
 assert.deepEqual(m.fire(first.replace('/ta/','/zz/')),[]);
 assert.deepEqual(m.fire(first.replace('family-paper','family_paper')),[]);
 assert.deepEqual(m.fire('https://example.com/awesome-A4/'+first),[]);
-assert.deepEqual(m.fire('printables/02-games-and-cards/x/editions/en/printable.pdf'),[{kind:'download',lang:'en'}]);
+assert.deepEqual(m.fire('printables/02-games-and-cards/x/editions/en/printable.pdf'),detailed('en','x'));
+assert.deepEqual(m.fire('printables/02-games-and-cards/weekly-logic-pack-2026-W50/editions/pt/printable.pdf?source=private#fragment'),detailed('pt','weekly-logic-pack-2026-W50'));
+assert.deepEqual(m.fire('printables/01-paper-crafts/tangram-puzzle-pack-2026-W50/editions/universal/printable.pdf'),detailed('universal','tangram-puzzle-pack-2026-W50'));
+assert.deepEqual(m.fire('printables/01-paper-crafts/accordion-pocket-paper-fan/editions/zh/preview.png'),[]);
 for (const p of [{navigator:{doNotTrack:'1'}},{window:{doNotTrack:'1'}},{navigator:{globalPrivacyControl:true}}]) {
   const blocked = mock(home,'ta', p);
   assert.deepEqual(blocked.events,[]);
