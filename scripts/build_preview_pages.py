@@ -55,6 +55,22 @@ def build(task):
                 page.unlink()
     return len(results), sum(results), max(results)
 
+def stage_download_analytics(site):
+    """Align hand-written catalogues with the home tracker in the Pages copy only."""
+    home = (site / "index.html").read_text(encoding="utf-8")
+    tracker, = re.findall(r'src="(a4-analytics\.js\?v=\d+)"', home)
+    for family in ("language-pilots", "reading-circle"):
+        for page in (site / family).glob("*/index.html"):
+            original = page.read_text(encoding="utf-8")
+            updated = re.sub(r'a4-analytics\.js\?v=\d+', tracker, original)
+            if updated != original:
+                page.write_text(updated, encoding="utf-8")
+    # Verify every real PDF URL with the shipped tracker, without sending traffic.
+    scripts = Path(__file__).resolve().parent
+    subprocess.run(["node", str(scripts / "test_analytics_partial_downloads.cjs"),
+                    str(scripts.parent), str(site)], check=True)
+
+
 def stage_pages_gallery(repo):
     # Only called for the existing Pages _site full build. Treat the optional
     # gallery projection as a transaction so neither a failed validation nor
@@ -91,6 +107,8 @@ def main():
     parser.add_argument("--slug", action="append", default=[])
     args = parser.parse_args()
     repo = args.site.resolve()
+    if not args.slug and args.site.name == "_site":
+        stage_download_analytics(repo)
     catalog = json.loads((repo / "catalog.json").read_text(encoding="utf-8"))
     work = {}
     missing = []

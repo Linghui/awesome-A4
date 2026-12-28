@@ -17,7 +17,7 @@ class GalleryStageTest(unittest.TestCase):
         self.tmp = TemporaryDirectory()
         self.addCleanup(self.tmp.cleanup)
         self.site = Path(self.tmp.name).resolve()
-        for file in ("index.html", "gallery.js", "gallery-locales.js"):
+        for file in ("index.html", "gallery.js", "gallery-locales.js", "a4-analytics.js"):
             self.write(file, (ROOT / "docs" / file).read_text(encoding="utf-8"))
         # This legacy fixture deliberately exercises the original seven-locale
         # staging route, independent of the repository's configured pilot inputs.
