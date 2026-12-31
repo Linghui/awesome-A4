@@ -7,6 +7,9 @@ import subprocess
 import tempfile
 
 PARTIAL = {
+    "so": ("Af-Soomaali", "Liis fudud", "Mar kale isku day soo raridda kaydka", "A4 · Cabbirka dhabta ah · Hal bog"),
+    "om": ("Afaan Oromoo", "Tarree salphaa", "Kuusaa irra deebi'ii fe'i", "A4 · Guddina dhugaa · Fuula tokko"),
+    "ceb": ("Sinugbuanong Binisaya", "Yano nga talaan", "Sulayi pag-usab ang pag-abli sa koleksiyon", "A4 · Aktuwal nga gidak-on · Usa ka panid"),
     "id": ("Bahasa Indonesia", "Katalog sederhana", "Coba muat koleksi lagi", "A4 · Ukuran sebenarnya · Satu halaman"),
     "fil": ("Filipino", "Payak na talaan", "Subukang buksan muli ang koleksiyon", "A4 · Aktuwal na laki · Isang pahina"),
     "sn": ("chiShona", "Runyorwa rwakareruka", "Vhura dura zvakare", "A4 · Hukuru chaihwo · Peji rimwe"),
