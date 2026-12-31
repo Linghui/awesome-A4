@@ -3,6 +3,7 @@ import json
 import re
 import shutil
 from html import escape
+from html.parser import HTMLParser
 from page_tools import page_tools
 from contributor_credits import load_public_credits
 from contributor_recognition import WORDS as RECOGNITION
@@ -99,6 +100,66 @@ def write_page(docs, lang, path, title, desc, body, links, up, **extra):
     file = docs/path/"index.html"
     file.parent.mkdir(parents=True, exist_ok=True)
     file.write_text(document(lang,path,title,desc,body,links,up,**extra),encoding="utf-8")
+
+class _PilotLinks(HTMLParser):
+    """Read only explicit public links and indexability signals."""
+    def __init__(self, source):
+        super().__init__(convert_charrefs=True)
+        self.lang = ""
+        self.canonicals = []
+        self.links = []
+        self.noindex = False
+        self.feed(source)
+        self.close()
+
+    def handle_starttag(self, tag, attributes):
+        attrs = dict(attributes)
+        if tag == "html":
+            self.lang = attrs.get("lang") or ""
+        elif tag == "a":
+            self.links.append(attrs.get("href") or "")
+        elif tag == "link" and "canonical" in (attrs.get("rel") or "").lower().split():
+            self.canonicals.append(attrs.get("href") or "")
+        elif tag == "meta" and (attrs.get("name") or "").lower() in ("robots", "googlebot"):
+            directives = re.split(r"[\s,]+", (attrs.get("content") or "").lower())
+            self.noindex |= "noindex" in directives or "none" in directives
+
+
+def pilot_sitemap_urls(docs):
+    # The homepage link is the publication signal, not the presence of a folder.
+    # Partial language catalogues are not full translated browse/ pages.
+    candidates = _PilotLinks((docs / "index.html").read_text(encoding="utf-8")).links
+    result = []
+    for route in sorted(set(candidates)):
+        match = re.fullmatch(r"language-pilots/([a-z]{2,3})/", route)
+        if not match:
+            continue
+        path = docs / route
+        index = path / "index.html"
+        if not index.is_file():
+            continue
+        page = _PilotLinks(index.read_text(encoding="utf-8"))
+        if (page.noindex or page.lang.split("-")[0] != match[1] or
+                page.canonicals != [ORIGIN + route]):
+            continue
+        pdfs = [href for href in page.links if href.lower().endswith(".pdf")]
+        if not pdfs or any(not re.fullmatch(r"assets/[a-z0-9][a-z0-9-]{0,95}\.pdf", href)
+                           for href in pdfs):
+            continue
+        valid = True
+        for href in set(pdfs):
+            asset = path / href
+            if not asset.is_file():
+                valid = False
+                break
+            with asset.open("rb") as stream:
+                if stream.read(5) != b"%PDF-":
+                    valid = False
+                    break
+        if valid:
+            result.append(ORIGIN + route)
+    return result
+
 
 def build_discovery(root, catalog):
     docs = root/"docs"
@@ -207,6 +268,7 @@ def build_discovery(root, catalog):
         path = f"contribute/{lang}/"
         if (docs / path / "index.html").is_file():
             urls.append(ORIGIN + path)
+    urls.extend(pilot_sitemap_urls(docs))
     ns="http://www.sitemaps.org/schemas/sitemap/0.9"; ET.register_namespace("",ns)
     tag=lambda s:"{"+ns+"}"+s
     xml=ET.Element(tag("urlset"))
