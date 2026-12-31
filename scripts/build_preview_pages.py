@@ -60,7 +60,11 @@ def stage_download_analytics(site):
     home = (site / "index.html").read_text(encoding="utf-8")
     tracker, = re.findall(r'src="(a4-analytics\.js\?v=\d+)"', home)
     for family in ("language-pilots", "reading-circle"):
-        for page in (site / family).glob("*/index.html"):
+        base = site / family
+        # Editable printable sheets may also contain a direct PDF download.
+        # Align existing trackers there as well; the regression still rejects
+        # missing or duplicate trackers on any page containing a PDF link.
+        for page in (*base.glob("*/index.html"), *base.glob("*/assets/*.html")):
             original = page.read_text(encoding="utf-8")
             updated = re.sub(r'a4-analytics\.js\?v=\d+', tracker, original)
             if updated != original:
