@@ -56,19 +56,25 @@ def build(task):
     return len(results), sum(results), max(results)
 
 def stage_download_analytics(site):
-    """Align hand-written catalogues with the home tracker in the Pages copy only."""
+    """Align hand-written and generated public PDF pages with the home tracker."""
     home = (site / "index.html").read_text(encoding="utf-8")
     tracker, = re.findall(r'src="(a4-analytics\.js\?v=\d+)"', home)
+    # The generated browse/ and works/ pages also contain direct PDF links.
+    # Align only existing versioned trackers on known public page paths;
+    # missing/duplicate trackers and unknown targets still fail the regression.
+    targets = [
+        *(site / "browse").glob("*/index.html"),
+        *(site / "works").glob("*/*/index.html"),
+    ]
     for family in ("language-pilots", "reading-circle"):
         base = site / family
-        # Editable printable sheets may also contain a direct PDF download.
-        # Align existing trackers there as well; the regression still rejects
-        # missing or duplicate trackers on any page containing a PDF link.
-        for page in (*base.glob("*/index.html"), *base.glob("*/assets/*.html")):
-            original = page.read_text(encoding="utf-8")
-            updated = re.sub(r'a4-analytics\.js\?v=\d+', tracker, original)
-            if updated != original:
-                page.write_text(updated, encoding="utf-8")
+        targets.extend(base.glob("*/index.html"))
+        targets.extend(base.glob("*/assets/*.html"))
+    for page in targets:
+        original = page.read_text(encoding="utf-8")
+        updated = re.sub(r'a4-analytics\.js\?v=\d+', tracker, original)
+        if updated != original:
+            page.write_text(updated, encoding="utf-8")
     # Verify every real PDF URL with the shipped tracker, without sending traffic.
     scripts = Path(__file__).resolve().parent
     subprocess.run(["node", str(scripts / "test_analytics_partial_downloads.cjs"),
