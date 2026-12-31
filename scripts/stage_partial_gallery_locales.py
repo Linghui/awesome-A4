@@ -7,6 +7,7 @@ import subprocess
 import tempfile
 
 PARTIAL = {
+    "sn": ("chiShona", "Runyorwa rwakareruka", "Vhura dura zvakare", "A4 · Hukuru chaihwo · Peji rimwe"),
     "mg": ("Malagasy", "Lisitra tsotra", "Sokafy indray ny tahiry", "A4 · Tena habeny · Pejy iray"),
     "ml": ("മലയാളം", "ലളിത പട്ടിക", "ശേഖരം വീണ്ടും തുറക്കുക", "A4 · യഥാർഥ വലുപ്പം · ഒരു താൾ"),
     "or": ("ଓଡ଼ିଆ", "ସରଳ ତାଲିକା", "ସଂଗ୍ରହ ପୁଣି ଖୋଲନ୍ତୁ", "A4 · ପ୍ରକୃତ ଆକାର · ଗୋଟିଏ ପୃଷ୍ଠା"),
