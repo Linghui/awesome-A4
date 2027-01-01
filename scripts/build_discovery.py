@@ -167,6 +167,74 @@ EVIDENCE_GUIDE = {'en': ['Reading Comprehension: Find Text Evidence (Free A4 Wor
          'مرجح، أم لا يمكن معرفتها؟',
          'افتح شريط الإجابات وناقش القرائن. إجابتان مذكورتان في النص، وواحدة مرجحة، وواحدة لا يمكن معرفتها. '
          'يمكن الإجابة شفهيًا لإعادة استخدام الورقة؛ قلم الرصاص اختياري.']]}
+# Reviewed page guidance for the existing seven one-page story picture editions.
+STORY_PICTURE_GUIDE = {'en': ['Four-Box Picture Story Retelling Activity (Free A4 PDF)',
+        'Draw a real everyday event in four boxes, without writing words. Then let a partner tell the story from '
+        'the pictures. One printable A4 sheet, a pencil and a partner.',
+        'How to use the four story boxes',
+        ['Choose a small, everyday event, such as a walk or a game. Draw how it began, what changed, what someone '
+         'did and how it ended. Use drawings, not written words.',
+         'Let a partner tell the story from the pictures. Compare the two versions and notice whether the pictures '
+         'made the order of events clear.',
+         'In a family or small reading group, choose a harmless event. No one needs to share private information '
+         'or a difficult experience. Anyone may pass.']],
+ 'zh': ['四格图画故事复述练习｜免费 A4 打印',
+        '把一件真实的日常小事画在四个格子里，不写字，再请同伴看图讲故事。只需一张 A4 纸、一支笔和一位同伴。',
+        '四格故事怎么玩',
+        ['选一件日常小事，比如一次散步或一场游戏。画出开头、变化、人物的行动和结尾，只画图，不写字。',
+         '请同伴看图讲故事，再比较两种讲法，看看画面是否清楚地表达了事情的先后顺序。',
+         '家庭或小组共读时选择轻松的小事，不需要分享隐私或难过的经历，任何人都可以跳过。']],
+ 'fr': ['Raconter une histoire en quatre dessins – fiche A4 gratuite',
+        'Dessine un petit événement réel du quotidien en quatre cases, sans mots. Puis demande à quelqu’un de '
+        'raconter l’histoire à partir des dessins. Une feuille A4, un crayon et un partenaire suffisent.',
+        'Comment utiliser les quatre cases',
+        ['Choisis un petit événement du quotidien, comme une promenade ou un jeu. Dessine le début, ce qui a '
+         'changé, ce que quelqu’un a fait et la fin, sans écrire de mots.',
+         'Demande à ton partenaire de raconter l’histoire d’après tes dessins. Comparez vos versions et voyez si '
+         'les images montrent clairement l’ordre des événements.',
+         'En famille ou dans un petit groupe de lecture, choisis un événement sans difficulté particulière. Il '
+         'n’est pas nécessaire de révéler des informations privées ou un souvenir pénible. Chacun peut passer son '
+         'tour.']],
+ 'es': ['Contar una historia en cuatro dibujos – ficha A4 gratuita',
+        'Dibuja un hecho cotidiano real en cuatro viñetas, sin escribir palabras. Luego pide a otra persona que '
+        'cuente la historia a partir de los dibujos. Basta una hoja A4, un lápiz y un compañero.',
+        'Cómo usar las cuatro viñetas',
+        ['Elige un hecho cotidiano sencillo, como un paseo o un juego. Dibuja el inicio, lo que cambió, lo que '
+         'alguien hizo y el final, sin escribir palabras.',
+         'Pide a tu compañero que cuente la historia mirando los dibujos. Comparen sus versiones y observen si las '
+         'imágenes muestran claramente el orden de los hechos.',
+         'En familia o en un grupo pequeño de lectura, elijan un hecho sencillo. No hace falta compartir datos '
+         'privados ni experiencias difíciles. Cualquiera puede pasar su turno.']],
+ 'sw': ['Kusimulia tukio kwa picha nne – karatasi ya A4 ya kuchapisha bure',
+        'Chora tukio dogo la kweli katika visanduku vinne bila kuandika maneno. Kisha mwombe mwenzako asimulie '
+        'hadithi kwa kutazama picha. Unahitaji karatasi moja ya A4, penseli na mwenzako.',
+        'Jinsi ya kutumia visanduku vinne',
+        ['Chagua tukio rahisi la kila siku, kama vile matembezi au mchezo. Chora mwanzo, kilichobadilika, '
+         'alichofanya mtu na mwisho. Tumia picha tu, bila kuandika maneno.',
+         'Mwombe mwenzako asimulie hadithi akitazama michoro. Linganisheni masimulizi yenu na angalieni kama picha '
+         'zinaonyesha mpangilio wa matukio kwa uwazi.',
+         'Katika familia au kikundi kidogo cha kusoma, chagueni tukio lisilo na mambo mazito. Hakuna anayelazimika '
+         'kutoa taarifa za faragha au kueleza tukio la kuhuzunisha. Yeyote anaweza kuruka zamu.']],
+ 'pt': ['Reconte uma história em quatro desenhos – atividade A4 gratuita',
+        'Desenhe um acontecimento real do dia a dia em quatro quadros, sem escrever palavras. Depois, peça a '
+        'alguém para contar a história a partir dos desenhos. Basta uma folha A4, um lápis e uma pessoa para fazer '
+        'dupla.',
+        'Como usar os quatro quadros',
+        ['Escolha um acontecimento simples, como um passeio ou uma brincadeira. Desenhe o início, o que mudou, o '
+         'que alguém fez e o final. Não escreva palavras.',
+         'Peça à outra pessoa para contar a história olhando os desenhos. Comparem as duas versões e vejam se as '
+         'imagens deixam clara a ordem dos acontecimentos.',
+         'Em família ou em um pequeno grupo de leitura, escolham acontecimentos leves. Ninguém precisa '
+         'compartilhar informações privadas ou experiências difíceis. Qualquer pessoa pode passar a vez.']],
+ 'ar': ['نشاط إعادة سرد قصة بأربعة رسوم – ملف A4 مجاني للطباعة',
+        'ارسم حدثًا يوميًا حقيقيًا في أربع خانات من دون كتابة كلمات، ثم اطلب من زميل أن يروي القصة من الرسوم. '
+        'تحتاج إلى ورقة A4 واحدة وقلم رصاص وزميل.',
+        'كيفية استخدام خانات القصة الأربع',
+        ['اختر حدثًا يوميًا بسيطًا مثل نزهة أو لعبة. ارسم البداية وما تغيّر وما فعله أحد الأشخاص والنهاية. استخدم '
+         'الرسوم من دون كلمات مكتوبة.',
+         'اطلب من زميل أن يروي القصة بالنظر إلى الرسوم. قارنا الروايتين ولاحظا هل توضح الصور ترتيب الأحداث.',
+         'في الأسرة أو مجموعة قراءة صغيرة، اختاروا حدثًا بسيطًا. لا يلزم مشاركة معلومات خاصة أو تجارب صعبة، ويمكن '
+         'لأي شخص تجاوز دوره.']]}
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,95}$", re.I)
 RTL = {"ar", "fa", "he", "ur"}
 
@@ -327,6 +395,10 @@ def build_discovery(root, catalog):
             elif (slug == "find-evidence-in-a-short-story" and
                     not universal and item.get("pages") == 1 and item.get("print_mode") == "single-sided"):
                 title, summary, heading, paragraphs = EVIDENCE_GUIDE[lang]
+                guide = (heading, paragraphs)
+            elif (slug == "one-story-four-windows" and
+                    not universal and item.get("pages") == 1 and item.get("print_mode") == "single-sided"):
+                title, summary, heading, paragraphs = STORY_PICTURE_GUIDE[lang]
                 guide = (heading, paragraphs)
             book[lang]=dict(path=f"works/{slug}/{lang}/",title=title,desc=summary, guide=guide,
                             instructions=instructions,pdf=pdf,image=image,universal=universal,
