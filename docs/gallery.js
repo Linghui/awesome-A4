@@ -652,7 +652,9 @@ function fetchShard(key,fromRetry) {
   const abort=typeof AbortController==='function' ? new AbortController() : null;
   let timer;
   const deadline=new Promise((_,reject)=>{
-    timer=setTimeout(()=>{ abort?.abort(); reject(Error('gallery request timed out')); },10000);
+    // Large language catalogues can take over ten seconds on a weak connection.
+    // Keep the plain catalogue available while allowing a bounded slow download.
+    timer=setTimeout(()=>{ abort?.abort(); reject(Error('gallery request timed out')); },45000);
   });
   const request=fetch('gallery-data-v1/'+key+'.json',{
     cache:fromRetry?'reload':'default',signal:abort?.signal
