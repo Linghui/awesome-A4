@@ -164,7 +164,8 @@ def prepare(site):
         ET.SubElement(ET.SubElement(root, f"{{{NS}}}url"), f"{{{NS}}}loc").text = ORIGIN + ROUTES[k]
     changes[sitemap] = ET.tostring(root, encoding="utf-8", xml_declaration=True)
     require(len(changes) == 14, "Unexpected candidate path count")
-    return changes
+    from stage_reflection_details import extend
+    return extend(site, changes)
 
 def rollback(originals):
     for f, b in originals.items():

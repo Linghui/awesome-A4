@@ -31,10 +31,43 @@ const editionKeys=[...new Set(items.flatMap(item=>Object.keys(item.editions||{})
 const choices=manifest
   ? [...Object.keys(manifest.locales).filter(code=>Object.hasOwn(locales.chrome,code)&&(!pilotCodes.has(code)||manifest.locales[code]?.partial===true)),...(manifest.universal?['universal']:[])]
   : [...new Set([...configured,...Object.keys(catalog?.languages||{}),...editionKeys])].filter(code=>code!=='universal'||editionKeys.includes(code));
-const canonical = x => choices.find(c => c.toLowerCase() === x?.toLowerCase());
-const matched = str => str && (canonical(str) || canonical(base(str)) || (base(str).toLowerCase()==='ory' ? canonical('or') : undefined));
-const start = matched(new URL(location.href).searchParams.get('lang')) || matched(storage.get(localeKey)) || matched(storage.get(localeKey + '.ui')) || navigator.languages.map(matched).find(Boolean) || 'en';
+const canonical = x => typeof x === 'string' ? choices.find(c => c.toLowerCase() === x.toLowerCase()) : undefined;
+// Slugs remain stable; these are the actual scripts of the available editions.
+const editionScripts = {
+  zh:'Hans', ha:'Latn', jv:'Latn', ar:'Arab', ur:'Arab', am:'Ethi',
+  ne:'Deva', hi:'Deva', mr:'Deva', mai:'Deva', bn:'Beng', as:'Beng',
+  gu:'Gujr', kn:'Knda', ta:'Taml', te:'Telu', ml:'Mlym', or:'Orya',
+  th:'Thai', km:'Khmr', si:'Sinh', uk:'Cyrl',
+  en:'Latn', fr:'Latn', sw:'Latn', es:'Latn', pt:'Latn', vi:'Latn',
+  mg:'Latn', sn:'Latn', fil:'Latn', id:'Latn', ceb:'Latn', om:'Latn', so:'Latn'
+};
+const editionLanguage = code => ['zh','ha','jv','mai'].includes(code) ? code+'-'+editionScripts[code] : code;
+const resolveLanguage = str => {
+  const exact=canonical(str);
+  if(exact) return {code:exact};
+  if(typeof str!=='string' || !str) return {};
+  try {
+    const tag=new Intl.Locale(str);
+    const candidate=canonical(tag.language==='ory' ? 'or' : tag.language);
+    if(!candidate) return {};
+    // Reject an explicit incompatible script. For region-only tags, CLDR
+    // identifies predictable script conflicts (e.g. zh-TW) without changing
+    // the preference order or the site's edition slugs.
+    const script=tag.script || (tag.region ? tag.maximize().script : undefined);
+    if(script && editionScripts[candidate]!==script) return {unavailableScript:true};
+    return {code:candidate};
+  } catch { return {}; } // malformed/unsupported language tags are not aliases
+};
+const matched = str => resolveLanguage(str).code;
+const initialURL = new URL(location.href);
+const requested = resolveLanguage(initialURL.searchParams.get('lang'));
+const start = requested.code || matched(storage.get(localeKey)) || matched(storage.get(localeKey + '.ui')) || navigator.languages.map(matched).find(Boolean) || 'en';
 let lang = start, lastLang = start === 'universal' ? (matched(storage.get(localeKey + '.ui'))?.replace(/^universal$/,'en') || 'en') : start;
+if(requested.unavailableScript) {
+  // Do not leave a URL claiming an unavailable script while displaying another.
+  initialURL.searchParams.set('lang',start);
+  try { history.replaceState(history.state,'',initialURL); } catch { /* selector and document lang remain accurate */ }
+}
 const ui = () => lang === 'universal' ? lastLang : lang;
 const local = () => base(ui());
 const partial = () => lang!=='universal' && pilotCodes.has(local()) && manifest?.locales?.[local()]?.partial===true;
@@ -227,7 +260,7 @@ previewDialog?.addEventListener('close',()=>{
   (button||search).focus({preventScroll:true});
 });
 function msgChrome() {
-  document.documentElement.lang = ui() === "mai" ? "mai-Deva" : ui();
+  document.documentElement.lang = editionLanguage(ui());
   document.documentElement.dir = ['ar','fa','he','ur','ps','dv','ku','yi'].includes(local()) ? 'rtl' : 'ltr';
   const siteTitles={en:'Free Low-Ink A4 Printables',zh:'免费 A4 黑白打印作品',fr:'Imprimables A4 gratuits et sobres en encre',es:'Imprimibles A4 gratuitos de bajo consumo de tinta',sw:'Vifaa vya bure vya A4 vinavyotumia wino kidogo',pt:'Materiais A4 gratuitos e econômicos para imprimir',ar:'أنشطة A4 مجانية للطباعة بقليل من الحبر'};
   document.title = 'AwesomeA4 · ' + (strings().siteTitle||siteTitles[ui()]||siteTitles.en);
@@ -277,8 +310,9 @@ function msgChrome() {
   $('categories').setAttribute('aria-label',t('categories'));
   selector.replaceChildren(...choices.map(code=> {
     const declared=manifest?.locales?.[code]?.native;
-    const o=new Option((pilotCodes.has(code)&&declared)||native(code,declared || catalog?.languages?.[code]?.native),code,code===lang,code===lang);
-    o.lang = code === 'mai' ? 'mai-Deva' : code === 'universal' ? ui() : code;
+    const scriptLabel=({zh:'简体中文',ha:'Hausa (Boko)',jv:'Basa Jawa (Latin)'})[code];
+    const o=new Option(scriptLabel||(pilotCodes.has(code)&&declared)||native(code,declared || catalog?.languages?.[code]?.native),code,code===lang,code===lang);
+    o.lang = editionLanguage(code === 'universal' ? ui() : code);
     o.dir='auto';
     return o;
   }));

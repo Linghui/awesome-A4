@@ -1,0 +1,62 @@
+{
+  "mg": {
+    "lang": "mg-Latn",
+    "name": "Malagasy",
+    "how": "Mieritrereta kely rehefa avy mamaky",
+    "preview": "Jereo ny pejy manontolo",
+    "back": "Tahiry amin’ny teny Malagasy",
+    "lead": "Misafidiana karatra iray. Manorata na manaova sary. Zarao raha tianao ihany.",
+    "instructions": "Ataovy pirinty amin’ny taratasy A4 iray, habe tena izy, lafiny iray monja, mainty sy fotsy. Hetezo manaraka ny tsipika tapaka ary misafidiana karatra iray rehefa avy mamaky.",
+    "example": "Ohatra: Navelan’i Mia teo amin’ny dabilio ny saron-tenda menany. Izany antsipiriany izany no mahatonga ahy hihevitra fa niala maika izy.",
+    "label": "Lohatenin’ny vakiteny (tsy voatery)",
+    "cards": [
+      [
+        "Mariho ny antsipiriany iray",
+        "Antsipiriany kely inona no voamarikao? Inona no nampahafantariny anao?"
+      ],
+      [
+        "Tahirizo ny teny iray",
+        "Soraty ny teny iray tianao hotadidina. Inona no mety ho heviny eto?"
+      ],
+      [
+        "Mametraha fanontaniana",
+        "Inona no hanontanianao ny olona iray ao amin’ny tantara na ny mpanoratra? Nahoana?"
+      ],
+      [
+        "Ampifandraiso amin’ny zavatra hafa",
+        "Inona no ampahatsiahivin’izany anao? Ataovy sary na soraty ny fifandraisana."
+      ]
+    ],
+    "disclosure": "Nadika tamin’ny fanampian’ny AI; mbola tsy nohamarinin’ny mpiteny teratany."
+  },
+  "so": {
+    "lang": "so-Latn",
+    "name": "Af-Soomaali",
+    "how": "Wax yar ka fikir akhriska ka dib",
+    "preview": "Eeg bogga oo dhan",
+    "back": "Kaydka Af-Soomaaliga",
+    "lead": "Kaar dooro. Qor ama sawir. La wadaag keliya haddii aad rabto.",
+    "instructions": "Daabac hal xaashi A4 ah cabbirka dhabta ah, hal dhinac, madow iyo caddaan. Ku jar xariiqyada googo'an oo kaar dooro akhriska ka dib.",
+    "example": "Tusaale: Mia waxay maradeeda cas ee qoorta kaga tagtaa kursiga dheer. Faahfaahintaasi waxay ii sheegaysaa inay u badan tahay inay degdeg uga tagtay.",
+    "label": "Cinwaanka waxa la akhriyey (ikhtiyaari)",
+    "cards": [
+      [
+        "Faahfaahin u fiirso",
+        "Faahfaahin yar tee ayaad aragtay? Maxay kuu sheegtay?"
+      ],
+      [
+        "Eray xusuusnow",
+        "Qor eray aad rabto inaad xusuusato. Maxuu halkan uga dhignaan karaa?"
+      ],
+      [
+        "Su'aal weydii",
+        "Maxaad weydiin lahayd qof sheekada ku jira ama qoraaga? Sabab?"
+      ],
+      [
+        "Xiriir samee",
+        "Maxay tani ku xusuusinaysaa? Sawir ama qor xiriirka."
+      ]
+    ],
+    "disclosure": "Waxaa lagu turjumay caawinta AI; weli qof Af-Soomaaligu afkiisa hooyo yahay dib uma eegin."
+  }
+}
