@@ -173,7 +173,8 @@ def prepare(site):
     require(len(changes) == 17, "Unexpected candidate path count")
     from stage_reflection_details import extend
     from stage_bridge_details import extend as extend_bridge
-    return extend_bridge(site, extend(site, changes))
+    from stage_story_tamil_detail import extend as extend_story_tamil
+    return extend_story_tamil(site, extend_bridge(site, extend(site, changes)))
 
 def rollback(originals):
     for f, b in originals.items():
