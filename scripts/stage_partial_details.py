@@ -1,4 +1,4 @@
-"""Stage reviewed short-form detail pages for three existing supplementary editions."""
+"""Stage reviewed short-form detail pages for four existing supplementary editions."""
 import hashlib
 import json
 import re
@@ -16,9 +16,10 @@ TARGETS = {
     "ceb": ("ceb-Latn", "Sinugbuanong Binisaya", "Pinulongan", "I-download ang PDF", "6e34f4531644fb80904d22ebfacbb0d14f329a58875244c2d31487e969aa95aa"),
     "so": ("so-Latn", "Af-Soomaali", "Luqad", "Soo dejiso PDF", "efb47615d8f2dae14a2cebe568641b2fb43d06bd2fac5f191086457427b30096"),
     "th": ("th", "ไทย", "ภาษา", "ดาวน์โหลด PDF", "d1dd2cbed394507d7039ba3e327ac90ab9612178df6b7947922782173b6fe788"),
+    "uk": ("uk", "Українська", "Мова", "Завантажити PDF", "48506943bd15fbbe8e320d5c5259966910f5b5decdf85cd1694e7fff934a67a8"),
 }
 ROUTES = {k: f"works/{WORK}/{k}/" for k in (*CORE, *TARGETS)}
-ALTS = {k: ROUTES[k] for k in (*CORE, "so", "th")}
+ALTS = {k: ROUTES[k] for k in (*CORE, "so", "th", "uk")}
 LIC = "https://creativecommons.org/publicdomain/zero/1.0/"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 UP = "../../../"
@@ -44,6 +45,11 @@ def check_row(row, locale):
         require(row["category"] == "02-games-and-cards" and row["title"] == "บิงโกสัญลักษณ์บนกระดาษ"
                 and row["summary"] == "ฟังคำใบ้ หารูปที่ตรงกัน แล้วช่วยกันทำให้ครบหนึ่งแถว ไม่ต้องตัด"
                 and row["instructions"] == "A4 · ขนาดจริง · หน้าเดียว", "Unreviewed Thai bingo row")
+
+    if locale == "uk":
+        require(row["category"] == "02-games-and-cards" and row["title"] == "Паперове бінго з фігурами"
+                and hashlib.sha256(row["summary"].encode()).hexdigest() == "28dc71a430026344f52e6fba9e01a4507de62737bdd7dcaa7f126859d32ccf06"
+                and row["instructions"] == "A4 · Фактичний розмір · Одна сторінка", "Unreviewed Ukrainian bingo row")
 
 def path(site, rel):
     p = site / rel
@@ -112,7 +118,7 @@ def link_core(page, locale):
             and set(current_alts) == {(k, ORIGIN + ROUTES[k]) for k in CORE},
             "Original alternate set changed")
     anchor = '<meta property="og:type" content="website">'
-    page = one(page, anchor, ''.join(f'<link rel="alternate" hreflang="{k}" href="{ORIGIN + ROUTES[k]}">\n' for k in ("so", "th")) + anchor)
+    page = one(page, anchor, ''.join(f'<link rel="alternate" hreflang="{k}" href="{ORIGIN + ROUTES[k]}">\n' for k in ("so", "th", "uk")) + anchor)
     anchor = '</nav></details><details class="page-tool page-share"'
     return one(page, anchor, ''.join(language_link(k, locale) for k in TARGETS) + anchor)
 
@@ -170,7 +176,7 @@ def prepare(site):
     for k in TARGETS:
         ET.SubElement(ET.SubElement(root, f"{{{NS}}}url"), f"{{{NS}}}loc").text = ORIGIN + ROUTES[k]
     changes[sitemap] = ET.tostring(root, encoding="utf-8", xml_declaration=True)
-    require(len(changes) == 17, "Unexpected candidate path count")
+    require(len(changes) == 20, "Unexpected candidate path count")
     from stage_reflection_details import extend
     from stage_bridge_details import extend as extend_bridge
     from stage_story_tamil_detail import extend as extend_story_tamil
