@@ -23,7 +23,7 @@ const catalogueLabel=$('text-catalogue-label'), catalogueHelp=$('text-catalogue-
 const englishTextCatalogue=[catalogueLabel?.textContent,catalogueHelp?.textContent,catalogueLanguages?.getAttribute('aria-label')];
 const localeKey = 'awesome-a4.locale.v2', voterKey = 'awesome-a4.voter.v2', likesKey = 'awesome-a4.liked.v2';
 const base = code => code.split('-')[0];
-const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as','mai','th','km','si','vi','uk','or','ml','mg','sn','fil','id','ceb','om','so']);
+const pilotCodes = new Set(['ne','ha','am','bn','ur','ta','te','jv','mr','gu','kn','hi','as','mai','th','km','si','vi','uk','or','ml','mg','sn','fil','id','ceb','om','so','zu']);
 const configured = Object.keys(locales.chrome).filter(code=>!pilotCodes.has(code));
 let items=Array.isArray(catalog?.items) ? catalog.items : [];
 let categories=Array.isArray(catalog?.categories) ? catalog.categories : [];
@@ -39,9 +39,9 @@ const editionScripts = {
   gu:'Gujr', kn:'Knda', ta:'Taml', te:'Telu', ml:'Mlym', or:'Orya',
   th:'Thai', km:'Khmr', si:'Sinh', uk:'Cyrl',
   en:'Latn', fr:'Latn', sw:'Latn', es:'Latn', pt:'Latn', vi:'Latn',
-  mg:'Latn', sn:'Latn', fil:'Latn', id:'Latn', ceb:'Latn', om:'Latn', so:'Latn'
+  mg:'Latn', sn:'Latn', fil:'Latn', id:'Latn', ceb:'Latn', om:'Latn', so:'Latn', zu:'Latn'
 };
-const editionLanguage = code => ['zh','ha','jv','mai'].includes(code) ? code+'-'+editionScripts[code] : code;
+const editionLanguage = code => ['zh','ha','jv','mai','zu'].includes(code) ? code+'-'+editionScripts[code] : code;
 const resolveLanguage = str => {
   const exact=canonical(str);
   if(exact) return {code:exact};
@@ -303,7 +303,7 @@ function msgChrome() {
       if (directory) { plain.href=directory; plain.textContent=manifest?.locales?.[local()]?.plain || discovery?.strings?.[local()]?.[1] || plain.textContent; }
     }
   }
-  const textCatalogue = ({"so":["A4 PDF · Liis fudud", "Dooro luqad si aad u hesho agab A4 ah oo bilaash lagu daabacan karo oo aad PDF-yada u soo dejisato adigoo isticmaalaya xog internet oo yar.", "Luqadaha ku jira liiska fudud"],"om":["A4 PDF · Tarree salphaa", "Maxxansa A4 bilisaa argachuuf fi daataa xiqqoo fayyadamuun PDF buufachuuf afaan filadhu.", "Afaanota tarree salphaa keessaa"],"ceb":["Mga A4 PDF · Yano nga talaan", "Pilia ang pinulongan aron makakita og libreng materyal nga maimprenta sa A4 ug maka-download og PDF nga gamay ra og konsumo sa datos.", "Mga pinulongan sa yano nga talaan"],"id":["PDF A4 · Katalog sederhana", "Pilih bahasa untuk menemukan bahan cetak A4 gratis dan mengunduh PDF dengan penggunaan data yang hemat.", "Bahasa dalam katalog sederhana"],"fil":["Mga A4 PDF · Payak na talaan", "Pumili ng wika upang makahanap ng libreng materyal na mai-print sa A4 at mag-download ng PDF nang kaunti lamang ang nagagamit na data.", "Mga wika sa payak na talaan"],"sn":["A4 PDF · Runyorwa rwakareruka", "Sarudza mutauro kuti uwane zvinhu zvinodhindwa mahara paA4 uye udhawunirodhe PDF uchishandisa data shoma.", "Mitauro iri murunyorwa rwakareruka"],"mg":["A4 PDF · Lisitra tsotra", "Misafidiana fiteny hahitana fitaovana A4 maimaim-poana sy hisintonana PDF mitsitsy angona.", "Fitenin’ny lisitra tsotra"],"ml":["A4 PDF · ലളിത പട്ടിക", "സൗജന്യ A4 താളുകൾ കണ്ടെത്താനും കുറഞ്ഞ ഡാറ്റയിൽ ഡൗൺലോഡ് ചെയ്യാനും ഭാഷ തിരഞ്ഞെടുക്കുക.", "ലളിത പട്ടികയുടെ ഭാഷകൾ"],"or":["A4 PDF · ସରଳ ତାଲିକା", "ମାଗଣା A4 ସାମଗ୍ରୀ ଖୋଜିବା ଓ ଅଳ୍ପ ଡାଟାରେ ଡାଉନଲୋଡ୍ କରିବା ପାଇଁ ଭାଷା ବାଛନ୍ତୁ।", "ସରଳ ତାଲିକାର ଭାଷାଗୁଡ଼ିକ"],"uk":["PDF A4 · Текстовий каталог","Виберіть мову, щоб знайти безкоштовні матеріали A4 та завантажити PDF для друку.","Мови каталогу"],"vi":["PDF A4 · Danh mục ít tốn dữ liệu","Chọn ngôn ngữ để tìm tài liệu A4 miễn phí và tải PDF để in.","Ngôn ngữ trong danh mục"],"th":["PDF ขนาด A4 · รายการแบบประหยัดข้อมูล","เลือกภาษาเพื่อดูสื่อ A4 ฟรีและดาวน์โหลด PDF สำหรับพิมพ์","ภาษาที่มีในรายการ"],"km":["PDF ទំហំ A4 · បញ្ជីសន្សំទិន្នន័យ","ជ្រើសភាសា ដើម្បីរកឯកសារ A4 ឥតគិតថ្លៃ និងទាញយក PDF សម្រាប់បោះពុម្ព។","ភាសាដែលមានក្នុងបញ្ជី"],"si":["A4 PDF · අඩු දත්ත ලැයිස්තුව","භාෂාවක් තෝරා නොමිලේ A4 ද්‍රව්‍ය බලන්න සහ මුද්‍රණයට PDF බාගන්න.","ලැයිස්තුවේ ඇති භාෂා"]})[local()] || englishTextCatalogue;
+  const textCatalogue = ({"zu":["A4 PDF · Uhlu olulula", "Khetha ulimi ukuze uthole izinto ze-A4 eziphrintwa mahhala futhi ulande ama-PDF usebenzisa idatha encane.", "Izilimi ezisohlwini olulula"],"so":["A4 PDF · Liis fudud", "Dooro luqad si aad u hesho agab A4 ah oo bilaash lagu daabacan karo oo aad PDF-yada u soo dejisato adigoo isticmaalaya xog internet oo yar.", "Luqadaha ku jira liiska fudud"],"om":["A4 PDF · Tarree salphaa", "Maxxansa A4 bilisaa argachuuf fi daataa xiqqoo fayyadamuun PDF buufachuuf afaan filadhu.", "Afaanota tarree salphaa keessaa"],"ceb":["Mga A4 PDF · Yano nga talaan", "Pilia ang pinulongan aron makakita og libreng materyal nga maimprenta sa A4 ug maka-download og PDF nga gamay ra og konsumo sa datos.", "Mga pinulongan sa yano nga talaan"],"id":["PDF A4 · Katalog sederhana", "Pilih bahasa untuk menemukan bahan cetak A4 gratis dan mengunduh PDF dengan penggunaan data yang hemat.", "Bahasa dalam katalog sederhana"],"fil":["Mga A4 PDF · Payak na talaan", "Pumili ng wika upang makahanap ng libreng materyal na mai-print sa A4 at mag-download ng PDF nang kaunti lamang ang nagagamit na data.", "Mga wika sa payak na talaan"],"sn":["A4 PDF · Runyorwa rwakareruka", "Sarudza mutauro kuti uwane zvinhu zvinodhindwa mahara paA4 uye udhawunirodhe PDF uchishandisa data shoma.", "Mitauro iri murunyorwa rwakareruka"],"mg":["A4 PDF · Lisitra tsotra", "Misafidiana fiteny hahitana fitaovana A4 maimaim-poana sy hisintonana PDF mitsitsy angona.", "Fitenin’ny lisitra tsotra"],"ml":["A4 PDF · ലളിത പട്ടിക", "സൗജന്യ A4 താളുകൾ കണ്ടെത്താനും കുറഞ്ഞ ഡാറ്റയിൽ ഡൗൺലോഡ് ചെയ്യാനും ഭാഷ തിരഞ്ഞെടുക്കുക.", "ലളിത പട്ടികയുടെ ഭാഷകൾ"],"or":["A4 PDF · ସରଳ ତାଲିକା", "ମାଗଣା A4 ସାମଗ୍ରୀ ଖୋଜିବା ଓ ଅଳ୍ପ ଡାଟାରେ ଡାଉନଲୋଡ୍ କରିବା ପାଇଁ ଭାଷା ବାଛନ୍ତୁ।", "ସରଳ ତାଲିକାର ଭାଷାଗୁଡ଼ିକ"],"uk":["PDF A4 · Текстовий каталог","Виберіть мову, щоб знайти безкоштовні матеріали A4 та завантажити PDF для друку.","Мови каталогу"],"vi":["PDF A4 · Danh mục ít tốn dữ liệu","Chọn ngôn ngữ để tìm tài liệu A4 miễn phí và tải PDF để in.","Ngôn ngữ trong danh mục"],"th":["PDF ขนาด A4 · รายการแบบประหยัดข้อมูล","เลือกภาษาเพื่อดูสื่อ A4 ฟรีและดาวน์โหลด PDF สำหรับพิมพ์","ภาษาที่มีในรายการ"],"km":["PDF ទំហំ A4 · បញ្ជីសន្សំទិន្នន័យ","ជ្រើសភាសា ដើម្បីរកឯកសារ A4 ឥតគិតថ្លៃ និងទាញយក PDF សម្រាប់បោះពុម្ព។","ភាសាដែលមានក្នុងបញ្ជី"],"si":["A4 PDF · අඩු දත්ත ලැයිස්තුව","භාෂාවක් තෝරා නොමිලේ A4 ද්‍රව්‍ය බලන්න සහ මුද්‍රණයට PDF බාගන්න.","ලැයිස්තුවේ ඇති භාෂා"]})[local()] || englishTextCatalogue;
   if(catalogueLabel) catalogueLabel.textContent=textCatalogue[0];
   if(catalogueHelp) catalogueHelp.textContent=textCatalogue[1];
   if(catalogueLanguages) catalogueLanguages.setAttribute('aria-label',textCatalogue[2]);
@@ -412,7 +412,8 @@ const pagingLabels=Object.freeze({
   id:["Tampilkan lebih banyak", "Menampilkan {shown} dari {total}"],
   ceb:["Ipakita pa", "Gipakita ang {shown} sa {total}"],
   om:["Dabalataan agarsiisi", "{total} keessaa {shown} agarsiifamaa jiru"],
-  so:["Muuji kuwo kale", "{total} ka mid ah, {shown} ayaa muuqda"]
+  so:["Muuji kuwo kale", "{total} ka mid ah, {shown} ayaa muuqda"],
+  zu:["Bonisa okwengeziwe", "Kuboniswa {shown} / {total}"]
 });
 let pageView=null, pageList=[], pageShown=0;
 const moreObserver=typeof IntersectionObserver==='function' && moreButton
