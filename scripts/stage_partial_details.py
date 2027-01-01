@@ -1,4 +1,4 @@
-"""Stage reviewed short-form detail pages for two existing supplementary editions."""
+"""Stage reviewed short-form detail pages for three existing supplementary editions."""
 import hashlib
 import json
 import re
@@ -15,9 +15,10 @@ CORE = ("en", "zh", "fr", "es", "sw", "pt", "ar")
 TARGETS = {
     "ceb": ("ceb-Latn", "Sinugbuanong Binisaya", "Pinulongan", "I-download ang PDF", "6e34f4531644fb80904d22ebfacbb0d14f329a58875244c2d31487e969aa95aa"),
     "so": ("so-Latn", "Af-Soomaali", "Luqad", "Soo dejiso PDF", "efb47615d8f2dae14a2cebe568641b2fb43d06bd2fac5f191086457427b30096"),
+    "th": ("th", "ไทย", "ภาษา", "ดาวน์โหลด PDF", "d1dd2cbed394507d7039ba3e327ac90ab9612178df6b7947922782173b6fe788"),
 }
 ROUTES = {k: f"works/{WORK}/{k}/" for k in (*CORE, *TARGETS)}
-ALTS = {k: ROUTES[k] for k in (*CORE, "so")}
+ALTS = {k: ROUTES[k] for k in (*CORE, "so", "th")}
 LIC = "https://creativecommons.org/publicdomain/zero/1.0/"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 UP = "../../../"
@@ -39,6 +40,10 @@ def check_row(row, locale):
             and row["preview_pages"] == [prefix + "page-01.webp"], "Wrong asset route")
     require(row["title"].strip() and row["summary"].strip()
             and "work" not in row, "Invalid row / already linked")
+    if locale == "th":
+        require(row["category"] == "02-games-and-cards" and row["title"] == "บิงโกสัญลักษณ์บนกระดาษ"
+                and row["summary"] == "ฟังคำใบ้ หารูปที่ตรงกัน แล้วช่วยกันทำให้ครบหนึ่งแถว ไม่ต้องตัด"
+                and row["instructions"] == "A4 · ขนาดจริง · หน้าเดียว", "Unreviewed Thai bingo row")
 
 def path(site, rel):
     p = site / rel
@@ -74,26 +79,28 @@ def detail(locale, row, copy, tracker):
     route = ROUTES[locale]
     exact = ORIGIN + route
     hd = row["preview_pages"][0]
+    title = copy.get("seo_title", row["title"])
+    extra = f"<li>{h(copy['facts'])}</li>" if "facts" in copy else ""
     menu = (f'<details class="page-tool page-lang"><summary>{GLOBE}<span>{langlabel} · '
             f'<bdi lang="{tag}">{native}</bdi></span></summary><nav class="page-tool-panel" '
             f'aria-label="{langlabel}">' + ''.join(language_link(k, locale) for k in ROUTES)
             + '</nav></details>')
     rules = "".join(f"<li>{h(s)}</li>" for s in copy["rules"])
     body = f"""<header class="discovery-bar"><a class="brand" href="{UP}?lang={locale}">awesome-A4</a><a class="quiet" href="{UP}language-pilots/{locale}/">{h(copy['back'])}</a><div class="page-tool-group">{menu}</div></header>
-<article><h1>{h(row['title'])}</h1><p class="discovery-lead">{h(row['summary'])}</p><ul class="discovery-facts"><li>{h(row['instructions'])}</li></ul>
+<article><h1>{h(title)}</h1><p class="discovery-lead">{h(row['summary'])}</p><ul class="discovery-facts"><li>{h(row['instructions'])}</li>{extra}</ul>
 <div class="discovery-actions"><a class="primary" href="{UP + row['pdf']}" download>{download} · <bdi>{row['pdf_kb']:.0f} KiB</bdi></a></div>
 <figure class="discovery-preview"><a href="{UP + hd}"><img width="311" height="440" src="{UP + row['preview']}" alt="{h(row['title'])}" loading="lazy" decoding="async"></a><figcaption><a href="{UP + hd}">{h(copy['preview'])}</a></figcaption></figure>
 <section><h2>{h(copy['how'])}</h2><ol>{rules}</ol><p>{h(copy['test'])}</p><p>{h(copy['reuse'])}</p></section>
 <p class="discovery-credits">{h(copy['disclosure'])} · <a rel="license" href="{LIC}">CC0 1.0</a></p></article>"""
-    j = {"@context": "https://schema.org", "@type": "CreativeWork", "name": row["title"],
+    j = {"@context": "https://schema.org", "@type": "CreativeWork", "name": title,
          "description": row["summary"], "url": exact, "inLanguage": tag,
          "isAccessibleForFree": True, "license": LIC,
          "encoding": {"@type": "MediaObject", "contentUrl": ORIGIN + row["pdf"],
                       "encodingFormat": "application/pdf"}, "image": ORIGIN + hd}
     # Cebuano is a valid BCP47 tag but not a Google ISO639-1 hreflang code.
     # Keep its crawlable links without an incorrect Filipino/Tagalog mapping.
-    page = document(tag, route, row["title"], row["summary"], body,
-                    ALTS if locale == "so" else {}, UP, image=hd, structured=j)
+    page = document(tag, route, title, row["summary"], body,
+                    ALTS if locale in ALTS else {}, UP, image=hd, structured=j)
     return one(page, "a4-analytics.js?v=11", tracker)
 
 def link_core(page, locale):
@@ -105,7 +112,7 @@ def link_core(page, locale):
             and set(current_alts) == {(k, ORIGIN + ROUTES[k]) for k in CORE},
             "Original alternate set changed")
     anchor = '<meta property="og:type" content="website">'
-    page = one(page, anchor, f'<link rel="alternate" hreflang="so" href="{ORIGIN + ROUTES["so"]}">\n' + anchor)
+    page = one(page, anchor, ''.join(f'<link rel="alternate" hreflang="{k}" href="{ORIGIN + ROUTES[k]}">\n' for k in ("so", "th")) + anchor)
     anchor = '</nav></details><details class="page-tool page-share"'
     return one(page, anchor, ''.join(language_link(k, locale) for k in TARGETS) + anchor)
 
@@ -163,7 +170,7 @@ def prepare(site):
     for k in TARGETS:
         ET.SubElement(ET.SubElement(root, f"{{{NS}}}url"), f"{{{NS}}}loc").text = ORIGIN + ROUTES[k]
     changes[sitemap] = ET.tostring(root, encoding="utf-8", xml_declaration=True)
-    require(len(changes) == 14, "Unexpected candidate path count")
+    require(len(changes) == 17, "Unexpected candidate path count")
     from stage_reflection_details import extend
     from stage_bridge_details import extend as extend_bridge
     return extend_bridge(site, extend(site, changes))
