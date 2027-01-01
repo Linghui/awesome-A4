@@ -93,7 +93,12 @@ function verifyPages(dir = '') {
     const scripts = Array.from(html.matchAll(/<script\b[^>]*?\bsrc=["']([^"']*a4-analytics\.js[^"']*)["']/gi),
       m => new URL(m[1], home + rel).href);
     assert.equal(scripts.length, 1, 'Expected one tracker on ' + rel);
-    if (staged) assert.equal(scripts[0], home + tracker, 'Stale tracker on ' + rel);
+    // Legacy source pages have their tracker versions aligned by stage_download_analytics.
+    // The new isiZulu source must already reference the current tracker; the shipped
+    // site must match it on every PDF-bearing page.
+    if (staged || rel === 'language-pilots/zu/index.html') {
+      assert.equal(scripts[0], home + tracker, 'Stale tracker on ' + rel);
+    }
     pages++;
     for (const url of links) {
       const canonical = url.origin + url.pathname;
