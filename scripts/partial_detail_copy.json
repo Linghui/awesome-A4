@@ -1,0 +1,32 @@
+{
+  "ceb": {
+    "lang": "ceb-Latn",
+    "name": "Sinugbuanong Binisaya",
+    "how": "Unsaon pagdula",
+    "preview": "Tan-awa ang tibuok panid",
+    "back": "Koleksiyon sa Sinugbuanong Binisaya",
+    "reuse": "Dili kinahanglan guntingon. Aron magamit pag-usab ang tabla, sunda ang linya gamit ang tudlo imbes markahan kini, ug magkauban nga hinumdomi ang mga kuwadrado nga napili.",
+    "rules": [
+      "Pagpili og tigbasa. Basahon sa tigbasa ang mga timailhan sa kahon, sa bisan unsang han-ay, tagsa kausa. Sugdi sa timailhan 1 kon gusto ninyo.",
+      "Magkauban nga itudlo ang usa ka simbolo nga motakdo sa duha ka bahin sa timailhan. Pag-uyon una, dayon butangi og tsek gamit ang lapis. Kon dili mo magkauyon, basaha pag-usab ang timailhan.",
+      "Modaog mo nga magkauban kon tulo ka kuwadrado nga may tsek maghimo og tul-id nga linya nga pinahigda, patindog o pahilis. Pag-ilis og tigbasa sa sunod nga hugna."
+    ],
+    "test": "Unang pagsulay: “lingin nga may mga tuldok.” Itudlo ang lingin nga may mga tuldok, dili ang lingin nga may mga guhit.",
+    "disclosure": "Gihubad sa tabang sa AI; wala pa masusi sa mga tawo nga unang pinulongan ang Sinugbuanong Binisaya."
+  },
+  "so": {
+    "lang": "so-Latn",
+    "name": "Af-Soomaali",
+    "how": "Sida loo ciyaaro",
+    "preview": "Eeg bogga oo dhan",
+    "back": "Kaydka Af-Soomaaliga",
+    "reuse": "Looma baahna in la jaro. Si looxa mar kale loo isticmaalo, farta ku raaca xariiqda halkii aad calaamadayn lahaydeen; wada xusuusta sanduuqyada la doortay.",
+    "rules": [
+      "Doorta akhriye. Akhriyuhu tilmaamaha sanduuqa ku jira ayuu u akhriyaa sida uu rabo, mid kasta hal mar. Tilmaanta 1 ka bilaaba haddii aad rabtaan.",
+      "Wada tilmaama hal calaamad oo la mid ah labada qaybood ee tilmaanta. Marka aad isku raacdaan, qalin qori ku calaamadeeya ✓. Haddii aad isku raaci weydaan, tilmaanta mar kale akhriya.",
+      "Waad wada guulaysataan marka saddex sanduuq oo ✓ leh ay sameeyaan xariiq toosan oo jiifta, hoos u socota ama dadban. Akhriyaha beddela wareegga xiga."
+    ],
+    "test": "Isku-dayga koowaad: “goobo dhibco leh.” Farta ku fiiqa goobada dhibcaha leh, ee ha fiiqina goobada xariijimaha leh.",
+    "disclosure": "Waxaa lagu turjumay caawinta AI; weli qof Af-Soomaaligu afkiisa hooyo yahay dib uma eegin."
+  }
+}

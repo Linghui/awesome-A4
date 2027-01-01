@@ -87,6 +87,7 @@ def stage_pages_gallery(repo):
     # a local second invocation can overwrite an independent staged file.
     from check_gallery_v1 import check
     from stage_gallery_v1 import stage
+    from stage_partial_details import stage as stage_details, rollback as rollback_details
 
     outputs = [repo / name for name in
                ("gallery-data-v1", "gallery-player-v1.js", "gallery-chrome-v1.js", "language-gallery")]
@@ -95,10 +96,16 @@ def stage_pages_gallery(repo):
             raise ValueError(f"Refusing to overwrite gallery output: {output.name}")
     index = repo / "index.html"
     eager_home = index.read_bytes()
+    detail_originals = {}
     try:
         stage(repo)
         manifest = check(repo)
+        detail_originals = stage_details(repo)
+        manifest = check(repo)
+        stage_download_analytics(repo)
     except Exception:
+        if detail_originals:
+            rollback_details(detail_originals)
         for output in outputs:
             if output.is_dir() and not output.is_symlink():
                 shutil.rmtree(output)
