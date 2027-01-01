@@ -1,4 +1,4 @@
-"""Add reviewed crawlable details for an existing Tamil four-box story worksheet.
+"""Add reviewed crawlable details for existing Tamil and Indonesian four-box story worksheets.
 
 Only staged Pages files are planned; existing PDFs and unrelated routes are
 unchanged. All paths and byte/summary identities fail closed before writes.
@@ -16,17 +16,29 @@ from stage_partial_gallery_locales import pilot_items
 
 WORK = "one-story-four-windows"
 CATEGORY = "08-art-and-mindfulness"
-# Same existing Tamil PDF. Only page guide, metadata and navigation are new.
+# Same existing Tamil and Indonesian PDFs. Only page guide, metadata and navigation are new.
 TARGETS = {
     "ta": ("தமிழ்", "மொழி", "PDF-ஐப் பதிவிறக்கவும்", "பிற தமிழ் அச்சுப் பொருட்கள்", "முன்னோட்டத்தைப் பெரிதாகப் பார்க்கவும்",
            "நான்கு படங்களில் கதையை மீண்டும் சொல்லும் பயிற்சி — இலவச A4 PDF", "AI உதவியுடன் மொழிபெயர்க்கப்பட்டது; தமிழைத் தாய்மொழியாகக் கொண்ட ஒருவரால் இன்னும் சரிபார்க்கப்படவில்லை.",
            "3c166ebccd9761846d5b72760d2b44806a4f4fc74188e428460456256a418db4", "6bef4a4fc098888d6c57fa822bff7a8e0d7662980e6843deb031731baf92df5b"),
+    "id": ("Bahasa Indonesia", "Bahasa", "Unduh PDF", "Lembar cetak lain dalam bahasa Indonesia", "Perbesar pratinjau",
+           "Menceritakan Kembali Kisah dalam Empat Gambar – Lembar A4 Gratis",
+           "Diterjemahkan dengan bantuan AI; belum ditinjau oleh penutur asli bahasa Indonesia.",
+           "feb7121475f41a02f71739e87b3065b28aab26da276ab2e59e3d1b1b4829de07", "dcab3987acde68738d9c690dd846ce57a4971cca6894dcbf9002301fc73e607b"),
 }
-GUIDE = ("பயன்படுத்துவது எப்படி", (
+GUIDE = {"ta": ("பயன்படுத்துவது எப்படி", (
     "உண்மையில் நடந்த ஒரு சாதாரண நிகழ்வைத் தேர்ந்தெடுக்கவும். தனிப்பட்ட அல்லது பகிர விரும்பாத அனுபவங்களைச் சொல்ல வேண்டியதில்லை.",
     "தொடக்கம், மாற்றம், ஒருவர் செய்த செயல், முடிவு ஆகியவற்றை நான்கு பெட்டிகளில் வரையவும். சொற்களை எழுத வேண்டாம்.",
     "உங்கள் படங்களைப் பார்த்துக் கதையைச் சொல்லுமாறு ஒரு நண்பரிடம் கேளுங்கள். இருவரின் கதைகளையும் ஒப்பிடுங்கள். பேச விரும்பாவிட்டால் உங்கள் முறையைத் தவிர்க்கலாம்.",
-))
+)), "id": ("Cara menggunakan", (
+    "Pilih peristiwa sehari-hari yang benar-benar terjadi, seperti berjalan-jalan atau bermain. Tidak perlu mengungkap informasi pribadi atau pengalaman yang tidak ingin dibagikan.",
+    "Gambarkan awal, perubahan, tindakan seseorang, dan akhir peristiwa dalam empat kotak. Gunakan gambar saja, tanpa kata-kata.",
+    "Mintalah teman menceritakan kembali peristiwa itu berdasarkan gambarmu, lalu bandingkan kedua cerita. Siapa pun boleh melewati giliran jika tidak ingin bercerita.",
+))}
+ROW_COPY = {
+    "ta": ("ஒரு கதை, நான்கு படங்கள்", "A4 · உண்மை அளவு · ஒரு பக்கம்"),
+    "id": ("Satu cerita, empat gambar", "A4 · Ukuran sebenarnya · Satu halaman"),
+}
 ROUTES = {k: f"works/{WORK}/{k}/" for k in (*CORE, *TARGETS)}
 
 def check_row(row, locale):
@@ -37,7 +49,7 @@ def check_row(row, locale):
             and row["preview"] == prefix + "thumb.webp"
             and row["preview_pages"] == [prefix + "page-01.webp"], "Wrong story asset path")
     require(row["title"].strip() and row["summary"].strip() and row["instructions"].strip()
-            and row["title"] == "ஒரு கதை, நான்கு படங்கள்" and row["instructions"] == "A4 · உண்மை அளவு · ஒரு பக்கம்"
+            and (row["title"], row["instructions"]) == ROW_COPY[locale]
             and "work" not in row and hashlib.sha256(row["summary"].encode()).hexdigest() == TARGETS[locale][-1],
             "Unreviewed or linked story row")
 
@@ -53,7 +65,7 @@ def detail(locale, row, tracker):
     menu = (f'<details class="page-tool page-lang"><summary>{GLOBE}<span>{h(label)} · '
             f'<bdi lang="{locale}">{h(name)}</bdi></span></summary><nav class="page-tool-panel" '
             f'aria-label="{h(label)}">' + ''.join(link(k,locale) for k in ROUTES) + '</nav></details>')
-    guide = "<section><h2>" + h(GUIDE[0]) + "</h2><ol>" + "".join(f"<li>{h(step)}</li>" for step in GUIDE[1]) + "</ol></section>"
+    guide = "<section><h2>" + h(GUIDE[locale][0]) + "</h2><ol>" + "".join(f"<li>{h(step)}</li>" for step in GUIDE[locale][1]) + "</ol></section>"
     body = f"""<header class="discovery-bar"><a class="brand" href="{UP}?lang={locale}">awesome-A4</a><a class="quiet" href="{UP}language-pilots/{locale}/">{h(back)}</a><div class="page-tool-group">{menu}</div></header>
 <article><h1>{h(title)}</h1><p class="discovery-lead">{h(row['summary'])}</p><ul class="discovery-facts"><li>{h(row['instructions'])}</li></ul>
 <div class="discovery-actions"><a class="primary" href="{UP+row['pdf']}" download>{h(download)} · <bdi>{row['pdf_kb']:.0f} KiB</bdi></a></div>
@@ -66,7 +78,7 @@ def detail(locale, row, tracker):
 
 def validate_dir(text, locale, row):
     parsed = _PilotLinks(text)
-    require(parsed.lang == locale and not parsed.noindex and parsed.canonicals == [ORIGIN+f"language-pilots/{locale}/"],"Wrong or hidden story directory")
+    require(parsed.lang == ("id-Latn" if locale=="id" else locale) and not parsed.noindex and parsed.canonicals == [ORIGIN+f"language-pilots/{locale}/"],"Wrong or hidden story directory")
     chunks = [m for m in re.finditer(r"<article>(.*?)</article>",text,re.S) if f'href="assets/{WORK}.pdf"' in m.group()]
     require(len(chunks)==1,"Missing/duplicate story directory article")
     m=chunks[0]; anchor=f'<h2>{h(row["title"])}</h2>'
@@ -110,7 +122,7 @@ def extend(site, earlier):
         require(len(legacy)==1 and (row["title"],row["summary"])==(legacy[0]["h2"],legacy[0]["p"]),"Bridge directory/shard mismatch")
         b=path(site,row["pdf"]).read_bytes()
         require(b[:5]==b"%PDF-" and hashlib.sha256(b).hexdigest()==TARGETS[locale][-2] and abs(row["pdf_kb"]-round(len(b)/1024,2))<.0051,"Reviewed story PDF changed")
-        for rel,sz in ((row["preview"],(311,440)),(row["preview_pages"][0],(1240,1754))):
+        for rel,sz in ((row["preview"],(311,440)),(row["preview_pages"][0],(1241 if locale=="id" else 1240,1754))):
             with Image.open(path(site,rel)) as im:
                 require(im.format=="WEBP" and im.size==sz,"Wrong story preview size/format");im.load()
         out=site/ROUTES[locale]/"index.html"
@@ -124,5 +136,5 @@ def extend(site, earlier):
     for locale in TARGETS: ET.SubElement(ET.SubElement(root,f"{{{NS}}}url"),f"{{{NS}}}loc").text=ORIGIN+ROUTES[locale]
     put(sitemap,ET.tostring(root,encoding="utf-8",xml_declaration=True))
     expected={site/ROUTES[l]/"index.html" for l in ROUTES}|{site/f"gallery-data-v1/{l}.json" for l in TARGETS}|{site/f"language-pilots/{l}/index.html" for l in TARGETS}|{sitemap}
-    require(touched==expected and len(touched)==11 and (not earlier or set(earlier)&touched=={sitemap}),"Unexpected story paths or overlap")
+    require(touched==expected and len(touched)==14 and (not earlier or set(earlier)&touched=={sitemap}),"Unexpected story paths or overlap")
     return changes
