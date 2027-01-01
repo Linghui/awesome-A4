@@ -2,6 +2,41 @@
 
 > 用一张纸，把知识和快乐分享给更多人。三档名单是候选，不是已上线语种或全球达标语种的最终统计。
 
+## 语言覆盖快照｜2027-01-01
+
+北京时间 14:21，匿名核对主页语言菜单、28 种补充语言公开目录和分片数据：**497 件独立作品、35 种可选语言、7 种全量覆盖、28 种部分覆盖**，合计 **638 份补充译本**。目前已开放的 28 种部分语言距离全量尚差 **13,278 份**（28 × 497 − 638）；这不包括尚未上线的其他候选语言。新上线七份试印检查表的 PDF、预览及 50 mm 标尺均已在线验证。只统计实际公开版本，不计草稿、英文回退或翻译为新增独立作品；不等同母语审校或实物试印。三档里程碑均未达成。
+
+| 同一首页语言菜单 | 已上架作品 / 全库 |
+| --- | ---: |
+| [尼泊尔语](https://linghui.github.io/awesome-A4/?lang=ne) | 33 / 497 |
+| [豪萨语（拉丁字母）](https://linghui.github.io/awesome-A4/?lang=ha) | 33 / 497 |
+| [阿姆哈拉语](https://linghui.github.io/awesome-A4/?lang=am) | 33 / 497 |
+| [孟加拉语](https://linghui.github.io/awesome-A4/?lang=bn) | 33 / 497 |
+| [乌尔都语](https://linghui.github.io/awesome-A4/?lang=ur) | 33 / 497 |
+| [泰米尔语](https://linghui.github.io/awesome-A4/?lang=ta) | 23 / 497 |
+| [泰卢固语](https://linghui.github.io/awesome-A4/?lang=te) | 23 / 497 |
+| [爪哇语（拉丁字母）](https://linghui.github.io/awesome-A4/?lang=jv) | 23 / 497 |
+| [马拉地语](https://linghui.github.io/awesome-A4/?lang=mr) | 23 / 497 |
+| [古吉拉特语](https://linghui.github.io/awesome-A4/?lang=gu) | 23 / 497 |
+| [卡纳达语](https://linghui.github.io/awesome-A4/?lang=kn) | 23 / 497 |
+| [印地语](https://linghui.github.io/awesome-A4/?lang=hi) | 23 / 497 |
+| [阿萨姆语](https://linghui.github.io/awesome-A4/?lang=as) | 23 / 497 |
+| [迈蒂利语](https://linghui.github.io/awesome-A4/?lang=mai) | 23 / 497 |
+| [泰语](https://linghui.github.io/awesome-A4/?lang=th) | 23 / 497 |
+| [越南语](https://linghui.github.io/awesome-A4/?lang=vi) | 23 / 497 |
+| [乌克兰语](https://linghui.github.io/awesome-A4/?lang=uk) | 23 / 497 |
+| [高棉语](https://linghui.github.io/awesome-A4/?lang=km) | 23 / 497 |
+| [僧伽罗语](https://linghui.github.io/awesome-A4/?lang=si) | 23 / 497 |
+| [奥里亚语](https://linghui.github.io/awesome-A4/?lang=or) | 23 / 497 |
+| [马拉雅拉姆语](https://linghui.github.io/awesome-A4/?lang=ml) | 23 / 497 |
+| [菲律宾语](https://linghui.github.io/awesome-A4/?lang=fil) | 15 / 497 |
+| [马拉加斯语](https://linghui.github.io/awesome-A4/?lang=mg) | 15 / 497 |
+| [绍纳语](https://linghui.github.io/awesome-A4/?lang=sn) | 15 / 497 |
+| [印度尼西亚语](https://linghui.github.io/awesome-A4/?lang=id) | 15 / 497 |
+| [宿务语](https://linghui.github.io/awesome-A4/?lang=ceb) | 15 / 497 |
+| [奥罗莫语](https://linghui.github.io/awesome-A4/?lang=om) | 15 / 497 |
+| [索马里语](https://linghui.github.io/awesome-A4/?lang=so) | 15 / 497 |
+
 ## 语言覆盖快照｜2026-12-16
 
 北京时间 20:00，匿名核对 24 种语言对应的公开目录：**497 件独立作品、7 种全量覆盖、17 种部分覆盖**。七种完整语言的作品 ID 一致，部分目录合计 **213 份补充译本**。只计该语言实际发布的印件，不将译本、英文回退或草稿计为新增作品。目录核对不等于每份印件已实物试印或母语审校。三个里程碑均未完成。
