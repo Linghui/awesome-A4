@@ -4,6 +4,45 @@
 
 <a id="latest-live-coverage"></a>
 
+## 语言覆盖快照｜2027-01-02 07:26
+
+北京时间 07:26 匿名核对首页选择器及全部 39 语公开目录分片：**497 件独立作品、39 种可选语言、7 种全量覆盖、32 种部分覆盖**，共 **724 份补充译本**。32 种已开放部分语言距离全量仍差 **15,180 份**（32 × 497 − 724），不含尚未上线的语言。仅统计实际公开目录中具有该语言 PDF 的版本；不等同实物试印、母语审验或新增独立作品。三档里程碑均未完成。
+
+| 同一首页语言菜单 | 已上架作品 / 全库 |
+| --- | ---: |
+| [Sepedi](https://linghui.github.io/awesome-A4/?lang=nso) | 3 / 497 |
+| [Afrikaans](https://linghui.github.io/awesome-A4/?lang=af) | 3 / 497 |
+| [isiXhosa](https://linghui.github.io/awesome-A4/?lang=xh) | 5 / 497 |
+| [isiZulu](https://linghui.github.io/awesome-A4/?lang=zu) | 5 / 497 |
+| [Af-Soomaali](https://linghui.github.io/awesome-A4/?lang=so) | 24 / 497 |
+| [Afaan Oromoo](https://linghui.github.io/awesome-A4/?lang=om) | 24 / 497 |
+| [Sinugbuanong Binisaya](https://linghui.github.io/awesome-A4/?lang=ceb) | 24 / 497 |
+| [Bahasa Indonesia](https://linghui.github.io/awesome-A4/?lang=id) | 24 / 497 |
+| [Filipino](https://linghui.github.io/awesome-A4/?lang=fil) | 24 / 497 |
+| [chiShona](https://linghui.github.io/awesome-A4/?lang=sn) | 24 / 497 |
+| [Malagasy](https://linghui.github.io/awesome-A4/?lang=mg) | 24 / 497 |
+| [മലയാളം](https://linghui.github.io/awesome-A4/?lang=ml) | 23 / 497 |
+| [ଓଡ଼ିଆ](https://linghui.github.io/awesome-A4/?lang=or) | 23 / 497 |
+| [Українська](https://linghui.github.io/awesome-A4/?lang=uk) | 24 / 497 |
+| [Tiếng Việt](https://linghui.github.io/awesome-A4/?lang=vi) | 24 / 497 |
+| [සිංහල](https://linghui.github.io/awesome-A4/?lang=si) | 23 / 497 |
+| [ភាសាខ្មែរ](https://linghui.github.io/awesome-A4/?lang=km) | 23 / 497 |
+| [ภาษาไทย](https://linghui.github.io/awesome-A4/?lang=th) | 23 / 497 |
+| [नेपाली](https://linghui.github.io/awesome-A4/?lang=ne) | 33 / 497 |
+| [Hausa](https://linghui.github.io/awesome-A4/?lang=ha) | 33 / 497 |
+| [አማርኛ](https://linghui.github.io/awesome-A4/?lang=am) | 33 / 497 |
+| [বাংলা](https://linghui.github.io/awesome-A4/?lang=bn) | 33 / 497 |
+| [اردو](https://linghui.github.io/awesome-A4/?lang=ur) | 33 / 497 |
+| [தமிழ்](https://linghui.github.io/awesome-A4/?lang=ta) | 23 / 497 |
+| [తెలుగు](https://linghui.github.io/awesome-A4/?lang=te) | 23 / 497 |
+| [Basa Jawa (Latin)](https://linghui.github.io/awesome-A4/?lang=jv) | 24 / 497 |
+| [मराठी](https://linghui.github.io/awesome-A4/?lang=mr) | 24 / 497 |
+| [ગુજરાતી](https://linghui.github.io/awesome-A4/?lang=gu) | 24 / 497 |
+| [ಕನ್ನಡ](https://linghui.github.io/awesome-A4/?lang=kn) | 23 / 497 |
+| [অসমীয়া](https://linghui.github.io/awesome-A4/?lang=as) | 23 / 497 |
+| [मैथिली](https://linghui.github.io/awesome-A4/?lang=mai) | 24 / 497 |
+| [हिंदी](https://linghui.github.io/awesome-A4/?lang=hi) | 24 / 497 |
+
 ## 语言覆盖快照｜2027-01-01 20:46
 
 北京时间 20:46，匿名核对首页选择器、30 种补充语言公开目录和分片数据：**497 件独立作品、37 种可选语言、7 种全量覆盖、30 种部分覆盖**，合计 **700 份补充译本**。已开放的部分语言距全量尚差 **14,210 份**（30 × 497 − 700）；尚未上线的候选不在此数内。祖鲁语与科萨语各三份真实 PDF、预览及统一菜单已通过线上核验。仅计可下载实际出版版本，不计草稿、英文回退或新增独立作品；不代表母语或实物试印。三档里程碑均未完成。
@@ -233,7 +272,7 @@
 | `ne` | 尼泊尔语 | Nepali | 2,173.5 | 首批；另有普查母语人数下界 |
 | `mai` | 迈蒂利语 | Maithili | 2,033.3 | 待证据复核 |
 | `ro` | 罗马尼亚语 | Romanian | 2,004.4 | 待证据复核 |
-| `ny` | 齐切瓦语 | Nyanja | 1,885.6 | 待证据复核 |
+| `ny` | 齐切瓦语 | Nyanja / Chichewa | 1,885.6 | [马拉维 1998 普查表 7](https://nsomalawi.mw/wp-content/uploads/2026/12/Malawi-Population-and-Housing-Census-1998-Final-Census-Results-full.pdf#page=102)：5,679,482 人主要家庭交流语言为 Chichewa（历史达门槛，非当前全球 L1+L2）；Chewa/Nyanja 同一 ISO 代码，地区形式及现时人数待核。未上线。 |
 | `so` | 索马里语 | Somali | 1,863.1 | 待证据复核 |
 | `as` | 阿萨姆语 | Assamese | 1,831.9 | 待证据复核 |
 | `mad` | 马都拉语 | Madurese | 1,776.3 | 待证据复核 |

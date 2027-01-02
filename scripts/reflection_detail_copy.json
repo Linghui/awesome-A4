@@ -148,5 +148,35 @@
       ]
     ],
     "disclosure": "Bản dịch có hỗ trợ của mô hình ngôn ngữ; chưa được người nói tiếng Việt bản ngữ rà soát."
+  },
+  "af": {
+    "lang": "af-Latn",
+    "name": "Afrikaans",
+    "how": "Dink 'n bietjie nadat jy gelees het",
+    "preview": "Bekyk die hele bladsy",
+    "back": "Gratis A4-drukmateriaal in Afrikaans",
+    "lead": "Kies 'n kaartjie. Skryf of teken. Deel net as jy wil.",
+    "instructions": "Druk een A4-vel op werklike grootte (100%), enkelsydig in swart en wit. Knip langs die strepieslyne en kies 'n kaartjie nadat jy gelees het.",
+    "example": "Voorbeeld: Mia los haar rooi serp op die bankie. Dié besonderheid laat my dink dat sy haastig vertrek het.",
+    "label": "Titel van wat jy gelees het (opsioneel)",
+    "cards": [
+      [
+        "Let op 'n besonderheid",
+        "Watter klein besonderheid het jy opgemerk? Wat het dit vir jou gesê?"
+      ],
+      [
+        "Onthou 'n woord",
+        "Skryf 'n woord wat jy wil onthou. Wat kan dit hier beteken?"
+      ],
+      [
+        "Vra 'n vraag",
+        "Wat sou jy 'n karakter of die skrywer vra? Hoekom?"
+      ],
+      [
+        "Lê 'n verband",
+        "Waaraan laat dit jou dink? Teken of skryf die verband."
+      ]
+    ],
+    "disclosure": "Met hulp van KI vertaal; nog nie deur 'n moedertaalspreker nagegaan nie."
   }
 }
