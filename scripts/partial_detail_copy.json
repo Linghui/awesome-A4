@@ -62,5 +62,21 @@
     ],
     "test": "Спробуйте: «круг із крапками». Покажіть на круг із крапками, а не на круг у смужку.",
     "disclosure": "Переклад створено за допомогою мовної моделі; носії української мови ще його не перевіряли."
+  },
+  "af": {
+    "lang": "af-Latn",
+    "name": "Afrikaans",
+    "seo_title": "Simboolbingo vir kinders – gratis A4-PDF",
+    "how": "Hoe om te speel",
+    "preview": "Bekyk die hele bladsy",
+    "back": "Afrikaanse drukmateriaal",
+    "reuse": "Moenie sny nie. Om die bord weer te gebruik, volg die lyn met 'n vinger eerder as om te merk, en hou saam tred met die gekose blokkies.",
+    "rules": [
+      "Kies iemand om die leidrade te lees. Die leser lees die leidrade in die blokkie in enige volgorde, elkeen een keer. Begin met leidraad 1 as julle wil.",
+      "Wys saam na die een simbool wat by albei dele van die leidraad pas. Stem saam en maak dan met 'n potlood 'n regmerkie. As julle verskil, lees die leidraad weer.",
+      "Julle wen saam wanneer drie blokkies met regmerkies 'n reguit lyn vorm: horisontaal, vertikaal of diagonaal. Ruil lesers in die volgende rondte."
+    ],
+    "test": "Probeer eers: “'n sirkel met kolletjies.” Wys na die sirkel met kolletjies, nie die sirkel met strepe nie.",
+    "disclosure": "Met hulp van KI vertaal; nog nie deur 'n moedertaalspreker nagegaan nie."
   }
 }
