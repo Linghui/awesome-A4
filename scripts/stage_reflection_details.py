@@ -1,4 +1,4 @@
-"""Add five reviewed reading-reflection details to the pending staged Pages plan."""
+"""Add six reviewed reading-reflection details to the pending staged Pages plan."""
 import hashlib
 import json
 import re
@@ -21,6 +21,7 @@ TARGETS = {
     "xh": ("xh-Latn", "isiXhosa", "Ulwimi", "Khuphela i-PDF", "Isikere nepeni", "a85bd4d35f6a209a4cfedc7f7bb7660682a63a0cb06ddc5d15e950164d4d3574"),
     "mg": ("mg-Latn", "Malagasy", "Fiteny", "Ampidino ny PDF", "Hety sy penina", "d6c7110b20a1330aaadb37980c2a27ac7f344bafeb75cf5f180452664abb600f"),
     "so": ("so-Latn", "Af-Soomaali", "Luqad", "Soo dejiso PDF", "Maqas iyo qalin", "ea4ee11feed27cdae270d5b0b7c0c66175ea635a6514e282cfaea4ce03f637cb"),
+    "af": ("af-Latn", "Afrikaans", "Taal", "Laai die PDF af", "Skêr en pen", "e34a801e66f6714e795b71c1ebeb21e2276bce559ae72cc99e7b279d96281cda"),
 }
 ROUTES = {k:f"works/{WORK}/{k}/" for k in (*CORE,*TARGETS)}
 # All additional languages have valid ISO 639-1 Google hreflang codes.
@@ -35,6 +36,10 @@ def check_row(row, locale):
             and row["preview_pages"] == [prefix + "page-01.webp"], "Wrong reflection asset route")
     require(row["title"].strip() and row["summary"].strip()
             and "work" not in row, "Invalid reflection row / already linked")
+    if locale == "af":
+        require(row["title"] == "Dink 'n bietjie nadat jy gelees het"
+                and row["summary"] == "Kies 'n kaartjie. Skryf of teken. Deel net as jy wil. · Druk een A4-vel op werklike grootte, enkelsydig in swart en wit. Knip langs die strepieslyne en kies 'n kaartjie nadat jy gelees het."
+                and row["instructions"] == "A4 · werklike grootte · een bladsy", "Unreviewed Afrikaans reflection row")
     if locale == "vi":
         require(row["title"] == "Thẻ suy ngẫm sau khi đọc"
                 and row["summary"] == "Cắt rời bốn thẻ để ghi lại một chi tiết, một từ mới, một câu hỏi hoặc một liên hệ từ bài đọc."
@@ -48,7 +53,7 @@ def language_link(k, current):
 
 def validate_dir(text, locale):
     parsed = _PilotLinks(text)
-    require(parsed.lang == {"mg":"mg","so":"so-Latn","zu":"zu-Latn","xh":"xh-Latn","vi":"vi"}[locale] and not parsed.noindex
+    require(parsed.lang == {"mg":"mg","so":"so-Latn","zu":"zu-Latn","xh":"xh-Latn","vi":"vi","af":"af-Latn"}[locale] and not parsed.noindex
             and parsed.canonicals == [ORIGIN + f"language-pilots/{locale}/"], "Wrong/not public reflection directory")
     chunks = list(re.finditer(r"<article>(.*?)</article>", text, re.S))
     target = [m for m in chunks if f'href="assets/{WORK}.pdf"' in m.group()]
@@ -164,7 +169,7 @@ def extend(site, bingo_changes, *, copies=None):
         ET.SubElement(ET.SubElement(root,f"{{{NS}}}url"),f"{{{NS}}}loc").text=ORIGIN+ROUTES[k]
     put(sitemap,ET.tostring(root,encoding="utf-8",xml_declaration=True))
     expected={site/ROUTES[k]/"index.html" for k in ROUTES} | {site/f"gallery-data-v1/{k}.json" for k in TARGETS} | {site/f"language-pilots/{k}/index.html" for k in TARGETS} | {sitemap}
-    require(touched==expected and len(touched)==23,"Unexpected reflection plan")
+    require(touched==expected and len(touched)==26,"Unexpected reflection plan")
     # The only overlap with bingo's plan is the Somali shard/directory and
     # sitemap. Preserve its already-planned alterations through pending reads.
     overlap=set(bingo_changes)&touched
