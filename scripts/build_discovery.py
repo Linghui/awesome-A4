@@ -235,6 +235,81 @@ STORY_PICTURE_GUIDE = {'en': ['Four-Box Picture Story Retelling Activity (Free A
          'اطلب من زميل أن يروي القصة بالنظر إلى الرسوم. قارنا الروايتين ولاحظا هل توضح الصور ترتيب الأحداث.',
          'في الأسرة أو مجموعة قراءة صغيرة، اختاروا حدثًا بسيطًا. لا يلزم مشاركة معلومات خاصة أو تجارب صعبة، ويمكن '
          'لأي شخص تجاوز دوره.']]}
+# Existing printable kit quality-control exercise: verified against all seven print editions.
+KIT_QA_GUIDE = {'en': ['Printable Kit Quality Check for Volunteers (Free A4 Worksheet)',
+        'A reusable, one-page A4 training activity for spotting missing and duplicate sheets before distributing '
+        'printed kits. Single-sided; no cutting needed.',
+        'How to check a printed kit',
+        ['In this exercise, a complete kit contains one guide, one game and one answer sheet. Look at the three '
+         'symbols and identify which illustrated kit has a repeated sheet and which type is missing.',
+         'Answer: Kit 2 repeats the game and is missing the answer sheet. Move one game sheet to the spare pile '
+         'in the exercise and replace it with the spare answer sheet. Check all three kits again. You can point '
+         'and explain rather than mark the sheet.',
+         'At a real print station, keep one verified kit as a reference. Before handing out each kit, check each '
+         'required sheet type, not only the total number of sheets.']],
+ 'zh': ['志愿者打印材料核对练习｜免费 A4 打印检查表',
+        '一张可重复使用的 A4 练习纸，帮助发放前识别成套材料中的重复页和缺页。单面打印，无需剪裁。',
+        '如何检查每一套打印材料',
+        ['本练习中，完整的一套材料应有说明页、游戏页和答案页各一张。看三个符号，找出图中哪一套有重复页、缺了哪一种。',
+         '参考答案：第2套重复了游戏页，缺少答案页。将其中一张游戏页放到备用区，补上备用答案页，再核对三套。只需指认和口述，不必在纸上做标记。',
+         '在实际打印点，保留一套已核对无误的材料作为样本。发放前逐种核对所有应有的页，不只数总张数。']],
+ 'fr': ['Contrôle des lots imprimés pour les bénévoles – fiche A4 gratuite',
+        'Une activité réutilisable sur une feuille A4 pour repérer les feuilles manquantes et les doublons avant '
+        'distribution. Recto seulement, sans découpe.',
+        'Comment vérifier chaque lot',
+        ['Dans cet exercice, un lot complet contient un guide, un jeu et une feuille de réponses. Observez les '
+         'trois symboles et trouvez le lot illustré qui contient un doublon. Quelle feuille manque ?',
+         'Corrigé : le lot 2 contient deux feuilles de jeu et aucune feuille de réponses. Remettez une feuille de '
+         'jeu en réserve et remplacez-la par la feuille de réponses disponible. Revérifiez les trois lots. Vous '
+         'pouvez montrer les feuilles et expliquer sans écrire sur la fiche.',
+         'Dans un point d’impression, gardez un lot vérifié comme modèle. Avant distribution, contrôlez chaque '
+         'type de feuille requis, pas seulement leur nombre total.']],
+ 'es': ['Control de paquetes impresos para voluntarios – ficha A4 gratuita',
+        'Una actividad reutilizable en una hoja A4 para detectar páginas repetidas o que faltan antes de repartir '
+        'materiales. Por una sola cara, sin recortar.',
+        'Cómo revisar cada paquete',
+        ['En este ejercicio, un paquete completo contiene una guía, un juego y una hoja de respuestas. Observa '
+         'los tres símbolos y señala qué paquete ilustrado tiene una hoja repetida. ¿Cuál falta?',
+         'Solución: en el paquete 2 se repite el juego y falta la hoja de respuestas. Pasa una hoja del juego a '
+         'la reserva y reemplázala por la hoja de respuestas de reserva. Vuelve a revisar los tres paquetes. '
+         'Puedes señalar las hojas y explicarlo sin marcar el papel.',
+         'En un punto de impresión real, guarda un paquete verificado como modelo. Antes de repartir, comprueba '
+         'cada tipo de hoja necesario, no solo el total.']],
+ 'sw': ['Ukaguzi wa vifurushi vilivyochapishwa kwa wajitoleaji – karatasi ya A4 bila malipo',
+        'Zoezi linaloweza kutumiwa tena kwenye karatasi moja ya A4, la kutambua karatasi zilizorudiwa au '
+        'zinazokosekana kabla ya kugawa vifurushi. Upande mmoja, hakuna haja ya kukata.',
+        'Jinsi ya kukagua kila kifurushi',
+        ['Katika zoezi hili, kifurushi kamili kina mwongozo mmoja, mchezo mmoja na karatasi moja ya majibu. '
+         'Angalieni alama tatu na onyesheni kifurushi kilicho na karatasi iliyorudiwa. Ni aina gani '
+         'inayokosekana?',
+         'Jibu: kifurushi cha 2 kina karatasi mbili za mchezo na hakina karatasi ya majibu. Wekeni karatasi moja '
+         'ya mchezo kwenye akiba na badilisheni na karatasi ya majibu ya akiba. Kagueni vifurushi vyote vitatu '
+         'tena. Mnaweza kuonyesha na kueleza bila kuweka alama kwenye karatasi.',
+         'Katika sehemu ya kuchapisha, wekeni kifurushi kimoja kilichokaguliwa kama mfano. Kabla ya kugawa, '
+         'kagueni kila aina ya karatasi inayohitajika, si jumla ya karatasi tu.']],
+ 'pt': ['Conferência de kits impressos para voluntários – atividade A4 gratuita',
+        'Uma atividade reutilizável em uma folha A4 para identificar páginas repetidas ou faltantes antes da '
+        'distribuição. Impressão de um só lado, sem recortar.',
+        'Como conferir cada kit',
+        ['Neste exercício, um kit completo contém um guia, um jogo e uma folha de respostas. Observe os três '
+         'símbolos e aponte o kit ilustrado que tem uma folha repetida. Qual tipo está faltando?',
+         'Resposta: o kit 2 tem duas folhas de jogo e nenhuma folha de respostas. Coloque uma folha de jogo na '
+         'reserva e substitua-a pela folha de respostas da reserva. Confira novamente os três kits. Você pode '
+         'apontar e explicar sem marcar o papel.',
+         'Em um ponto de impressão real, mantenha um kit conferido como modelo. Antes de distribuir, confira cada '
+         'tipo de folha necessário, não apenas o total.']],
+ 'ar': ['فحص الحزم المطبوعة للمتطوعين — ورقة عمل A4 مجانية',
+        'نشاط قابل لإعادة الاستخدام على ورقة A4 واحدة لاكتشاف الأوراق المكررة والناقصة قبل توزيع الحزم. الطباعة '
+        'على وجه واحد، ولا حاجة إلى القص.',
+        'كيفية فحص كل حزمة',
+        ['في هذا التمرين، تحتوي الحزمة الكاملة على دليل واحد ولعبة واحدة وورقة إجابات واحدة. لاحظ الرموز الثلاثة '
+         'وحدد الحزمة المرسومة التي تحتوي على ورقة مكررة. ما نوع الورقة الناقصة؟',
+         'الإجابة: تتكرر ورقة اللعبة في الحزمة 2، وتنقصها ورقة الإجابات. أعد ورقة لعبة واحدة إلى الاحتياط '
+         'واستبدلها بورقة الإجابات الاحتياطية. أعد فحص الحزم الثلاث. يمكنك الإشارة إلى الأوراق والشرح دون وضع '
+         'علامات على الورقة.',
+         'في مكان الطباعة الفعلي، احتفظ بحزمة جرى التحقق منها لتكون نموذجًا. قبل التوزيع، افحص كل نوع مطلوب من '
+         'الأوراق، لا العدد الإجمالي وحده.']]}
+
 # Existing Shisima paper game: verified seven-language rules from the actual print editions.
 SHISIMA_GUIDE = {'en': ['Shisima: Kenyan Two-Player Board Game (Free A4 PDF)',
         'Play a traditional game from the Tiriki community of western Kenya using a one-page printable A4 '
@@ -479,6 +554,10 @@ def build_discovery(root, catalog):
             elif (slug == "line-three-through-the-center-in-shisima" and
                     not universal and item.get("pages") == 1 and item.get("print_mode") == "single-sided"):
                 title, summary, heading, paragraphs = SHISIMA_GUIDE[lang]
+                guide = (heading, paragraphs)
+            elif (slug == "check-printed-kits-for-missing-and-duplicate-pages" and
+                    not universal and item.get("pages") == 1 and item.get("print_mode") == "single-sided"):
+                title, summary, heading, paragraphs = KIT_QA_GUIDE[lang]
                 guide = (heading, paragraphs)
             book[lang]=dict(path=f"works/{slug}/{lang}/",title=title,desc=summary, guide=guide,
                             instructions=instructions,pdf=pdf,image=image,universal=universal,
