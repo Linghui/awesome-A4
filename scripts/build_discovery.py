@@ -28,6 +28,14 @@ WORDS = {
     "pt": ["Ver detalhes","Catálogo simples","Compartilhar","Link copiado","Copie este link","Configurações de impressão","Fonte","Licença","Materiais A4 gratuitos para imprimir","Ver a galeria","PDF universal","Prévia do PDF","Retrato","Paisagem","Um lado","Frente e verso"],
     "ar": ["تفاصيل العمل","الفهرس المبسّط","مشاركة","تم نسخ الرابط","انسخ هذا الرابط","إعدادات الطباعة","المصدر","الترخيص","مواد مجانية للطباعة بحجم A4","تصفّح المعرض","ملف PDF عام","معاينة ملف PDF","عمودي","أفقي","وجه واحد","الوجهان"],
 }
+# Localized descriptions of the actual published sheet previews, limited to
+# visually verified work/locale pairs. Other previews retain their existing alt.
+PREVIEW_ALT = {
+    ("family-paper-symbol-bingo", "en"): "A 3 × 3 grid of circles, triangles and squares, with nine clues below the board on the same sheet.",
+    ("family-paper-symbol-bingo", "zh"): "由圆形、三角形和正方形组成的九宫格，同一张纸的棋盘下方列有九条线索。",
+    ("one-story-four-windows", "en"): "Four picture boxes for a real event: beginning, change, someone's action and ending.",
+    ("one-story-four-windows", "zh"): "四个空白画框，分别画出真实事件的开头、变化、人物的行动和结尾。",
+}
 READING_CIRCLE_LABEL = {
     "en": "Print a reading circle",
     "zh": "儿童共读：从一张纸开始",
@@ -587,7 +595,8 @@ def build_discovery(root, catalog):
             if v["guide"]:
                 heading, paragraphs = v["guide"]
                 text += f'<section><h2>{h(heading)}</h2><ol>' + "".join(f'<li>{h(line)}</li>' for line in paragraphs) + '</ol></section>'
-            preview=(f'<figure class="discovery-preview"><img src="{up}{h(v["image"])}" alt="{h(w[11])}" loading="lazy" decoding="async"></figure>' if v["image"] else "")
+            preview_alt = PREVIEW_ALT.get((slug, lang), w[11]) if not v["universal"] else w[11]
+            preview=(f'<figure class="discovery-preview"><img src="{up}{h(v["image"])}" alt="{h(preview_alt)}" loading="lazy" decoding="async"></figure>' if v["image"] else "")
             tools = page_tools(paths,lang,up,exact,v["title"])
             display_name=public_credits.get(slug)
             credit=(f'<p class="work-contributor"><span>{h(RECOGNITION[lang][0])}</span> '
