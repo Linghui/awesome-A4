@@ -78,5 +78,21 @@
     ],
     "test": "Probeer eers: “'n sirkel met kolletjies.” Wys na die sirkel met kolletjies, nie die sirkel met strepe nie.",
     "disclosure": "Met hulp van KI vertaal; nog nie deur 'n moedertaalspreker nagegaan nie."
+  },
+  "fil": {
+    "lang": "fil-Latn",
+    "name": "Filipino",
+    "seo_title": "Bingo ng mga simbolo para sa mga bata – libreng A4 PDF",
+    "how": "Paano maglaro",
+    "preview": "Tingnan ang buong pahina",
+    "back": "Mga mai-print na materyal sa Filipino",
+    "reuse": "Hindi kailangang gumupit. Para magamit muli ang tabla, sundan ang linya gamit ang daliri sa halip na markahan, at sama-samang tandaan ang mga napiling kahon.",
+    "rules": [
+      "Pumili ng tagabasa. Babasahin niya ang mga pahiwatig sa kahon sa anumang ayos, tig-iisang beses. Puwedeng magsimula sa pahiwatig 1.",
+      "Sabay na ituro ang iisang simbolong tumutugma sa dalawang bahagi ng pahiwatig. Magkasundo muna, saka lagyan ng tsek gamit ang lapis. Kung hindi magkasundo, basahin muli ang pahiwatig.",
+      "Sabay kayong panalo kapag tatlong kahong may tsek ang bumuo ng tuwid na linya: pahalang, patayo o pahilis. Magpalit ng tagabasa sa susunod na ikot."
+    ],
+    "test": "Unang subok: “bilog na may mga tuldok.” Ituro ang bilog na may mga tuldok, hindi ang bilog na may mga guhit.",
+    "disclosure": "Salin sa tulong ng AI; hindi pa nasusuri ng katutubong tagapagsalita."
   }
 }

@@ -18,6 +18,7 @@ TARGETS = {
     "th": ("th", "ไทย", "ภาษา", "ดาวน์โหลด PDF", "d1dd2cbed394507d7039ba3e327ac90ab9612178df6b7947922782173b6fe788"),
     "uk": ("uk", "Українська", "Мова", "Завантажити PDF", "48506943bd15fbbe8e320d5c5259966910f5b5decdf85cd1694e7fff934a67a8"),
     "af": ("af-Latn", "Afrikaans", "Taal", "Laai PDF af", "9ebefe7ee59234727bf50433acd67b44ef0fedaf746c3569e992d937b358698b"),
+    "fil": ("fil-Latn", "Filipino", "Wika", "I-download ang PDF", "8769e9efb8992f2ef54aed469441385b22868ee09d2243cce0691adc0d0d2d87"),
 }
 ROUTES = {k: f"works/{WORK}/{k}/" for k in (*CORE, *TARGETS)}
 ALTS = {k: ROUTES[k] for k in (*CORE, "so", "th", "uk", "af")}
@@ -42,6 +43,10 @@ def check_row(row, locale):
             and row["preview_pages"] == [prefix + "page-01.webp"], "Wrong asset route")
     require(row["title"].strip() and row["summary"].strip()
             and "work" not in row, "Invalid row / already linked")
+    if locale == "fil":
+        require(row["category"] == "02-games-and-cards" and row["title"] == "Bingo ng mga Simbolo sa Papel"
+                and row["summary"] == "Makinig sa pahiwatig, hanapin ang simbolo at bumuo ng linya nang magkasama. · 2–4 manlalaro · edad 5 pataas kung may tagabasa · 5 minuto · I-print sa isang panig ng A4, itim at puti. Lapis ang kailangan; hindi kailangang gumupit."
+                and row["instructions"] == "A4 · Aktuwal na laki · Isang pahina", "Unreviewed Filipino bingo row")
     if locale == "af":
         require(row["category"] == "02-games-and-cards" and row["title"] == "Simboolbingo op papier"
                 and row["summary"] == "Luister na 'n leidraad, vind 'n simbool en maak saam 'n lyn. · 2–4 spelers · ouderdom 5+ met iemand wat lees · 5 minute · Moenie sny nie. Om die bord weer te gebruik, volg die lyn met 'n vinger eerder as om te merk, en hou saam tred met die gekose blokkies."
@@ -108,8 +113,8 @@ def detail(locale, row, copy, tracker):
          "isAccessibleForFree": True, "license": LIC,
          "encoding": {"@type": "MediaObject", "contentUrl": ORIGIN + row["pdf"],
                       "encodingFormat": "application/pdf"}, "image": ORIGIN + hd}
-    # Cebuano is a valid BCP47 tag but not a Google ISO639-1 hreflang code.
-    # Keep its crawlable links without an incorrect Filipino/Tagalog mapping.
+    # Cebuano and Filipino use valid three-letter BCP47 tags, not ISO639-1 hreflang codes.
+    # Keep crawlable navigation without assigning either language the Tagalog code.
     page = document(tag, route, title, row["summary"], body,
                     ALTS if locale in ALTS else {}, UP, image=hd, structured=j)
     return one(page, "a4-analytics.js?v=11", tracker)
@@ -181,7 +186,7 @@ def prepare(site):
     for k in TARGETS:
         ET.SubElement(ET.SubElement(root, f"{{{NS}}}url"), f"{{{NS}}}loc").text = ORIGIN + ROUTES[k]
     changes[sitemap] = ET.tostring(root, encoding="utf-8", xml_declaration=True)
-    require(len(changes) == 23, "Unexpected candidate path count")
+    require(len(changes) == 26, "Unexpected candidate path count")
     from stage_reflection_details import extend
     from stage_bridge_details import extend as extend_bridge
     from stage_story_tamil_detail import extend as extend_story_tamil
