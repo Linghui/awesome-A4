@@ -319,6 +319,76 @@ KIT_QA_GUIDE = {'en': ['Printable Kit Quality Check for Volunteers (Free A4 Work
          'الأوراق، لا العدد الإجمالي وحده.']]}
 
 # Existing Shisima paper game: verified seven-language rules from the actual print editions.
+CUBE_NET_GUIDE = {'en': ['Cube Nets Worksheet: Which Shapes Fold into a Cube? (Free A4 PDF)',
+        'Compare three flat designs, find two that fold into a cube without overlapping and identify opposite '
+        'faces. One black-and-white A4 sheet; cutting is optional.',
+        'How to explore the cube nets',
+        ['Print one A4 sheet at actual size, single-sided. For each drawing, imagine keeping square 3 still and '
+         'folding the other squares away from you along the dotted lines.',
+         'Choose two designs that form a cube without overlaps. Which face is opposite 3 in each? Which two flaps '
+         'cover the same place in the design that fails? Check the printed answers after trying.',
+         'Point to your answers to reuse the sheet, or optionally cut along the solid outer edges and fold along '
+         'the dotted lines. No glue is needed; hold the last faces together to check.']],
+ 'zh': ['立方体展开图练习：哪些图能折成立方体？｜免费 A4 PDF',
+        '比较三幅平面图，找出两幅能无重叠折成立方体的图，再判断相对的面。A4 黑白单面，可不剪裁。',
+        '如何探索立方体展开图',
+        ['用原尺寸单面打印一张 A4 纸。观察每幅图时，想象让 3 号格保持不动，沿虚线将其他格朝远离自己的方向折过去。',
+         '找出两幅能折成立方体且各面不重叠的图。哪一面与 3 相对？不能折成的图中，哪两片会叠在同一位置？先尝试，再核对纸上的参考答案。',
+         '可以指着图说答案，保留纸张供他人复用；也可以沿实线外边剪下，再沿虚线折叠。无需用胶，合上最后几片即可检查。']],
+ 'fr': ['Patrons de cube : lesquels se plient en cube ? – fiche A4 gratuite',
+        'Compare trois dessins, trouve deux patrons qui forment un cube sans faces superposées et repère les '
+        'faces opposées. Une feuille A4 en noir et blanc, avec découpe facultative.',
+        'Comment explorer les patrons de cube',
+        ['Imprime une feuille A4 à taille réelle, au recto. Pour chaque dessin, imagine que le carré 3 reste '
+         'immobile et plie les autres carrés vers l’arrière, en suivant les pointillés, loin de toi.',
+         'Choisis deux patrons qui forment un cube sans faces superposées. Quelle face est opposée au 3 ? Dans le '
+         'dessin qui ne marche pas, quels deux rabats occupent le même endroit ? Vérifie ensuite les réponses '
+         'imprimées.',
+         'Montre tes réponses du doigt pour conserver la feuille, ou découpe les contours en traits pleins puis '
+         'plie sur les pointillés. Pas besoin de colle : maintiens les dernières faces ensemble pour vérifier.']],
+ 'es': ['Desarrollos planos del cubo: ¿cuáles forman un cubo? – ficha A4 gratis',
+        'Compara tres desarrollos planos, encuentra dos que formen cubos sin superponer caras e identifica las '
+        'caras opuestas. Una hoja A4 en blanco y negro; recortar es opcional.',
+        'Cómo explorar los desarrollos del cubo',
+        ['Imprime una hoja A4 a tamaño real por una sola cara. En cada dibujo, imagina que la casilla 3 queda '
+         'fija y dobla las demás alejándolas de ti por las líneas punteadas.',
+         'Elige dos diseños que formen un cubo sin superponer caras. ¿Qué cara queda frente al 3? En el diseño '
+         'que no funciona, ¿qué dos aletas ocupan el mismo lugar? Después de intentarlo, comprueba las soluciones '
+         'impresas.',
+         'Señala las respuestas para reutilizar la hoja, o recorta opcionalmente por el contorno continuo y dobla '
+         'por las líneas punteadas. No hace falta pegamento; sujeta las últimas caras juntas para comprobar.']],
+ 'sw': ['Michoro ya mchemraba: ipi inaweza kukunjwa? – PDF A4 bila malipo',
+        'Linganisha michoro mitatu, tafuta miwili inayounda mchemraba bila nyuso kufunikana, kisha tambua nyuso '
+        'za mkabala. Karatasi moja ya A4, nyeusi na nyeupe; si lazima kukata.',
+        'Jinsi ya kuchunguza michoro ya mchemraba',
+        ['Chapisha karatasi moja ya A4 kwa ukubwa halisi, upande mmoja. Kwa kila mchoro, wazia kuwa kisanduku '
+         'chenye 3 hakisogei. Kunja visanduku vingine kuelekea mbali nawe kwenye mistari ya nukta.',
+         'Chagua michoro miwili inayounda mchemraba bila nyuso kufunikana. Ni uso gani ulio mkabala wa 3? Kwenye '
+         'mchoro usiofanikiwa, ni sehemu zipi mbili zinazofunika mahali pamoja? Baada ya kujaribu, kagua majibu '
+         'yaliyochapishwa.',
+         'Onyesha majibu bila kuandika ili karatasi itumike tena, au kata kwenye mistari ya nje isiyokatika na '
+         'ukunjie kwenye mistari ya nukta. Gundi haihitajiki; shikilia nyuso za mwisho pamoja ili uhakikishe.']],
+ 'pt': ['Planificação do cubo: quais moldes formam um cubo? – atividade A4 gratuita',
+        'Compare três moldes planos, encontre dois que formam cubos sem sobrepor faces e identifique as faces '
+        'opostas. Uma folha A4 em preto e branco; recortar é opcional.',
+        'Como explorar as planificações do cubo',
+        ['Imprima uma folha A4 em tamanho real, em um só lado. Em cada desenho, imagine que o quadrado 3 fica '
+         'parado e dobre os demais para longe de você pelas linhas pontilhadas.',
+         'Escolha dois moldes que formam um cubo sem sobrepor faces. Qual face fica oposta a 3? No molde que não '
+         'funciona, quais duas abas ocupam o mesmo lugar? Depois de tentar, confira as respostas impressas.',
+         'Aponte as respostas para reutilizar a folha, ou recorte pelas bordas externas contínuas e dobre nas '
+         'linhas pontilhadas. Não precisa de cola; segure as últimas faces juntas para conferir.']],
+ 'ar': ['شبكات المكعب: أي الأشكال تُطوى لتكوين مكعب؟ — ورقة A4 مجانية',
+        'قارن ثلاثة أشكال مسطحة، واختر شكلين يُطويان إلى مكعبين دون تراكب الأوجه، وحدد الأوجه المتقابلة. ورقة A4 '
+        'بالأبيض والأسود، والقص اختياري.',
+        'كيفية استكشاف شبكات المكعب',
+        ['اطبع ورقة A4 بالحجم الفعلي وعلى وجه واحد. في كل شكل، تخيّل أن المربع رقم 3 ثابت، واطوِ المربعات الأخرى '
+         'بعيدًا عنك على طول الخطوط المنقطة.',
+         'اختر شكلين يصنعان مكعبًا دون تراكب الأوجه. أي وجه يقابل الرقم 3؟ في الشكل الذي لا يصلح، أي طرفين يغطيان '
+         'المكان نفسه؟ بعد المحاولة، تحقق من الإجابات المطبوعة.',
+         'أشر إلى الإجابات كي تُستخدم الورقة مرة أخرى، أو قصّ على الحواف الخارجية المتصلة واطوِ على الخطوط '
+         'المنقطة. لا حاجة إلى غراء؛ أمسك الأوجه الأخيرة معًا للتحقق.']]}
+
 SHISIMA_GUIDE = {'en': ['Shisima: Kenyan Two-Player Board Game (Free A4 PDF)',
         'Play a traditional game from the Tiriki community of western Kenya using a one-page printable A4 '
         'board and six paper pieces. Be first to make a straight line through the center.',
@@ -566,6 +636,10 @@ def build_discovery(root, catalog):
             elif (slug == "check-printed-kits-for-missing-and-duplicate-pages" and
                     not universal and item.get("pages") == 1 and item.get("print_mode") == "single-sided"):
                 title, summary, heading, paragraphs = KIT_QA_GUIDE[lang]
+                guide = (heading, paragraphs)
+            elif (slug == "check-which-flat-cutouts-fold-into-a-cube" and
+                    not universal and item.get("pages") == 1 and item.get("print_mode") == "single-sided"):
+                title, summary, heading, paragraphs = CUBE_NET_GUIDE[lang]
                 guide = (heading, paragraphs)
             book[lang]=dict(path=f"works/{slug}/{lang}/",title=title,desc=summary, guide=guide,
                             instructions=instructions,pdf=pdf,image=image,universal=universal,
