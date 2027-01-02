@@ -235,6 +235,82 @@ STORY_PICTURE_GUIDE = {'en': ['Four-Box Picture Story Retelling Activity (Free A
          'اطلب من زميل أن يروي القصة بالنظر إلى الرسوم. قارنا الروايتين ولاحظا هل توضح الصور ترتيب الأحداث.',
          'في الأسرة أو مجموعة قراءة صغيرة، اختاروا حدثًا بسيطًا. لا يلزم مشاركة معلومات خاصة أو تجارب صعبة، ويمكن '
          'لأي شخص تجاوز دوره.']]}
+# Existing Shisima paper game: verified seven-language rules from the actual print editions.
+SHISIMA_GUIDE = {'en': ['Shisima: Kenyan Two-Player Board Game (Free A4 PDF)',
+        'Play a traditional game from the Tiriki community of western Kenya using a one-page printable A4 '
+        'board and six paper pieces. Be first to make a straight line through the center.',
+        'How to play Shisima',
+        ['Cut out the six pieces or mark scraps of paper. Place three circles and three triangles on their '
+         'matching dotted marks, leaving the center and the other two spots empty.',
+         'Take turns sliding one of your own pieces along a line to an adjacent empty spot, around the rim '
+         'or between the rim and the center. No jumping, capturing or sharing a spot.',
+         'Win by aligning your three pieces through the center, with opposite endpoints. Three pieces around '
+         'the rim do not count. Reset and alternate who starts. Optional house rule on this sheet: if each '
+         'player has made 12 moves without a winner, call it a draw.']],
+ 'zh': ['Shisima 肯尼亚双人传统棋类游戏｜免费 A4 打印 PDF',
+        '一张 A4 棋盘、六枚纸棋子，体验肯尼亚西部蒂里基传统双人游戏。率先让自己的三枚棋子连成穿过中心的直线即可获胜。',
+        'Shisima 怎么玩',
+        ['剪下六枚棋子，也可以在废纸片上画标记。将三个圆形棋子和三个三角形棋子分别放在对应的虚线标记上，中心和另外两个点留空。',
+         '轮流沿线将自己的一枚棋子移动到相邻的空点，可以沿外圈移动，也可以进出中心。不跳跃、不吃子、不共用一个点。',
+         '自己的三枚棋子连成穿过中心的直线、两端相对即获胜，外圈三个不算。复位后交换先手。本页可选家规：每人走满12次仍无人获胜，即为平局。']],
+ 'fr': ['Shisima : jeu de plateau kényan à deux – PDF A4 gratuit',
+        'Un jeu traditionnel de la communauté tiriki de l’ouest du Kenya, avec un plateau A4 à imprimer et '
+        'six pièces en papier. Alignez trois pièces par le centre pour gagner.',
+        'Comment jouer au Shisima',
+        ['Découpez les six pièces ou dessinez leurs symboles sur des bouts de papier. Placez trois ronds et '
+         'trois triangles sur les marques en pointillés correspondantes. Laissez le centre et les deux '
+         'autres points libres.',
+         'À tour de rôle, faites glisser une de vos pièces le long d’une ligne vers un point libre voisin, '
+         'sur le bord ou entre le bord et le centre. Pas de saut, de prise ni de point partagé.',
+         'Gagnez en alignant vos trois pièces par le centre entre deux points opposés. Trois pièces sur le '
+         'bord ne comptent pas. Remettez les pièces en place et changez de premier joueur. Règle facultative '
+         'propre à cette fiche : après 12 déplacements par joueur sans gagnant, déclarez un match nul.']],
+ 'es': ['Shisima: juego de tablero keniano para dos – PDF A4 gratis',
+        'Un juego tradicional de la comunidad tiriki del oeste de Kenia, con un tablero A4 imprimible y seis '
+        'fichas de papel. Gana quien alinee sus tres fichas por el centro.',
+        'Cómo jugar a Shisima',
+        ['Recorten las seis fichas o dibujen sus símbolos en trozos de papel. Coloquen tres círculos y tres '
+         'triángulos en las marcas punteadas correspondientes. Dejen libres el centro y los otros dos '
+         'puntos.',
+         'Por turnos, deslicen una ficha propia por una línea hasta un punto libre adyacente, por el borde o '
+         'entre el borde y el centro. No se puede saltar, capturar ni compartir un punto.',
+         'Gana quien alinee sus tres fichas por el centro, con los extremos opuestos. Tres fichas por el '
+         'borde no cuentan. Vuelvan a la posición inicial y cambien quién empieza. Regla opcional de esta '
+         'ficha: si cada persona ha hecho 12 movimientos sin que nadie gane, hay empate.']],
+ 'sw': ['Shisima: mchezo wa jadi wa Kenya wa watu wawili – PDF A4 bila malipo',
+        'Mchezo wa jamii ya Watiriki wa magharibi mwa Kenya wenye ubao wa A4 wa kuchapisha na vigae sita vya '
+        'karatasi. Panga vigae vyako vitatu kwenye mstari unaopita katikati ili ushinde.',
+        'Jinsi ya kucheza Shisima',
+        ['Kateni vigae sita au choreni alama kwenye vipande vya karatasi. Wekeni miduara mitatu na pembetatu '
+         'tatu kwenye alama za nukta zinazolingana. Acheni kitovu na nafasi nyingine mbili wazi.',
+         'Kwa zamu, telezesheni kigae kimoja chenu kwenye mstari hadi nafasi iliyo karibu na iliyo wazi, '
+         'pembezoni au kati ya ukingo na kitovu. Msiruke, msiondoe kigae cha mwenzenu, wala msishiriki '
+         'nafasi moja.',
+         'Mshindi hupanga vigae vyake vitatu kwenye mstari ulionyooka unaopita kitovuni, huku ncha '
+         'zikielekeana. Vigae vitatu vya ukingoni havitoshi. Rudisheni vigae na mbadilishe anayeanza. Kanuni '
+         'ya hiari ya karatasi hii: kila mtu akifanya hatua 12 bila mshindi, mchezo unaisha kwa sare.']],
+ 'pt': ['Shisima: jogo de tabuleiro queniano para duas pessoas – PDF A4 grátis',
+        'Um jogo tradicional da comunidade tiriki do oeste do Quênia, com tabuleiro A4 para imprimir e seis '
+        'peças de papel. Alinhe três peças pelo centro para vencer.',
+        'Como jogar Shisima',
+        ['Recortem as seis peças ou desenhem os símbolos em pedaços de papel. Coloquem três círculos e três '
+         'triângulos nas marcas pontilhadas correspondentes. Deixem livres o centro e os outros dois pontos.',
+         'Em turnos, deslizem uma peça própria pela linha até um ponto livre vizinho, pela borda ou entre a '
+         'borda e o centro. Não vale saltar, capturar ou compartilhar um ponto.',
+         'Ganha quem alinhar as três peças pelo centro, entre pontos opostos. Três peças na borda não valem. '
+         'Voltem à posição inicial e troquem quem começa. Regra opcional desta folha: se cada pessoa fizer '
+         '12 movimentos sem que ninguém ganhe, considerem empate.']],
+ 'ar': ['شيسيما: لعبة لوحية كينية لشخصين — ملف A4 مجاني للطباعة',
+        'لعبة تقليدية من مجتمع تيريكي في غرب كينيا، بلوحة A4 قابلة للطباعة وست قطع ورقية. يفوز من يصطف بقطعه '
+        'الثلاث في خط يمر بالمركز.',
+        'كيفية لعب شيسيما',
+        ['قصّا القطع الست أو ارسما رموزها على قصاصات ورقية. ضعا ثلاث دوائر وثلاثة مثلثات على العلامات '
+         'المنقطة المطابقة، واتركا المركز والنقطتين الأخريين فارغتين.',
+         'تناوبا على تحريك قطعة من قطعكما على خط إلى نقطة فارغة مجاورة، حول الحافة أو بينها وبين المركز. لا '
+         'قفز ولا أخذ لقطع الخصم ولا اشتراك في نقطة.',
+         'يفوز من يرتب قطعه الثلاث في خط مستقيم يمر بالمركز بين نقطتين متقابلتين. ثلاث قطع على الحافة لا '
+         'تكفي. أعيدا القطع إلى مواقع البداية وبدّلا من يبدأ. قاعدة اختيارية خاصة بهذه الورقة: إذا حرّك كل '
+         'لاعب قطعه 12 مرة ولم يفز أحد، فالنتيجة تعادل.']]}
 SLUG = re.compile(r"^[a-z0-9][a-z0-9-]{0,95}$", re.I)
 RTL = {"ar", "fa", "he", "ur"}
 
@@ -399,6 +475,10 @@ def build_discovery(root, catalog):
             elif (slug == "one-story-four-windows" and
                     not universal and item.get("pages") == 1 and item.get("print_mode") == "single-sided"):
                 title, summary, heading, paragraphs = STORY_PICTURE_GUIDE[lang]
+                guide = (heading, paragraphs)
+            elif (slug == "line-three-through-the-center-in-shisima" and
+                    not universal and item.get("pages") == 1 and item.get("print_mode") == "single-sided"):
+                title, summary, heading, paragraphs = SHISIMA_GUIDE[lang]
                 guide = (heading, paragraphs)
             book[lang]=dict(path=f"works/{slug}/{lang}/",title=title,desc=summary, guide=guide,
                             instructions=instructions,pdf=pdf,image=image,universal=universal,
