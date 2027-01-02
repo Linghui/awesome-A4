@@ -118,5 +118,35 @@
       ]
     ],
     "disclosure": "Iguqulelwe ngoncedo lwe-AI; ayikahlolwa ngumntu othetha isiXhosa njengolwimi lwakhe lweenkobe."
+  },
+  "vi": {
+    "lang": "vi",
+    "name": "Tiếng Việt",
+    "how": "Nghĩ một chút sau khi đọc",
+    "preview": "Xem toàn bộ trang",
+    "back": "Tài liệu in tiếng Việt",
+    "lead": "Chọn một thẻ. Viết hoặc vẽ. Chỉ chia sẻ nếu bạn muốn. Để dùng lại thẻ, bạn cũng có thể trả lời bằng lời hoặc ghi trên một tờ giấy khác.",
+    "instructions": "In một mặt giấy A4, đen trắng, ở kích thước thật (100%). Cắt theo đường nét đứt và chọn một thẻ sau khi đọc.",
+    "example": "Ví dụ: Mia để chiếc khăn quàng đỏ lại trên ghế dài. Chi tiết đó khiến mình nghĩ bạn ấy rời đi vội.",
+    "label": "Tên bài đọc (không bắt buộc)",
+    "cards": [
+      [
+        "Để ý một chi tiết",
+        "Bạn để ý thấy chi tiết nhỏ nào? Chi tiết đó nói với bạn điều gì?"
+      ],
+      [
+        "Ghi nhớ một từ",
+        "Viết một từ bạn muốn nhớ. Trong bài này, từ đó có thể có nghĩa gì?"
+      ],
+      [
+        "Đặt câu hỏi",
+        "Bạn muốn hỏi một nhân vật hoặc tác giả điều gì? Vì sao?"
+      ],
+      [
+        "Tìm một liên hệ",
+        "Điều này gợi bạn nhớ đến gì? Hãy vẽ hoặc viết về mối liên hệ đó."
+      ]
+    ],
+    "disclosure": "Bản dịch có hỗ trợ của mô hình ngôn ngữ; chưa được người nói tiếng Việt bản ngữ rà soát."
   }
 }
