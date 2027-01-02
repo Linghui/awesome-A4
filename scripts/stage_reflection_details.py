@@ -170,10 +170,9 @@ def extend(site, bingo_changes, *, copies=None):
     put(sitemap,ET.tostring(root,encoding="utf-8",xml_declaration=True))
     expected={site/ROUTES[k]/"index.html" for k in ROUTES} | {site/f"gallery-data-v1/{k}.json" for k in TARGETS} | {site/f"language-pilots/{k}/index.html" for k in TARGETS} | {sitemap}
     require(touched==expected and len(touched)==26,"Unexpected reflection plan")
-    # The only overlap with bingo's plan is the Somali shard/directory and
-    # sitemap. Preserve its already-planned alterations through pending reads.
+    # Preserve both reviewed bingo shard/directory entries and the sitemap.
     overlap=set(bingo_changes)&touched
-    require(not bingo_changes or overlap=={site/"gallery-data-v1/so.json",site/"language-pilots/so/index.html",sitemap},
+    require(not bingo_changes or overlap=={site/"gallery-data-v1/so.json",site/"language-pilots/so/index.html",site/"gallery-data-v1/af.json",site/"language-pilots/af/index.html",sitemap},
             "Unexpected overlap with existing bingo plan")
     require(len(changes)==len(set(bingo_changes)|expected),"Unexpected combined plan")
     return changes

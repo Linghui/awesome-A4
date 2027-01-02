@@ -17,9 +17,10 @@ TARGETS = {
     "so": ("so-Latn", "Af-Soomaali", "Luqad", "Soo dejiso PDF", "efb47615d8f2dae14a2cebe568641b2fb43d06bd2fac5f191086457427b30096"),
     "th": ("th", "ไทย", "ภาษา", "ดาวน์โหลด PDF", "d1dd2cbed394507d7039ba3e327ac90ab9612178df6b7947922782173b6fe788"),
     "uk": ("uk", "Українська", "Мова", "Завантажити PDF", "48506943bd15fbbe8e320d5c5259966910f5b5decdf85cd1694e7fff934a67a8"),
+    "af": ("af-Latn", "Afrikaans", "Taal", "Laai PDF af", "9ebefe7ee59234727bf50433acd67b44ef0fedaf746c3569e992d937b358698b"),
 }
 ROUTES = {k: f"works/{WORK}/{k}/" for k in (*CORE, *TARGETS)}
-ALTS = {k: ROUTES[k] for k in (*CORE, "so", "th", "uk")}
+ALTS = {k: ROUTES[k] for k in (*CORE, "so", "th", "uk", "af")}
 LIC = "https://creativecommons.org/publicdomain/zero/1.0/"
 NS = "http://www.sitemaps.org/schemas/sitemap/0.9"
 UP = "../../../"
@@ -41,6 +42,10 @@ def check_row(row, locale):
             and row["preview_pages"] == [prefix + "page-01.webp"], "Wrong asset route")
     require(row["title"].strip() and row["summary"].strip()
             and "work" not in row, "Invalid row / already linked")
+    if locale == "af":
+        require(row["category"] == "02-games-and-cards" and row["title"] == "Simboolbingo op papier"
+                and row["summary"] == "Luister na 'n leidraad, vind 'n simbool en maak saam 'n lyn. · 2–4 spelers · ouderdom 5+ met iemand wat lees · 5 minute · Moenie sny nie. Om die bord weer te gebruik, volg die lyn met 'n vinger eerder as om te merk, en hou saam tred met die gekose blokkies."
+                and row["instructions"] == "A4 · werklike grootte · een bladsy", "Unreviewed Afrikaans bingo row")
     if locale == "th":
         require(row["category"] == "02-games-and-cards" and row["title"] == "บิงโกสัญลักษณ์บนกระดาษ"
                 and row["summary"] == "ฟังคำใบ้ หารูปที่ตรงกัน แล้วช่วยกันทำให้ครบหนึ่งแถว ไม่ต้องตัด"
@@ -118,7 +123,7 @@ def link_core(page, locale):
             and set(current_alts) == {(k, ORIGIN + ROUTES[k]) for k in CORE},
             "Original alternate set changed")
     anchor = '<meta property="og:type" content="website">'
-    page = one(page, anchor, ''.join(f'<link rel="alternate" hreflang="{k}" href="{ORIGIN + ROUTES[k]}">\n' for k in ("so", "th", "uk")) + anchor)
+    page = one(page, anchor, ''.join(f'<link rel="alternate" hreflang="{k}" href="{ORIGIN + ROUTES[k]}">\n' for k in ("so", "th", "uk", "af")) + anchor)
     anchor = '</nav></details><details class="page-tool page-share"'
     return one(page, anchor, ''.join(language_link(k, locale) for k in TARGETS) + anchor)
 
@@ -176,7 +181,7 @@ def prepare(site):
     for k in TARGETS:
         ET.SubElement(ET.SubElement(root, f"{{{NS}}}url"), f"{{{NS}}}loc").text = ORIGIN + ROUTES[k]
     changes[sitemap] = ET.tostring(root, encoding="utf-8", xml_declaration=True)
-    require(len(changes) == 20, "Unexpected candidate path count")
+    require(len(changes) == 23, "Unexpected candidate path count")
     from stage_reflection_details import extend
     from stage_bridge_details import extend as extend_bridge
     from stage_story_tamil_detail import extend as extend_story_tamil
